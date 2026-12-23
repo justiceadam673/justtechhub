@@ -4,9 +4,10 @@ import { Suspense } from "react";
 import { ActionForm } from "@/components/ActionForm";
 import { Field, PageTitle } from "@/components/admin/ui";
 import { requireUser } from "@/lib/auth";
+import { COUNTRIES, type CountryId } from "@/lib/countries";
 import { KINDS, type KindId } from "@/lib/map-data";
 import { contactSearch } from "@/lib/outreach";
-import { COUNTRIES, type CountryId, findBusinesses, savedRefs } from "@/lib/prospects";
+import { findBusinesses, savedRefs } from "@/lib/prospects";
 import { saveProspect } from "../../actions";
 
 export const metadata: Metadata = { title: "Find clients" };
@@ -17,36 +18,52 @@ const DISTANCES = [2, 5, 10];
 async function Results({ country, place, kind, km, all }: { country: CountryId; place: string; kind: KindId; km: number; all: boolean }) {
   const search = await findBusinesses(country, place, kind, km).catch((error) => {
     console.error("Map search failed", error);
-    return null;
+    return "failed" as const;
   });
-  if (!search) return <p className="notice">The map service is busy or didn’t answer. Wait a minute and search again.</p>;
-  if (!search.found)
+  if (search === "failed") return <p className="notice">The map didn’t answer. Wait a minute and search again.</p>;
+  if (!search)
     return (
       <p className="empty">
-        No place called {search.place} in {COUNTRIES[country]}. Check the spelling, or try the nearest town.
+        No place called {place} in {COUNTRIES[country]}. Check the spelling, or try the nearest town.
       </p>
     );
 
   const saved = await savedRefs();
   const prospects = search.businesses.filter((b) => !b.website);
-  const reachable = prospects.filter((b) => b.phone || b.email);
   const list = all ? search.businesses : prospects;
-  const toggle = new URLSearchParams({ country, place, kind, km: String(km), ...(all ? {} : { all: "1" }) });
+  const link = (change: Record<string, string>) => `/admin/find?${new URLSearchParams({ country, place, kind, km: String(km), ...change })}`;
 
   return (
     <>
       <h2>
-        {prospects.length} of {search.businesses.length} have no website listed, {reachable.length} with a phone or email
+        {search.withoutWebsite} of {search.total} around {search.place} have no website listed, {search.reachable} with a phone or email
       </h2>
       <p className="find-note">
-        <Link href={`/admin/find?${toggle}`}>{all ? "Show only those with no website" : `Show all ${search.businesses.length}`}</Link>
+        {search.total > 0 && (
+          <Link href={link(all ? {} : { all: "1" })}>{all ? "Show only those with no website" : "Show those with a website too"}</Link>
+        )}
+        {list.length < (all ? search.total : search.withoutWebsite) && <span>Showing the best {list.length}</span>}
         <span>
-          Business data ©{" "}
+          Business data from{" "}
+          <a href="https://docs.overturemaps.org/attribution/" target="_blank" rel="noreferrer">
+            Overture Maps
+          </a>
+          , towns ©{" "}
           <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noreferrer">
             OpenStreetMap contributors
           </a>
         </span>
       </p>
+      {search.alternatives.length > 0 && (
+        <p className="find-note find-others">
+          <span>Meant another place?</span>
+          {search.alternatives.map((other) => (
+            <Link key={other} href={link({ place: other })}>
+              {other}
+            </Link>
+          ))}
+        </p>
+      )}
       {list.length ? (
         <div className="sheet">
           <table>
@@ -62,9 +79,7 @@ async function Results({ country, place, kind, km, all }: { country: CountryId; 
               {list.map((b) => (
                 <tr key={b.ref}>
                   <td>
-                    <a href={`https://www.openstreetmap.org/${b.ref}`} target="_blank" rel="noreferrer">
-                      {b.name}
-                    </a>
+                    {b.name}
                     <small>{[b.kind, b.address].filter(Boolean).join(", ")}</small>
                   </td>
                   <td>
@@ -74,8 +89,21 @@ async function Results({ country, place, kind, km, all }: { country: CountryId; 
                       </a>
                     )}
                     {b.phone && b.email && <small>{b.email}</small>}
+                    {b.social && (
+                      <small>
+                        <a href={b.social} target="_blank" rel="noreferrer">
+                          Social page
+                        </a>
+                      </small>
+                    )}
                   </td>
-                  <td>{b.website ? "Has one" : <span className="tag tag-due">None listed</span>}</td>
+                  <td>{b.website ? (
+                      <a href={/^https?:/i.test(b.website) ? b.website : `https://${b.website}`} target="_blank" rel="noreferrer">
+                        Has one
+                      </a>
+                    ) : (
+                      <span className="tag tag-due">None listed</span>
+                    )}</td>
                   <td>
                     {saved.has(b.ref) ? (
                       <Link href={`/admin/leads/${saved.get(b.ref)}`}>Open lead</Link>
@@ -90,7 +118,7 @@ async function Results({ country, place, kind, km, all }: { country: CountryId; 
         </div>
       ) : (
         <p className="empty">
-          {search.businesses.length
+          {search.total
             ? "All of these already have a website. Show them all to look through the names."
             : "Nothing of this kind is on the map here. Try a wider distance or another kind of business."}
         </p>
@@ -145,7 +173,7 @@ export default async function FindPage({ searchParams }: PageProps<"/admin/find"
         <button className="button">Search</button>
       </form>
       {place && (
-        <Suspense key={[country, place, kind, km].join()} fallback={<p className="empty">Searching the map. This can take up to a minute.</p>}>
+        <Suspense key={[country, place, kind, km].join()} fallback={<p className="empty">Searching the map. The first search of the day can take up to a minute.</p>}>
           <Results {...{ country, place, kind, km, all }} />
         </Suspense>
       )}

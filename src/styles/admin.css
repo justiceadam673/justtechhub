@@ -688,3 +688,7 @@ summary {
     grid-template-columns: minmax(0, 1fr);
   }
 }
+
+.find-others {
+  justify-content: flex-start;
+}
