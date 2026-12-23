@@ -1,5 +1,5 @@
-import type { Package } from "./types";
 import type { PlanId } from "./plans";
+import type { Package } from "./types";
 
 export const AGREEMENT_STATUSES = {
   sent: "Waiting for the client",
@@ -18,7 +18,9 @@ export interface Agreement {
   status: AgreementStatus;
   title: string;
   scope: string;
+  /** What the client pays, after the discount. */
   price_minor: number;
+  discount_minor: number;
   currency: string;
   plan: PlanId;
   delivery: string;
@@ -44,19 +46,25 @@ export interface Agreement {
  * because these words bind the company.
  */
 export const DRAFT_TERMS = `## Starting
-Work starts when the first payment has arrived in full. If a delivery time is given above, it counts from that day.
+Work starts when the first payment has arrived in full. The delivery time above counts from the day we have that payment and everything we need from you.
 
 ## What we need from you
-You give us the words, pictures, access and answers the work needs. If we have to wait for them, the delivery time moves by the same number of days.
+You give us the words, pictures and access the work needs, and answer within 3 working days. If we have to wait more than 14 days, we agree a new delivery date.
 
-## Changes
-What will be built is listed above. If you want something more or something different, we agree the extra price and time in writing before we do it.
+## Design changes
+Two rounds of design changes are included. Each extra round is charged at our listed price.
+
+## Extra work
+Only what is listed above is part of this agreement. Anything else goes on a list for later. If you want it sooner, we charge ₦35,000 an hour or agree a fixed price in writing first.
 
 ## Payments
-The first payment is due before work begins and the last when the work is done. If there is a payment between them, it is due when we show you a first working version. If a payment is late, we may pause the work until it arrives.
+Each payment is due at the point shown above. The website goes live only after the last payment has arrived. If a payment is late, we may pause the work until it does.
+
+## Tax and other costs
+Prices don’t include VAT. Where VAT applies, it is added at the rate in force. Web address, hosting, email, licences, AI usage, payment fees and adverts are charged by other companies and paid by you.
 
 ## Ownership
-The finished work becomes yours when the last payment has arrived. Tools and code made by others keep their own licences.
+The final design, code and content are yours when the last payment has arrived. Your web address and hosting are in your name. Tools made by others keep their own licences.
 
 ## Showing the work
 We may show the finished work in our portfolio, unless you ask us in writing not to.
@@ -65,17 +73,13 @@ We may show the finished work in our portfolio, unless you ask us in writing not
 Neither of us shares the other’s private business information, during the work or after it.
 
 ## Fixing faults
-If something we built doesn’t work as described above, tell us within 30 days of handover and we fix it at no extra cost.
+If something we built doesn’t work as described above, tell us within 30 days of launch and we fix it free.
 
 ## Stopping early
 Either of us may stop the project in writing. You pay for the work done up to that day, and we return anything you have paid beyond that.
 
 ## Disagreements
 We first try to settle any disagreement by talking. This agreement follows the laws of the Federal Republic of Nigeria.`;
-
-/** Only a package with one confirmed price can go straight to signing. Anything else needs a price agreed first. */
-export const isFixedPrice = (p: Package): p is Package & { price_minor: number } =>
-  p.price_minor !== null && p.price_minor > 0 && !p.price_from && !p.is_placeholder;
 
 export const packageScope = (p: Package) =>
   [p.tagline, p.features.split("\n").map((f) => f.trim()).filter(Boolean).map((f) => `- ${f}`).join("\n")].filter(Boolean).join("\n\n");

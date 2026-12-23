@@ -23,8 +23,8 @@ const nextConfig: NextConfig = {
       },
       { source: "/admin/:path*", headers: [{ key: "X-Robots-Tag", value: "noindex, nofollow" }] },
       {
-        // The address is the key to the agreement, so it must not reach search engines or other sites.
-        source: "/agreement/:path*",
+        // The address is the key to what it opens, so it must not reach search engines or other sites.
+        source: "/:page(agreement|plan)/:path*",
         headers: [
           { key: "X-Robots-Tag", value: "noindex, nofollow" },
           { key: "Referrer-Policy", value: "no-referrer" },

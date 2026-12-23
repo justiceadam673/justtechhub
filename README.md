@@ -9,11 +9,11 @@ The company website and the private office behind it, in one Next.js app.
 
 1. In the Vercel project, open **Storage**, create a **Neon** Postgres database and connect it. This sets `DATABASE_URL`.
 2. Under **Settings, Environment Variables**, add `ADMIN_EMAIL` and `ADMIN_PASSWORD` (at least 10 characters).
-3. Redeploy, then sign in at `/admin`. Tables and placeholder packages are created on the first visit.
-4. Enter the real packages under **Packages** and the contact details under **Settings**. Read and save the terms under **Agreements**.
+3. Redeploy, then sign in at `/admin`. Tables, packages and prices are created on the first visit.
+4. Check the prices under **Packages** and the contact details under **Settings**. Read and save the terms under **Agreements**.
 5. Under **Website**, answer the waiting questions and add reviews, team members and client names. Sections with nothing in them stay hidden.
 
-Until a database is connected, the website shows the placeholder packages and the enquiry form says it isn't switched on.
+Until a database is connected, the website shows the starter packages and the enquiry form says it isn't switched on.
 
 Preview deployments use whichever database their environment variables point to. Give previews their own Neon branch if test data should stay out of the live one.
 
@@ -54,7 +54,7 @@ Everyone gets their own day, tasks, projects, hours, time off, expenses, the sta
 ## How applying and signing work
 
 1. A client applies at `/apply`. The application arrives under **Leads**.
-2. If the package has one exact price, they go straight to their agreement. Otherwise someone prepares it from the lead with the agreed price, then sends the private link.
+2. They get a private page with their estimate and a Business Model Canvas filled in from their answers. Someone prepares the agreement from the lead with the agreed price and any discount, then sends its private link.
 3. The client reads and signs at `/agreement/…`. The time, internet address and browser are kept with the signature.
 4. Someone with access to prices accepts it under **Agreements**. That adds the client and sets up the project with its payments.
 
@@ -63,7 +63,7 @@ Everyone gets their own day, tasks, projects, hours, time off, expenses, the sta
 
 ## How payments work
 
-A project uses the 70/30 or the 50/30/20 plan. Its price is split into instalments that always add up exactly.
+A project uses the 70/30 plan, the 50/30/20 plan or one payment at the start. Its price is split into instalments that always add up exactly.
 
 - Work can't start until the first instalment is fully paid.
 - Marking a project as done makes every instalment without a due date due that day.

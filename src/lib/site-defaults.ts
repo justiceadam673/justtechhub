@@ -14,18 +14,18 @@ const STARTERS: Starter[] = [
   {
     kind: "faq",
     title: "How do I pay?",
-    body: "In parts, and you choose how. Either 70% before work begins and 30% when it is done, or 50% before work begins, then 30%, then 20%.",
+    body: "In parts, and you choose how. Either 70% before work begins and 30% when it is done, or 50% before work begins, then 30% when you approve the design and 20% before launch. If you pay all at once, you get 5% off.",
   },
   { kind: "faq", title: "When does work start?", body: "When your first payment arrives. Before that we agree what will be built and what it costs." },
   {
     kind: "faq",
     title: "What will it cost?",
-    body: "It depends on what has to be built. Each package on the pricing page shows where it starts. You get a price for your own project before you pay anything.",
+    body: "It depends on what has to be built. The pricing page has a price for every package and extra. The form on the Apply page adds them up as you choose.",
   },
   {
     kind: "faq",
     title: "Do I have to pick a package?",
-    body: "No. Packages are a starting point. Choose “Not sure yet” on the form and tell us about the problem.",
+    body: "No. Packages are a starting point. Choose “Not sure, pick for me” on the form and we suggest one.",
   },
   {
     kind: "faq",
@@ -118,3 +118,23 @@ export const STARTER_CONTENT: Content[] = STARTERS.map((s, i) => ({
 }));
 
 export const hasPage = (kind: Kind) => kind === "guide" || kind === "news";
+
+/** Answers from the pricing guide to questions the site first launched without. */
+export const STARTER_ANSWERS: [question: string, answer: string][] = [
+  [
+    "Who owns the design and the code when it is finished?",
+    "You do, once the last payment has arrived. Tools and licences made by others stay with the companies that made them. Your web address and hosting are in your name from the start.",
+  ],
+  [
+    "How long does a project take?",
+    "A landing page takes 1 to 2 weeks and a business website 3 to 5. A store takes 5 to 8, and a custom web app 10 or more. The time starts when your first payment and everything we need from you have arrived.",
+  ],
+  [
+    "Do you look after the software once it is live?",
+    "Yes. Faults are fixed free for 30 days after launch. After that you can choose a monthly care plan, or look after it yourself.",
+  ],
+  [
+    "How many changes can I ask for?",
+    "Two rounds of design changes are included. More rounds have a fixed price, and new ideas after you sign are priced before we do them.",
+  ],
+];

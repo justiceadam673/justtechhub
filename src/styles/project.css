@@ -1,0 +1,872 @@
+/* The project form with its growing price, the client's plan and canvas, and the full price list. */
+
+.hero-aside {
+  margin-top: 22px;
+}
+
+.hero-aside a {
+  font-weight: 650;
+  text-decoration: underline;
+}
+
+.project {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(300px, 400px);
+  gap: clamp(36px, 6vw, 100px);
+  align-items: start;
+  padding: clamp(40px, 5vw, 80px) clamp(20px, 4vw, 64px) clamp(80px, 9vw, 140px);
+}
+
+.project > form {
+  min-width: 0;
+  scroll-margin-top: 90px;
+}
+
+.project-progress {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  font-weight: 650;
+  font-variant-numeric: tabular-nums;
+}
+
+.project-progress p {
+  flex: none;
+}
+
+.project-progress div {
+  display: flex;
+  flex: 1;
+  gap: 5px;
+}
+
+.project-progress i {
+  flex: 1;
+  height: 12px;
+  border-radius: 4px;
+  background: var(--sky);
+  transition: background-color 0.4s ease;
+}
+
+.project-progress i[data-done] {
+  background: var(--blue);
+}
+
+.resume {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 12px 20px;
+  margin-top: 24px;
+  padding: 18px 22px;
+  border-radius: 18px;
+  background: var(--sky);
+  font-weight: 600;
+}
+
+.resume p {
+  flex: 1 1 200px;
+}
+
+.plain {
+  min-height: 44px;
+  padding: 0 6px;
+  font-weight: 650;
+  text-decoration: underline;
+  text-underline-offset: 4px;
+  cursor: pointer;
+}
+
+.project-step {
+  margin-top: 40px;
+  animation: step-in 0.5s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+@keyframes step-in {
+  from {
+    opacity: 0;
+    transform: translateX(46px);
+  }
+}
+
+.project-step h2 {
+  margin-bottom: 34px;
+  font-size: clamp(2.2rem, 4.6vw, 4.2rem);
+  line-height: 0.98;
+  outline: none;
+}
+
+.project-step h3 {
+  font-size: 1.5rem;
+}
+
+.project fieldset {
+  min-width: 0;
+}
+
+.project legend,
+.asks > label,
+.discount > label:not(.tick) {
+  font-size: 1.12rem;
+  font-weight: 640;
+}
+
+.project legend {
+  margin-bottom: 14px;
+}
+
+.asks {
+  display: grid;
+  gap: 34px;
+}
+
+.asks > label,
+.discount > label:not(.tick) {
+  display: grid;
+  gap: 10px;
+}
+
+.project small {
+  color: var(--soft);
+  font-weight: 450;
+}
+
+.project :is(input:not([type="checkbox"], [type="radio"]), textarea, select) {
+  width: 100%;
+  min-height: 58px;
+  padding: 14px 18px;
+  border: 2px solid var(--line);
+  border-radius: 14px;
+  background: #fff;
+  font-size: 1.12rem;
+  font-weight: 450;
+}
+
+.project :is(input, textarea, select):focus {
+  border-color: var(--blue);
+  outline: none;
+}
+
+/* Every answer you tap is a real checkbox or radio button under its label. */
+.chips label,
+.build-cards label,
+.pay-cards label,
+.feature-cards > div {
+  position: relative;
+  border: 2px solid var(--line);
+  cursor: pointer;
+  transition:
+    border-color 0.2s ease,
+    background-color 0.25s ease,
+    color 0.2s ease,
+    transform 0.35s cubic-bezier(0.2, 1.6, 0.4, 1);
+}
+
+:is(.chips, .build-cards, .pay-cards, .feature-cards) :is([type="checkbox"], [type="radio"]) {
+  position: absolute;
+  opacity: 0;
+}
+
+.chips label:hover,
+.build-cards label:hover,
+.pay-cards label:hover,
+.feature-cards > div:hover {
+  border-color: var(--blue);
+}
+
+:is(.chips, .build-cards, .pay-cards) label:has(:checked),
+.feature-cards > div[data-on] {
+  border-color: var(--blue);
+  background: var(--blue);
+  color: #fff;
+}
+
+:is(.chips, .build-cards, .pay-cards) label:has(:focus-visible),
+.feature-cards > div:has([type="checkbox"]:focus-visible) {
+  outline: 3px solid var(--orange);
+  outline-offset: 3px;
+}
+
+:is(.chips, .build-cards, .pay-cards) label:active,
+.feature-cards > div:active {
+  transform: scale(0.96);
+}
+
+.chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.chips label {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  min-height: 48px;
+  padding: 8px 18px;
+  border-radius: 14px;
+  font-weight: 560;
+}
+
+.chips label span {
+  font-weight: 450;
+  font-variant-numeric: tabular-nums;
+}
+
+.build-cards,
+.feature-cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 270px), 1fr));
+  gap: 12px;
+}
+
+.build-cards label {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  padding: 24px;
+  border-radius: 20px;
+}
+
+.build-cards strong {
+  font-family: var(--font-display);
+  font-size: 1.6rem;
+  font-weight: 760;
+  line-height: 1.05;
+  letter-spacing: -0.02em;
+}
+
+.build-cards b {
+  margin-top: auto;
+  padding-top: 12px;
+  font-size: 1.15rem;
+  font-weight: 650;
+}
+
+.feature-cards > div {
+  border-radius: 16px;
+}
+
+.feature-cards > div > label:first-child {
+  display: grid;
+  align-content: start;
+  gap: 4px;
+  height: 100%;
+  padding: 18px 20px;
+  cursor: pointer;
+}
+
+.feature-cards > div[data-on]:has(.count) > label:first-child {
+  height: auto;
+}
+
+.feature-cards strong {
+  font-size: 1.08rem;
+  font-weight: 640;
+  line-height: 1.25;
+}
+
+.feature-cards span {
+  font-variant-numeric: tabular-nums;
+}
+
+.project .count {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 14px;
+}
+
+.feature-cards .count {
+  padding: 0 20px 16px;
+}
+
+.needs-list .count {
+  justify-content: flex-start;
+  margin-top: 14px;
+  font-weight: 560;
+}
+
+.project .count select {
+  width: auto;
+  min-height: 46px;
+  padding: 6px 12px;
+  color: var(--ink);
+}
+
+.needs-list {
+  display: grid;
+  gap: 24px;
+}
+
+.pay-cards {
+  display: grid;
+  gap: 12px;
+}
+
+.pay-cards label {
+  display: grid;
+  gap: 8px;
+  padding: 20px 24px;
+  border-radius: 20px;
+}
+
+.pay-cards strong {
+  font-size: 1.25rem;
+}
+
+.pay-cards b {
+  font-weight: 650;
+  font-variant-numeric: tabular-nums;
+}
+
+.split-bar {
+  display: flex;
+  gap: 4px;
+  height: 22px;
+  margin: 4px 0 6px;
+}
+
+.split-bar i {
+  flex-basis: 0;
+  border-radius: 6px;
+  background: var(--blue);
+}
+
+.split-bar i[data-part="1"] {
+  background: var(--orange);
+}
+
+.split-bar i[data-part="2"] {
+  background: #8fa2ff;
+}
+
+:checked ~ .split-bar i[data-part="0"] {
+  background: #fff;
+}
+
+.discount {
+  display: grid;
+  gap: 22px;
+  padding: 24px;
+  border-radius: 20px;
+  background: var(--sky);
+}
+
+.project .tick {
+  display: grid;
+  grid-template-columns: auto 1fr;
+  gap: 14px;
+  align-items: start;
+  font-weight: 500;
+  cursor: pointer;
+}
+
+.project .tick input {
+  width: 26px;
+  height: 26px;
+  accent-color: var(--blue);
+}
+
+.discount .tick strong {
+  display: block;
+  font-size: 1.25rem;
+}
+
+.project > form > .form-error {
+  margin-top: 26px;
+  font-weight: 600;
+}
+
+.project-nav {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  margin-top: 44px;
+}
+
+.project-nav .button {
+  min-width: 150px;
+  min-height: 60px;
+  font-size: 1.15rem;
+}
+
+.nav-total {
+  display: none;
+}
+
+.estimate {
+  position: sticky;
+  top: 100px;
+  display: grid;
+  gap: 20px;
+  max-height: calc(100vh - 124px);
+  padding: 28px;
+  overflow-y: auto;
+  border-radius: 26px;
+  background: var(--ink);
+  color: #fff;
+}
+
+.wall {
+  display: grid;
+  grid-template-columns: repeat(14, 1fr);
+  gap: 3px;
+  align-content: end;
+  min-height: 130px;
+  transform: scaleY(-1); /* so the wall is built from the ground up */
+}
+
+.wall i {
+  aspect-ratio: 1;
+  border-radius: 24%;
+  background: #6d62ff;
+  animation: block-in 0.55s cubic-bezier(0.2, 1.5, 0.4, 1) backwards;
+}
+
+.wall i[data-colour="1"] {
+  background: var(--orange);
+}
+
+.wall i[data-colour="2"] {
+  background: #c5cdff;
+}
+
+@keyframes block-in {
+  from {
+    opacity: 0;
+    transform: translateY(70px) rotate(35deg);
+  }
+}
+
+.estimate small {
+  display: block;
+  color: #c9cbe6;
+}
+
+.estimate-total strong {
+  display: block;
+  font-family: var(--font-display);
+  font-size: 2.6rem;
+  font-weight: 780;
+  line-height: 1.1;
+  letter-spacing: -0.03em;
+  font-variant-numeric: tabular-nums;
+}
+
+.estimate .plain {
+  padding: 0;
+}
+
+.estimate li {
+  display: flex;
+  justify-content: space-between;
+  gap: 18px;
+  padding: 9px 0;
+  border-top: 1px solid rgb(255 255 255 / 0.16);
+  font-size: 0.97rem;
+}
+
+.estimate li span:last-child {
+  flex: none;
+  font-variant-numeric: tabular-nums;
+}
+
+.estimate .fine {
+  color: #c9cbe6;
+}
+
+@media (max-width: 999px) {
+  .project {
+    grid-template-columns: minmax(0, 1fr);
+    padding-top: 28px;
+  }
+
+  .estimate {
+    position: static;
+    max-height: none;
+  }
+
+  /* The price and the button stay under the thumb. */
+  .project-nav {
+    position: sticky;
+    bottom: 0;
+    z-index: 5;
+    gap: 14px;
+    margin: 34px calc(-1 * clamp(20px, 4vw, 64px)) 0;
+    padding: 12px clamp(20px, 4vw, 64px) max(12px, env(safe-area-inset-bottom));
+    border-top: 2px solid var(--ink);
+    background: #fff;
+  }
+
+  .project-nav .button {
+    min-width: 0;
+    padding-inline: 22px;
+    white-space: nowrap;
+    min-height: 52px;
+  }
+
+  .nav-total {
+    display: block;
+    flex: 1;
+    font-family: var(--font-display);
+    font-size: 1.25rem;
+    font-weight: 760;
+    line-height: 1.1;
+    font-variant-numeric: tabular-nums;
+  }
+
+  .nav-total small {
+    display: block;
+    font-family: var(--font-body);
+  }
+
+  .feature-cards {
+    grid-template-columns: 1fr 1fr;
+    gap: 10px;
+  }
+
+  .feature-cards > div > label:first-child {
+    padding: 14px;
+  }
+
+  .feature-cards .count {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 8px;
+    padding: 0 14px 14px;
+  }
+}
+
+/* ---- The canvas ---- */
+
+.canvas-section {
+  padding: clamp(70px, 8vw, 130px) clamp(20px, 4vw, 64px) 0;
+}
+
+.canvas-section > h2 {
+  font-size: clamp(2.3rem, 5vw, 4.6rem);
+  line-height: 1;
+}
+
+.canvas-sheet {
+  display: grid;
+  grid-template:
+    "partners activities value relationships segments" minmax(170px, auto)
+    "partners resources value channels segments" minmax(170px, auto) / repeat(5, minmax(0, 1fr));
+  margin-top: 44px;
+  border: 2px solid var(--ink);
+  border-radius: 20px;
+  overflow: hidden;
+  background: var(--ink);
+  gap: 2px;
+}
+
+.canvas-sheet section {
+  padding: 18px;
+  background: #fff;
+}
+
+.canvas-sheet [data-part="partners"] {
+  grid-area: partners;
+}
+
+.canvas-sheet [data-part="activities"] {
+  grid-area: activities;
+}
+
+.canvas-sheet [data-part="resources"] {
+  grid-area: resources;
+}
+
+.canvas-sheet [data-part="value"] {
+  grid-area: value;
+  background: var(--sky);
+}
+
+.canvas-sheet [data-part="relationships"] {
+  grid-area: relationships;
+}
+
+.canvas-sheet [data-part="channels"] {
+  grid-area: channels;
+}
+
+.canvas-sheet [data-part="segments"] {
+  grid-area: segments;
+}
+
+/* The bottom row is split in half across the five columns above it. */
+.canvas-sheet {
+  grid-template-columns: repeat(10, minmax(0, 1fr));
+  grid-template-areas:
+    "partners partners activities activities value value relationships relationships segments segments"
+    "partners partners resources resources value value channels channels segments segments"
+    "costs costs costs costs costs revenue revenue revenue revenue revenue";
+}
+
+.canvas-sheet [data-part="costs"] {
+  grid-area: costs;
+}
+
+.canvas-sheet [data-part="revenue"] {
+  grid-area: revenue;
+}
+
+.canvas-sheet h3 {
+  margin-bottom: 14px;
+  font-size: 1.08rem;
+}
+
+.canvas-sheet p {
+  color: var(--soft);
+}
+
+.canvas-sheet ul {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 7px;
+}
+
+.canvas-sheet li {
+  max-width: 100%;
+  padding: 7px 11px;
+  border: 1.5px solid var(--blue);
+  border-radius: 9px;
+  background: var(--blue);
+  color: #fff;
+  font-size: 0.95rem;
+  line-height: 1.3;
+  overflow-wrap: anywhere;
+}
+
+.canvas-sheet li[data-guess] {
+  border-style: dashed;
+  background: none;
+  color: var(--blue);
+}
+
+@media screen and (max-width: 899px) {
+  .canvas-sheet {
+    display: grid;
+    grid-template: none;
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .canvas-sheet section {
+    grid-area: auto !important;
+  }
+}
+
+/* ---- The price list ---- */
+
+.service-price {
+  margin: 26px 0 16px;
+  font-family: var(--font-display);
+  font-size: 1.6rem;
+  font-weight: 760;
+}
+
+.price-extras {
+  display: grid;
+  grid-template-columns: 1fr 1.5fr;
+  gap: 40px clamp(40px, 7vw, 120px);
+  padding: clamp(80px, 9vw, 150px) clamp(20px, 4vw, 64px);
+  background: var(--sky);
+}
+
+.price-extras h2,
+.price-after h2 {
+  font-size: clamp(2.3rem, 5vw, 4.6rem);
+  line-height: 1;
+}
+
+.price-extras > div:first-child {
+  align-self: start;
+}
+
+.price-extras details {
+  border-top: 2px solid var(--ink);
+}
+
+.price-extras details:last-child {
+  border-bottom: 2px solid var(--ink);
+}
+
+.price-extras summary {
+  display: flex;
+  justify-content: space-between;
+  gap: 20px;
+  padding: 20px 0;
+  font-family: var(--font-display);
+  font-size: clamp(1.3rem, 2vw, 1.7rem);
+  font-weight: 740;
+  list-style: none;
+  cursor: pointer;
+}
+
+.price-extras summary::-webkit-details-marker {
+  display: none;
+}
+
+.price-extras summary::after {
+  content: "";
+  flex: none;
+  align-self: center;
+  width: 16px;
+  height: 16px;
+  border-radius: 5px;
+  background: var(--orange);
+  transition:
+    border-radius 0.3s ease,
+    transform 0.4s cubic-bezier(0.2, 1.6, 0.4, 1);
+}
+
+.price-extras [open] summary::after {
+  border-radius: 50%;
+  transform: scale(1.4);
+}
+
+.price-extras ul {
+  padding-bottom: 22px;
+}
+
+.price-extras li {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  gap: 3px 24px;
+  padding: 13px 0;
+  border-top: 1px solid rgb(13 11 43 / 0.18);
+}
+
+.price-extras li strong,
+.price-extras li b {
+  font-weight: 650;
+}
+
+.price-extras li b {
+  font-variant-numeric: tabular-nums;
+}
+
+.price-extras li p {
+  grid-column: 1 / -1;
+  color: #45446a;
+}
+
+.price-after {
+  padding: clamp(80px, 9vw, 150px) clamp(20px, 4vw, 64px);
+}
+
+.care-cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 230px), 1fr));
+  gap: 14px;
+  margin: 44px 0 70px;
+}
+
+.care-cards li {
+  padding: 26px;
+  border: 2px solid var(--ink);
+  border-radius: 20px;
+}
+
+.care-cards h3,
+.price-after > h3 {
+  margin-bottom: 14px;
+  font-size: 1.5rem;
+}
+
+.care-cards strong {
+  font-size: 1.4rem;
+  font-variant-numeric: tabular-nums;
+}
+
+.care-cards p {
+  margin-top: 14px;
+}
+
+.price-after table {
+  width: 100%;
+  margin: 26px 0;
+  border-collapse: collapse;
+}
+
+.price-after td {
+  padding: 13px 0;
+  border-bottom: 1px solid var(--line);
+}
+
+.price-after td:last-child {
+  padding-left: 20px;
+  text-align: right;
+}
+
+@media (max-width: 899px) {
+  .price-extras {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+
+/* ---- In the private office ---- */
+
+.told {
+  display: grid;
+  gap: 12px;
+  width: 100%;
+}
+
+.told dt {
+  color: var(--soft);
+}
+
+.told dd {
+  margin: 0;
+  overflow-wrap: anywhere;
+}
+
+.price-row {
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  gap: 12px 16px;
+  padding: 18px 0;
+  border-top: 1px solid var(--line);
+}
+
+.price-row .wide {
+  grid-column: 1 / -1;
+}
+
+@media print {
+  @page {
+    margin: 14mm;
+  }
+
+  .canvas-section {
+    padding: 0;
+    break-before: page;
+  }
+
+  .plan-page tfoot {
+    display: table-row-group; /* or the total repeats on every sheet */
+  }
+
+  .canvas-sheet {
+    grid-template-rows: auto;
+    margin-top: 20px;
+    font-size: 0.7rem;
+  }
+
+  .canvas-sheet section {
+    padding: 9px;
+    outline: 1.5px solid var(--ink); /* browsers leave out the background that draws the lines on screen */
+  }
+
+  .canvas-sheet h3 {
+    font-size: 0.78rem;
+  }
+
+  .canvas-sheet li {
+    font-size: 0.68rem;
+    print-color-adjust: exact;
+  }
+}

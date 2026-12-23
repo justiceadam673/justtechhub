@@ -26,6 +26,9 @@ export default async function SettingsPage() {
               ))}
             </select>
           </Field>
+          <Field label="Naira for one dollar" hint="Shows dollar prices beside naira ones. Leave empty to hide them.">
+            <input name="usd_rate" inputMode="decimal" defaultValue={s.usd_rate} maxLength={9} />
+          </Field>
           <Field label="Email" hint="Contact details here appear on the website.">
             <input name="email" type="email" defaultValue={s.email} />
           </Field>

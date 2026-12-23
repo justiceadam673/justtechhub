@@ -4,6 +4,7 @@ import { ActionForm } from "@/components/ActionForm";
 import { DueTag, PriorityTag } from "@/components/admin/staff-ui";
 import { Field, PageTitle, StateTag } from "@/components/admin/ui";
 import { getAgreements } from "@/lib/agreement-data";
+import { getDiscountRequests } from "@/lib/application-data";
 import { requireUser } from "@/lib/auth";
 import { getLeads, getOwed, getPackages, getProjects, getReceived, getSettings } from "@/lib/data";
 import { addDays, formatDate, formatDateTime, today } from "@/lib/dates";
@@ -105,7 +106,7 @@ export default async function MyDayPage() {
   const user = await requireUser();
   const now = today();
   const support = can(user, "support");
-  const [tasks, tickets, news, leave, expenses, people, packages, agreements] = await Promise.all([
+  const [tasks, tickets, news, leave, expenses, people, packages, agreements, discounts] = await Promise.all([
     getTasks(user, { assignee: user.id, open: true }),
     getTickets(user, support ? { open: true } : { assignee: user.id, open: true }),
     getAnnouncements(3),
@@ -114,6 +115,7 @@ export default async function MyDayPage() {
     isLeader(user) ? getPeople() : [],
     can(user, "company") ? getPackages() : [],
     can(user, "prices") ? getAgreements() : [],
+    can(user, "prices") ? getDiscountRequests() : [],
   ]);
   const leaveToDecide = leave.filter((l) => mayDecide(user, "people", l.user_id)).length;
   const expensesToDecide = expenses.filter((e) => mayDecide(user, "money", e.user_id)).length;
@@ -144,6 +146,11 @@ export default async function MyDayPage() {
           You’re the only person here. <Link href="/admin/people/new">Add your first employee</Link>
         </p>
       )}
+      {discounts.map((d) => (
+        <p className="notice" key={d.lead_id}>
+          {d.name} asked for a discount. <Link href={`/admin/leads/${d.lead_id}`}>Read the request</Link>
+        </p>
+      ))}
       {placeholders > 0 && (
         <p className="notice">
           {count(placeholders, "package on your website is still a placeholder.", "packages on your website are still placeholders.")}{" "}

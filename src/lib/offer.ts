@@ -1,12 +1,14 @@
 import type { WorkId } from "./work";
 
-export const SERVICES: { id: string; name: string; line: string; gets: string[]; example: WorkId }[] = [
+export const SERVICES: { id: string; name: string; line: string; gets: string[]; example: WorkId; price: string }[] = [
   {
     id: "websites",
     name: "Websites",
     line: "For when people can’t find you, or find you and can’t tell what you do.",
     gets: ["Pages written around what your customers ask", "An enquiry form that keeps every message", "Fast on a small phone with poor data"],
     example: "ybfi",
+    /** Where its price starts, as a code from the price list. */
+    price: "P1",
   },
   {
     id: "online-shops",
@@ -14,6 +16,7 @@ export const SERVICES: { id: string; name: string; line: string; gets: string[];
     line: "For when selling means answering the same questions in chat all day.",
     gets: ["Products, prices and stock you change yourself", "Checkout with online payment", "Orders in one list, from paid to delivered"],
     example: "justgadget",
+    price: "P5",
   },
   {
     id: "web-apps",
@@ -21,6 +24,7 @@ export const SERVICES: { id: string; name: string; line: string; gets: string[];
     line: "For when your customers need to do something, not just read about it.",
     gets: ["Accounts, bookings, messages or calls", "Opens from a link, with no app store", "Different screens for customers and for you"],
     example: "eventhub",
+    price: "P6",
   },
   {
     id: "business-systems",
@@ -28,6 +32,7 @@ export const SERVICES: { id: string; name: string; line: string; gets: string[];
     line: "For when nobody can say what was sold, what is left or who still owes.",
     gets: ["Sales, stock and records in one place", "Each person sees only their part", "Figures that are up to date when you open them"],
     example: "ledgervest",
+    price: "P6",
   },
   {
     id: "automation",
@@ -35,6 +40,7 @@ export const SERVICES: { id: string; name: string; line: string; gets: string[];
     line: "For when someone does the same task by hand, a hundred times.",
     gets: ["One small tool for one repeated job", "Works with the files you already use", "Hours of copying done in minutes"],
     example: "letters",
+    price: "A6",
   },
 ];
 
@@ -148,8 +154,8 @@ export const PAGES = [
   { href: "/services", name: "Services", about: "Websites, online shops, web apps, business systems and automation.", group: "What we do" },
   { href: "/industries", name: "Industries", about: "What we would build for a business like yours.", group: "What we do" },
   { href: "/how-we-work", name: "How we work", about: "The steps, the rules and when we’re not the right fit.", group: "What we do" },
-  { href: "/pricing", name: "Pricing", about: "Packages, and a calculator that shows each payment.", group: "What we do" },
-  { href: "/apply", name: "Apply", about: "Choose a package and a payment plan, and tell us about the project.", group: "What we do" },
+  { href: "/pricing", name: "Pricing", about: "Every package and extra with its price, and a calculator that shows each payment.", group: "What we do" },
+  { href: "/apply", name: "Plan your project", about: "Tap your way through a short form and watch the price add up.", group: "What we do" },
   { href: "/work", name: "Portfolio", about: "Products that are online now. Open them and try them.", group: "Company" },
   { href: "/about", name: "About", about: "Why Justtechhub exists and who leads it.", group: "Company" },
   { href: "/careers", name: "Careers", about: "Introduce yourself if you’d like to build with us.", group: "Company" },

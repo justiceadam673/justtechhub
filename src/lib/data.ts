@@ -1,6 +1,7 @@
 import "server-only";
 import { db, hasDatabase } from "./db";
-import { DEFAULT_SETTINGS, PLACEHOLDER_PACKAGES } from "./defaults";
+import { DEFAULT_SETTINGS } from "./defaults";
+import { type PriceItem, STARTER_PACKAGES, STARTER_PRICES } from "./price-list";
 import type { Note, Opening } from "./staff-types";
 import type { Client, Installment, Lead, Package, Payment, Project, Settings } from "./types";
 
@@ -12,9 +13,15 @@ export async function getSettings(): Promise<Settings> {
 }
 
 export async function getPackages(publishedOnly = false): Promise<Package[]> {
-  if (!hasDatabase()) return PLACEHOLDER_PACKAGES;
+  if (!hasDatabase()) return STARTER_PACKAGES;
   const sql = await db();
   return sql<Package[]>`SELECT * FROM packages ${publishedOnly ? sql`WHERE published` : sql``} ORDER BY sort, id`;
+}
+
+export async function getPrices(): Promise<PriceItem[]> {
+  if (!hasDatabase()) return STARTER_PRICES;
+  const sql = await db();
+  return sql<PriceItem[]>`SELECT code, grp, name, detail, price_minor, price_from FROM price_items ORDER BY sort, code`;
 }
 
 export async function getLeads() {

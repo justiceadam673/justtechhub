@@ -24,6 +24,8 @@ export const PROJECT_STATUS_LABEL: Record<ProjectStatus, string> = {
 
 export interface Package {
   id: number;
+  /** Set on the packages of the pricing guide, so the estimate knows what each one includes. */
+  code: string | null;
   name: string;
   tagline: string;
   price_minor: number | null;
@@ -115,4 +117,6 @@ export interface Settings {
   bank_details: string;
   /** Empty until the owner has read and saved the terms. No agreement can go out before that. */
   agreement_terms: string;
+  /** Naira for one dollar, to show dollar prices beside naira ones. Empty hides them. */
+  usd_rate: string;
 }

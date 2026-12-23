@@ -1,72 +1,126 @@
 "use server";
 
+import { randomBytes } from "node:crypto";
 import { headers } from "next/headers";
 import { redirect } from "next/navigation";
 import { z } from "zod";
 import type { ActionResult } from "@/components/ActionForm";
-import { agreementPath, insertAgreement } from "@/lib/agreement-data";
-import { DRAWING, isFixedPrice, packageScope } from "@/lib/agreements";
-import { getPackages, getSettings } from "@/lib/data";
+import { DRAWING } from "@/lib/agreements";
+import { planPath } from "@/lib/application-data";
+import { getPackages, getPrices, getSettings } from "@/lib/data";
 import { today } from "@/lib/dates";
 import { db, hasDatabase } from "@/lib/db";
-import { email, optionalDay, optionalId, read, refresh, required, text } from "@/lib/forms";
+import { email, read, refresh, required, text } from "@/lib/forms";
+import { parseMoney } from "@/lib/money";
 import { PLAN_IDS, type PlanId } from "@/lib/plans";
+import {
+  BUYERS,
+  CARE,
+  CHANNELS,
+  COSTS,
+  FEATURES,
+  FEELS,
+  HELPERS,
+  INCOME_IDS,
+  type IncomeId,
+  REASONS,
+} from "@/lib/project-form";
+import { buildQuote, DISCOUNT_FROM_MINOR, pickPackage } from "@/lib/quote";
 import { clientIp, withinLimit } from "@/lib/ratelimit";
 
-const application = z
-  .object({
-    package_id: optionalId,
-    problem: z.string().trim().min(10, "Tell us a little more about the project.").max(4000),
-    wanted_by: optionalDay,
-    plan: z.enum(PLAN_IDS as [PlanId, ...PlanId[]], "Choose how you’d like to pay."),
-    name: required("Your name", 120),
-    business: text(160),
-    email,
-    phone: text(40),
-  })
+/** Any of the answers on offer. Ones we no longer offer are dropped, so an old saved form still sends. */
+const some = (offered: readonly string[]) =>
+  z
+    .array(z.string())
+    .max(60)
+    .transform((list) => offered.filter((o) => list.includes(o)));
+const need = z.enum(["have", "make"]).optional();
+const amount = z.number().int().min(1).max(20);
+
+const answers = z.object({
+  package: z.number().int().positive().nullable(),
+  business: required("The name of your business", 160),
+  offer: text(200),
+  reasons: some(REASONS),
+  buyers: some(BUYERS),
+  buyers_other: text(120),
+  channels: some(CHANNELS),
+  income: some(INCOME_IDS).transform((list) => list as IncomeId[]),
+  costs: some(COSTS),
+  helpers: some(HELPERS),
+  features: some(FEATURES.map((f) => f.id)),
+  counts: z.record(z.string().max(20), amount),
+  needs: z.object({ logo: need, brand: need, words: need, photos: need, domain: need, move: need }),
+  word_pages: amount,
+  feels: some(FEELS),
+  like: text(300),
+  care: z.enum(["", ...CARE]),
+  rush: z.boolean(),
+  wanted_by: z.union([z.literal(""), z.iso.date("Enter a valid date.")]).refine((d) => !d || d >= today(), "Choose a date that hasn’t passed."),
+  plan: z.enum(PLAN_IDS as [PlanId, ...PlanId[]], "Choose how you’d like to pay."),
+  discount: z.boolean(),
+  discount_price: text(20),
+  discount_reason: text(600),
+  goal: text(1000),
+  avoid: text(600),
+});
+
+const contact = z
+  .object({ name: required("Your name", 120), email, phone: text(40) })
   .strip()
-  .refine((v) => v.email || v.phone, "Leave an email or phone number so we can reach you.")
-  .refine((v) => !v.wanted_by || v.wanted_by >= today(), "Choose a date that hasn’t passed.");
+  .refine((v) => v.email || v.phone, "Leave an email or phone number so we can reach you.");
 
-const RECEIVED = "/apply/received";
+const parseJson = (value: FormDataEntryValue | null): unknown => {
+  try {
+    return JSON.parse(String(value));
+  } catch {
+    return null;
+  }
+};
 
-/** Saves the application as a lead. A package with one fixed price goes straight on to its agreement. */
+/** Saves the form as a lead with its estimate, then opens the client's private plan. Prices always come from the database, never the browser. */
 export async function apply(_: ActionResult, data: FormData): Promise<ActionResult> {
   // People never see this field. Only bots fill it in.
-  if (data.get("website")) redirect(RECEIVED);
-  const { value, error } = read(application, data);
+  if (data.get("website")) redirect("/");
+  const form = answers.safeParse(parseJson(data.get("answers")));
+  if (!form.success) return { error: form.error.issues[0].message };
+  const a = form.data;
+  const { value: person, error } = read(contact, data);
   if (error !== undefined) return { error };
-  if (!hasDatabase()) return { error: "Applications aren’t switched on yet. Please try again soon." };
+  if (!hasDatabase()) return { error: "This form isn’t switched on yet. Please try again soon." };
   if (!(await withinLimit(`apply:${await clientIp()}`, 5, 3600)))
-    return { error: "You’ve applied several times already. Please try again in an hour." };
+    return { error: "You’ve sent this form several times already. Please try again in an hour." };
 
-  const [packages, settings] = await Promise.all([getPackages(true), getSettings()]);
-  const chosen = packages.find((p) => p.id === value.package_id);
-  if (value.package_id && !chosen) return { error: "That package has just changed. Reload the page and choose again." };
+  const [packages, prices, settings] = await Promise.all([getPackages(true), getPrices(), getSettings()]);
+  if (a.package && !packages.some((p) => p.id === a.package)) return { error: "That package has just changed. Go back to the first step and choose again." };
 
+  const quote = buildQuote(a, packages, prices);
+  let discount_minor: number | null = null;
+  if (a.discount && quote.total_minor > DISCOUNT_FROM_MINOR) {
+    const wish = parseMoney(a.discount_price);
+    if (!wish || wish >= quote.total_minor) return { error: "For a discount, enter a price you could pay that is lower than your estimate." };
+    discount_minor = quote.total_minor - wish;
+  }
+
+  const token = randomBytes(24).toString("base64url");
   const sql = await db();
-  const [lead] = await sql<{ id: number }[]>`
-    INSERT INTO leads ${sql({ ...value, source: "Website", value_minor: chosen?.price_minor ?? null })} RETURNING id`;
-  refresh();
-  if (!chosen || !isFixedPrice(chosen) || !settings.agreement_terms) redirect(RECEIVED);
-
-  const { token } = await insertAgreement(sql, {
-    lead_id: lead.id,
-    package_id: chosen.id,
-    title: chosen.name,
-    scope: packageScope(chosen) || chosen.name,
-    price_minor: chosen.price_minor,
-    currency: settings.currency,
-    plan: value.plan,
-    delivery: chosen.delivery,
-    terms: settings.agreement_terms,
-    company_name: settings.company_name,
-    client_name: value.name,
-    client_business: value.business,
-    client_email: value.email,
-    client_phone: value.phone,
+  await sql.begin(async (tx) => {
+    const [lead] = await tx<{ id: number }[]>`
+      INSERT INTO leads ${tx({
+        ...person,
+        business: a.business,
+        problem: [a.offer, a.goal].filter(Boolean).join("\n\n") || `A project for ${a.business}`,
+        package_id: pickPackage(a, packages).item?.id ?? null,
+        plan: a.plan,
+        wanted_by: a.wanted_by || null,
+        value_minor: quote.total_minor || null,
+        source: "Website",
+      })} RETURNING id`;
+    await tx`INSERT INTO applications (lead_id, token, answers, quote, currency, discount_minor)
+      VALUES (${lead.id}, ${token}, ${tx.json(a)}, ${tx.json({ ...quote })}, ${settings.currency}, ${discount_minor})`;
   });
-  redirect(agreementPath(token));
+  refresh();
+  redirect(planPath(token));
 }
 
 const signature = z

@@ -11,7 +11,7 @@ import { getLead, getPackages, getSettings } from "@/lib/data";
 import { today } from "@/lib/dates";
 import { db } from "@/lib/db";
 import { addProject, findOrAddClient } from "@/lib/deals";
-import { money, optionalId, read, refresh, required, text } from "@/lib/forms";
+import { money, optionalId, optionalMoney, read, refresh, required, text } from "@/lib/forms";
 import { PLAN_IDS, type PlanId } from "@/lib/plans";
 
 const agreementFields = z
@@ -19,7 +19,8 @@ const agreementFields = z
     title: required("A name for the project"),
     package_id: optionalId,
     scope: required("What you will build", 8000),
-    price_minor: money,
+    full_minor: money,
+    discount_minor: optionalMoney,
     plan: z.enum(PLAN_IDS as [PlanId, ...PlanId[]]),
     delivery: text(120),
   })
@@ -27,8 +28,11 @@ const agreementFields = z
 
 export async function createAgreement(leadId: number, _: ActionResult, data: FormData): Promise<ActionResult> {
   const user = await requireUser("prices");
-  const { value, error } = read(agreementFields, data);
+  const { value: fields, error } = read(agreementFields, data);
   if (error !== undefined) return { error };
+  const { full_minor, ...value } = { ...fields, discount_minor: fields.discount_minor ?? 0 };
+  const price_minor = full_minor - value.discount_minor;
+  if (price_minor <= 0) return { error: "The discount has to be smaller than the price." };
   const [lead, settings, packages] = await Promise.all([getLead(leadId), getSettings(), getPackages()]);
   if (!lead) return { error: "This lead no longer exists." };
   if (!settings.agreement_terms) return { error: "Leadership has to read and save the agreement terms first." };
@@ -37,6 +41,7 @@ export async function createAgreement(leadId: number, _: ActionResult, data: For
   const sql = await db();
   const { id } = await insertAgreement(sql, {
     ...value,
+    price_minor,
     lead_id: lead.id,
     currency: settings.currency,
     terms: settings.agreement_terms,
@@ -46,7 +51,7 @@ export async function createAgreement(leadId: number, _: ActionResult, data: For
     client_email: lead.email,
     client_phone: lead.phone,
   });
-  await sql`UPDATE leads SET stage = 'proposal', value_minor = ${value.price_minor} WHERE id = ${lead.id} AND stage IN ('new', 'contacted', 'proposal')`;
+  await sql`UPDATE leads SET stage = 'proposal', value_minor = ${price_minor} WHERE id = ${lead.id} AND stage IN ('new', 'contacted', 'proposal')`;
   await logActivity(user, `Prepared an agreement for ${lead.name}`, `/admin/agreements/${id}`);
   refresh();
   redirect(`/admin/agreements/${id}`);

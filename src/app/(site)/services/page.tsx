@@ -3,6 +3,8 @@ import Image from "next/image";
 import Link from "next/link";
 import { PageHero } from "@/components/site/PageHero";
 import { Invite } from "@/components/site/sections";
+import { getPackages, getPrices, getSettings } from "@/lib/data";
+import { formatMoney } from "@/lib/money";
 import { SERVICES } from "@/lib/offer";
 import { workById } from "@/lib/work";
 
@@ -11,7 +13,8 @@ export const metadata: Metadata = {
   description: "Websites, online shops, web apps, business systems and automation, each built around the problem it has to end.",
 };
 
-export default function ServicesPage() {
+export default async function ServicesPage() {
+  const [packages, prices, { currency }] = await Promise.all([getPackages(true), getPrices(), getSettings()]);
   return (
     <>
       <PageHero
@@ -23,6 +26,7 @@ export default function ServicesPage() {
       <div className="deck">
         {SERVICES.map((s) => {
           const example = workById(s.example);
+          const price = [...packages, ...prices].find((p) => p.code === s.price)?.price_minor;
           return (
             <section key={s.id} id={s.id}>
               <div>
@@ -33,6 +37,7 @@ export default function ServicesPage() {
                     <li key={g}>{g}</li>
                   ))}
                 </ul>
+                {price && <p className="service-price">From {formatMoney(price, currency)}</p>}
                 <Link className="button" href="/apply">
                   Start a project
                 </Link>

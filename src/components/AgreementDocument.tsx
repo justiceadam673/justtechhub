@@ -34,6 +34,18 @@ export function AgreementDocument({ agreement: a }: { agreement: Agreement }) {
       <h2>What it costs</h2>
       <table>
         <tbody>
+          {a.discount_minor > 0 && (
+            <>
+              <tr>
+                <td>Price before discount</td>
+                <td>{formatMoney(a.price_minor + a.discount_minor, a.currency)}</td>
+              </tr>
+              <tr>
+                <td>Discount</td>
+                <td>−{formatMoney(a.discount_minor, a.currency)}</td>
+              </tr>
+            </>
+          )}
           {PLANS[a.plan].parts.map((part, i) => (
             <tr key={part.label}>
               <td>
@@ -45,7 +57,7 @@ export function AgreementDocument({ agreement: a }: { agreement: Agreement }) {
         </tbody>
         <tfoot>
           <tr>
-            <td>Full price</td>
+            <td>{a.discount_minor > 0 ? "You pay" : "Full price"}</td>
             <td>{formatMoney(a.price_minor, a.currency)}</td>
           </tr>
         </tfoot>

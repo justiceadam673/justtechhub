@@ -3,21 +3,24 @@ export const PLANS = {
     name: "70 / 30",
     parts: [
       { percent: 70, label: "Before work begins" },
-      { percent: 30, label: "When the work is done" },
+      { percent: 30, label: "When the work is done, before launch" },
     ],
   },
   "50_30_20": {
     name: "50 / 30 / 20",
     parts: [
-      { percent: 50, label: "First payment, before work begins" },
-      { percent: 30, label: "Second payment" },
-      { percent: 20, label: "Final payment" },
+      { percent: 50, label: "Before work begins" },
+      { percent: 30, label: "When you approve the design" },
+      { percent: 20, label: "When the work is done, before launch" },
     ],
   },
+  full: { name: "All at once", parts: [{ percent: 100, label: "Before work begins" }] },
 } as const;
 
 export type PlanId = keyof typeof PLANS;
 export const PLAN_IDS = Object.keys(PLANS) as PlanId[];
+/** The plans that pay in parts. */
+export const SPLIT_IDS = PLAN_IDS.filter((id) => PLANS[id].parts.length > 1);
 
 /** Splits a price by the plan. The last part takes any rounding remainder, so the parts always equal the price. */
 export function splitPrice(priceMinor: number, plan: PlanId): number[] {

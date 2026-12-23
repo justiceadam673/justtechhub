@@ -2,7 +2,7 @@
 
 import { useEffect, useRef, useState } from "react";
 import { Logo } from "@/components/Logo";
-import { PLANS, PLAN_IDS, type PlanId } from "@/lib/plans";
+import { PLANS, SPLIT_IDS, type PlanId } from "@/lib/plans";
 import type { BlockScene } from "./block-scene";
 import { colourHeader, resetHeader } from "./header-colour";
 
@@ -124,7 +124,7 @@ export function Story() {
 
   const choose = (id: PlanId) => {
     setPlan(id);
-    scene.current?.setPlan(PLAN_IDS.indexOf(id));
+    scene.current?.setPlan(SPLIT_IDS.indexOf(id));
   };
 
   return (
@@ -175,7 +175,7 @@ export function Story() {
         <div className="panel-text">
           <h2>Pay in parts, as you choose.</h2>
           <div className="plan-switch" role="group" aria-label="Payment plan">
-            {PLAN_IDS.map((id) => (
+            {SPLIT_IDS.map((id) => (
               <button key={id} type="button" aria-pressed={plan === id} onClick={() => choose(id)}>
                 {PLANS[id].name}
               </button>

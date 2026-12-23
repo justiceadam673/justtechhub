@@ -3,8 +3,8 @@ import { createHash } from "node:crypto";
 import postgres from "postgres";
 import { AGREEMENT_SCHEMA } from "./agreement-schema";
 import { slugify } from "./content-kinds";
-import { PLACEHOLDER_PACKAGES } from "./defaults";
-import { hasPage, STARTER_CONTENT } from "./site-defaults";
+import { STARTER_PACKAGES, STARTER_PRICES } from "./price-list";
+import { hasPage, STARTER_ANSWERS, STARTER_CONTENT } from "./site-defaults";
 import { SITE_SCHEMA } from "./site-schema";
 import { STAFF_SCHEMA } from "./staff-schema";
 
@@ -135,7 +135,7 @@ declare global {
 
 export const hasDatabase = () => Boolean(process.env.DATABASE_URL);
 
-/** Creates or updates the tables and adds the starter packages once. The lock keeps servers that start together from clashing. */
+/** Creates or updates the tables and adds the starter prices and content once. The lock keeps servers that start together from clashing. */
 async function migrate(sql: Sql) {
   const [table] = await sql`SELECT to_regclass('settings') AS name`;
   if (table.name) {
@@ -145,19 +145,25 @@ async function migrate(sql: Sql) {
   await sql.begin(async (tx) => {
     await tx`SELECT pg_advisory_xact_lock(74726801)`;
     await tx.unsafe(SCHEMA);
-    const seeded = await tx`INSERT INTO settings (key, value) VALUES ('_seeded', '1') ON CONFLICT DO NOTHING RETURNING key`;
-    if (seeded.length) {
-      for (const p of PLACEHOLDER_PACKAGES) {
-        await tx`INSERT INTO packages (name, tagline, price_minor, price_from, features, delivery, is_placeholder, sort)
-          VALUES (${p.name}, ${p.tagline}, ${p.price_minor}, ${p.price_from}, ${p.features}, ${p.delivery}, true, ${p.sort})`;
-      }
-    }
     const written = await tx`INSERT INTO settings (key, value) VALUES ('_seeded_content', '1') ON CONFLICT DO NOTHING RETURNING key`;
     if (written.length) {
       for (const c of STARTER_CONTENT) {
         await tx`INSERT INTO content (kind, title, detail, body, slug, published, published_on, sort)
           VALUES (${c.kind}, ${c.title}, ${c.detail}, ${c.body}, ${hasPage(c.kind) ? slugify(c.title) : null}, ${c.published}, ${c.published_on}, ${c.sort})`;
       }
+    }
+    const priced = await tx`INSERT INTO settings (key, value) VALUES ('_seeded_prices', '1') ON CONFLICT DO NOTHING RETURNING key`;
+    if (priced.length) {
+      // The first version of the site had three made-up packages. They go unless the owner has made them real.
+      await tx`DELETE FROM packages WHERE is_placeholder AND name IN ('Launch', 'Operate', 'Invent')`;
+      for (const p of STARTER_PACKAGES) {
+        await tx`INSERT INTO packages (code, name, tagline, price_minor, price_from, features, delivery, sort)
+          VALUES (${p.code}, ${p.name}, ${p.tagline}, ${p.price_minor}, ${p.price_from}, ${p.features}, ${p.delivery}, ${p.sort})`;
+      }
+      for (const [i, item] of STARTER_PRICES.entries()) await tx`INSERT INTO price_items ${tx({ ...item, sort: i })} ON CONFLICT DO NOTHING`;
+      // Questions the guide answers, unless the owner already has.
+      for (const [title, body] of STARTER_ANSWERS)
+        await tx`UPDATE content SET body = ${body}, published = true WHERE kind = 'faq' AND title = ${title} AND body = ''`;
     }
     await tx`INSERT INTO settings (key, value) VALUES ('_schema', ${SCHEMA_VERSION})
       ON CONFLICT (key) DO UPDATE SET value = excluded.value`;

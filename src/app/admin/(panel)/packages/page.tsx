@@ -2,10 +2,11 @@ import type { Metadata } from "next";
 import { ActionForm } from "@/components/ActionForm";
 import { Field, PageTitle } from "@/components/admin/ui";
 import { requireUser } from "@/lib/auth";
-import { getPackages, getSettings } from "@/lib/data";
+import { getPackages, getPrices, getSettings } from "@/lib/data";
 import { formatMoney, moneyInput } from "@/lib/money";
+import { PRICE_GROUPS, type PriceGroup, type PriceItem } from "@/lib/price-list";
 import type { Package } from "@/lib/types";
-import { deletePackage, savePackage } from "../../actions";
+import { deletePackage, savePackage, savePrices } from "../../actions";
 
 export const metadata: Metadata = { title: "Packages" };
 
@@ -47,13 +48,39 @@ function PackageForm({ item, currency, next }: { item?: Package; currency: strin
   );
 }
 
+function PriceGroupForm({ group, items, currency }: { group: PriceGroup; items: PriceItem[]; currency: string }) {
+  return (
+    <details className="card package-edit">
+      <summary>
+        <strong>{PRICE_GROUPS[group]}</strong>
+        <span>{items.length === 1 ? "1 price" : `${items.length} prices`}</span>
+      </summary>
+      <ActionForm action={savePrices} submit="Save">
+        {items.map((p) => (
+          <div className="price-row" key={p.code}>
+            <Field label="Name">
+              <input name={`${p.code}.name`} defaultValue={p.name} required maxLength={80} />
+            </Field>
+            <Field label={`Price (${currency}${group === "care" ? ", each month" : ""})`}>
+              <input name={`${p.code}.price`} inputMode="decimal" defaultValue={moneyInput(p.price_minor)} required />
+            </Field>
+            <Field label="What it covers" wide>
+              <input name={`${p.code}.detail`} defaultValue={p.detail} maxLength={240} />
+            </Field>
+          </div>
+        ))}
+      </ActionForm>
+    </details>
+  );
+}
+
 export default async function PackagesPage() {
   await requireUser("company");
-  const [packages, { currency }] = await Promise.all([getPackages(), getSettings()]);
+  const [packages, prices, { currency }] = await Promise.all([getPackages(), getPrices(), getSettings()]);
   const next = Math.max(0, ...packages.map((p) => p.sort)) + 1;
   return (
     <>
-      <PageTitle title="Packages" sub="Changes show on the website straight away." />
+      <PageTitle title="Packages and prices" sub="Changes show on the website and in the project form straight away." />
       {packages.map((p) => (
         <details className="card package-edit" key={p.id}>
           <summary>
@@ -78,6 +105,10 @@ export default async function PackagesPage() {
         </summary>
         <PackageForm currency={currency} next={next} />
       </details>
+      <h2>Extras</h2>
+      {(Object.keys(PRICE_GROUPS) as PriceGroup[]).map((group) => (
+        <PriceGroupForm key={group} group={group} items={prices.filter((p) => p.grp === group)} currency={currency} />
+      ))}
     </>
   );
 }

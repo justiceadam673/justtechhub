@@ -3,10 +3,12 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import { ActionForm } from "@/components/ActionForm";
 import { AgreementTag } from "@/components/admin/AgreementTag";
+import { ApplicationCard } from "@/components/admin/ApplicationCard";
 import { AutoSelect } from "@/components/admin/AutoSelect";
 import { Notes } from "@/components/admin/staff-ui";
 import { Field, LeadFields, PageTitle } from "@/components/admin/ui";
 import { getAgreements } from "@/lib/agreement-data";
+import { getApplication } from "@/lib/application-data";
 import { requireUser } from "@/lib/auth";
 import { getLead, getLeadNotes, getPackages, getSettings } from "@/lib/data";
 import { formatDate } from "@/lib/dates";
@@ -24,13 +26,14 @@ export default async function LeadPage({ params }: PageProps<"/admin/leads/[id]"
   const user = await requireUser("leads");
   const id = Number((await params).id);
   if (!Number.isInteger(id)) notFound();
-  const [lead, notes, packages, { currency, company_name }, people, agreements] = await Promise.all([
+  const [lead, notes, packages, { currency, company_name }, people, agreements, application] = await Promise.all([
     getLead(id),
     getLeadNotes(id),
     getPackages(),
     getSettings(),
     getPeople(),
     can(user, "prices") ? getAgreements(id) : [],
+    can(user, "prices") ? getApplication(id) : undefined,
   ]);
   if (!lead) notFound();
   const whatsapp = whatsappNumber(lead.phone);
@@ -67,6 +70,7 @@ export default async function LeadPage({ params }: PageProps<"/admin/leads/[id]"
           <LeadFields lead={lead} packages={packages} currency={currency} people={people} />
         </ActionForm>
         <section>
+          {application && <ApplicationCard application={application} />}
           {(lead.plan || can(user, "prices")) && (
             <div className="card agreement-next">
               <h2>Agreement</h2>

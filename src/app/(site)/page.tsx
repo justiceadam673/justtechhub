@@ -39,7 +39,7 @@ export default async function Home() {
 
       <section id="packages" className="packages">
         <h2>Pick a starting point</h2>
-        <Packages packages={packages} currency={settings.currency} />
+        <Packages packages={packages} settings={settings} />
       </section>
 
       <Steps />

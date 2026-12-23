@@ -10,6 +10,7 @@ export type NewAgreement = Pick<
   | "title"
   | "scope"
   | "price_minor"
+  | "discount_minor"
   | "currency"
   | "plan"
   | "delivery"

@@ -372,6 +372,27 @@ export async function savePackage(id: number | null, _: ActionResult, data: Form
   return { ok: id ? "Saved. The website is up to date." : "Package added." };
 }
 
+/** Saves one group of extras. Each price arrives as three fields named after its code. */
+export async function savePrices(_: ActionResult, data: FormData): Promise<ActionResult> {
+  const user = await requireUser("company");
+  const row = z.object({ name: required("A name", 80), detail: text(240), price: money });
+  const rows: (z.output<typeof row> & { code: string })[] = [];
+  for (const key of data.keys()) {
+    const [code, field] = key.split(".");
+    if (field !== "name") continue;
+    const parsed = row.safeParse({ name: data.get(key), detail: data.get(`${code}.detail`), price: data.get(`${code}.price`) });
+    if (!parsed.success) return { error: `${data.get(key) || "A line with no name"}: ${parsed.error.issues[0].message}` };
+    rows.push({ code, ...parsed.data });
+  }
+  const sql = await db();
+  await sql.begin(async (tx) => {
+    for (const r of rows) await tx`UPDATE price_items SET name = ${r.name}, detail = ${r.detail}, price_minor = ${r.price} WHERE code = ${r.code}`;
+  });
+  await logActivity(user, "Changed the prices of extras", "/admin/packages");
+  refresh();
+  return { ok: "Saved. The website is up to date." };
+}
+
 export async function deletePackage(id: number): Promise<ActionResult> {
   const user = await requireUser("company");
   const sql = await db();
@@ -384,7 +405,7 @@ export async function deletePackage(id: number): Promise<ActionResult> {
 export async function saveSettings(_: ActionResult, data: FormData): Promise<ActionResult> {
   const user = await requireUser("company");
   const { value, error } = read(
-    z.object({ company_name: required("A company name", 120), email, phone: text(40), whatsapp: text(40), currency: z.enum(CURRENCIES), bank_details: text(600) }),
+    z.object({ company_name: required("A company name", 120), email, phone: text(40), whatsapp: text(40), currency: z.enum(CURRENCIES), bank_details: text(600), usd_rate: z.union([z.literal(""), z.string().trim().regex(/^\d{1,6}(\.\d{1,2})?$/, "Enter the dollar rate as a number, such as 1400.")]).default("") }),
     data,
   );
   if (error !== undefined) return { error };
