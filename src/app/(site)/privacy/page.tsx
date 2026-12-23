@@ -1,0 +1,30 @@
+import type { Metadata } from "next";
+import { LegalPage } from "@/components/site/LegalPage";
+
+export const metadata: Metadata = { title: "Privacy", description: "What the Justtechhub website collects, why, and how to have it removed." };
+
+const TEXT = `## What we collect
+Only what you type into a form on this site:
+
+- When you start a project: your name, the problem, your email or phone number, and your business if you give it
+- When you send a message: your name, your message, and your email or phone number
+- When you ask for new guides: your email address
+
+## What we use it for
+To reply to you, to do the work you hire us for, and to send new guides if you asked for them. We don’t sell your details.
+
+## Cookies and tracking
+This site sets no cookies for visitors and has no advertising or analytics trackers. Staff get one cookie when they sign in to the private office.
+
+## Stopping abuse
+When you send a form, we store your internet address with a count of how many forms came from it. This stops one person from flooding the site. The count stops applying after an hour and is cleared later.
+
+## Where it is kept
+In our database. The companies that host this website and its database store it for us.
+
+## Your choices
+You can ask what we hold about you, ask us to correct it, or ask us to delete it. You can also ask to be taken off the list for guides. Use the contact page and tell us which email or phone number you used.`;
+
+export default function PrivacyPage() {
+  return <LegalPage title="Privacy" lede="What this site collects, and why." updated="23 December 2026" text={TEXT} />;
+}

@@ -11,6 +11,8 @@ const LINKS = [
   ["/admin/projects", "Projects"],
   ["/admin/payments", "Payments"],
   ["/admin/packages", "Packages"],
+  ["/admin/website", "Website"],
+  ["/admin/messages", "Messages"],
   ["/admin/settings", "Settings"],
 ];
 

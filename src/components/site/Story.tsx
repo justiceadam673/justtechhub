@@ -4,6 +4,7 @@ import { useEffect, useRef, useState } from "react";
 import { Logo } from "@/components/Logo";
 import { PLANS, PLAN_IDS, type PlanId } from "@/lib/plans";
 import type { BlockScene } from "./block-scene";
+import { colourHeader, resetHeader } from "./header-colour";
 
 /** Background and text colour of each scene. The page and the header follow whichever scene is in view. */
 const THEMES = [
@@ -39,7 +40,6 @@ export function Story() {
   useEffect(() => {
     const el = root.current!;
     const panels = [...el.querySelectorAll<HTMLElement>(".panel")];
-    const page = document.documentElement;
     const still = matchMedia("(prefers-reduced-motion: reduce)").matches;
     let cancelled = false;
     let theme = -1;
@@ -65,10 +65,7 @@ export function Story() {
         theme = next;
         const t = THEMES[theme] ?? { bg: "#FFFFFF", fg: "#0D0B2B", dot: "#FF5A1F" };
         if (THEMES[theme]) el.style.setProperty("--bg", t.bg);
-        page.style.setProperty("--head-bg", past ? "#FFFFFF" : "transparent");
-        page.style.setProperty("--head", t.fg);
-        page.style.setProperty("--head-dot", t.dot);
-        page.style.setProperty("--head-on", t.fg === "#FFFFFF" ? "#0D0B2B" : "#FFFFFF");
+        colourHeader(past ? "#FFFFFF" : "transparent", t.fg, t.dot);
       }
       panels.forEach((p, i) => {
         const away = Math.abs(at - i);
@@ -113,6 +110,7 @@ export function Story() {
 
     return () => {
       cancelled = true;
+      resetHeader();
       watcher.disconnect();
       removeEventListener("scroll", update);
       removeEventListener("resize", update);

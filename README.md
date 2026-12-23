@@ -2,8 +2,8 @@
 
 The company website and the private office behind it, in one Next.js app.
 
-- **Website** (`/`): 3D scroll story, packages, payment plans and an enquiry form.
-- **Admin** (`/admin`): leads, clients, projects, payments, packages and settings.
+- **Website** (`/`): 3D scroll story, services, industries, pricing, portfolio, guides, FAQ, contact and the rest of the company pages.
+- **Admin** (`/admin`): leads, clients, projects, payments, packages, website content, messages and settings.
 
 ## Put it online
 
@@ -11,6 +11,7 @@ The company website and the private office behind it, in one Next.js app.
 2. Under **Settings, Environment Variables**, add `ADMIN_EMAIL` and `ADMIN_PASSWORD` (at least 10 characters).
 3. Redeploy, then sign in at `/admin`. Tables and placeholder packages are created on the first visit.
 4. Enter the real packages under **Packages** and the contact details under **Settings**.
+5. Under **Website**, answer the waiting questions and add reviews, team members and client names. Sections with nothing in them stay hidden.
 
 Until a database is connected, the website shows the placeholder packages and the enquiry form says it isn't switched on.
 
@@ -26,7 +27,7 @@ cp .env.example .env   # fill in the values
 npm run dev
 ```
 
-`npm test` checks the payment sums, `npm run typecheck` the types and `npm run lint` the style.
+`npm test` checks the payment sums, map results and site search, `npm run typecheck` the types and `npm run lint` the style.
 
 ## How payments work
 
@@ -51,6 +52,10 @@ Map entries are written by volunteers, so check that a business really has no we
 | --- | --- |
 | `src/components/site/block-scene.ts` | The 3D scene |
 | `src/components/site/shapes.ts` | The shapes the blocks build |
+| `src/lib/offer.ts` | Services, industries, steps and the list of pages |
+| `src/lib/work.ts` | The portfolio |
+| `src/lib/content-kinds.ts` | What can be edited under Website |
+| `src/lib/site-defaults.ts` | The first guides and questions |
 | `src/lib/brand.ts`, `public/brand/` | The logo |
 | `src/lib/prospects.ts` | The map search |
 | `src/lib/db.ts` | Database tables |

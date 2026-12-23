@@ -1,8 +1,11 @@
 import "server-only";
 import postgres from "postgres";
+import { slugify } from "./content-kinds";
 import { PLACEHOLDER_PACKAGES } from "./defaults";
+import { hasPage, STARTER_CONTENT } from "./site-defaults";
+import { SITE_SCHEMA } from "./site-schema";
 
-const SCHEMA_VERSION = "2";
+const SCHEMA_VERSION = "3";
 const SCHEMA = `
 CREATE TABLE IF NOT EXISTS settings (key TEXT PRIMARY KEY, value TEXT NOT NULL);
 CREATE TABLE IF NOT EXISTS users (
@@ -136,12 +139,19 @@ async function migrate(sql: Sql) {
   }
   await sql.begin(async (tx) => {
     await tx`SELECT pg_advisory_xact_lock(74726801)`;
-    await tx.unsafe(SCHEMA);
+    await tx.unsafe(SCHEMA + SITE_SCHEMA);
     const seeded = await tx`INSERT INTO settings (key, value) VALUES ('_seeded', '1') ON CONFLICT DO NOTHING RETURNING key`;
     if (seeded.length) {
       for (const p of PLACEHOLDER_PACKAGES) {
         await tx`INSERT INTO packages (name, tagline, price_minor, price_from, features, delivery, is_placeholder, sort)
           VALUES (${p.name}, ${p.tagline}, ${p.price_minor}, ${p.price_from}, ${p.features}, ${p.delivery}, true, ${p.sort})`;
+      }
+    }
+    const written = await tx`INSERT INTO settings (key, value) VALUES ('_seeded_content', '1') ON CONFLICT DO NOTHING RETURNING key`;
+    if (written.length) {
+      for (const c of STARTER_CONTENT) {
+        await tx`INSERT INTO content (kind, title, detail, body, slug, published, published_on, sort)
+          VALUES (${c.kind}, ${c.title}, ${c.detail}, ${c.body}, ${hasPage(c.kind) ? slugify(c.title) : null}, ${c.published}, ${c.published_on}, ${c.sort})`;
       }
     }
     await tx`INSERT INTO settings (key, value) VALUES ('_schema', ${SCHEMA_VERSION})

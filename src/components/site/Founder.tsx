@@ -1,6 +1,7 @@
 "use client";
 
 import Image from "next/image";
+import Link from "next/link";
 import { useEffect, useRef } from "react";
 import { FOUNDER, WORK } from "@/lib/work";
 
@@ -52,9 +53,12 @@ export function Founder() {
           <h2 id="founder-title">Led by {FOUNDER.name}</h2>
           <p>Founder of Justtechhub. Here are some products Adam has already put online. Open any of them.</p>
           <div className="founder-links">
-            <a href={FOUNDER.github} target="_blank" rel="noreferrer">
-              See the code on GitHub
-            </a>
+            <p>
+              <Link href="/work">See the whole portfolio</Link>
+              <a href={FOUNDER.github} target="_blank" rel="noreferrer">
+                See the code on GitHub
+              </a>
+            </p>
             <div>
               <button type="button" onClick={() => move(-1)} aria-label="Previous products">
                 <svg viewBox="0 0 24 24" aria-hidden="true">
