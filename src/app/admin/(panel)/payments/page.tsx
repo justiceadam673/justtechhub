@@ -10,7 +10,7 @@ import { installmentState } from "@/lib/plans";
 export const metadata: Metadata = { title: "Payments" };
 
 export default async function PaymentsPage() {
-  await requireUser();
+  await requireUser("money");
   const [owed, received, { currency }] = await Promise.all([getOwed(), getReceived(), getSettings()]);
   const now = today();
   const total = (list: number[]) => formatMoney(list.reduce((a, b) => a + b, 0), currency);
@@ -28,6 +28,7 @@ export default async function PaymentsPage() {
                 <th>Due</th>
                 <th>Status</th>
                 <th className="number">Left to pay</th>
+                <th>Invoice</th>
               </tr>
             </thead>
             <tbody>
@@ -45,6 +46,9 @@ export default async function PaymentsPage() {
                     <StateTag state={installmentState(i.amount_minor, i.paid_minor, i.due_date, now)} />
                   </td>
                   <td className="number">{formatMoney(i.amount_minor - i.paid_minor, currency)}</td>
+                  <td>
+                    <Link href={`/admin/invoices/${i.id}`}>Open</Link>
+                  </td>
                 </tr>
               ))}
             </tbody>

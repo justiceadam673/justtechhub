@@ -1,0 +1,556 @@
+/* The staff workspace. It builds on admin.css. */
+
+.admin > aside {
+  gap: 24px;
+  overflow-y: auto;
+  scrollbar-width: thin;
+  scrollbar-color: rgb(255 255 255 / 0.4) transparent;
+}
+
+.admin nav .groups {
+  display: grid;
+  gap: 18px;
+}
+
+.admin nav h2 {
+  margin: 0 0 4px 14px;
+  color: #cfd3ff;
+  font-size: 0.86rem;
+  font-weight: 600;
+}
+
+.admin nav section {
+  display: grid;
+  gap: 2px;
+}
+
+.admin > aside nav a {
+  padding: 8px 14px;
+}
+
+.admin nav .menu {
+  display: none;
+}
+
+.admin > aside form a {
+  font-weight: 600;
+}
+
+.admin main .tabs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin-bottom: 20px;
+}
+
+.admin main .tabs a {
+  padding: 8px 14px;
+  border-radius: 10px;
+}
+
+.admin main .tabs a:hover {
+  background: var(--sky);
+}
+
+.admin main .tabs a[aria-current] {
+  background: var(--ink);
+  color: #fff;
+}
+
+.board-4 {
+  grid-template-columns: repeat(4, minmax(220px, 1fr));
+}
+
+.by {
+  color: var(--soft);
+  font-size: 0.92rem;
+}
+
+.tags,
+.row-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px 10px;
+}
+
+.row-actions {
+  justify-content: flex-end;
+}
+
+.row-actions .form-end,
+.rows .form-end,
+.add-member .form-end,
+.inline-form .form-end {
+  margin: 0;
+}
+
+.rows .button,
+.add-member .button,
+.inline-form .button {
+  min-height: 38px;
+  padding: 0 14px;
+}
+
+.rows li > :last-child {
+  flex-shrink: 0;
+}
+
+.rows .count {
+  color: var(--soft);
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}
+
+.rows li p {
+  color: var(--soft);
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}
+
+.tag-urgent {
+  background: #b3210a;
+  color: #fff;
+}
+
+.tag-high,
+.tag-declined {
+  background: #ffdcd3;
+  color: #8f1b06;
+}
+
+.tag-open,
+.tag-submitted,
+.tag-review {
+  background: #fff0c9;
+  color: #6b4700;
+}
+
+.tag-doing,
+.tag-working {
+  background: var(--sky);
+  color: #1c11ab;
+}
+
+.tag-solved,
+.tag-approved,
+.tag-done {
+  background: #d8f3e2;
+  color: #0c5530;
+}
+
+.prose {
+  max-width: 78ch;
+  line-height: 1.6;
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}
+
+.notice.calm {
+  background: var(--sky);
+  color: var(--ink);
+}
+
+.lower {
+  margin-top: 24px;
+}
+
+.split > section > .notice.calm {
+  margin: 14px 0 0;
+}
+
+.aside-note {
+  margin-top: 14px;
+  color: var(--soft);
+}
+
+.section-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px 20px;
+  margin: 38px 0 14px;
+}
+
+.section-head h2 {
+  margin: 0;
+}
+
+.admin .split.wide-left > section > :not(:first-child):is(h2) {
+  margin-top: 32px;
+}
+
+.installment-head div:last-child a {
+  margin-left: 10px;
+  color: var(--blue);
+}
+
+.facts {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px 36px;
+  margin-top: 18px;
+}
+
+.facts dt {
+  color: var(--soft);
+}
+
+.facts dd {
+  margin: 2px 0 0;
+  font-weight: 620;
+}
+
+.facts a {
+  color: var(--blue);
+  text-decoration: underline;
+}
+
+.add-member,
+.inline-form {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px;
+}
+
+.add-member {
+  margin-top: 12px;
+}
+
+.add-member select {
+  flex: 1 1 180px;
+  width: auto;
+}
+
+.admin main .inline-form input {
+  width: 150px;
+}
+
+.copy-link {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  width: 100%;
+  margin-top: 14px;
+}
+
+.copy-link input {
+  flex: 1 1 260px;
+  width: auto;
+}
+
+.team-choice {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 4px 20px;
+  margin: 0;
+  padding: 0;
+  border: 0;
+}
+
+.team-choice legend {
+  padding: 0;
+  font-size: 0.95rem;
+  font-weight: 620;
+}
+
+.team-choice > p {
+  grid-column: 1 / -1;
+  margin-bottom: 6px;
+  color: var(--soft);
+}
+
+.team-choice label {
+  display: flex;
+  gap: 12px;
+  padding: 10px 0;
+  cursor: pointer;
+}
+
+.team-choice input {
+  flex: none;
+  width: 20px;
+  height: 20px;
+  margin-top: 2px;
+  accent-color: var(--blue);
+}
+
+.team-choice small {
+  display: block;
+  color: var(--soft);
+}
+
+.team-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(270px, 1fr));
+  gap: 16px;
+}
+
+.team-grid li {
+  display: grid;
+  align-content: start;
+  gap: 12px;
+  padding: 22px;
+  border: 1px solid var(--line);
+  border-radius: 16px;
+  background: #fff;
+}
+
+.team-grid a {
+  display: grid;
+  gap: 4px;
+}
+
+.team-grid a strong {
+  font-size: 1.15rem;
+}
+
+.team-grid a:hover strong {
+  color: var(--blue);
+}
+
+.team-grid a span {
+  font-weight: 400;
+}
+
+.team-grid p {
+  color: var(--soft);
+}
+
+.duties {
+  display: grid;
+  gap: 6px;
+}
+
+.duties a {
+  margin-right: 10px;
+  color: var(--blue);
+}
+
+.plan-item {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 190px;
+  align-items: start;
+  gap: 14px;
+}
+
+.plan-item > form,
+.plan-item > div {
+  padding-top: 12px;
+}
+
+.plan-item > div a {
+  display: inline-block;
+  margin-top: 8px;
+  color: var(--blue);
+}
+
+.package-edit > p {
+  margin-bottom: 18px;
+}
+
+.package-edit > p a {
+  color: var(--blue);
+  text-decoration: underline;
+}
+
+.access {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 14px 24px;
+}
+
+.access .form-end {
+  margin: 0;
+}
+
+.news {
+  margin-bottom: 12px;
+}
+
+.news h3 {
+  font-family: var(--font-body);
+  font-size: 1.1rem;
+  font-weight: 680;
+  letter-spacing: 0;
+}
+
+.news p {
+  max-width: 78ch;
+  margin: 6px 0;
+  white-space: pre-wrap;
+}
+
+.news small {
+  color: var(--soft);
+}
+
+.login h1 {
+  margin-bottom: 10px;
+  font-size: 2rem;
+  line-height: 1.1;
+}
+
+.invoice-tools {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  max-width: 820px;
+}
+
+.invoice-tools.notice {
+  justify-content: flex-start;
+  margin-top: 20px;
+}
+
+.invoice {
+  display: grid;
+  gap: 40px;
+  max-width: 820px;
+  margin-top: 20px;
+  padding: clamp(24px, 5vw, 56px);
+}
+
+.invoice header {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 24px;
+}
+
+.invoice header .logo {
+  height: 38px;
+  --mark: var(--blue);
+}
+
+.invoice h2 {
+  margin: 0 0 6px;
+  color: var(--soft);
+  font-size: 1rem;
+  font-weight: 600;
+}
+
+.invoice p {
+  white-space: pre-line;
+}
+
+.invoice-parties {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 24px;
+}
+
+.invoice table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.invoice :is(th, td) {
+  padding: 14px 0;
+  border-bottom: 1px solid var(--line);
+  text-align: left;
+  vertical-align: top;
+}
+
+.invoice .number {
+  padding-left: 20px;
+  text-align: right;
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}
+
+.invoice small {
+  display: block;
+  color: var(--soft);
+  font-size: 0.95rem;
+  font-weight: 400;
+}
+
+.invoice tfoot td {
+  border: 0;
+  font-size: 1.3rem;
+  font-weight: 700;
+}
+
+@media (max-width: 899px) {
+  .admin > aside {
+    overflow: visible;
+  }
+
+  .admin > aside nav {
+    display: block;
+  }
+
+  .admin nav .menu {
+    display: block;
+    width: 100%;
+    min-height: 44px;
+    padding: 0 14px;
+    border-radius: 10px;
+    background: rgb(255 255 255 / 0.16);
+    text-align: left;
+    text-decoration: none;
+  }
+
+  .admin nav .groups {
+    display: none;
+  }
+
+  .admin nav[data-open="true"] .groups {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    padding: 16px 0 6px;
+  }
+
+  .admin nav section {
+    align-content: start;
+  }
+
+  .admin > aside nav a {
+    padding: 10px 14px;
+  }
+
+  .team-choice,
+  .plan-item {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .plan-item {
+    gap: 0;
+    margin-bottom: 18px;
+  }
+
+  .plan-item > form,
+  .plan-item > div {
+    padding-top: 0;
+  }
+}
+
+@media print {
+  .admin {
+    display: block;
+    background: #fff;
+  }
+
+  .admin > aside,
+  .invoice-tools {
+    display: none;
+  }
+
+  .admin > main {
+    max-width: none;
+    padding: 0;
+  }
+
+  .invoice {
+    margin: 0;
+    padding: 0;
+    border: 0;
+  }
+}

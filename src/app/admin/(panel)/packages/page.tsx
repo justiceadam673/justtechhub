@@ -48,7 +48,7 @@ function PackageForm({ item, currency, next }: { item?: Package; currency: strin
 }
 
 export default async function PackagesPage() {
-  await requireUser();
+  await requireUser("company");
   const [packages, { currency }] = await Promise.all([getPackages(), getSettings()]);
   const next = Math.max(0, ...packages.map((p) => p.sort)) + 1;
   return (

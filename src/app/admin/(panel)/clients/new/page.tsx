@@ -7,7 +7,7 @@ import { createClient } from "../../../actions";
 export const metadata: Metadata = { title: "Add a client" };
 
 export default async function NewClientPage() {
-  await requireUser();
+  await requireUser("clients");
   return (
     <>
       <PageTitle title="Add a client" />

@@ -6,12 +6,13 @@ import { ProjectTable } from "@/components/admin/ProjectTable";
 import { ClientFields, PageTitle } from "@/components/admin/ui";
 import { requireUser } from "@/lib/auth";
 import { getClient, getProjects, getSettings } from "@/lib/data";
+import { can } from "@/lib/teams";
 import { updateClient } from "../../../actions";
 
 export const metadata: Metadata = { title: "Client" };
 
 export default async function ClientPage({ params }: PageProps<"/admin/clients/[id]">) {
-  await requireUser();
+  const prices = can(await requireUser("clients"), "prices");
   const id = Number((await params).id);
   if (!Number.isInteger(id)) notFound();
   const [client, projects, { currency }] = await Promise.all([getClient(id), getProjects(id), getSettings()]);
@@ -19,12 +20,14 @@ export default async function ClientPage({ params }: PageProps<"/admin/clients/[
   return (
     <>
       <PageTitle title={client.name} sub={client.business}>
-        <Link className="button" href={`/admin/projects/new?client=${id}`}>
-          New project
-        </Link>
+        {prices && (
+          <Link className="button" href={`/admin/projects/new?client=${id}`}>
+            New project
+          </Link>
+        )}
       </PageTitle>
       {projects.length ? (
-        <ProjectTable projects={projects} currency={currency} />
+        <ProjectTable projects={projects} currency={prices ? currency : undefined} />
       ) : (
         <p className="empty">No projects yet for {client.name}.</p>
       )}

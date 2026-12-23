@@ -2,21 +2,29 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { ActionForm } from "@/components/ActionForm";
-import { StageSelect } from "@/components/admin/StageSelect";
+import { AutoSelect } from "@/components/admin/AutoSelect";
+import { Notes } from "@/components/admin/staff-ui";
 import { Field, LeadFields, PageTitle } from "@/components/admin/ui";
 import { requireUser } from "@/lib/auth";
 import { getLead, getLeadNotes, getPackages, getSettings } from "@/lib/data";
-import { formatDateTime } from "@/lib/dates";
 import { firstMessage, whatsappNumber } from "@/lib/outreach";
+import { getPeople } from "@/lib/staff-data";
+import { STAGE_LABEL } from "@/lib/types";
 import { addNote, deleteLead, setStage, updateLead, winLead } from "../../../actions";
 
 export const metadata: Metadata = { title: "Lead" };
 
 export default async function LeadPage({ params }: PageProps<"/admin/leads/[id]">) {
-  await requireUser();
+  await requireUser("leads");
   const id = Number((await params).id);
   if (!Number.isInteger(id)) notFound();
-  const [lead, notes, packages, { currency, company_name }] = await Promise.all([getLead(id), getLeadNotes(id), getPackages(), getSettings()]);
+  const [lead, notes, packages, { currency, company_name }, people] = await Promise.all([
+    getLead(id),
+    getLeadNotes(id),
+    getPackages(),
+    getSettings(),
+    getPeople(),
+  ]);
   if (!lead) notFound();
   const whatsapp = whatsappNumber(lead.phone);
   const message = firstMessage(lead, company_name);
@@ -35,7 +43,7 @@ export default async function LeadPage({ params }: PageProps<"/admin/leads/[id]"
           </>
         }
       >
-        <StageSelect action={setStage.bind(null, id)} stage={lead.stage} name={lead.name} />
+        <AutoSelect action={setStage.bind(null, id)} value={lead.stage} options={STAGE_LABEL} label={`Stage for ${lead.name}`} />
         {lead.client_id ? (
           <Link className="button" href={`/admin/clients/${lead.client_id}`}>
             Open client
@@ -49,7 +57,7 @@ export default async function LeadPage({ params }: PageProps<"/admin/leads/[id]"
 
       <div className="split wide-left">
         <ActionForm action={updateLead.bind(null, id)} submit="Save" className="card">
-          <LeadFields lead={lead} packages={packages} currency={currency} />
+          <LeadFields lead={lead} packages={packages} currency={currency} people={people} />
         </ActionForm>
         <section>
           {lead.stage === "new" && (whatsapp || lead.email) && (
@@ -88,18 +96,7 @@ export default async function LeadPage({ params }: PageProps<"/admin/leads/[id]"
               <input type="date" name="next_follow_up" />
             </Field>
           </ActionForm>
-          <ol className="history">
-            {notes.map((n) => (
-              <li key={n.id}>
-                <time>{formatDateTime(n.created_at)}</time>
-                <p>{n.body}</p>
-              </li>
-            ))}
-            <li>
-              <time>{formatDateTime(lead.created_at)}</time>
-              <p>Added from: {lead.source}.</p>
-            </li>
-          </ol>
+          <Notes notes={[...notes, { id: 0, author: null, body: `Added from: ${lead.source}.`, created_at: lead.created_at }]} />
           <ActionForm
             action={deleteLead.bind(null, id)}
             submit="Delete this lead"

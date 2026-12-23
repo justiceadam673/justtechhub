@@ -4,17 +4,16 @@ import { Field, PageTitle } from "@/components/admin/ui";
 import { requireUser } from "@/lib/auth";
 import { getSettings } from "@/lib/data";
 import { CURRENCIES } from "@/lib/money";
-import { changePassword, saveSettings } from "../../actions";
+import { saveSettings } from "../../actions";
 
 export const metadata: Metadata = { title: "Settings" };
 
 export default async function SettingsPage() {
-  await requireUser();
+  await requireUser("company");
   const s = await getSettings();
   return (
     <>
-      <PageTitle title="Settings" />
-      <h2>Company</h2>
+      <PageTitle title="Settings" sub="Details of the company." />
       <ActionForm action={saveSettings} submit="Save" className="card">
         <div className="fields">
           <Field label="Company name">
@@ -36,16 +35,8 @@ export default async function SettingsPage() {
           <Field label="WhatsApp number" hint="Include the country code, for example +234…">
             <input name="whatsapp" type="tel" defaultValue={s.whatsapp} />
           </Field>
-        </div>
-      </ActionForm>
-      <h2>Password</h2>
-      <ActionForm action={changePassword} submit="Change password" className="card" resetOnSuccess>
-        <div className="fields">
-          <Field label="Current password">
-            <input name="current" type="password" autoComplete="current-password" required />
-          </Field>
-          <Field label="New password" hint="At least 10 characters.">
-            <input name="next" type="password" autoComplete="new-password" required minLength={10} />
+          <Field label="Bank details" hint="Printed on invoices only. They never show on the website." wide>
+            <textarea name="bank_details" rows={3} defaultValue={s.bank_details} maxLength={600} />
           </Field>
         </div>
       </ActionForm>

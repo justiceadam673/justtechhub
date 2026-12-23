@@ -3,7 +3,7 @@
 The company website and the private office behind it, in one Next.js app.
 
 - **Website** (`/`): 3D scroll story, packages, payment plans and an enquiry form.
-- **Admin** (`/admin`): leads, clients, projects, payments, packages and settings.
+- **Workspace** (`/admin`): where every employee does their work, and where the company is run.
 
 ## Put it online
 
@@ -26,7 +26,29 @@ cp .env.example .env   # fill in the values
 npm run dev
 ```
 
-`npm test` checks the payment sums, `npm run typecheck` the types and `npm run lint` the style.
+`npm test` checks the payment sums and who can open what, `npm run typecheck` the types and `npm run lint` the style.
+
+## How the workspace works
+
+Everyone gets their own day, tasks, projects, hours, time off, expenses, the staff list and the handbook. Their teams open the rest:
+
+| Team | Also opens |
+| --- | --- |
+| Leadership | Everything, including settings, packages and the activity log |
+| Sales | Find clients, leads, clients, project prices |
+| Projects | All projects with prices, all tasks and hours, clients, support |
+| Engineering, Design, Quality | Only the projects they or their team work on, without prices |
+| Support | Support requests, clients, all projects without prices |
+| Marketing | The marketing plan |
+| Finance | Payments, invoices, expenses, salaries, clients, project prices |
+| People | Staff records, time off, hiring. Not salaries |
+
+- A person can be in several teams and gets what each one opens. `src/lib/teams.ts` holds the rules.
+- To add someone, open **People**. You get a link to send them, and they choose their own password. No email is sent for you.
+- Only Leadership can put people in Leadership, Finance or People, or change those who are.
+- Nobody approves their own expense or time off, except Leadership.
+- Removing someone's access signs them out at once. Their history stays and their open work becomes unassigned.
+- Every page and action must start with `requireUser()`, with the areas it needs. Without areas, any employee gets in.
 
 ## How payments work
 
@@ -53,5 +75,6 @@ Map entries are written by volunteers, so check that a business really has no we
 | `src/components/site/shapes.ts` | The shapes the blocks build |
 | `src/lib/brand.ts`, `public/brand/` | The logo |
 | `src/lib/prospects.ts` | The map search |
-| `src/lib/db.ts` | Database tables |
-| `src/app/admin/actions.ts` | Everything the admin can change |
+| `src/lib/teams.ts` | Teams and what each one can open |
+| `src/lib/db.ts`, `src/lib/staff-schema.ts` | Database tables. Edits apply on the next start, so each line must be safe to run twice |
+| `src/app/admin/*actions.ts` | Everything staff can change |

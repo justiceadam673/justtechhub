@@ -10,7 +10,7 @@ import { createProject } from "../../../actions";
 export const metadata: Metadata = { title: "New project" };
 
 export default async function NewProjectPage({ searchParams }: PageProps<"/admin/projects/new">) {
-  await requireUser();
+  await requireUser("prices");
   const query = await searchParams;
   const [clients, packages, { currency }, lead] = await Promise.all([
     getClients(),

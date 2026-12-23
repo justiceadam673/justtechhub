@@ -3,11 +3,12 @@ import Link from "next/link";
 import { PageTitle, PaidBar } from "@/components/admin/ui";
 import { requireUser } from "@/lib/auth";
 import { getClients, getSettings } from "@/lib/data";
+import { can } from "@/lib/teams";
 
 export const metadata: Metadata = { title: "Clients" };
 
 export default async function ClientsPage() {
-  await requireUser();
+  const prices = can(await requireUser("clients"), "prices");
   const [clients, { currency }] = await Promise.all([getClients(), getSettings()]);
   return (
     <>
@@ -24,7 +25,7 @@ export default async function ClientsPage() {
                 <th>Client</th>
                 <th>Contact</th>
                 <th>Projects</th>
-                <th>Paid</th>
+                {prices && <th>Paid</th>}
               </tr>
             </thead>
             <tbody>
@@ -39,7 +40,7 @@ export default async function ClientsPage() {
                     <small>{c.phone}</small>
                   </td>
                   <td>{c.projects}</td>
-                  <td>{c.agreed > 0 && <PaidBar paid={c.paid} total={c.agreed} currency={currency} />}</td>
+                  {prices && <td>{c.agreed > 0 && <PaidBar paid={c.paid} total={c.agreed} currency={currency} />}</td>}
                 </tr>
               ))}
             </tbody>

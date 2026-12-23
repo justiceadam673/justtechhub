@@ -94,7 +94,7 @@ async function Results({ country, place, kind, km, all }: { country: CountryId; 
 }
 
 export default async function FindPage({ searchParams }: PageProps<"/admin/find">) {
-  await requireUser();
+  await requireUser("leads");
   const query = await searchParams;
   const place = typeof query.place === "string" ? query.place.trim() : "";
   const country = (Object.keys(COUNTRIES) as CountryId[]).find((c) => c === query.country) ?? "NG";
