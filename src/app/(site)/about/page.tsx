@@ -4,6 +4,7 @@ import { PageHero } from "@/components/site/PageHero";
 import { Invite } from "@/components/site/sections";
 import type { Content } from "@/lib/content-kinds";
 import { getContent } from "@/lib/site-content";
+import { getWork } from "@/lib/work-data";
 
 export const metadata: Metadata = {
   title: "About",
@@ -43,7 +44,7 @@ function People({ title, items }: { title: string; items: Content[] }) {
 }
 
 export default async function AboutPage() {
-  const content = await getContent("figure", "team", "partner");
+  const [content, works] = await Promise.all([getContent("figure", "team", "partner"), getWork()]);
   const only = (kind: string) => content.filter((c) => c.kind === kind);
   const figures = only("figure");
   return (
@@ -72,7 +73,7 @@ export default async function AboutPage() {
           </div>
         ))}
       </section>
-      <Founder />
+      <Founder works={works.filter((w) => w.home)} />
       <People title="The team" items={only("team")} />
       <People title="Partners" items={only("partner")} />
       <Invite title="Got trouble? Bring it here." />

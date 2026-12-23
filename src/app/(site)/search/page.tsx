@@ -6,14 +6,14 @@ import { getPackages } from "@/lib/data";
 import { INDUSTRIES, PAGES, SERVICES } from "@/lib/offer";
 import { type Entry, search } from "@/lib/search";
 import { getContent } from "@/lib/site-content";
-import { WORK } from "@/lib/work";
+import { getWork } from "@/lib/work-data";
 
 export const metadata: Metadata = { title: "Search", robots: { index: false } };
 
 export default async function SearchPage({ searchParams }: PageProps<"/search">) {
   const { q } = await searchParams;
   const query = (typeof q === "string" ? q : "").trim().slice(0, 100);
-  const [packages, content] = await Promise.all([getPackages(true), getContent("guide", "news", "faq")]);
+  const [packages, content, works] = await Promise.all([getPackages(true), getContent("guide", "news", "faq"), getWork()]);
   const entries: Entry[] = [
     ...PAGES.map((p) => ({ kind: "Page", title: p.name, text: p.about, more: "", href: p.href })),
     ...SERVICES.map((s) => ({ kind: "Service", title: s.name, text: s.line, more: s.gets.join(" "), href: `/services#${s.id}` })),
@@ -25,7 +25,7 @@ export default async function SearchPage({ searchParams }: PageProps<"/search">)
       href: `/industries#${i.id}`,
     })),
     ...packages.map((p) => ({ kind: "Package", title: p.name, text: p.tagline, more: p.features, href: "/pricing" })),
-    ...WORK.map((w) => ({ kind: "Portfolio", title: w.name, text: w.what, more: w.does.join(" "), href: "/work" })),
+    ...works.map((w) => ({ kind: "Portfolio", title: w.name, text: w.what, more: `${w.does} ${w.story}`, href: `/work/${w.slug}` })),
     ...content.map((c) =>
       c.kind === "faq"
         ? { kind: "Question", title: c.title, text: c.body, more: "", href: "/faq" }

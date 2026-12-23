@@ -3,13 +3,14 @@
 import Image from "next/image";
 import Link from "next/link";
 import { useEffect, useRef } from "react";
-import { FOUNDER, WORK } from "@/lib/work";
+import { FOUNDER, type Work } from "@/lib/work";
+import { WorkPicture } from "./WorkPicture";
 
 const COLS = 8;
 const ROWS = 9;
 
 /** The founder's photo, uncovered block by block, and a row of finished products that turn to face you as they pass. */
-export function Founder() {
+export function Founder({ works }: { works: Work[] }) {
   const portrait = useRef<HTMLDivElement>(null);
   const rail = useRef<HTMLUListElement>(null);
 
@@ -51,7 +52,7 @@ export function Founder() {
         </div>
         <div>
           <h2 id="founder-title">Led by {FOUNDER.name}</h2>
-          <p>Founder of Justtechhub. Here are some products Adam has already put online. Open any of them.</p>
+          <p>Founder of Justtechhub.{works.length > 0 && " Here are some products Adam has already built. Open any of them."}</p>
           <div className="founder-links">
             <p>
               <Link href="/work">See the whole portfolio</Link>
@@ -59,7 +60,7 @@ export function Founder() {
                 See the code on GitHub
               </a>
             </p>
-            <div>
+            <div hidden={!works.length}>
               <button type="button" onClick={() => move(-1)} aria-label="Previous products">
                 <svg viewBox="0 0 24 24" aria-hidden="true">
                   <path d="M15 5l-7 7 7 7" />
@@ -75,13 +76,13 @@ export function Founder() {
         </div>
       </div>
       <ul className="work-rail" ref={rail}>
-        {WORK.map((w) => (
-          <li key={w.url}>
-            <a href={w.url} target="_blank" rel="noreferrer">
-              <Image src={w.image} alt="" width={1120} height={700} sizes="(max-width: 899px) 78vw, 480px" />
+        {works.map((w) => (
+          <li key={w.id}>
+            <Link href={`/work/${w.slug}`}>
+              <WorkPicture work={w} sizes="(max-width: 899px) 78vw, 480px" />
               <strong>{w.name}</strong>
               <span>{w.what}</span>
-            </a>
+            </Link>
           </li>
         ))}
       </ul>

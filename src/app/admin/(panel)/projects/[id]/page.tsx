@@ -66,6 +66,11 @@ export default async function ProjectPage({ params }: PageProps<"/admin/projects
   return (
     <>
       <PageTitle title={project.title} sub={can(user, "clients") ? <Link href={`/admin/clients/${client!.id}`}>{client!.business || client!.name}</Link> : client!.business || client!.name}>
+        {can(user, "marketing") && project.status !== "cancelled" && (
+          <Link className="button quiet" href={`/admin/portfolio/new?project=${id}`}>
+            Portfolio
+          </Link>
+        )}
         <span className={`tag tag-${project.status}`}>{PROJECT_STATUS_LABEL[project.status]}</span>
         {(delivery ? MOVES[project.status] : []).map(([status, label], i) =>
           status === "in_progress" && blocked ? null : (

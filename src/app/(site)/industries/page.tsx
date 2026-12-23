@@ -1,9 +1,10 @@
 import type { Metadata } from "next";
+import Link from "next/link";
 import { PageHero } from "@/components/site/PageHero";
 import { ProblemFinder } from "@/components/site/ProblemFinder";
 import { Invite } from "@/components/site/sections";
 import { INDUSTRIES, PROBLEM_IDS, PROBLEMS } from "@/lib/offer";
-import { workById } from "@/lib/work";
+import { getWork } from "@/lib/work-data";
 
 export const metadata: Metadata = {
   title: "Industries",
@@ -12,7 +13,8 @@ export const metadata: Metadata = {
 
 const sentence = (text: string) => text.charAt(0).toUpperCase() + text.slice(1);
 
-export default function IndustriesPage() {
+export default async function IndustriesPage() {
+  const works = await getWork();
   return (
     <>
       <PageHero
@@ -21,10 +23,10 @@ export default function IndustriesPage() {
         title="Same problems. Different counters."
         lede="Find your kind of business and see what we would build for it."
       />
-      <ProblemFinder />
+      <ProblemFinder works={works} />
       <div className="industries">
         {INDUSTRIES.map((i) => {
-          const example = workById(i.example);
+          const example = works.find((w) => w.slug === i.example);
           return (
             <section key={i.id} id={i.id}>
               <h2>{i.name}</h2>
@@ -36,12 +38,11 @@ export default function IndustriesPage() {
                   </div>
                 ))}
               </dl>
-              <p>
-                Try one we built:{" "}
-                <a href={example.url} target="_blank" rel="noreferrer">
-                  {example.name}
-                </a>
-              </p>
+              {example && (
+                <p>
+                  See one we built: <Link href={`/work/${example.slug}`}>{example.name}</Link>
+                </p>
+              )}
             </section>
           );
         })}

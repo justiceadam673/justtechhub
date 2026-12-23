@@ -156,7 +156,7 @@ export const PAGES = [
   { href: "/how-we-work", name: "How we work", about: "The steps, the rules and when we’re not the right fit.", group: "What we do" },
   { href: "/pricing", name: "Pricing", about: "Every package and extra with its price, and a calculator that shows each payment.", group: "What we do" },
   { href: "/apply", name: "Plan your project", about: "Tap your way through a short form and watch the price add up.", group: "What we do" },
-  { href: "/work", name: "Portfolio", about: "Products that are online now. Open them and try them.", group: "Company" },
+  { href: "/work", name: "Portfolio", about: "Projects we have built, with pictures and links to try them.", group: "Company" },
   { href: "/about", name: "About", about: "Why Justtechhub exists and who leads it.", group: "Company" },
   { href: "/careers", name: "Careers", about: "Introduce yourself if you’d like to build with us.", group: "Company" },
   { href: "/insights", name: "Guides and news", about: "Plain advice on planning and paying for software.", group: "Help" },

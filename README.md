@@ -40,7 +40,7 @@ Everyone gets their own day, tasks, projects, hours, time off, expenses, the sta
 | Projects | All projects with prices, all tasks and hours, clients, support |
 | Engineering, Design, Quality | Only the projects they or their team work on, without prices |
 | Support | Support requests, website messages, clients, all projects without prices |
-| Marketing | The marketing plan and the website’s content |
+| Marketing | The marketing plan, the portfolio and the website’s content |
 | Finance | Payments, invoices, expenses, salaries, clients, project prices |
 | People | Staff records, time off, hiring, website messages. Not salaries |
 
@@ -74,6 +74,14 @@ Each new enquiry, application and website message is emailed to the address unde
 - No agreement can go out until Leadership has saved the terms under **Agreements**. The draft there is a starting point, not legal advice.
 - An agreement keeps its own copy of the price, the work and the terms, so later changes to a package never reach it. It can be withdrawn, not edited.
 
+## How the portfolio works
+
+Marketing and Leadership add projects under **Portfolio**, with pictures, a link and what the project does. A finished client project can be added from its own page. Each one gets a page at `/work/…`.
+
+- Only projects marked **Show on the website** are public. Ask a client before showing theirs.
+- Pictures are made smaller in the browser and kept in the database, so there is no file storage to set up.
+- The examples on the services and industries pages are portfolio projects too. If one is hidden or deleted, its example goes with it.
+
 ## How payments work
 
 A project uses the 70/30 plan, the 50/30/20 plan or one payment at the start. Its price is split into instalments that always add up exactly.
@@ -98,7 +106,7 @@ Map entries are written by volunteers, so check that a business really has no we
 | `src/components/site/block-scene.ts` | The 3D scene |
 | `src/components/site/shapes.ts` | The shapes the blocks build |
 | `src/lib/offer.ts` | Services, industries, steps and the list of pages |
-| `src/lib/work.ts` | The portfolio |
+| `src/lib/work.ts`, `src/lib/work-data.ts` | The portfolio and its first projects |
 | `src/lib/content-kinds.ts` | What can be edited under Website |
 | `src/lib/site-defaults.ts` | The first guides and questions |
 | `src/lib/brand.ts`, `public/brand/` | The logo |
