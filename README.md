@@ -27,7 +27,7 @@ cp .env.example .env   # fill in the values
 npm run dev
 ```
 
-`npm test` checks the payment sums, agreements, map results, site search and who can open what, `npm run typecheck` the types and `npm run lint` the style.
+`npm test` checks the payment sums, online payment rules, agreements, map results, site search and who can open what, `npm run typecheck` the types and `npm run lint` the style.
 
 ## How the workspace works
 
@@ -90,6 +90,21 @@ A project uses the 70/30 plan, the 50/30/20 plan or one payment at the start. It
 - Marking a project as done makes every instalment without a due date due that day.
 - The price can change later, but no instalment can fall below what has already been paid on it.
 - The plan can't change once a payment is recorded, and the currency can't change once there are projects.
+
+## How online payments work
+
+Every project has a private payment page at `/pay/…`, linked from its agreement and shown on the project. It lists each payment with your bank details. With a Paystack key, the client can also pay the next one online.
+
+1. In Paystack, under **Settings, API Keys & Webhooks**, copy the **test** secret key and save `https://<your site>/api/paystack` as the test webhook URL.
+2. In Vercel, add the key as `PAYSTACK_SECRET_KEY` for Production, then redeploy.
+3. Sign in, open a project's payment page and pay with one of Paystack's [test cards](https://paystack.com/docs/payments/test-payments/).
+4. To go live, save the same address as the live webhook URL, replace the key with the live one and redeploy.
+
+- In test mode only signed-in staff who handle money see the online form, and a test payment is never counted. Clients see only the bank details.
+- A payment is recorded only after the site has asked Paystack about it. The client coming back, or a message from Paystack, only says when to ask.
+- Money that matches nothing owed, such as an instalment already paid by transfer, is not added to the project. It shows as a notice on the project and under **Payments**.
+- Refunds are made in Paystack. Remove the payment from the project afterwards.
+- If Paystack stops sending the older `x-paystack-signature` header, copy the webhook signing secret into `PAYSTACK_WEBHOOK_SECRET`.
 
 ## How Find clients works
 

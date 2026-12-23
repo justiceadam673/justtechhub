@@ -5,18 +5,25 @@ import { requireUser } from "@/lib/auth";
 import { getOwed, getReceived, getSettings } from "@/lib/data";
 import { formatDate, today } from "@/lib/dates";
 import { formatMoney } from "@/lib/money";
+import { getOnlinePayments } from "@/lib/paystack";
 import { installmentState } from "@/lib/plans";
 
 export const metadata: Metadata = { title: "Payments" };
 
 export default async function PaymentsPage() {
   await requireUser("money");
-  const [owed, received, { currency }] = await Promise.all([getOwed(), getReceived(), getSettings()]);
+  const [owed, received, { currency }, extras] = await Promise.all([getOwed(), getReceived(), getSettings(), getOnlinePayments()]);
   const now = today();
   const total = (list: number[]) => formatMoney(list.reduce((a, b) => a + b, 0), currency);
   return (
     <>
-      <PageTitle title="Payments" sub="To record a payment, open its project." />
+      <PageTitle title="Payments" sub="To record a payment, open its project. Online payments record themselves." />
+      {extras.map((o) => (
+        <p className="notice" key={o.id}>
+          {formatMoney(o.amount_minor, o.currency)} arrived online but matches nothing that is owed.{" "}
+          <Link href={`/admin/projects/${o.project_id}`}>Open {o.title}</Link>
+        </p>
+      ))}
       <h2>To collect: {total(owed.map((i) => i.amount_minor - i.paid_minor))}</h2>
       {owed.length ? (
         <div className="sheet">

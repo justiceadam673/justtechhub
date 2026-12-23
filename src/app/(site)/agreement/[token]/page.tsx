@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import Link from "next/link";
 import { notFound } from "next/navigation";
 import { ActionForm } from "@/components/ActionForm";
 import { AgreementDocument } from "@/components/AgreementDocument";
@@ -7,9 +8,9 @@ import { ContactLinks } from "@/components/site/ContactLinks";
 import { PageHero } from "@/components/site/PageHero";
 import { SignaturePad } from "@/components/site/SignaturePad";
 import { readAgreement } from "@/lib/agreement-data";
-import { getSettings } from "@/lib/data";
+import { getInstallments, getProject, getSettings } from "@/lib/data";
 import { formatMoney } from "@/lib/money";
-import { splitPrice } from "@/lib/plans";
+import { nextPart, payPath } from "@/lib/paystack";
 import { sign } from "../../apply/actions";
 
 export const metadata: Metadata = { title: "Your agreement", robots: { index: false, follow: false }, referrer: "no-referrer" };
@@ -17,7 +18,7 @@ export const metadata: Metadata = { title: "Your agreement", robots: { index: fa
 const OPENING = {
   sent: ["Read it. Then sign it.", "This is the whole agreement. Ask us about anything that isn’t clear before you sign."],
   signed: ["Signed. Thank you.", "We check it and accept it next. Come back to this link to see when we have."],
-  accepted: ["We have a deal.", "Both sides have agreed. Work begins when your first payment arrives."],
+  accepted: ["We have a deal.", "Both sides have agreed. Work begins once your first payment has arrived."],
   withdrawn: ["This agreement was withdrawn.", "It can’t be signed any more. Contact us if you weren’t expecting that."],
 } as const;
 
@@ -26,16 +27,23 @@ export default async function AgreementPage({ params }: PageProps<"/agreement/[t
   const [agreement, settings] = await Promise.all([readAgreement(token), getSettings()]);
   if (!agreement) notFound();
   const [title, lede] = OPENING[agreement.status];
-  const first = formatMoney(splitPrice(agreement.price_minor, agreement.plan)[0], agreement.currency);
+  const project = agreement.status === "accepted" && agreement.project_id ? await getProject(agreement.project_id) : undefined;
+  const next = project && project.status !== "cancelled" ? nextPart(await getInstallments(project.id)) : undefined;
 
   return (
     <div className="agreement-page">
       <PageHero colour={agreement.status === "accepted" ? "blue" : "sky"} title={title} lede={lede} />
-      {agreement.status === "accepted" && settings.bank_details && (
+      {project && next && (
         <section className="agreement-pay">
-          <h2>Your first payment is {first}</h2>
-          <p>{settings.bank_details}</p>
-          <p>Use “Agreement {agreement.id}” as the payment reference.</p>
+          <h2>
+            Your {next.seq === 1 ? "first" : "next"} payment is {formatMoney(next.amount_minor - next.paid_minor, settings.currency)}
+          </h2>
+          <p>{next.label}.</p>
+          <p>
+            <Link className="button" href={payPath(project.pay_token)}>
+              See how to pay
+            </Link>
+          </p>
         </section>
       )}
       {agreement.status !== "withdrawn" && (

@@ -3,6 +3,7 @@ import { createHash } from "node:crypto";
 import postgres from "postgres";
 import { AGREEMENT_SCHEMA } from "./agreement-schema";
 import { slugify } from "./content-kinds";
+import { PAY_SCHEMA } from "./pay-schema";
 import { MARKET_PRICES, STARTER_PACKAGES, STARTER_PRICES } from "./price-list";
 import { hasPage, STARTER_ANSWERS, STARTER_CONTENT } from "./site-defaults";
 import { SITE_SCHEMA } from "./site-schema";
@@ -108,7 +109,7 @@ CREATE TABLE IF NOT EXISTS map_searches (
   fetched_at TIMESTAMPTZ NOT NULL DEFAULT now()
 );
 `;
-const SCHEMA = [BASE_SCHEMA, STAFF_SCHEMA, SITE_SCHEMA, AGREEMENT_SCHEMA].join("\n");
+const SCHEMA = [BASE_SCHEMA, STAFF_SCHEMA, SITE_SCHEMA, AGREEMENT_SCHEMA, PAY_SCHEMA].join("\n");
 /** Changes with the text above and the price update, so an edit to either is applied on the next start. */
 const SCHEMA_VERSION = createHash("sha256").update(SCHEMA).update(JSON.stringify(MARKET_PRICES)).digest("hex").slice(0, 16);
 

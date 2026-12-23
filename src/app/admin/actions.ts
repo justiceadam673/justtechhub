@@ -14,6 +14,7 @@ import { CURRENCIES, formatMoney } from "@/lib/money";
 import { PLANS, PLAN_IDS, type PlanId, splitPrice } from "@/lib/plans";
 import { clientIp, withinLimit } from "@/lib/ratelimit";
 import { getSettings } from "@/lib/data";
+import { type OnlinePayment, settle } from "@/lib/paystack";
 import { readSearch } from "@/lib/prospects";
 import { METHODS, PROJECT_STATUSES, PROJECT_STATUS_LABEL, SOURCES, STAGES, STAGE_LABEL, type Project } from "@/lib/types";
 
@@ -343,6 +344,32 @@ export async function removePayment(id: number): Promise<ActionResult> {
   }
   refresh();
   return { ok: "Payment removed." };
+}
+
+/** For when a client says they paid online and the project doesn't show it. */
+export async function checkOnlinePayment(id: number): Promise<ActionResult> {
+  await requireUser("money");
+  const sql = await db();
+  const [row] = await sql`SELECT reference FROM online_payments WHERE id = ${id}`;
+  if (!row) return { error: "This payment no longer exists." };
+  let result: OnlinePayment | undefined;
+  try {
+    result = await settle(row.reference);
+  } catch (error) {
+    return { error: error instanceof Error ? error.message : "Paystack couldn’t be reached." };
+  }
+  refresh();
+  if (result?.status === "pending") return { ok: "Not paid yet." };
+  return { ok: result?.status === "failed" ? "Paystack says it failed." : "It has been paid." };
+}
+
+export async function sortExtraPayment(id: number): Promise<ActionResult> {
+  const user = await requireUser("money");
+  const sql = await db();
+  const [row] = await sql<OnlinePayment[]>`UPDATE online_payments SET status = 'sorted' WHERE id = ${id} AND status = 'extra' RETURNING *`;
+  if (row) await logActivity(user, `Dealt with an online payment of ${formatMoney(row.amount_minor, row.currency)} that matched nothing owed`, `/admin/projects/${row.project_id}`);
+  refresh();
+  return { ok: "Done." };
 }
 
 /* --------------------------------------------------- packages and settings */

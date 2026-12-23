@@ -141,6 +141,10 @@
   white-space: pre-line;
 }
 
+.agreement-pay .button {
+  --button: var(--ink);
+}
+
 .agreement-questions .contact {
   align-self: center;
   margin-top: 0;
@@ -214,6 +218,28 @@
 
 .agreement-next p a {
   text-decoration: underline;
+}
+
+.pay-link {
+  margin-top: 24px;
+}
+
+.pay-link .pay-tries {
+  display: grid;
+  gap: 8px;
+  width: 100%;
+}
+
+.pay-tries li {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 4px 16px;
+}
+
+.pay-tries .form-end {
+  margin: 0;
 }
 
 .agreement-card {

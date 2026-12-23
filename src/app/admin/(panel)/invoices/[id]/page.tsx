@@ -7,6 +7,8 @@ import { requireUser } from "@/lib/auth";
 import { getClient, getInstallment, getProject, getSettings } from "@/lib/data";
 import { formatDate, today } from "@/lib/dates";
 import { formatMoney } from "@/lib/money";
+import { payMode, payPath } from "@/lib/paystack";
+import { SITE_URL } from "@/lib/site-url";
 import { can } from "@/lib/teams";
 
 export const metadata: Metadata = { title: "Invoice" };
@@ -22,13 +24,14 @@ export default async function InvoicePage({ params }: PageProps<"/admin/invoices
   const money = (n: number) => formatMoney(n, s.currency);
   const left = part.amount_minor - part.paid_minor;
   const paid = left <= 0;
+  const online = payMode() === "live";
   return (
     <>
       <div className="invoice-tools">
         <Link href={`/admin/projects/${project.id}`}>Back to {project.title}</Link>
         <PrintButton />
       </div>
-      {!s.bank_details && !paid && (
+      {!s.bank_details && !online && !paid && (
         <p className="notice invoice-tools">
           This invoice doesn’t say where to pay.{" "}
           {can(user, "company") ? <Link href="/admin/settings">Add your bank details in Settings</Link> : "Ask Leadership to add the bank details in Settings."}
@@ -89,10 +92,11 @@ export default async function InvoicePage({ params }: PageProps<"/admin/invoices
             </tr>
           </tfoot>
         </table>
-        {!paid && s.bank_details && (
+        {!paid && (s.bank_details || online) && (
           <div>
             <h2>How to pay</h2>
-            <p>{s.bank_details}</p>
+            {online && <p>Online: {SITE_URL + payPath(project.pay_token)}</p>}
+            {s.bank_details && <p>{s.bank_details}</p>}
           </div>
         )}
       </article>
