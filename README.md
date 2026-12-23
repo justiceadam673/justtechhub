@@ -65,6 +65,15 @@ Each new enquiry, application and website message is emailed to the address unde
 - The free plan sends up to 100 emails a day.
 - An alert that fails is tried once more. The enquiry is saved either way, and the reason shows under **Settings**.
 
+## How writing to found businesses works
+
+**Find clients** drafts a sales message for each business, by WhatsApp and by email. The wording fits the kind of business and shows a project from the portfolio that suits it. Pressing the button opens the message in the person's own WhatsApp or Gmail, where they press send.
+
+- Leadership sets the early discount, the days to reply and the wording under **Find clients, Sales message**. The days count from the first message to each business (7 unless changed), and a second message never restarts them.
+- Opening a message saves the business as a lead, notes it in the history and sets a follow-up in 3 days.
+- Every message offers a way to stop. When someone does, press **They asked us to stop** on the lead. That number and address are then never offered again, also if the lead is deleted.
+- The workspace doesn't send these by itself on purpose. Resend forbids email to people who haven't asked for it, WhatsApp only lets a business write to people who agreed to it, and Nigeria's data protection directive (GAID 2025, article 18) asks for consent for direct marketing. Don't add automatic sending without that consent.
+
 ## How applying and signing work
 
 1. A client applies at `/apply`. The application arrives under **Leads**.

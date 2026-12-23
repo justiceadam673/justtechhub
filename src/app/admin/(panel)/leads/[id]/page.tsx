@@ -6,6 +6,7 @@ import { AgreementTag } from "@/components/admin/AgreementTag";
 import { ApplicationCard } from "@/components/admin/ApplicationCard";
 import { AutoSelect } from "@/components/admin/AutoSelect";
 import { Notes } from "@/components/admin/staff-ui";
+import { OfferNotice, SalesKit, SalesMessage } from "@/components/admin/SalesMessage";
 import { Field, LeadFields, PageTitle } from "@/components/admin/ui";
 import { getAgreements } from "@/lib/agreement-data";
 import { getApplication } from "@/lib/application-data";
@@ -13,12 +14,15 @@ import { requireUser } from "@/lib/auth";
 import { getLead, getLeadNotes, getPackages, getSettings } from "@/lib/data";
 import { formatDate } from "@/lib/dates";
 import { formatMoney } from "@/lib/money";
-import { firstMessage, whatsappNumber } from "@/lib/outreach";
+import { firstReply, whatsappNumber } from "@/lib/outreach";
+import { getKit, hasStopped, getWritten } from "@/lib/outreach-data";
 import { PLANS } from "@/lib/plans";
+import { mailLink, whatsappLink } from "@/lib/sales-message";
 import { getPeople } from "@/lib/staff-data";
 import { can } from "@/lib/teams";
 import { STAGE_LABEL } from "@/lib/types";
 import { addNote, deleteLead, setStage, updateLead, winLead } from "../../../actions";
+import { allowOutreach, stopOutreach } from "../../../outreach-actions";
 
 export const metadata: Metadata = { title: "Lead" };
 
@@ -36,8 +40,10 @@ export default async function LeadPage({ params }: PageProps<"/admin/leads/[id]"
     can(user, "prices") ? getApplication(id) : undefined,
   ]);
   if (!lead) notFound();
+  const [kit, stopped, written] = await Promise.all([getKit(user), hasStopped(lead), getWritten([id])]);
+  const before = written.get(id);
   const whatsapp = whatsappNumber(lead.phone);
-  const message = firstMessage(lead, company_name);
+  const message = firstReply(lead.name, company_name);
   const digits = lead.phone.replace(/\D/g, "");
 
   return (
@@ -95,26 +101,45 @@ export default async function LeadPage({ params }: PageProps<"/admin/leads/[id]"
               )}
             </div>
           )}
-          {lead.stage === "new" && (whatsapp || lead.email) && (
+          {lead.source === "Outreach" && stopped && (
+            <div className="card first-message">
+              <h2>They asked us to stop</h2>
+              <p>Please don’t write to them unless they contact you first.</p>
+              <ActionForm action={allowOutreach.bind(null, id)} submit="Allow messages again" buttonClass="button quiet" />
+            </div>
+          )}
+          {lead.source === "Outreach" && !stopped && (lead.stage === "new" || lead.stage === "contacted") && (whatsapp || lead.email) && (
+            <div className="card first-message">
+              <h2>Sales message</h2>
+              <SalesKit kit={kit}>
+                <OfferNotice kit={kit} firstWritten={before?.first} mayChange={can(user, "company")} />
+                <SalesMessage
+                  key={`${lead.name}${lead.business}${lead.phone}${lead.email}${kit.offer.percent}`}
+                  to={{ business: lead.business || lead.name, kind: lead.map_kind, hasWebsite: lead.has_website, firstWritten: before?.first ?? null, phone: lead.phone, email: lead.email }}
+                  target={{ lead: id }}
+                  opened={before?.channels ?? []}
+                />
+              </SalesKit>
+              <ActionForm
+                action={stopOutreach.bind(null, id)}
+                submit="They asked us to stop"
+                buttonClass="link-danger"
+                confirm={`Stop writing to ${lead.business || lead.name}? The lead moves to Lost.`}
+              />
+            </div>
+          )}
+          {lead.source !== "Outreach" && lead.stage === "new" && (whatsapp || lead.email) && (
             <div className="card first-message">
               <h2>First message</h2>
               <p>{message}</p>
               <div>
                 {whatsapp && (
-                  <a
-                    className="button"
-                    href={`https://wa.me/${whatsapp}?text=${encodeURIComponent(message)}`}
-                    target="_blank"
-                    rel="noreferrer"
-                  >
+                  <a className="button" href={whatsappLink(whatsapp, message)} target="_blank" rel="noreferrer">
                     Open in WhatsApp
                   </a>
                 )}
                 {lead.email && (
-                  <a
-                    className="button quiet"
-                    href={`mailto:${lead.email}?subject=${encodeURIComponent(`A question for ${lead.business || lead.name}`)}&body=${encodeURIComponent(message)}`}
-                  >
+                  <a className="button quiet" href={mailLink(lead.email, `A question for ${lead.business || lead.name}`, message)}>
                     Open in email
                   </a>
                 )}

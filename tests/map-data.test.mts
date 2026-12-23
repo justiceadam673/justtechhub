@@ -15,7 +15,7 @@ import {
   type Wanted,
   within,
 } from "../src/lib/map-data.ts";
-import { firstMessage, socialLookup, socialSearch, whatsappNumber } from "../src/lib/outreach.ts";
+import { socialLookup, socialSearch, whatsappNumber } from "../src/lib/outreach.ts";
 
 const town = (name: string, state: string, size: Town["size"], more: Partial<Town> = {}): Town => ({
   name,
@@ -125,6 +125,12 @@ test("every kind leaves out government places, and a word looks in names and cat
   assert.deepEqual(names(places, { kind: null, word: "Hotel" }), ["Grand"]);
 });
 
+test("a business gets the kind that fits it best", () => {
+  const path = (...hierarchy: string[]) => ({ phones, taxonomy: { primary: hierarchy.at(-1)!, hierarchy } });
+  const list = search([place("Glow", path("shopping", "personal_care_and_beauty_store")), place("Ade Shoes", path("shopping", "shoe_store"))]);
+  assert.deepEqual(new Map(list.map((b) => [b.name, b.group])), new Map([["Glow", "beauty"], ["Ade Shoes", "shops"]]));
+});
+
 const address = (region: string | null, country: string) => [{ freeform: null, locality: null, region, country }];
 
 test("a state holds the places that name it, and otherwise those nearest to its towns", () => {
@@ -162,7 +168,6 @@ test("phone numbers become WhatsApp numbers", () => {
   assert.equal(whatsappNumber("0803 123 4567"), "2348031234567");
   assert.equal(whatsappNumber("+234 803 123 4567; +234 1 222"), "2348031234567");
   assert.equal(whatsappNumber("12345"), null);
-  assert.match(firstMessage({ name: "A", business: "Shop A", source: "Outreach" }, "Justtechhub"), /Shop A/);
 });
 
 test("social searches stay on one network", () => {

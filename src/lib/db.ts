@@ -3,6 +3,7 @@ import { createHash } from "node:crypto";
 import postgres from "postgres";
 import { AGREEMENT_SCHEMA } from "./agreement-schema";
 import { slugify } from "./content-kinds";
+import { OUTREACH_SCHEMA } from "./outreach-schema";
 import { PAY_SCHEMA } from "./pay-schema";
 import { MARKET_PRICES, STARTER_PACKAGES, STARTER_PRICES } from "./price-list";
 import { SEARCH_GUIDES } from "./search-guides";
@@ -116,7 +117,7 @@ CREATE TABLE IF NOT EXISTS map_index (
   checked_at TIMESTAMPTZ NOT NULL DEFAULT now()
 );
 `;
-const SCHEMA = [BASE_SCHEMA, STAFF_SCHEMA, SITE_SCHEMA, AGREEMENT_SCHEMA, PAY_SCHEMA].join("\n");
+const SCHEMA = [BASE_SCHEMA, STAFF_SCHEMA, SITE_SCHEMA, AGREEMENT_SCHEMA, PAY_SCHEMA, OUTREACH_SCHEMA].join("\n");
 /** Changes with the text above, the price update and the added guides, so an edit to any of them is applied on the next start. */
 const SCHEMA_VERSION = createHash("sha256").update(SCHEMA).update(JSON.stringify([MARKET_PRICES, SEARCH_GUIDES])).digest("hex").slice(0, 16);
 
