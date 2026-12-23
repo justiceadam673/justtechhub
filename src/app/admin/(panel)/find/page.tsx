@@ -5,6 +5,7 @@ import { ActionForm } from "@/components/ActionForm";
 import { Field, PageTitle } from "@/components/admin/ui";
 import { requireUser } from "@/lib/auth";
 import { KINDS, type KindId } from "@/lib/map-data";
+import { contactSearch } from "@/lib/outreach";
 import { COUNTRIES, type CountryId, findBusinesses, savedRefs } from "@/lib/prospects";
 import { saveProspect } from "../../actions";
 
@@ -27,17 +28,18 @@ async function Results({ country, place, kind, km, all }: { country: CountryId; 
     );
 
   const saved = await savedRefs();
-  const reachable = search.businesses.filter((b) => !b.website && (b.phone || b.email));
-  const list = all ? search.businesses : reachable;
+  const prospects = search.businesses.filter((b) => !b.website);
+  const reachable = prospects.filter((b) => b.phone || b.email);
+  const list = all ? search.businesses : prospects;
   const toggle = new URLSearchParams({ country, place, kind, km: String(km), ...(all ? {} : { all: "1" }) });
 
   return (
     <>
       <h2>
-        {reachable.length} with no website listed and a way to reach them, out of {search.businesses.length} found
+        {prospects.length} of {search.businesses.length} have no website listed, {reachable.length} with a phone or email
       </h2>
       <p className="find-note">
-        <Link href={`/admin/find?${toggle}`}>{all ? "Show only the best prospects" : `Show all ${search.businesses.length}`}</Link>
+        <Link href={`/admin/find?${toggle}`}>{all ? "Show only those with no website" : `Show all ${search.businesses.length}`}</Link>
         <span>
           Business data ©{" "}
           <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noreferrer">
@@ -66,7 +68,11 @@ async function Results({ country, place, kind, km, all }: { country: CountryId; 
                     <small>{[b.kind, b.address].filter(Boolean).join(", ")}</small>
                   </td>
                   <td>
-                    {b.phone || b.email || "None listed"}
+                    {b.phone || b.email || (
+                      <a className="button quiet" href={contactSearch(b.name, search.place)} target="_blank" rel="noreferrer">
+                        Find their contact
+                      </a>
+                    )}
                     {b.phone && b.email && <small>{b.email}</small>}
                   </td>
                   <td>{b.website ? "Has one" : <span className="tag tag-due">None listed</span>}</td>
@@ -85,7 +91,7 @@ async function Results({ country, place, kind, km, all }: { country: CountryId; 
       ) : (
         <p className="empty">
           {search.businesses.length
-            ? "None of these list a phone or email. Show them all to look through the names."
+            ? "All of these already have a website. Show them all to look through the names."
             : "Nothing of this kind is on the map here. Try a wider distance or another kind of business."}
         </p>
       )}

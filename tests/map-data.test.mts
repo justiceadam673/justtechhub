@@ -1,7 +1,7 @@
 import assert from "node:assert/strict";
 import { test } from "node:test";
 import { businessQuery, cleanPlace, pickPlace, placeQuery, readBusinesses } from "../src/lib/map-data.ts";
-import { firstMessage, whatsappNumber } from "../src/lib/outreach.ts";
+import { contactSearch, firstMessage, whatsappNumber } from "../src/lib/outreach.ts";
 
 test("a typed place can't break out of the map query", () => {
   assert.equal(cleanPlace("  victoria   island "), "Victoria Island");
@@ -37,4 +37,9 @@ test("phone numbers become WhatsApp numbers", () => {
   assert.equal(whatsappNumber("+234 803 123 4567; +234 1 222"), "2348031234567");
   assert.equal(whatsappNumber("12345"), null);
   assert.match(firstMessage({ name: "A", business: "Shop A", source: "Outreach" }, "Justtechhub"), /Shop A/);
+});
+
+test("a contact search names the business and its town", () => {
+  const query = new URL(contactSearch('Mama "K" & Sons', "Ikeja")).searchParams.get("q");
+  assert.equal(query, '"Mama K & Sons" Ikeja phone number');
 });

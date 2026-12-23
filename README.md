@@ -40,7 +40,7 @@ A project uses the 70/30 or the 50/30/20 plan. Its price is split into instalmen
 
 ## How Find clients works
 
-It searches OpenStreetMap for businesses of one kind around a town and puts those with no website and a way to reach them first. Each search is kept for 7 days, so repeating it doesn't call the map service again.
+It searches OpenStreetMap for businesses of one kind around a town and puts those with no website and a way to reach them first. For a business with no phone or email on the map, **Find their contact** opens a web search for its name and town. Each search is kept for 7 days, so repeating it doesn't call the map service again.
 
 Two map services are tried in turn, because each goes down now and then: [Private.coffee](https://overpass.private.coffee) and [VK Maps](https://maps.vk.com/osm/tools/overpass/). Both are free for any project. The better-known overpass-api.de doesn't allow commercial use. They receive only the town and the kind of business. To use one server of your own choice instead, set `OVERPASS_URL`.
 
