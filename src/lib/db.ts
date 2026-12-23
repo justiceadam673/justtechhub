@@ -3,7 +3,7 @@ import { createHash } from "node:crypto";
 import postgres from "postgres";
 import { AGREEMENT_SCHEMA } from "./agreement-schema";
 import { slugify } from "./content-kinds";
-import { STARTER_PACKAGES, STARTER_PRICES } from "./price-list";
+import { MARKET_PRICES, STARTER_PACKAGES, STARTER_PRICES } from "./price-list";
 import { hasPage, STARTER_ANSWERS, STARTER_CONTENT } from "./site-defaults";
 import { SITE_SCHEMA } from "./site-schema";
 import { STAFF_SCHEMA } from "./staff-schema";
@@ -108,8 +108,8 @@ CREATE TABLE IF NOT EXISTS map_searches (
 );
 `;
 const SCHEMA = [BASE_SCHEMA, STAFF_SCHEMA, SITE_SCHEMA, AGREEMENT_SCHEMA].join("\n");
-/** Changes with the text above, so any edit to the tables is applied on the next start. */
-const SCHEMA_VERSION = createHash("sha256").update(SCHEMA).digest("hex").slice(0, 16);
+/** Changes with the text above and the price update, so an edit to either is applied on the next start. */
+const SCHEMA_VERSION = createHash("sha256").update(SCHEMA).update(JSON.stringify(MARKET_PRICES)).digest("hex").slice(0, 16);
 
 function connect(url: string) {
   const local = /@(localhost|127\.0\.0\.1)[:/]/.test(url) || /sslmode=disable/.test(url);
@@ -164,6 +164,14 @@ async function migrate(sql: Sql) {
       // Questions the guide answers, unless the owner already has.
       for (const [title, body] of STARTER_ANSWERS)
         await tx`UPDATE content SET body = ${body}, published = true WHERE kind = 'faq' AND title = ${title} AND body = ''`;
+    }
+    const compared = await tx`INSERT INTO settings (key, value) VALUES ('_market_prices', '1') ON CONFLICT DO NOTHING RETURNING key`;
+    if (compared.length) {
+      // Only prices nobody has changed since they were added.
+      for (const [code, from, to] of MARKET_PRICES) {
+        await tx`UPDATE packages SET price_minor = ${to} WHERE code = ${code} AND price_minor = ${from}`;
+        await tx`UPDATE price_items SET price_minor = ${to} WHERE code = ${code} AND price_minor = ${from}`;
+      }
     }
     await tx`INSERT INTO settings (key, value) VALUES ('_schema', ${SCHEMA_VERSION})
       ON CONFLICT (key) DO UPDATE SET value = excluded.value`;
