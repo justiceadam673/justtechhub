@@ -109,6 +109,11 @@ CREATE TABLE IF NOT EXISTS map_searches (
   result JSONB NOT NULL,
   fetched_at TIMESTAMPTZ NOT NULL DEFAULT now()
 );
+CREATE TABLE IF NOT EXISTS map_releases (
+  release TEXT PRIMARY KEY,
+  parts JSONB NOT NULL,
+  checked_at TIMESTAMPTZ NOT NULL DEFAULT now()
+);
 `;
 const SCHEMA = [BASE_SCHEMA, STAFF_SCHEMA, SITE_SCHEMA, AGREEMENT_SCHEMA, PAY_SCHEMA].join("\n");
 /** Changes with the text above, the price update and the added guides, so an edit to any of them is applied on the next start. */

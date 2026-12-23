@@ -159,9 +159,12 @@ export async function saveProspect(searchKey: string, ref: string): Promise<Acti
   const found = (await readSearch(searchKey))?.businesses.find((b) => b.ref === ref);
   if (!found) return { error: "Search again, then save it." };
   const problem = [
-    found.website ? `Has a website: ${found.website}` : "No website listed on OpenStreetMap.",
+    found.website ? `Has a website: ${found.website}` : "No website listed on the map.",
     [found.kind, found.address].filter(Boolean).join(", "),
-  ].join("\n");
+    found.social,
+  ]
+    .filter(Boolean)
+    .join("\n");
   const sql = await db();
   await sql`INSERT INTO leads (name, business, email, phone, source, problem, map_ref, owner_id)
     VALUES (${found.name.slice(0, 200)}, ${found.name.slice(0, 200)}, ${found.email}, ${found.phone}, 'Outreach', ${problem}, ${ref}, ${user.id})

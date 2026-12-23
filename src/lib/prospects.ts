@@ -1,57 +1,60 @@
 import "server-only";
+import { readFile } from "node:fs/promises";
+import path from "node:path";
+import { type CountryId, COUNTRY_BOXES } from "./countries";
 import { db } from "./db";
-import { type Business, businessQuery, cleanPlace, type KindId, type MapElement, pickPlace, placeQuery, readBusinesses } from "./map-data";
+import { boxAround, type Found, type KindId, type MapPlace, matchTowns, plain, readBusinesses, readTowns, townLabel } from "./map-data";
+import { latestRelease, listFiles, overlaps, type Part, readIndex, readParts, readRows } from "./overture";
 
-// Both are free for any project. The better-known overpass-api.de doesn't allow commercial use.
-const PUBLIC_SERVERS = ["https://overpass.private.coffee/api/interpreter", "https://maps.vk.com/osm/tools/overpass/api/interpreter"];
 const KEEP_DAYS = 7;
+/** A new map comes out about once a month and the old one is removed some weeks later. */
+const CHECK_RELEASE_HOURS = 24;
 /** Leaves room inside the 60 seconds a page may take. */
 const SEARCH_SECONDS = 50;
 
-export const COUNTRIES = { NG: "Nigeria", GH: "Ghana", KE: "Kenya", ZA: "South Africa", GB: "United Kingdom" } as const;
-export type CountryId = keyof typeof COUNTRIES;
+const PLACE_COLUMNS = [
+  "id",
+  "confidence",
+  "websites",
+  "emails",
+  "socials",
+  "phones",
+  "brand",
+  "addresses",
+  "names",
+  "operating_status",
+  "taxonomy",
+  "bbox",
+];
 
-interface SearchResult {
+interface SearchResult extends Found {
   place: string;
-  found: boolean;
-  businesses: Business[];
 }
 
-async function askServer(url: string, query: string, timeout: number): Promise<MapElement[]> {
-  const response = await fetch(url, {
-    method: "POST",
-    headers: { "Content-Type": "application/x-www-form-urlencoded", "User-Agent": "justtechhub-find-clients/1.0" },
-    body: new URLSearchParams({ data: query }),
-    signal: AbortSignal.timeout(timeout),
-    cache: "no-store",
-  });
-  if (!response.ok) throw new Error(`The map service answered ${response.status}`);
-  const data = (await response.json()) as { elements?: MapElement[]; remark?: string };
-  // Overpass reports a timeout or full memory in a remark, with a normal status and an incomplete list.
-  if (data.remark?.includes("error")) throw new Error(data.remark);
-  return data.elements ?? [];
-}
+/** Which parts of the current map cover our countries. Reading that from the map takes some seconds, so it is kept. */
+async function mapParts(signal: AbortSignal): Promise<Part[]> {
+  const sql = await db();
+  const [kept] = await sql<{ release: string; parts: Part[]; fresh: boolean }[]>`
+    SELECT release, parts, checked_at > now() - ${CHECK_RELEASE_HOURS}::int * interval '1 hour' AS fresh
+    FROM map_releases ORDER BY release DESC LIMIT 1`;
+  if (kept?.fresh) return kept.parts;
 
-/**
- * These servers fail now and then, often for one request only, so each is tried up to three times in turn.
- * An error page counts as a failure.
- */
-async function ask(query: string, deadline: number): Promise<MapElement[]> {
-  const servers = process.env.OVERPASS_URL ? [process.env.OVERPASS_URL] : PUBLIC_SERVERS;
-  const failures: string[] = [];
-  for (let round = 0; round < 3; round++) {
-    for (const url of servers) {
-      const left = deadline - Date.now();
-      if (left < 1000) break;
-      try {
-        return await askServer(url, query, Math.min(left, 20_000));
-      } catch (error) {
-        failures.push(`${new URL(url).host}: ${error}`);
-      }
-    }
-    await new Promise((resolve) => setTimeout(resolve, 600));
+  const release = await latestRelease(signal);
+  if (kept?.release === release) {
+    await sql`UPDATE map_releases SET checked_at = now() WHERE release = ${release}`;
+    return kept.parts;
   }
-  throw new Error(failures.join("; "));
+  const parts: Part[] = [];
+  const files = await listFiles(release, "theme=places/type=place", signal);
+  // Each index takes a lot of memory once read, so only a few are held at a time.
+  for (let i = 0; i < files.length; i += 4) {
+    const read = await Promise.all(files.slice(i, i + 4).map(async (file) => readParts(file, await readIndex(file, signal))));
+    parts.push(...read.flat().filter((part) => Object.values(COUNTRY_BOXES).some((box) => overlaps(part, box))));
+  }
+  await sql`INSERT INTO map_releases (release, parts) VALUES (${release}, ${sql.json(parts as never)})
+    ON CONFLICT (release) DO UPDATE SET parts = excluded.parts, checked_at = now()`;
+  await sql`DELETE FROM map_releases WHERE release < ${release}`;
+  return parts;
 }
 
 export async function readSearch(key: string): Promise<SearchResult | null> {
@@ -61,21 +64,41 @@ export async function readSearch(key: string): Promise<SearchResult | null> {
   return row?.result ?? null;
 }
 
-export async function findBusinesses(country: CountryId, rawPlace: string, kind: KindId, km: number) {
-  const place = cleanPlace(rawPlace);
-  const key = [country, place, kind, km].join("|");
+/** Null when no town has that name. */
+export async function findBusinesses(country: CountryId, typed: string, kind: KindId, km: number) {
+  const towns = readTowns(await readFile(path.join(process.cwd(), "data/towns", `${country}.tsv`), "utf8"));
+  const [town, ...others] = matchTowns(towns, typed.slice(0, 80));
+  if (!town) return null;
+  const alternatives = others.slice(0, 4).map(townLabel);
+  const place = townLabel(town);
+  const key = ["overture", country, plain(place), kind, km].join("|");
+
   let result = await readSearch(key);
   if (!result) {
-    const deadline = Date.now() + SEARCH_SECONDS * 1000;
-    const at = pickPlace(await ask(placeQuery(place, country), deadline));
-    result = { place, found: at !== null, businesses: at ? readBusinesses(await ask(businessQuery(kind, at, km), deadline)) : [] };
+    const signal = AbortSignal.timeout(SEARCH_SECONDS * 1000);
+    const box = boxAround(town, km);
+    const files = Map.groupBy(
+      (await mapParts(signal)).filter((part) => overlaps(part, box)),
+      (part) => part.key,
+    );
+    const rows = await Promise.all(
+      [...files.values()].map(async (parts) =>
+        readRows<MapPlace>(
+          parts[0],
+          await readIndex(parts[0], signal),
+          parts.map((p) => p.group),
+          PLACE_COLUMNS,
+          signal,
+        ),
+      ),
+    );
+    result = { place, ...readBusinesses(rows.flat(), kind, town, km) };
     const sql = await db();
     await sql`DELETE FROM map_searches WHERE fetched_at < now() - ${KEEP_DAYS}::int * interval '1 day'`;
-    if (result.found)
-      await sql`INSERT INTO map_searches (key, result) VALUES (${key}, ${sql.json(result as never)})
-        ON CONFLICT (key) DO UPDATE SET result = excluded.result, fetched_at = now()`;
+    await sql`INSERT INTO map_searches (key, result) VALUES (${key}, ${sql.json(result as never)})
+      ON CONFLICT (key) DO UPDATE SET result = excluded.result, fetched_at = now()`;
   }
-  return { key, ...result };
+  return { key, alternatives, ...result };
 }
 
 export async function savedRefs(): Promise<Map<string, number>> {

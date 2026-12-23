@@ -110,11 +110,14 @@ Every project has a private payment page at `/pay/…`, linked from its agreemen
 
 ## How Find clients works
 
-It searches OpenStreetMap for businesses of one kind around a town and puts those with no website and a way to reach them first. For a business with no phone or email on the map, **Find their contact** opens a web search for its name and town. Each search is kept for 7 days, so repeating it doesn't call the map service again.
+It searches [Overture Maps](https://overturemaps.org) for businesses of one kind around a town and puts those with no website and a way to reach them first. For a business with no phone or email on the map, **Find their contact** opens a web search for its name and town. Each search is kept for 7 days, so repeating it doesn't download anything.
 
-Two map services are tried in turn, because each goes down now and then: [Private.coffee](https://overpass.private.coffee) and [VK Maps](https://maps.vk.com/osm/tools/overpass/). Both are free for any project. The better-known overpass-api.de doesn't allow commercial use. They receive only the town and the kind of business. To use one server of your own choice instead, set `OVERPASS_URL`.
+- **Source:** Overture is a free, open map run by the Linux Foundation. Its business data comes mostly from Facebook pages, and its licences allow commercial use. It needs no account or key.
+- **How a search works:** Overture publishes files on Amazon S3, split into groups of places that lie close together. The site reads only the groups around the town. It keeps the list of groups in `map_releases` and checks once a day for a new release, so the first search after a new release takes longer.
+- **Towns:** `data/towns` lists the towns of each country, so finding a town needs no outside service. They come from OpenStreetMap contributors through Overture, under the [Open Database License](https://opendatacommons.org/licenses/odbl/). Run `node scripts/update-towns.mts` to refresh them.
+- **Left out:** businesses the map marks as closed, belonging to a brand, or less than 50% likely to exist.
 
-Map entries are written by volunteers, so check that a business really has no website before you say so.
+A business can have a website the map doesn't know about, so check before you say it has none.
 
 ## Where things are
 
