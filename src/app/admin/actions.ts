@@ -161,7 +161,7 @@ export async function saveProspect(searchKey: string, ref: string): Promise<Acti
   const problem = [
     found.website ? `Has a website: ${found.website}` : "No website listed on the map.",
     [found.kind, found.address].filter(Boolean).join(", "),
-    found.social,
+    ...(found.socials ?? []),
   ]
     .filter(Boolean)
     .join("\n");

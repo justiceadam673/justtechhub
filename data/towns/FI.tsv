@@ -1,0 +1,520 @@
+Helsinki	Uusimaa	city	60.1666	24.9435	695526
+Espoo	Uusimaa	city	60.2050	24.6560	326280
+Tampere	Pirkanmaa	city	61.4978	23.7616	263526
+Oulu	North Ostrobothnia	city	65.0118	25.4702	217556
+Turku	Southwest Finland	city	60.4516	22.2670	209809
+Jyväskylä	Central Finland	city	62.2417	25.7496	149967
+Lahti	Päijät-Häme	city	60.9826	25.6613	121890
+Pori	Satakunta	city	61.4866	21.7972	83044
+Joensuu	North Karelia	city	62.6006	29.7620	79205
+Lappeenranta	South Karelia	city	61.0583	28.1862	73316
+Hämeenlinna	Kanta-Häme	city	60.9966	24.4651	68622
+Seinäjoki	South Ostrobothnia	city	62.7907	22.8397	67258
+Rovaniemi	Lapland	city	66.5025	25.7304	65329
+Porvoo	Uusimaa	city	60.3944	25.6620	51885
+Mikkeli	South Savo	city	61.6878	27.2732	51549
+Kotka	Kymenlaakso	city	60.4673	26.9459	50065
+Kokkola	Central Ostrobothnia	city	63.8391	23.1337
+Kouvola	Kymenlaakso	city	60.8679	26.7041
+Kuopio	North Savo	city	62.8925	27.6784
+Salo	Southwest Finland	city	60.3879	23.1249
+Vaasa	Ostrobothnia	city	63.0958	21.6159
+Vantaa	Uusimaa	city	60.2930	25.0437
+Hyvinkää	Uusimaa	town	60.6311	24.8604	47031
+Järvenpää	Uusimaa	town	60.4711	25.0876	46978
+Lohja	Uusimaa	town	60.2512	24.0677	45446
+Nurmijärvi	Uusimaa	town	60.4629	24.8052	45353
+Tuusula	Uusimaa	town	60.4016	25.0295	42521
+Kirkkonummi	Uusimaa	town	60.1217	24.4406	41766
+Rauma	Satakunta	town	61.1289	21.5039	38842
+Kerava	Uusimaa	town	60.4032	25.1012	38826
+Kajaani	Kainuu	town	64.2247	27.7339	36492
+Kaarina	Southwest Finland	town	60.4072	22.3678	36335
+Nokia	Pirkanmaa	town	61.4782	23.5096	35652
+Ylöjärvi	Pirkanmaa	town	61.5489	23.5951	33680
+Kangasala	Pirkanmaa	town	61.4631	24.0735	33478
+Keskusta	Pirkanmaa	town	61.4631	24.0735	33478
+Savonlinna	South Savo	town	61.8699	28.8800	31842
+Vihti	Uusimaa	town	60.3339	24.3206	29193
+Riihimäki	Kanta-Häme	town	60.7385	24.7730	28482
+Raisio	Southwest Finland	town	60.4855	22.1693	25336
+Imatra	South Karelia	town	61.1959	28.7767	24729
+Lempäälä	Pirkanmaa	town	61.3136	23.7548	23837
+Raahe	North Ostrobothnia	town	64.6845	24.4816	23454
+Sipoo	Uusimaa	town	60.3767	25.2686	22934
+Hollola	Päijät-Häme	town	60.9876	25.5164	22849
+Tornio	Lapland	town	65.8458	24.1464	21465
+Siilinjärvi	North Savo	town	63.0744	27.6589	21289
+Iisalmi	North Savo	town	63.5589	27.1910	21095
+Valkeakoski	Pirkanmaa	town	61.2656	24.0305	20808
+Mäntsälä	Uusimaa	town	60.6353	25.3159	20789
+Kurikka	South Ostrobothnia	town	62.6172	22.3992	20434
+Kemi	Lapland	town	65.7333	24.5666	20394
+Varkaus	North Savo	town	62.3152	27.8748	20257
+Lieto	Southwest Finland	town	60.5055	22.4584	20166
+Jämsä	Central Finland	town	61.8638	25.1897	19884
+Hamina	Kymenlaakso	town	60.5683	27.1926	19867
+Pirkkala	Pirkanmaa	town	61.4661	23.6463	19832
+Korsholm	Ostrobothnia	town	63.1248	21.6941	19477
+Jakobstad	Ostrobothnia	town	63.6745	22.7055	19436
+Naantali	Southwest Finland	town	60.4689	22.0291	19426
+Haukipudas	North Ostrobothnia	town	65.1764	25.3532	19081
+Laukaa	Central Finland	town	62.4167	25.9500	18835
+Kempele	North Ostrobothnia	town	64.9124	25.5108	18829
+Äänekoski	Central Finland	town	62.6032	25.7301	18551
+Pieksämäki	South Savo	town	62.3016	27.1635	17367
+Forssa	Kanta-Häme	town	60.8145	23.6241	16773
+Orimattila	Päijät-Häme	town	60.8051	25.7334	15892
+Kauhava	South Ostrobothnia	town	63.0994	23.0570	15504
+Uusikaupunki	Southwest Finland	town	60.8016	21.4086	15416
+Loimaa	Southwest Finland	town	60.8516	23.0580	15333
+Ylivieska	North Ostrobothnia	town	64.0729	24.5327	15311
+Kuusamo	North Ostrobothnia	town	65.9646	29.1883	15213
+Pargas	Southwest Finland	town	60.3009	22.3021	15095
+Kontiolahti	North Karelia	town	62.7667	29.8500	14867
+Loviisa	Uusimaa	town	60.4570	26.2256	14739
+Lapua	South Ostrobothnia	town	62.9703	23.0068	14202
+Kiiminki	North Ostrobothnia	town	65.1299	25.7773	13293
+Kauhajoki	South Ostrobothnia	town	62.4317	22.1842	12991
+Kankaanpää	Satakunta	town	61.8042	22.3937	12760
+Ulvila	Satakunta	town	61.4333	21.8833	12733
+Kalajoki	North Ostrobothnia	town	64.2600	23.9505	12406
+Ilmajoki	South Ostrobothnia	town	62.7313	22.5798	12299
+Liperi	North Karelia	town	62.5314	29.3872	12004
+Nastola	Päijät-Häme	town	60.9482	25.9339	11943
+Eura	Satakunta	town	61.1304	22.1302	11479
+Paimio	Southwest Finland	town	60.4570	22.6883	10950
+Joutseno	South Karelia	town	61.1184	28.5015	10849
+Lieksa	North Karelia	town	63.3185	30.0265	10706
+Nivala	North Ostrobothnia	town	63.9290	24.9613	10478
+Hämeenkyrö	Pirkanmaa	town	61.6512	23.1897	10348
+Sotkamo	Kainuu	town	64.1318	28.3878	10300
+Muurame	Central Finland	town	62.1290	25.6749	10263
+Huittinen	Satakunta	town	61.1771	22.6991	9930
+Vammala	Pirkanmaa	town	61.3448	22.9058	9790
+Oulunsalo	North Ostrobothnia	town	64.9333	25.4167	9746
+Ii	North Ostrobothnia	town	65.3219	25.3716	9541
+Keuruu	Central Finland	town	62.2580	24.7084	9469
+Alajärvi	South Ostrobothnia	town	62.9999	23.8168	9414
+Närpes	Ostrobothnia	town	62.4780	21.3367	9399
+Leppävirta	North Savo	town	62.4917	27.7881	9388
+Lapinlahti	North Savo	town	63.3659	27.3907	9348
+Hanko	Uusimaa	town	59.8248	22.9679	9278
+Alavus	South Ostrobothnia	town	62.5862	23.6185	9247
+Saarijärvi	Central Finland	town	62.7051	25.2583	9204
+Somero	Southwest Finland	town	60.6299	23.5140	9176
+Kitee	North Karelia	town	62.1002	30.1356	9083
+Kiuruvesi	North Savo	town	63.6527	26.6196	9050
+Karjaa	Uusimaa	town	60.0705	23.6630	9000
+Orivesi	Pirkanmaa	town	61.6775	24.3587	9000
+Suomussalmi	Kainuu	town	64.8848	28.9146	9000
+Muhos	North Ostrobothnia	town	64.8063	25.9954	8936
+Sodankylä	Lapland	town	67.4190	26.5902	8809
+Pudasjärvi	North Ostrobothnia	town	65.3604	26.9985	8717
+Ekenäs	Uusimaa	town	59.9746	23.4357	8614
+Kuhmo	Kainuu	town	64.1262	29.5195	8563
+Kauniainen	Uusimaa	town	60.2111	24.7293	8506
+Laitila	Southwest Finland	town	60.8801	21.6926	8462
+Toijala	Pirkanmaa	town	61.1677	23.8672	8365
+Nurmes	North Karelia	town	63.5421	29.1407	8358
+Karkkila	Uusimaa	town	60.5354	24.2125	8284
+Loppi	Kanta-Häme	town	60.7174	24.4414	8246
+Kemijärvi	Lapland	town	66.7161	27.4333	8145
+Kokemäki	Satakunta	town	61.2562	22.3475	7923
+Haapajärvi	North Ostrobothnia	town	63.7515	25.3135	7800
+Suonenjoki	North Savo	town	62.6242	27.1246	7561
+Turenki	Kanta-Häme	town	60.9205	24.6510	7550
+Harjavalta	Satakunta	town	61.3125	22.1357	7513
+Virrat	Pirkanmaa	town	62.2401	23.7712	7453
+Nykarleby	Ostrobothnia	town	63.5222	22.5284	7445
+Jämsänkoski	Central Finland	town	61.9191	25.1793	7351
+Haapavesi	North Ostrobothnia	town	64.1379	25.3658	7309
+Outokumpu	North Karelia	town	62.7255	29.0187	7295
+Oulainen	North Ostrobothnia	town	64.2668	24.8000	7268
+Parkano	Pirkanmaa	town	62.0106	23.0187	6975
+Ikaalinen	Pirkanmaa	town	61.7681	23.0747	6866
+Juva	South Savo	town	61.8976	27.8576	6841
+Parola	Kanta-Häme	town	61.0516	24.3656	6737
+Vörå	Ostrobothnia	town	63.1305	22.2507	6720
+Viitasaari	Central Finland	town	63.0837	25.8528	6652
+Tyrnävä	North Ostrobothnia	town	64.7621	25.6499	6593
+Tammela	Kanta-Häme	town	60.8070	23.7588	6559
+Nilsiä	North Savo	town	63.2046	28.0863	6507
+Pälkäne	Pirkanmaa	town	61.3371	24.2649	6421
+Mäntyharju	South Savo	town	61.4169	26.8804	6418
+Ähtäri	South Ostrobothnia	town	62.5500	24.0702	6394
+Rusko	Southwest Finland	town	60.5407	22.2209	6250
+Jokela	Uusimaa	town	60.5526	24.9672	6196
+Siuntio	Uusimaa	town	60.1390	24.2265	6160
+Noormarkku	Satakunta	town	61.5927	21.8684	6158
+Kristinestad	Ostrobothnia	town	62.2742	21.3772	6121
+Eurajoki	Satakunta	town	61.2018	21.7297	5886
+Myllykoski	Kymenlaakso	town	60.7648	26.7848	5883
+Kangasniemi	South Savo	town	61.9895	26.6441	5801
+Teuva	South Ostrobothnia	town	62.4869	21.7460	5800
+Kannus	Central Ostrobothnia	town	63.9008	23.9170	5788
+Parikkala	South Karelia	town	61.5580	29.5014	5768
+Ruokolahti	South Karelia	town	61.2925	28.8121	5658
+Jokioinen	Kanta-Häme	town	60.8039	23.4859	5653
+Nakkila	Satakunta	town	61.3665	22.0000	5647
+Malax	Ostrobothnia	town	62.9370	21.5700	5618
+Yttermalax	Ostrobothnia	town	62.9370	21.5700	5618
+Ingå	Uusimaa	town	60.0461	24.0042	5548
+Hankasalmi	Central Finland	town	62.3893	26.4368	5452
+Juuka	North Karelia	town	63.2413	29.2537	5436
+Liminka	North Ostrobothnia	town	64.8106	25.4085	5413
+Joroinen	North Savo	town	62.1798	27.8291	5293
+Sievi	North Ostrobothnia	town	63.9083	24.5160	5270
+Juankoski	North Savo	town	63.0661	28.3421	5145
+Pornainen	Uusimaa	town	60.4756	25.3746	5131
+Viiala	Pirkanmaa	town	61.2107	23.7674	5087
+Pielavesi	North Savo	town	63.2333	26.7500	5004
+Tohmajärvi	North Karelia	town	62.2259	30.3335	4975
+Askola	Uusimaa	town	60.5272	25.6000	4968
+Joutsa	Central Finland	town	61.7427	26.1117	4909
+Inkeroinen	Kymenlaakso	town	60.6925	26.8394	4892
+Isokyrö	South Ostrobothnia	town	63.0000	22.3167	4891
+Ristiina	South Savo	town	61.5120	27.2560	4841
+Nousiainen	Southwest Finland	town	60.5992	22.0841	4800
+Vähäkyrö	Ostrobothnia	town	63.0561	22.1084	4782
+Polvijärvi	North Karelia	town	62.8545	29.3669	4772
+Säkylä	Satakunta	town	61.0460	22.3431	4666
+Alahärmä	South Ostrobothnia	town	63.2432	22.8534	4661
+Urjala	Pirkanmaa	town	61.0812	23.5490	4646
+Kälviä	Central Ostrobothnia	town	63.8618	23.4558	4600
+Larsmo	Ostrobothnia	town	63.7534	22.7456	4600
+Ilomantsi	North Karelia	town	62.6731	30.9323	4585
+Taipalsaari	South Karelia	town	61.1599	28.0604	4576
+Pihtipudas	Central Finland	town	63.3706	25.5755	4492
+Taivalkoski	North Ostrobothnia	town	65.5753	28.2426	4407
+Luumäki	South Karelia	town	60.9225	27.5693	4396
+Vesilahti	Pirkanmaa	town	61.2970	23.6388	4371
+Kaustinen	Central Ostrobothnia	town	63.5490	23.6965	4300
+Sysmä	Päijät-Häme	town	61.5074	25.6739	4263
+Ruovesi	Pirkanmaa	town	61.9856	24.0703	4208
+Suolahti	Central Finland	town	62.5660	25.8547	4151
+Koria	Kymenlaakso	town	60.8468	26.6022	4050
+Salla	Lapland	town	66.8319	28.6669	4048
+Petäjävesi	Central Finland	town	62.2505	25.2005	4005
+Rantasalmi	South Savo	town	62.0637	28.3045	3996
+Aura	Southwest Finland	town	60.6499	22.5866	3986
+Vieremä	North Savo	town	63.7500	27.0167	3964
+Kolari	Lapland	town	67.3303	23.7815	3952
+Ylitornio	Lapland	town	66.3164	23.6713	3940
+Pello	Lapland	town	66.7747	23.9677	3902
+Hauho	Kanta-Häme	town	61.1752	24.5649	3900
+Kuortane	South Ostrobothnia	town	62.8070	23.5069	3870
+Maaninka	North Savo	town	63.1513	27.3074	3841
+Posio	Lapland	town	66.1093	28.1651	3812
+Savitaipale	South Karelia	town	61.1977	27.6826	3775
+Heinävesi	North Karelia	town	62.4255	28.6314	3767
+Uurainen	Central Finland	town	62.5008	25.4380	3692
+Karstula	Central Finland	town	62.8779	24.8008	3664
+Sonkajärvi	North Savo	town	63.6691	27.5232	3639
+Ranua	Lapland	town	65.9277	26.5131	3500
+Rautalampi	North Savo	town	62.6207	26.8385	3481
+Paltamo	Kainuu	town	64.4069	27.8335	3435
+Veteli	Central Ostrobothnia	town	63.4719	23.7926	3396
+Lappajärvi	South Ostrobothnia	town	63.2193	23.6284	3394
+Luvia	Satakunta	town	61.3601	21.6267	3359
+Pyhäjoki	North Ostrobothnia	town	64.4663	24.2551	3350
+Kaavi	North Savo	town	62.9757	28.4801	3337
+Jalasjärvi	South Ostrobothnia	town	62.5000	22.7500	3311
+Vaala	North Ostrobothnia	town	64.5565	26.8467	3309
+Merikarvia	Satakunta	town	61.8583	21.5004	3303
+Vimpeli	South Ostrobothnia	town	63.1615	23.8178	3255
+Himanka	North Ostrobothnia	town	64.0628	23.6531	3100
+Hartola	Päijät-Häme	town	61.5799	26.0206	3098
+Vihanti	North Ostrobothnia	town	64.4870	24.9887	3069
+Lemi	South Karelia	town	61.0616	27.8042	3062
+Toholampi	Central Ostrobothnia	town	63.7726	24.2515	3031
+Ivalo	Lapland	town	68.6588	27.5348	3007
+Puolanka	Kainuu	town	64.8730	27.6553	3000
+Reisjärvi	North Ostrobothnia	town	63.6041	24.9356	2992
+Perho	Central Ostrobothnia	town	63.2144	24.4196	2923
+Konnevesi	Central Finland	town	62.6267	26.2916	2903
+Padasjoki	Päijät-Häme	town	61.3513	25.2786	2865
+Kärsämäki	North Ostrobothnia	town	63.9797	25.7588	2847
+Lammi	Kanta-Häme	town	61.0786	25.0099	2824
+Lapinjärvi	Uusimaa	town	60.6273	26.1981	2823
+Tuusniemi	North Savo	town	62.8130	28.4740	2818
+Lohtaja	Central Ostrobothnia	town	64.0225	23.5066	2800
+Punkalaidun	Pirkanmaa	town	61.1158	23.0994	2776
+Evijärvi	South Ostrobothnia	town	63.3671	23.4769	2691
+Järvelä	Päijät-Häme	town	60.8674	25.2779	2675
+Köyliö	Satakunta	town	61.1191	22.3078	2634
+Hyrynsalmi	Kainuu	town	64.6747	28.4923	2607
+Keitele	North Savo	town	63.1782	26.3397	2600
+Karvia	Satakunta	town	62.1370	22.5610	2555
+Sundom	Ostrobothnia	town	63.0334	21.5478	2530
+Rääkkylä	North Karelia	town	62.3143	29.6276	2528
+Alavieska	North Ostrobothnia	town	64.1701	24.2991	2522
+Solf	Ostrobothnia	town	63.0130	21.6491	2498
+Solf-Munsmo-Rimal	Ostrobothnia	town	63.0130	21.6491	2498
+Valtimo	North Karelia	town	63.6791	28.8149	2438
+Toivakka	Central Finland	town	62.0962	26.0805	2426
+Puumala	South Savo	town	61.5226	28.1776	2416
+Ypäjä	Kanta-Häme	town	60.8038	23.2821	2412
+Humppila	Kanta-Häme	town	60.9333	23.3667	2391
+Koski Tl	Southwest Finland	town	60.6530	23.1406	2388
+Vesanto	North Savo	town	62.9302	26.4089	2386
+Hirvensalmi	South Savo	town	61.6413	26.7764	2384
+Muonio	Lapland	town	67.9593	23.6774	2369
+Soini	South Ostrobothnia	town	62.8738	24.2077	2367
+Kesälahti	North Karelia	town	61.8919	29.8258	2354
+Iittala	Kanta-Häme	town	61.0923	24.1363	2345
+Kerimäki	South Savo	town	61.9121	29.2815	2340
+Haukivuori	South Savo	town	62.0245	27.2057	2300
+Kittilä	Lapland	town	67.6520	24.9095	2226
+Pyhäranta	Southwest Finland	town	60.9499	21.4427	2200
+Yli-Ii	North Ostrobothnia	town	65.3701	25.8396	2185
+Miehikkälä	Kymenlaakso	town	60.6706	27.6996	2165
+Kuhmoinen	Pirkanmaa	town	61.5667	25.1833	2159
+Pomarkku	Satakunta	town	61.6935	22.0084	2084
+Lumijoki	North Ostrobothnia	town	64.8384	25.1868	2041
+Pukkila	Uusimaa	town	60.6456	25.5820	2027
+Myrskylä	Uusimaa	town	60.6703	25.8514	2011
+Marttila	Southwest Finland	town	60.5851	22.8985	2004
+Kuru	Pirkanmaa	town	61.8784	23.7282	2000
+Korsnäs	Ostrobothnia	town	62.7864	21.1878	1983
+Oitti	Kanta-Häme	town	60.7874	25.0267	1963
+Lavia	Satakunta	town	61.5957	22.5834	1954
+Kihniö	Pirkanmaa	town	62.2031	23.1764	1951
+Pertunmaa	South Savo	town	61.5034	26.4784	1906
+Halsua	Central Ostrobothnia	town	63.4619	24.1690	1868
+Rautavaara	North Savo	town	63.4940	28.2985	1857
+Honkajoki	Satakunta	town	61.9930	22.2637	1835
+Eno	North Karelia	town	62.7991	30.1556	1827
+Isojoki	South Ostrobothnia	town	62.1143	21.9588	1771
+Enontekiö	Lapland	town	68.3855	23.6438	1765
+Multia	Central Finland	town	62.4100	24.8001	1762
+Kyrö	Southwest Finland	town	60.7030	22.7554	1749
+Kinnula	Central Finland	town	63.3668	24.9709	1744
+Kronoby	Ostrobothnia	town	63.7288	23.0215	1737
+Tervo	North Savo	town	62.9564	26.7605	1690
+Taivassalo	Southwest Finland	town	60.5619	21.6132	1687
+Simpele	South Karelia	town	61.4328	29.3536	1685
+Siikainen	Satakunta	town	61.8767	21.8217	1663
+Jämijärvi	Satakunta	town	61.8198	22.6916	1659
+Tuulos	Kanta-Häme	town	61.1182	24.8337	1600
+Pyhäntä	North Ostrobothnia	town	64.0963	26.3316	1581
+Hammaslahti	North Karelia	town	62.4327	29.9683	1555
+Riihikoski	Southwest Finland	town	60.7199	22.6047	1555
+Enonkoski	South Savo	town	62.0887	28.9162	1540
+Ristijärvi	Kainuu	town	64.5009	28.2132	1500
+Kyyjärvi	Central Finland	town	63.0458	24.5640	1475
+Kannonkoski	Central Finland	town	62.9769	25.2637	1453
+Artjärvi	Päijät-Häme	town	60.7479	26.0655	1407
+Uimaharju	North Karelia	town	62.9140	30.2516	1366
+Elimäen kirkonkylä	Kymenlaakso	town	60.7201	26.4449	1350
+Elimäki	Kymenlaakso	town	60.7201	26.4449	1350
+Punkaharju	South Savo	town	61.7561	29.3892	1338
+Utsjoki	Lapland	town	69.9076	27.0252	1322
+Utajärvi	North Ostrobothnia	town	64.7614	26.4169	1312
+Kimito	Southwest Finland	town	60.1652	22.7274	1302
+Oripää	Southwest Finland	town	60.8560	22.6972	1302
+Kaskinen	Ostrobothnia	town	62.3846	21.2226	1288
+Kiikoinen	Pirkanmaa	town	61.4540	22.5762	1263
+Sauvo	Southwest Finland	town	60.3432	22.6943	1253
+Kivijärvi	Central Finland	town	63.1223	25.0725	1234
+Läyliäinen	Kanta-Häme	town	60.6232	24.4617	1200
+Sulkava	South Savo	town	61.7872	28.3710	1200
+Ruukki	North Ostrobothnia	town	64.6635	25.0988	1183
+Dalsbruk	Southwest Finland	town	60.0210	22.5068	1137
+Varpaisjärvi	North Savo	town	63.3602	27.7573	1118
+Jeppo	Ostrobothnia	town	63.4068	22.6455	1100
+Sukeva	North Savo	town	63.8714	27.4302	1100
+Hämeenkoski	Päijät-Häme	town	61.0221	25.1575	1086
+Merijärvi	North Ostrobothnia	town	64.2977	24.4480	1084
+Vehmaa	Southwest Finland	town	60.6866	21.7153	1081
+Saukkola	Uusimaa	town	60.3820	23.9695	1038
+Tervajoki	Ostrobothnia	town	63.0055	22.1409	1027
+Hailuoto	North Ostrobothnia	town	65.0138	24.7292	1006
+Halli	Central Finland	town	61.8613	24.8284	964
+Töysä	South Ostrobothnia	town	62.6355	23.8219	890
+Korkeakoski	Pirkanmaa	town	61.7971	24.3693	869
+Replot	Ostrobothnia	town	63.2326	21.4141	835
+Haapamäki	Central Finland	town	62.2523	24.4517	831
+Simo	Lapland	town	65.6623	25.0638	830
+Karttula	North Savo	town	62.8952	26.9724	822
+Rantsila	North Ostrobothnia	town	64.5079	25.6512	793
+Pulkkila	North Ostrobothnia	town	64.2729	25.8674	776
+Pusula	Uusimaa	town	60.4746	23.9843	772
+Luhanka	Central Finland	town	61.7970	25.7046	762
+Tuuri	South Ostrobothnia	town	62.6016	23.7326	760
+Särkisalo	Southwest Finland	town	60.1137	22.9503	742
+Särkisalon kirkonkylä	Southwest Finland	town	60.1137	22.9503	742
+Ylikiiminki	North Ostrobothnia	town	65.0304	26.1559	732
+Lestijärvi	Central Ostrobothnia	town	63.5245	24.6683	719
+Rautio	North Ostrobothnia	town	64.0747	24.2083	700
+Teijo	Southwest Finland	town	60.2573	22.9540	700
+Pyhtää	Kymenlaakso	town	60.4946	26.7392	694
+Inari	Lapland	town	68.6588	27.5348	617
+Kortesjärvi	South Ostrobothnia	town	63.2999	23.1573	611
+Petalax	Ostrobothnia	town	62.8383	21.4272	571
+Vehmersalmi	North Savo	town	62.7608	28.0323	562
+Piippola	North Ostrobothnia	town	64.1774	25.9648	550
+Kisko	Southwest Finland	town	60.2647	23.4471	539
+Kestilä	North Ostrobothnia	town	64.3503	26.2819	516
+Länkipohja	Central Finland	town	61.7290	24.7921	512
+Karijoki	South Ostrobothnia	town	62.3075	21.7078	511
+Tuupovaara	North Karelia	town	62.4869	30.6188	497
+Nummi	Uusimaa	town	60.3922	23.8847	483
+Siikajoenkylä	North Ostrobothnia	town	64.8127	24.7616	440
+Savukoski	Lapland	town	67.2923	28.1639	387
+Pelkosenniemi	Lapland	town	67.1096	27.5118	358
+Saariselkä	Lapland	town	68.4214	27.4178	288
+Akonpohja	South Karelia	town	61.6968	29.6869	287
+Aitolahti	Pirkanmaa	town	61.5452	23.8889
+Alastaro	Southwest Finland	town	60.9526	22.8629
+Anttola	South Savo	town	61.5841	27.6444
+Bennäs	Ostrobothnia	town	63.5991	22.7888
+Bergö	Ostrobothnia	town	62.9684	21.1901
+Björköby	Ostrobothnia	town	63.3448	21.3235
+Bromarv	Uusimaa	town	59.9884	23.0323
+Degerby	Uusimaa	town	60.0843	24.1777
+Dragsfjärd	Southwest Finland	town	60.0725	22.4759
+Eräjärvi	Pirkanmaa	town	61.5781	24.5600
+Esse	Ostrobothnia	town	63.5965	23.0407
+Haapasaari	Kymenlaakso	town	60.2884	27.1891
+Halikko	Southwest Finland	town	60.3965	23.0784
+Halikon keskustaajama	Southwest Finland	town	60.3965	23.0784
+Heinola	Päijät-Häme	town	61.2027	26.0314
+Hinnerjoki	Satakunta	town	60.9968	21.9906
+Hitis	Southwest Finland	town	59.8902	22.5172
+Jaala	Kymenlaakso	town	61.0527	26.4814
+Jurva	South Ostrobothnia	town	62.6833	21.9833
+Jäppilä	South Savo	town	62.3773	27.4335
+Kangaslampi	North Savo	town	62.2961	28.2512
+Karjalohja	Uusimaa	town	60.2417	23.7179
+Karkku	Pirkanmaa	town	61.4441	23.0494
+Karuna	Southwest Finland	town	60.2805	22.5796
+Kausala	Päijät-Häme	town	60.8893	26.3395
+Kellokoski	Uusimaa	town	60.5327	25.1103
+Keminmaa	Lapland	town	65.8030	24.5209
+Kiihtelysvaara	North Karelia	town	62.4893	30.2513
+Kiikala	Southwest Finland	town	60.4613	23.5518
+Kiukainen	Satakunta	town	61.2072	22.0832
+Klaukkala	Uusimaa	town	60.3793	24.7545
+Konginkangas	Central Finland	town	62.7796	25.8078
+Kontiomäki	Kainuu	town	64.3373	28.1104
+Korpilahti	Central Finland	town	62.0168	25.5612
+Korpo	Southwest Finland	town	60.1620	21.5588
+Koskenpää	Central Finland	town	62.0812	25.1425
+Kuhmalahti	Pirkanmaa	town	61.5053	24.5612
+Kuivaniemi	North Ostrobothnia	town	65.5767	25.1950
+Kullaa	Satakunta	town	61.4721	22.1529
+Kustavi	Southwest Finland	town	60.5458	21.3558
+Kuusankoski	Kymenlaakso	town	60.9069	26.6242
+Kuusjoki	Southwest Finland	town	60.5199	23.2193
+Kvevlax	Ostrobothnia	town	63.1602	21.8371
+Kvevlax-Vallvik	Ostrobothnia	town	63.1602	21.8371
+Laihia	Ostrobothnia	town	62.9761	22.0122
+Lappi	Satakunta	town	61.0999	21.8446
+Lehmo	North Karelia	town	62.6594	29.8100
+Lehtimäki	South Ostrobothnia	town	62.8191	23.9451
+Leivonmäki	Central Finland	town	61.9121	26.1239
+Leppävesi	Central Finland	town	62.3273	25.8456
+Lievestuore	Central Finland	town	62.2631	26.2004
+Liljendal	Uusimaa	town	60.5745	26.0535
+Littoinen	Southwest Finland	town	60.4477	22.4054
+Luopioinen	Pirkanmaa	town	61.3631	24.6592
+Maaria	Southwest Finland	town	60.5416	22.3389
+Masku	Southwest Finland	town	60.5667	22.1000
+Maxmo	Ostrobothnia	town	63.2141	22.0556
+Mellilä	Southwest Finland	town	60.7790	22.9255
+Mouhijärvi	Pirkanmaa	town	61.5134	23.0023
+Muurla	Southwest Finland	town	60.3505	23.2730
+Muurlan kirkonkylä	Southwest Finland	town	60.3505	23.2730
+Muuruvesi	North Savo	town	63.0153	28.2085
+Mynämäki	Southwest Finland	town	60.6790	21.9871
+Mänttä	Pirkanmaa	town	62.0294	24.6232
+Nagu	Southwest Finland	town	60.1925	21.9105
+Nedervetil	Ostrobothnia	town	63.7092	23.3251
+Nummela	Uusimaa	town	60.3339	24.3206
+Nurmo	South Ostrobothnia	town	62.8285	22.9111
+Oravais	Ostrobothnia	town	63.3001	22.3783
+Otanmäki	Kainuu	town	64.1094	27.1070
+Paattinen	Southwest Finland	town	60.5938	22.3834
+Paavola	North Ostrobothnia	town	64.6063	25.2043
+Palokka	Central Finland	town	62.2903	25.7274
+Pattijoki	North Ostrobothnia	town	64.6932	24.5746
+Perniö	Southwest Finland	town	60.2051	23.1236
+Pertteli	Southwest Finland	town	60.4499	23.2420
+Peräseinäjoki	South Ostrobothnia	town	62.5621	23.0633
+Pihlajavesi	Central Finland	town	62.3460	24.3937
+Piikkiö	Southwest Finland	town	60.4254	22.5131
+Pojo	Uusimaa	town	60.0962	23.5267
+Pyhäsalmi	North Ostrobothnia	town	63.6818	25.9739
+Pylkönmäki	Central Finland	town	62.6680	24.8042
+Rajamäki	Uusimaa	town	60.5283	24.7546
+Renko	Kanta-Häme	town	60.8973	24.2854
+Revonlahti	North Ostrobothnia	town	64.7218	24.9674
+Riistavesi	North Savo	town	62.9133	28.1606
+Ruotsinpyhtää	Uusimaa	town	60.5240	26.4713
+Ryttylä	Kanta-Häme	town	60.8197	24.7596
+Sahalahti	Pirkanmaa	town	61.4764	24.3322
+Saloinen	North Ostrobothnia	town	64.6561	24.4680
+Salpakangas	Päijät-Häme	town	60.9882	25.5142
+Sammatti	Uusimaa	town	60.3184	23.8223
+Savonranta	South Savo	town	62.1729	29.2084
+Siltakylä	Kymenlaakso	town	60.4948	26.7384
+Sirkka	Lapland	town	67.8076	24.8056
+Snappertuna	Uusimaa	town	59.9986	23.6507
+Sumiainen	Central Finland	town	62.6572	26.0468
+Suodenniemi	Pirkanmaa	town	61.5584	22.7861
+Suomusjärvi	Southwest Finland	town	60.3807	23.5926
+Svartå	Uusimaa	town	60.1386	23.8676
+Säynätsalo	Central Finland	town	62.1417	25.7692
+Teisko	Pirkanmaa	town	61.6741	23.8475
+Temmes	North Ostrobothnia	town	64.6578	25.6163
+Tenala	Uusimaa	town	60.0577	23.2991
+Terjärv	Ostrobothnia	town	63.5435	23.5151
+Tervakoski	Kanta-Häme	town	60.8151	24.6258
+Tervola	Lapland	town	66.0823	24.8059
+Tikkakoski	Central Finland	town	62.3897	25.6459
+Tuohikotti	Kymenlaakso	town	61.0907	27.0637
+Tyrväntö	Kanta-Häme	town	61.1546	24.3283
+Ullava	Central Ostrobothnia	town	63.7060	23.8926
+Vaajakoski	Central Finland	town	62.2480	25.8627
+Vahto	Southwest Finland	town	60.6100	22.3075
+Vainikkala	South Karelia	town	60.8666	28.2987
+Valkeala	Kymenlaakso	town	60.9417	26.8002
+Vampula	Satakunta	town	61.0263	22.6870
+Vihtavuori	Central Finland	town	62.3710	25.9050
+Viljakkala	Pirkanmaa	town	61.7070	23.2736
+Vilppula	Pirkanmaa	town	62.0168	24.5156
+Virkkala	Uusimaa	town	60.2000	24.0000
+Virojoki	Kymenlaakso	town	60.5842	27.7083
+Virtasalmi	South Savo	town	62.1338	27.4644
+Voikkaa	Kymenlaakso	town	60.9413	26.6195
+Vuokatti	Kainuu	town	64.1460	28.2697
+Vuolijoki	Kainuu	town	64.1818	27.0010
+Vuorela	North Savo	town	62.9818	27.6999
+Värtsilä	North Karelia	town	62.2014	30.6164
+Västanfjärd	Southwest Finland	town	60.0445	22.6780
+Vääksy	Päijät-Häme	town	61.1752	25.5301
+Ylihärmä	South Ostrobothnia	town	63.1441	22.7956
+Ylistaro	South Ostrobothnia	town	62.9504	22.5241
+Ylämaa	South Karelia	town	60.7990	28.0088
+Ylämylly	North Karelia	town	62.6114	29.5514
+Yläne	Southwest Finland	town	60.8801	22.4103
+Öja	Central Ostrobothnia	town	63.8371	22.9055
+Ostrobothnia	Ostrobothnia	state	62.9652	21.2099	181283	Österbotten	12
+Kainuu	Kainuu	state	64.5946	28.6810	73284		05
+Central Finland	Central Finland	state	62.6094	25.5795		Keski-Suomi	08
+Central Ostrobothnia	Central Ostrobothnia	state	63.6477	24.1114		Keski-Pohjanmaa	07
+Kanta-Häme	Kanta-Häme	state	60.9377	24.1532			06
+Kymenlaakso	Kymenlaakso	state	60.7318	27.0829			09
+Lapland	Lapland	state	67.6922	26.7281		Lappi	10
+North Karelia	North Karelia	state	62.8010	30.2127		Pohjois-Karjala	13
+North Ostrobothnia	North Ostrobothnia	state	64.9521	25.6969		Pohjois-Pohjanmaa	14
+North Savo	North Savo	state	63.0159	27.6268		Pohjois-Savo	15
+Pirkanmaa	Pirkanmaa	state	61.7174	23.7157			11
+Päijät-Häme	Päijät-Häme	state	61.2297	25.8105			16
+Satakunta	Satakunta	state	61.5934	21.7824			17
+South Karelia	South Karelia	state	61.2667	28.4056		Etelä-Karjala	02
+South Ostrobothnia	South Ostrobothnia	state	62.7389	23.1124		Etelä-Pohjanmaa	03
+South Savo	South Savo	state	61.8424	28.0286		Etelä-Savo	04
+Southwest Finland	Southwest Finland	state	60.3036	22.4113		Varsinais-Suomi	19
+Uusimaa	Uusimaa	state	60.2247	25.1273			18

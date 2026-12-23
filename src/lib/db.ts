@@ -109,7 +109,8 @@ CREATE TABLE IF NOT EXISTS map_searches (
   result JSONB NOT NULL,
   fetched_at TIMESTAMPTZ NOT NULL DEFAULT now()
 );
-CREATE TABLE IF NOT EXISTS map_releases (
+DROP TABLE IF EXISTS map_releases;
+CREATE TABLE IF NOT EXISTS map_index (
   release TEXT PRIMARY KEY,
   parts JSONB NOT NULL,
   checked_at TIMESTAMPTZ NOT NULL DEFAULT now()

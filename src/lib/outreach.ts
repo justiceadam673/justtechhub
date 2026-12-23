@@ -17,6 +17,26 @@ export function firstMessage(lead: { name: string; business: string; source: str
   return `Hello ${lead.name.split(" ")[0]}, thank you for contacting ${company}. I'd like to understand the problem properly. When is a good time to talk?`;
 }
 
-/** A web search for a business whose map entry has no phone or email. It opens in the owner's own browser, so it costs nothing. */
-export const contactSearch = (name: string, place: string) =>
-  `https://www.google.com/search?q=${encodeURIComponent(`"${name.replace(/"/g, "")}" ${place} phone number`)}`;
+/**
+ * The networks don't let a website search them for businesses, so these open a Google search of one network
+ * in the reader's own browser.
+ */
+export const NETWORK_SITES = {
+  Instagram: "instagram.com",
+  Facebook: "facebook.com",
+  LinkedIn: "linkedin.com/company",
+  TikTok: "tiktok.com",
+  X: "x.com",
+} as const;
+export type Network = keyof typeof NETWORK_SITES;
+export const NETWORK_NAMES = Object.keys(NETWORK_SITES) as Network[];
+
+const quoted = (text: string) => `"${text.replace(/"/g, "").trim()}"`;
+const google = (query: string) => `https://www.google.com/search?q=${encodeURIComponent(query)}`;
+
+/** Looks for one business on a network. */
+export const socialLookup = (network: Network, name: string, place: string) => google(`site:${NETWORK_SITES[network]} ${quoted(name)} ${place}`.trim());
+
+/** Looks for businesses of a kind on a network, those that say how to reach them. */
+export const socialSearch = (network: Network, what: string, place: string) =>
+  google([`site:${NETWORK_SITES[network]}`, what, place && quoted(place), "(whatsapp OR call OR email)"].filter(Boolean).join(" "));

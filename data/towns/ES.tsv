@@ -1,0 +1,979 @@
+Madrid	Community of Madrid	city	40.4168	-3.7035	3477497
+Barcelona	Catalonia	city	41.3826	2.1771	1713247
+Valencia	Valencian Community	city	39.4697	-0.3763	841558	València
+Seville	Andalusia	city	37.3886	-5.9953	688714	Sevilla
+Zaragoza	Aragon	city	41.6521	-0.8809	666453
+Málaga	Andalusia	city	36.7213	-4.4216	597173
+Murcia	Region of Murcia	city	37.9924	-1.1305	477631
+A Coruña	Galicia	city	43.3710	-8.3959	406873
+Palma	Balearic Islands	city	39.5696	2.6501	405318
+Las Palmas	Canary Islands	city	28.1289	-15.4349	384023	Las Palmas de Gran Canaria
+Bilbao	Autonomous Community of the Basque Country	city	43.2630	-2.9350	350975
+Córdoba	Andalusia	city	37.8846	-4.7760	324159
+Valladolid	Castile and León	city	41.6522	-4.7286	301798
+l'Hospitalet de Llobregat	Catalonia	city	41.3595	2.0996	292161
+Vitoria-Gasteiz	Autonomous Community of the Basque Country	city	42.8465	-2.6724	260402
+Elx / Elche	Valencian Community	city	38.2653	-0.6988	245575
+Granada	Andalusia	city	37.1735	-3.5995	235294
+Terrassa	Catalonia	city	41.5630	2.0100	232676
+Badalona	Catalonia	city	41.4494	2.2483	230642
+Sabadell	Catalonia	city	41.5461	2.1083	224589
+Cartagena	Region of Murcia	city	37.6155	-0.9875	220400
+Jerez	Andalusia	city	36.6817	-6.1377	215025	Jerez de la Frontera
+Móstoles	Community of Madrid	city	40.3238	-3.8649	214293
+Santa Cruz de Tenerife	Canary Islands	city	28.4672	-16.2508	211498
+Pamplona	Navarre	city	42.8182	-1.6440	209676	Pamplona / Iruña
+Almeria	Andalusia	city	36.8414	-2.4628	204772	Almería
+Alcalá de Henares	Community of Madrid	city	40.4820	-3.3640	202549
+Vigo	Galicia	city	42.2377	-8.7247	201482
+Leganés	Community of Madrid	city	40.3282	-3.7653	195946
+Getafe	Community of Madrid	city	40.3071	-3.7332	195628
+Fuenlabrada	Community of Madrid	city	40.2825	-3.7923	189814
+San Sebastián	Autonomous Community of the Basque Country	city	43.3224	-1.9839	189507	Donostia / San Sebastián
+Castelló de la Plana	Valencian Community	city	39.9860	-0.0377	183709	Castelló de la Plana / Castellón de la Plana
+Burgos	Castile and León	city	42.3439	-3.6970	178370
+Alcorcón	Community of Madrid	city	40.3493	-3.8284	176806
+Santander	Cantabria	city	43.4619	-3.8100	175082
+Albacete	Castile-La Mancha	city	38.9951	-1.8559	175068
+Marbella	Andalusia	city	36.5090	-4.8856	160478
+Logroño	Rioja	city	42.4661	-2.4397	151681
+Badajoz	Extremadura	city	38.8782	-6.9701	150870
+Lleida	Catalonia	city	41.6148	0.6268	147369
+Salamanca	Castile and León	city	40.9652	-5.6640	145583
+Torrejón de Ardoz	Community of Madrid	city	40.4588	-3.4793	144211
+Huelva	Andalusia	city	37.2576	-6.9485	143774
+Dos Hermanas	Andalusia	city	37.2837	-5.9227	142463
+Parla	Community of Madrid	city	40.2374	-3.7719	138012
+Mataró	Catalonia	city	41.5400	2.4449	131370
+Algeciras	Andalusia	city	36.1312	-5.4474	126500
+León	Castile and León	city	42.5990	-5.5682	124091
+Santa Coloma de Gramenet	Catalonia	city	41.4519	2.2081	123250
+Alcobendas	Community of Madrid	city	40.5400	-3.6358	123222
+Jaén	Andalusia	city	37.7729	-3.7883	112119
+Reus	Catalonia	city	41.1556	1.1076	111911
+Cádiz	Andalusia	city	36.5297	-6.2929	110123
+Girona	Catalonia	city	41.9793	2.8199	108352
+Barakaldo	Autonomous Community of the Basque Country	city	43.2949	-2.9887	103084
+Ourense	Galicia	city	42.3439	-7.8649	98897
+Sant Cugat del Vallès	Catalonia	city	41.4708	2.0849	97959
+San Sebastián de los Reyes	Community of Madrid	city	40.5474	-3.6261	97330
+Cáceres	Extremadura	city	39.4745	-6.3717	96598
+San Fernando	Andalusia	city	36.4647	-6.1983	93490
+Guadalajara	Castile-La Mancha	city	40.6327	-3.1646	92798
+Lugo	Galicia	city	43.0118	-7.5566	92362
+Cornellà de Llobregat	Catalonia	city	41.3557	2.0706	92255
+Toledo	Castile-La Mancha	city	39.8559	-4.0243	87074
+Melilla	Melilla	city	35.2919	-2.9409	87067
+Valdemoro	Community of Madrid	city	40.1887	-3.6706	86078
+Sant Boi de Llobregat	Catalonia	city	41.3459	2.0414	85317
+Fuengirola	Andalusia	city	36.5388	-4.6234	84857
+Talavera de la Reina	Castile-La Mancha	city	39.9604	-4.8312	84413
+Ceuta	Ceuta	city	35.8884	-5.3041	83567
+Rubí	Catalonia	city	41.4936	2.0319	82825
+Manresa	Catalonia	city	41.7289	1.8287	80692
+Coslada	Community of Madrid	city	40.4238	-3.5553	80365
+Palencia	Castile and León	city	42.0109	-4.5329	77369
+Ciudad Real	Castile-La Mancha	city	38.9854	-3.9285	76087
+Avilés	Asturias	city	43.5555	-5.9222	75915
+Pontevedra	Galicia	city	42.4319	-8.6432	63996
+Mérida	Extremadura	city	38.9175	-6.3444	60319
+Zamora	Castile and León	city	41.5056	-5.7448	59857
+Ávila	Castile and León	city	40.6565	-4.7002	59480
+Huesca	Aragon	city	42.1383	-0.4081	55033	Huesca/Uesca
+Cuenca	Castile-La Mancha	city	40.0661	-2.1314	53761
+Segovia	Castile and León	city	40.9481	-4.1172	52189
+Soria	Castile and León	city	41.7634	-2.4642	40941
+Teruel	Aragon	city	40.3437	-1.1082	36521
+San Cristóbal de La Laguna	Canary Islands	town	28.4858	-16.3159	161927
+Roquetas de Mar	Andalusia	town	36.7630	-2.6116	110054
+Telde	Canary Islands	town	27.9985	-15.4167	104933
+Rivas-Vaciamadrid	Community of Madrid	town	40.3536	-3.5311	103243
+Torrevieja	Valencian Community	town	37.9775	-0.6828	100470
+Las Rozas de Madrid	Community of Madrid	town	40.4933	-3.8758	99579
+Lorca	Region of Murcia	town	37.6712	-1.6989	98613
+Torrent	Valencian Community	town	39.4367	-0.4656	91353
+Chiclana de la Frontera	Andalusia	town	36.4191	-6.1461	90997
+El Ejido	Andalusia	town	36.7744	-2.8125	90617
+El Puerto de Santa María	Andalusia	town	36.6004	-6.2253	90242
+Pozuelo de Alarcón	Community of Madrid	town	40.4346	-3.8148	89474
+Arona	Canary Islands	town	28.0996	-16.6809	89036
+Vélez-Málaga	Andalusia	town	36.7818	-4.0988	87798
+Orihuela	Valencian Community	town	38.0857	-0.9449	84279
+Gandia	Valencian Community	town	38.9676	-0.1803	82909
+Estepona	Andalusia	town	36.4268	-5.1468	79593
+Molina de Segura	Region of Murcia	town	38.0572	-1.2095	78210
+Alcalá de Guadaíra	Andalusia	town	37.3398	-5.8408	77718
+Benidorm	Valencian Community	town	38.5406	-0.1291	77211
+Getxo	Autonomous Community of the Basque Country	town	43.3431	-3.0079	75967
+Paterna	Valencian Community	town	39.5039	-0.4421	75805
+Majadahonda	Community of Madrid	town	40.4728	-3.8724	73662
+Sagunto	Valencian Community	town	39.6793	-0.2786	73416	Sagunt / Sagunto
+Vilanova i la Geltrú	Catalonia	town	41.2242	1.7256	71305
+Torremolinos	Andalusia	town	36.6243	-4.4995	71270
+Arrecife	Canary Islands	town	28.9640	-13.5499	70265
+Sanlúcar de Barrameda	Andalusia	town	36.7761	-6.3535	69952
+Castelldefels	Catalonia	town	41.2861	1.9824	69689
+Collado Villalba	Community of Madrid	town	40.6432	-3.9924	67956
+Viladecans	Catalonia	town	41.3163	2.0156	67536
+Boadilla del Monte	Community of Madrid	town	40.4053	-3.8765	66319
+el Prat de Llobregat	Catalonia	town	41.3306	2.0931	66251
+La Línea de la Concepción	Andalusia	town	36.1678	-5.3482	65420
+Granollers	Catalonia	town	41.6080	2.2876	65123
+Aranjuez	Community of Madrid	town	40.0322	-3.6040	63838
+Irun	Autonomous Community of the Basque Country	town	43.3383	-1.7888	63737
+Ponferrada	Castile and León	town	42.5454	-6.5939	63112
+Alcoi / Alcoy	Valencian Community	town	38.6982	-0.4748	61613
+Sant Vicent del Raspeig	Valencian Community	town	38.3964	-0.5250	60428	Sant Vicent del Raspeig / San Vicente del Raspeig
+Motril	Andalusia	town	36.7451	-3.5208	60160
+Arganda del Rey	Community of Madrid	town	40.3008	-3.4382	60105
+Granadilla de Abona	Canary Islands	town	28.1221	-16.5767	59126
+Colmenar Viejo	Community of Madrid	town	40.6588	-3.7659	58654
+Cerdanyola del Vallès	Catalonia	town	41.4910	2.1406	58264
+Ferrol	Galicia	town	43.4846	-8.2330	57854
+Pinto	Community of Madrid	town	40.2410	-3.7005	56592
+Arroyo de la Miel-Benalmádena Costa	Andalusia	town	36.5953	-4.5287	56442
+Linares	Andalusia	town	38.0931	-3.6357	55689
+Elda	Valencian Community	town	38.4790	-0.7957	55554
+San Bartolomé de Tirajana	Canary Islands	town	27.9253	-15.5730	54925
+Tres Cantos	Community of Madrid	town	40.6012	-3.7038	54506
+Ibiza	Balearic Islands	town	38.9101	1.4305	54403	Eivissa
+Vila-real	Valencian Community	town	39.9373	-0.1004	53634
+Mollet del Vallès	Catalonia	town	41.5393	2.2131	52759
+Utrera	Andalusia	town	37.1825	-5.7818	52489
+Rincón de la Victoria	Andalusia	town	36.7162	-4.2794	52355
+Torrelavega	Cantabria	town	43.3487	-4.0515	51668
+Adeje	Canary Islands	town	28.1219	-16.7242	50612
+Vic	Catalonia	town	41.9302	2.2546	50405
+Figueres	Catalonia	town	42.2666	2.9638	49556
+Manacor	Balearic Islands	town	39.5696	3.2106	49275
+Alzira	Valencian Community	town	39.1512	-0.4347	48604
+Esplugues de Llobregat	Catalonia	town	41.3778	2.0886	48424
+Gavà	Catalonia	town	41.3051	2.0063	48181
+Mairena del Aljarafe	Andalusia	town	37.3445	-6.0607	48032
+Dénia	Valencian Community	town	38.8408	0.1061	47568
+Mislata	Valencian Community	town	39.4751	-0.4179	47003
+Sant Feliu de Llobregat	Catalonia	town	41.3813	2.0446	46688
+Santurtzi	Autonomous Community of the Basque Country	town	43.3287	-3.0319	46530
+Puerto del Rosario	Canary Islands	town	28.4993	-13.8599	46182
+Puertollano	Castile-La Mancha	town	38.6852	-4.1112	45699
+Alhaurín de la Torre	Andalusia	town	36.6628	-4.5628	45324
+Portugalete	Autonomous Community of the Basque Country	town	43.3190	-3.0199	44864
+Alcantarilla	Region of Murcia	town	37.9681	-1.2150	43791
+Lucena	Andalusia	town	37.4091	-4.4860	43410
+La Orotava	Canary Islands	town	28.3899	-16.5236	42669
+Vilafranca del Penedès	Catalonia	town	41.3464	1.6995	42561
+Santa Eulària des Riu	Balearic Islands	town	38.9846	1.5344	42496
+Puerto Real	Andalusia	town	36.5287	-6.1902	42472
+Igualada	Catalonia	town	41.5790	1.6173	42449
+Blanes	Catalonia	town	41.6742	2.7918	42446
+Lloret de Mar	Catalonia	town	41.6987	2.8474	41944
+Burjassot	Valencian Community	town	39.5091	-0.4109	41743
+el Vendrell	Catalonia	town	41.2200	1.5349	41195
+La Rinconada	Andalusia	town	37.4867	-5.9815	40747
+Llucmajor	Balearic Islands	town	39.4908	2.8913	40450
+Marratxí	Balearic Islands	town	39.6268	2.7359	40434
+Basauri	Autonomous Community of the Basque Country	town	43.2354	-2.8921	40262
+Plasencia	Extremadura	town	40.0299	-6.0902	40224
+Narón	Galicia	town	43.5011	-8.1923	39890
+Écija	Andalusia	town	37.5406	-5.0796	39797
+Ripollet	Catalonia	town	41.4993	2.1573	39773
+Santa Pola	Valencian Community	town	38.1924	-0.5555	39622
+Olot	Catalonia	town	42.1822	2.4890	39516
+Errenteria	Autonomous Community of the Basque Country	town	43.3125	-1.8986	39341
+Arucas	Canary Islands	town	28.1184	-15.5232	39193
+San Fernando de Henares	Community of Madrid	town	40.4249	-3.5350	39033
+Sant Adrià de Besòs	Catalonia	town	41.4305	2.2183	38980
+Los Palacios y Villafranca	Andalusia	town	37.1582	-5.9245	38778
+Tudela	Navarre	town	42.0640	-1.6053	38773
+Betanzos	Galicia	town	43.2792	-8.2106	38768
+Arroyomolinos	Community of Madrid	town	40.2729	-3.9158	38185
+Los Realejos	Canary Islands	town	28.3815	-16.5839	38161
+Don Benito	Extremadura	town	38.9540	-5.8619	38009
+Borriana	Valencian Community	town	39.8877	-0.0846	37803	Borriana / Burriana
+Águilas	Region of Murcia	town	37.4100	-1.5805	37761
+Ordes	Galicia	town	43.0768	-8.4078	37687
+la Vila Joiosa	Valencian Community	town	38.5101	-0.2296	37578	la Vila Joiosa / Villajoyosa
+Montcada i Reixac	Catalonia	town	41.4801	2.1870	37446
+Tomelloso	Castile-La Mancha	town	39.1586	-3.0215	37185
+Cambrils	Catalonia	town	41.0679	1.0658	37068
+Ontinyent	Valencian Community	town	38.8208	-0.6100	36847
+Galapagar	Community of Madrid	town	40.5774	-4.0037	36805
+Miranda de Ebro	Castile and León	town	42.6856	-2.9478	36617
+Yecla	Region of Murcia	town	38.6136	-1.1158	36398
+San Javier	Region of Murcia	town	37.8060	-0.8346	36385
+Antequera	Andalusia	town	37.0184	-4.5597	36326
+Tortosa	Catalonia	town	40.8110	0.5209	36258
+Inca	Balearic Islands	town	39.7211	2.9111	36076
+Sant Joan Despí	Catalonia	town	41.3668	2.0570	35811
+Azuqueca de Henares	Castile-La Mancha	town	40.5684	-3.2627	35733
+Andújar	Andalusia	town	38.0392	-4.0506	35677
+Mazarrón	Region of Murcia	town	37.5984	-1.3152	35642
+Cieza	Region of Murcia	town	38.2392	-1.4189	35452
+San Roque	Andalusia	town	36.2101	-5.3868	34873
+Villena	Valencian Community	town	38.6361	-0.8660	34729
+Aldaia	Valencian Community	town	39.4648	-0.4608	34644
+Salt	Catalonia	town	41.9742	2.7950	34603
+Almendralejo	Extremadura	town	38.6847	-6.4068	34544
+Arteixo	Galicia	town	43.3046	-8.5079	34389
+San Pedro Alcántara	Andalusia	town	36.4866	-4.9905	34195
+Totana	Region of Murcia	town	37.7698	-1.5025	34162
+Petrer	Valencian Community	town	38.4850	-0.7704	34035
+Barberà del Vallès	Catalonia	town	41.5173	2.1266	34031
+Aranda de Duero	Castile and León	town	41.6715	-3.6851	33904
+Agüimes	Canary Islands	town	27.9050	-15.4445	33875
+Ronda	Andalusia	town	36.7421	-5.1666	33708
+Úbeda	Andalusia	town	38.0111	-3.3719	33605
+Castro-Urdiales	Cantabria	town	43.3843	-3.2163	33392
+Navalcarnero	Community of Madrid	town	40.2877	-4.0143	33352
+Illescas	Castile-La Mancha	town	40.1248	-3.8493	33167
+Ingenio	Canary Islands	town	27.9184	-15.4358	32846
+Noia	Galicia	town	42.7851	-8.8877	32839
+Manises	Valencian Community	town	39.4930	-0.4621	32747
+Ciutadella	Balearic Islands	town	40.0004	3.8352	32719
+Leioa	Autonomous Community of the Basque Country	town	43.3271	-2.9846	32708
+Sitges	Catalonia	town	41.2354	1.8114	32690
+Sant Pere de Ribes	Catalonia	town	41.2619	1.7721	32613
+Calafell	Catalonia	town	41.2011	1.5687	32429
+la Vall d'Uixó	Valencian Community	town	39.8236	-0.2317	32220
+Xirivella	Valencian Community	town	39.4656	-0.4308	32178
+Carballo	Galicia	town	43.2134	-8.6891	32095
+Alcázar de San Juan	Castile-La Mancha	town	39.3900	-3.2101	31907
+Puerto de la Cruz	Canary Islands	town	28.4159	-16.5533	31589
+el Campello	Valencian Community	town	38.4274	-0.3984	31567
+Coria del Río	Andalusia	town	37.2892	-6.0535	31292
+Arcos de la Frontera	Andalusia	town	36.7527	-5.8122	31281
+Salou	Catalonia	town	41.0768	1.1440	31018
+Maó	Balearic Islands	town	39.8895	4.2662	30986
+Xàtiva	Valencian Community	town	38.9881	-0.5200	30925
+Hellín	Castile-La Mancha	town	38.5107	-1.6995	30911
+Seseña	Castile-La Mancha	town	40.1040	-3.6924	30889
+Crevillent	Valencian Community	town	38.2493	-0.8111	30880
+Xàbia / Jávea	Valencian Community	town	38.7894	0.1634	30817
+Valdepeñas	Castile-La Mancha	town	38.7595	-3.3847	30698
+Catarroja	Valencian Community	town	39.4034	-0.4029	30612
+Camargo	Cantabria	town	43.4301	-3.8616	30557
+Vinaròs	Valencian Community	town	40.4704	0.4746	30516
+Carmona	Andalusia	town	37.4718	-5.6413	30408
+Benicarló	Valencian Community	town	40.4180	0.4230	30394
+Alaquàs	Valencian Community	town	39.4573	-0.4610	30352
+Durango	Autonomous Community of the Basque Country	town	43.1707	-2.6335	30181
+Pineda de Mar	Catalonia	town	41.6277	2.6899	30071
+Villaviciosa de Odón	Community of Madrid	town	40.3574	-3.9002	30068
+San Andrés del Rabanedo	Castile and León	town	42.6112	-5.6169	29996
+Puente Genil	Andalusia	town	37.3874	-4.7716	29977
+Lepe	Andalusia	town	37.2552	-7.2016	29869
+San Pedro del Pinatar	Region of Murcia	town	37.8339	-0.7902	29726
+Rota	Andalusia	town	36.6229	-6.3600	29620
+Sueca	Valencian Community	town	39.2026	-0.3112	29544
+Sant Antoni de Portmany	Balearic Islands	town	38.9831	1.3009	29455
+Premià de Mar	Catalonia	town	41.4927	2.3606	29348
+Cártama	Andalusia	town	36.7101	-4.6315	29264
+Candelaria	Canary Islands	town	28.3547	-16.3710	29240
+Camas	Andalusia	town	37.4020	-6.0332	29191
+Almassora	Valencian Community	town	39.9436	-0.0635	29094
+Martorell	Catalonia	town	41.4744	1.9307	28989
+Redondela	Galicia	town	42.2842	-8.6086	28928
+Sant Vicenç dels Horts	Catalonia	town	41.3934	2.0099	28760
+Mutxamel	Valencian Community	town	38.4137	-0.4445	28689
+Bétera	Valencian Community	town	39.5917	-0.4623	28605
+Sestao	Autonomous Community of the Basque Country	town	43.3093	-3.0075	28473
+Algemesí	Valencian Community	town	39.1908	-0.4357	28248
+Paiporta	Valencian Community	town	39.4280	-0.4184	28237
+Almuñécar	Andalusia	town	36.7329	-3.6897	28011
+la Pobla de Vallbona	Valencian Community	town	39.5907	-0.5532	27777
+Lebrija	Andalusia	town	36.9193	-6.0764	27767
+Paracuellos de Jarama	Community of Madrid	town	40.5049	-3.5318	27649
+Alhaurín el Grande	Andalusia	town	36.6421	-4.6867	27610
+La Cuesta	Canary Islands	town	28.4685	-16.2893	27576
+Eibar	Autonomous Community of the Basque Country	town	43.1843	-2.4733	27464
+Calp	Valencian Community	town	38.6443	0.0460	27440
+Jumilla	Region of Murcia	town	38.4735	-1.3285	27434
+Molins de Rei	Catalonia	town	41.4138	2.0160	27291
+Morón de la Frontera	Andalusia	town	37.1215	-5.4560	27200
+Sant Andreu de la Barca	Catalonia	town	41.4500	1.9720	27069
+Quart de Poblet	Valencian Community	town	39.4827	-0.4439	26939
+Oliva	Valencian Community	town	38.9202	-0.1209	26820
+Sant Joan d'Alacant	Valencian Community	town	38.4014	-0.4360	26772
+Cangas de Morrazo	Galicia	town	42.2647	-8.7796	26698
+Novelda	Valencian Community	town	38.3842	-0.7674	26612
+Coín	Andalusia	town	36.6600	-4.7566	26474
+Alboraia / Alboraya	Valencian Community	town	39.5010	-0.3500	26324
+Onda	Valencian Community	town	39.9652	-0.2626	26297
+Ciempozuelos	Community of Madrid	town	40.1580	-3.6206	26254
+Caravaca de la Cruz	Region of Murcia	town	38.1047	-1.8611	26236
+Santa Perpètua de Mogoda	Catalonia	town	41.5343	2.1836	26101
+Villanueva de la Serena	Extremadura	town	38.9737	-5.8004	25751
+Llíria	Valencian Community	town	39.6251	-0.5953	25613
+Adra	Andalusia	town	36.7488	-3.0204	25579
+Tomares	Andalusia	town	37.3763	-6.0456	25577
+Valls	Catalonia	town	41.2835	1.2474	25540
+Taco	Canary Islands	town	28.4468	-16.2998	25446
+Villarrobledo	Castile-La Mancha	town	39.2682	-2.6042	25418
+Castellar del Vallès	Catalonia	town	41.6183	2.0879	25395
+Torrelodones	Community of Madrid	town	40.5763	-3.9286	25324
+Calahorra	Rioja	town	42.3035	-1.9649	25292
+Armilla	Andalusia	town	37.1431	-3.6277	25259
+Almonte	Andalusia	town	37.2612	-6.5176	25236
+Gáldar	Canary Islands	town	28.1442	-15.6543	25167
+Olesa de Montserrat	Catalonia	town	41.5440	1.8914	25000
+Mejorada del Campo	Community of Madrid	town	40.3972	-3.4896	24976
+Cambre	Galicia	town	43.2923	-8.3444	24771
+Galdakao	Autonomous Community of the Basque Country	town	43.2316	-2.8439	24767
+Altea	Valencian Community	town	38.6028	-0.0472	24731
+el Masnou	Catalonia	town	41.4797	2.3118	24727
+Erandio	Autonomous Community of the Basque Country	town	43.3028	-2.9758	24721
+Tacoronte	Canary Islands	town	28.4805	-16.4138	24694
+Icod de los Vinos	Canary Islands	town	28.3681	-16.7176	24675
+Ibi	Valencian Community	town	38.6233	-0.5731	24662
+Cullera	Valencian Community	town	39.1647	-0.2542	24621
+Riba-roja de Túria	Valencian Community	town	39.5464	-0.5700	24609
+Almansa	Castile-La Mancha	town	38.8682	-1.0979	24603
+Los Barrios	Andalusia	town	36.1853	-5.4929	24588
+Palafrugell	Catalonia	town	41.9184	3.1620	24556
+Martos	Andalusia	town	37.7223	-3.9703	24441
+Pilar de la Horadada	Valencian Community	town	37.8675	-0.7926	24359
+Mairena del Alcor	Andalusia	town	37.3731	-5.7489	24354
+San Miguel de Abona	Canary Islands	town	28.0992	-16.6168	24307
+Alhama de Murcia	Region of Murcia	town	37.8515	-1.4251	24227
+Vila-seca	Catalonia	town	41.1109	1.1450	24158
+Conil de la Frontera	Andalusia	town	36.2771	-6.0882	24133
+Moguer	Andalusia	town	37.2746	-6.8374	24014
+Marín	Galicia	town	42.3922	-8.7029	23976
+Villanueva de la Cañada	Community of Madrid	town	40.4472	-4.0028	23784
+Zarautz	Autonomous Community of the Basque Country	town	43.2835	-2.1723	23467
+San Juan de Aznalfarache	Andalusia	town	37.3599	-6.0329	23455
+Ponteareas	Galicia	town	42.1742	-8.5050	23206
+Picassent	Valencian Community	town	39.3635	-0.4612	23157
+Bormujos	Andalusia	town	37.3716	-6.0713	23086
+Sant Feliu de Guíxols	Catalonia	town	41.7839	3.0283	23060
+Amposta	Catalonia	town	40.7080	0.5828	23047
+Laguna de Duero	Castile and León	town	41.5828	-4.7214	22999
+Almoradí	Valencian Community	town	38.1097	-0.7919	22874
+Guía de Isora	Canary Islands	town	28.2101	-16.7787	22846
+Las Torres de Cotillas	Region of Murcia	town	38.0313	-1.2416	22814
+Arroyo de la Encomienda	Castile and León	town	41.6211	-4.7810	22778
+Aljaraque	Andalusia	town	37.2665	-7.0247	22772
+Barbate	Andalusia	town	36.1924	-5.9193	22686
+Esparreguera	Catalonia	town	41.5389	1.8706	22639
+Arrasate / Mondragón	Autonomous Community of the Basque Country	town	43.0657	-2.4901	22411
+Maracena	Andalusia	town	37.2076	-3.6330	22372
+Aspe	Valencian Community	town	38.3461	-0.7692	22354
+Alfafar	Valencian Community	town	39.4201	-0.3891	22266
+Montcada	Valencian Community	town	39.5450	-0.3941	22252	Montcada / Moncada
+Ayamonte	Andalusia	town	37.2158	-7.4060	22238
+Montilla	Andalusia	town	37.5811	-4.6415	22192
+Nerja	Andalusia	town	36.7469	-3.8790	22062
+Güímar	Canary Islands	town	28.3150	-16.4100	22010
+Carcaixent	Valencian Community	town	39.1210	-0.4473	21893
+Torrox	Andalusia	town	36.7584	-3.9524	21795
+Priego de Córdoba	Andalusia	town	37.4384	-4.1980	21731
+Puçol	Valencian Community	town	39.6172	-0.3028	21685
+Tías	Canary Islands	town	28.9543	-13.6529	21671
+Cartaya	Andalusia	town	37.2829	-7.1546	21639
+Isla Cristina	Andalusia	town	37.2037	-7.3239	21617
+Alcalá la Real	Andalusia	town	37.4620	-3.9224	21577
+Manlleu	Catalonia	town	42.0000	2.2841	21321
+La Unión	Region of Murcia	town	37.6172	-0.8778	21318
+Vilassar de Mar	Catalonia	town	41.5064	2.3914	21234
+Burlada / Burlata	Navarre	town	42.8230	-1.6141	21229
+Algete	Community of Madrid	town	40.5961	-3.4974	21194
+Requena	Valencian Community	town	39.4881	-1.1002	21050
+Sant Just Desvern	Catalonia	town	41.3858	2.0758	21045
+Atarfe	Andalusia	town	37.2227	-3.6866	20952
+San Martín de la Vega	Community of Madrid	town	40.2110	-3.5772	20936
+O Porriño	Galicia	town	42.1619	-8.6203	20935
+Loja	Andalusia	town	37.1665	-4.1496	20923
+Banyoles	Catalonia	town	42.1180	2.7654	20887
+Huércal-Overa	Andalusia	town	37.3896	-1.9451	20801
+Archena	Region of Murcia	town	38.1178	-1.3025	20795
+Calella	Catalonia	town	41.6133	2.6576	20775
+Los Llanos de Aridane	Canary Islands	town	28.6592	-17.9152	20662
+Baza	Andalusia	town	37.4889	-2.7710	20657
+Humanes de Madrid	Community of Madrid	town	40.2509	-3.8271	20549
+Palma del Río	Andalusia	town	37.6950	-5.2804	20535
+Silla	Valencian Community	town	39.3632	-0.4113	20484
+La Zubia	Andalusia	town	37.1207	-3.5851	20398
+Hernani	Autonomous Community of the Basque Country	town	43.2661	-1.9747	20378
+Lalín	Galicia	town	42.6614	-8.1110	20255
+Medina del Campo	Castile and León	town	41.3085	-4.9150	20238
+Vera	Andalusia	town	37.2476	-1.8682	20193
+Roses	Catalonia	town	42.2632	3.1755	20175
+Sant Quirze del Vallès	Catalonia	town	41.5332	2.0806	20175
+Los Alcázares	Region of Murcia	town	37.7390	-0.8516	20163
+Vilagarcía	Galicia	town	42.5948	-8.7669	20154
+Calatayud	Aragon	town	41.3528	-1.6423	20152
+Tolosa	Autonomous Community of the Basque Country	town	43.1386	-2.0724	20121
+A Estrada	Galicia	town	42.6880	-8.4907	20101
+Chipiona	Andalusia	town	36.7355	-6.4348	20078
+Trobajo del Camino	Castile and León	town	42.5953	-5.6073	20016
+Cabra	Andalusia	town	37.4718	-4.4336	19986
+Torre-Pacheco	Region of Murcia	town	37.7429	-0.9538	19970
+l'Eliana	Valencian Community	town	39.5659	-0.5303	19952
+Callosa de Segura	Valencian Community	town	38.1252	-0.8779	19895
+Albolote	Andalusia	town	37.2306	-3.6571	19770
+San Bartolomé	Canary Islands	town	29.0017	-13.6139	19744
+Malgrat de Mar	Catalonia	town	41.6459	2.7414	19630
+Barañain	Navarre	town	42.8048	-1.6810	19588	Barañáin / Barañain
+Arahal	Andalusia	town	37.2624	-5.5449	19558
+El Viso del Alcor	Andalusia	town	37.3892	-5.7225	19473
+Marchena	Andalusia	town	37.3269	-5.4162	19416
+Lasarte-Oria	Autonomous Community of the Basque Country	town	43.2685	-2.0194	19413
+la Nucia	Valencian Community	town	38.6134	-0.1257	19329
+Moaña	Galicia	town	42.2817	-8.7357	19316
+Felanitx	Balearic Islands	town	39.4732	3.1477	19215
+Utebo	Aragon	town	41.7141	-0.9944	19135
+Cardedeu	Catalonia	town	41.6385	2.3558	19050
+Tordera	Catalonia	town	41.7014	2.7183	19047
+Tàrrega	Catalonia	town	41.6473	1.1409	18991
+Monforte de Lemos	Galicia	town	42.5237	-7.5097	18989
+Villaquilambre	Castile and León	town	42.6470	-5.5596	18968
+Boiro	Galicia	town	42.6463	-8.8859	18958
+San Lorenzo de El Escorial	Community of Madrid	town	40.5927	-4.1472	18942
+Sant Celoni	Catalonia	town	41.6895	2.4915	18916
+Parets del Vallès	Catalonia	town	41.5729	2.2338	18899
+Guadix	Andalusia	town	37.2991	-3.1373	18877
+Santa Brígida	Canary Islands	town	28.0357	-15.4975	18790
+Tarifa	Andalusia	town	36.0129	-5.6050	18627
+Caldes de Montbui	Catalonia	town	41.6345	2.1626	18554
+Guardamar del Segura	Valencian Community	town	38.0900	-0.6538	18541
+Monzón	Aragon	town	41.9128	0.1927	18465
+El Astillero	Cantabria	town	43.4002	-3.8186	18445
+Villanueva del Pardillo	Community of Madrid	town	40.4949	-3.9600	18415
+Baena	Andalusia	town	37.6173	-4.3244	18335
+Puerto Lumbreras	Region of Murcia	town	37.5635	-1.8076	18240
+Lora del Río	Andalusia	town	37.6574	-5.5276	18215
+Torredembarra	Catalonia	town	41.1461	1.3960	18190
+Nigrán	Galicia	town	42.1405	-8.8071	18156
+Mungia	Autonomous Community of the Basque Country	town	43.3541	-2.8464	18135
+Chiva	Valencian Community	town	39.4726	-0.7178	18122
+Laudio / Llodio	Autonomous Community of the Basque Country	town	43.1418	-2.9622	18063
+Aguadulce	Andalusia	town	36.8124	-2.5710	18029
+Sanxenxo	Galicia	town	42.4004	-8.8066	17990
+Mula	Region of Murcia	town	38.0419	-1.4907	17986
+Tavernes de la Valldigna	Valencian Community	town	39.0716	-0.2679	17933
+Barbastro	Aragon	town	42.0367	0.1272	17799
+Daimiel	Castile-La Mancha	town	39.0722	-3.6144	17741
+Manzanares	Castile-La Mancha	town	38.9962	-3.3722	17699
+Balaguer	Catalonia	town	41.7896	0.8051	17667
+Cubelles	Catalonia	town	41.2083	1.6731	17648
+Massamagrell	Valencian Community	town	39.5704	-0.3302	17564
+Guadarrama	Community of Madrid	town	40.6724	-4.0890	17545
+Berga	Catalonia	town	42.1011	1.8455	17539
+Tui	Galicia	town	42.0501	-8.6466	17499
+Rojales	Valencian Community	town	38.0872	-0.7228	17488
+Sada	Galicia	town	43.3516	-8.2535	17469
+Canovelles	Catalonia	town	41.6174	2.2829	17445
+Albal	Valencian Community	town	39.3956	-0.4151	17432
+Osuna	Andalusia	town	37.2374	-5.1033	17390
+la Garriga	Catalonia	town	41.6849	2.2866	17386
+El Escorial	Community of Madrid	town	40.5836	-4.1281	17322
+Navalmoral de la Mata	Extremadura	town	39.8915	-5.5407	17297
+Benavente	Castile and León	town	42.0033	-5.6739	17276
+Ejea de los Caballeros	Aragon	town	42.1265	-1.1383	17219
+Tarancón	Castile-La Mancha	town	40.0086	-3.0102	17207
+Bailén	Andalusia	town	38.0968	-3.7766	17128
+Bermeo	Autonomous Community of the Basque Country	town	43.4194	-2.7232	17116
+Guernica	Autonomous Community of the Basque Country	town	43.3144	-2.6779	17081	Gernika-Lumo
+Castilleja de la Cuesta	Andalusia	town	37.3868	-6.0541	17068
+Montornès del Vallès	Catalonia	town	41.5425	2.2671	17062
+Sarriguren	Navarre	town	42.8106	-1.5927	17002
+Arenys de Mar	Catalonia	town	41.5797	2.5492	16982
+Pozoblanco	Andalusia	town	38.3780	-4.8486	16918
+Churriana de la Vega	Andalusia	town	37.1478	-3.6463	16911
+La Algaba	Andalusia	town	37.4619	-6.0137	16862
+Carlet	Valencian Community	town	39.2252	-0.5202	16833
+Hondarribia	Autonomous Community of the Basque Country	town	43.3624	-1.7914	16768
+Benetússer	Valencian Community	town	39.4229	-0.3975	16759
+Zafra	Extremadura	town	38.4253	-6.4194	16708
+Ubrique	Andalusia	town	36.6776	-5.4430	16624
+Lliçà d'Amunt	Catalonia	town	41.6086	2.2395	16519
+Zizur Mayor / Zizur Nagusia	Navarre	town	42.7887	-1.6926	16466
+Alcañiz	Aragon	town	41.0507	-0.1300	16447
+Santomera	Region of Murcia	town	38.0615	-1.0489	16394
+Las Cabezas de San Juan	Andalusia	town	36.9807	-5.9407	16393
+Cunit	Catalonia	town	41.1976	1.6345	16304
+Punta Umbría	Andalusia	town	37.1830	-6.9662	16274
+Vallirana	Catalonia	town	41.3878	1.9321	16239
+la Ràpita	Catalonia	town	40.6178	0.5900	16230
+Pasaia	Autonomous Community of the Basque Country	town	43.3240	-1.9201	16172
+Arzúa	Galicia	town	42.9266	-8.1634	16138
+Corbera de Llobregat	Catalonia	town	41.4165	1.9278	16044
+Ocaña	Castile-La Mancha	town	39.9587	-3.5008	16039
+Mollerussa	Catalonia	town	41.6298	0.8938	16016
+Meco	Community of Madrid	town	40.5537	-3.3282	15979
+Miguelturra	Castile-La Mancha	town	38.9648	-3.8899	15890
+Alpedrete	Community of Madrid	town	40.6599	-4.0251	15831
+La Roda	Castile-La Mancha	town	39.2070	-2.1582	15792
+Santa Cruz de La Palma	Canary Islands	town	28.6819	-17.7663	15763
+Gabia Grande	Andalusia	town	37.1365	-3.6694	15610
+Palau-solità i Plegamans	Catalonia	town	41.5875	2.1786	15584
+Baeza	Andalusia	town	37.9945	-3.4708	15567
+Ermua	Autonomous Community of the Basque Country	town	43.1863	-2.5028	15560
+Samartín del Rei Aurelio	Asturias	town	43.2753	-5.6040	15526
+Santa Fe	Andalusia	town	37.1895	-3.7184	15526
+Santa Úrsula	Canary Islands	town	28.4253	-16.4917	15450
+Fraga	Aragon	town	41.5221	0.3502	15400
+Villaviciosa	Asturias	town	43.4814	-5.4345	15386
+Cuarte de Huerva	Aragon	town	41.5936	-0.9389	15380
+Torelló	Catalonia	town	42.0478	2.2643	15334
+Azpeitia	Autonomous Community of the Basque Country	town	43.1839	-2.2657	15297
+Ogíjares	Andalusia	town	37.1200	-3.6069	15242
+La Solana	Castile-La Mancha	town	38.9419	-3.2365	15214
+Montijo	Extremadura	town	38.9099	-6.6152	15195
+Canet de Mar	Catalonia	town	41.5901	2.5778	15191
+Gondomar	Galicia	town	42.1108	-8.7621	15109
+sa Pobla	Balearic Islands	town	39.7697	3.0247	15106
+Viveiro	Galicia	town	43.6622	-7.5955	15091
+Arnedo	Rioja	town	42.2273	-2.0996	15076
+Sopela	Autonomous Community of the Basque Country	town	43.3803	-2.9838	15040
+Alginet	Valencian Community	town	39.2651	-0.4717	14981
+Santa Marta de Tormes	Castile and León	town	40.9492	-5.6306	14949
+Moralzarzal	Community of Madrid	town	40.6791	-3.9722	14725
+La Carolina	Andalusia	town	38.2742	-3.6153	14692
+Cehegín	Region of Murcia	town	38.0925	-1.7988	14650
+Sanlúcar la Mayor	Andalusia	town	37.3864	-6.2024	14633
+Alovera	Castile-La Mancha	town	40.5954	-3.2488	14533
+Andoain	Autonomous Community of the Basque Country	town	43.2183	-2.0199	14505
+Velilla de San Antonio	Community of Madrid	town	40.3672	-3.4875	14467
+Campillo del Moro	Andalusia	town	36.8093	-2.5848	14442
+Bergara	Autonomous Community of the Basque Country	town	43.1175	-2.4133	14415
+Nules	Valencian Community	town	39.8532	-0.1550	14382
+Bollullos Par del Condado	Andalusia	town	37.3382	-6.5385	14377
+Estella-Lizarra	Navarre	town	42.6721	-2.0315	14356
+Santa María de Guía de Gran Canaria	Canary Islands	town	28.1391	-15.6318	14334
+Torrijos	Castile-La Mancha	town	39.9809	-4.2842	14313
+Pilas	Andalusia	town	37.3012	-6.3028	14251
+Santa Coloma de Farners	Catalonia	town	41.8603	2.6659	14218
+Antigua	Canary Islands	town	28.4204	-14.0131	14027
+Beasain	Autonomous Community of the Basque Country	town	43.0473	-2.2033	14019
+Jaca	Aragon	town	42.5693	-0.5494	14012
+Sóller	Balearic Islands	town	39.7663	2.7151	13996
+San Agustín del Guadalix	Community of Madrid	town	40.6794	-3.6160	13947
+Vilalba	Galicia	town	43.2963	-7.6788	13946
+Torredelcampo	Andalusia	town	37.7702	-3.8972	13894
+Santa Cruz de Bezana	Cantabria	town	43.4429	-3.9049	13886
+Cambados	Galicia	town	42.5144	-8.8138	13863
+Canals	Valencian Community	town	38.9624	-0.5832	13805
+Santa Uxía de Ribeira	Galicia	town	42.5565	-8.9922	13791
+O Milladoiro	Galicia	town	42.8449	-8.5782	13788
+Gines	Andalusia	town	37.3878	-6.0786	13660
+Álora	Andalusia	town	36.8239	-4.7063	13639
+Godella	Valencian Community	town	39.5184	-0.4103	13556
+Llanes	Asturias	town	43.4211	-4.7531	13529
+Los Cristianos	Canary Islands	town	28.0526	-16.7170	13525
+Chantada	Galicia	town	42.6096	-7.7706	13499
+Albatera	Valencian Community	town	38.1786	-0.8696	13476
+Yuncos	Castile-La Mancha	town	40.0872	-3.8735	13435
+Gibraleón	Andalusia	town	37.3746	-6.9691	13432
+Palos de la Frontera	Andalusia	town	37.2276	-6.8954	13289
+la Llagosta	Catalonia	town	41.5131	2.1931	13254
+Teror	Canary Islands	town	28.0590	-15.5476	13244
+Abarán	Region of Murcia	town	38.2058	-1.3971	13225
+Torredonjimeno	Andalusia	town	37.7610	-3.9511	13217
+Abrera	Catalonia	town	41.5163	1.9017	13207
+Ceutí	Region of Murcia	town	38.0777	-1.2741	13152
+Aguilar de la Frontera	Andalusia	town	37.5147	-4.6567	13119
+Vejer de la Frontera	Andalusia	town	36.2519	-5.9671	13117
+Monòver / Monóvar	Valencian Community	town	38.4388	-0.8396	13098
+Badia del Vallès	Catalonia	town	41.5076	2.1154	13058
+Castellbisbal	Catalonia	town	41.4765	1.9833	13058
+la Seu d'Urgell	Catalonia	town	42.3576	1.4560	13003
+Berja	Andalusia	town	36.8429	-2.9458	12997
+La Pola Siero	Asturias	town	43.3914	-5.6608	12936
+Brenes	Andalusia	town	37.5495	-5.8724	12931
+Sant Sadurní d'Anoia	Catalonia	town	41.4245	1.7864	12930
+Argentona	Catalonia	town	41.5554	2.4003	12891
+Vilanova del Camí	Catalonia	town	41.5714	1.6361	12886
+Campo de Criptana	Castile-La Mancha	town	39.4053	-3.1255	12883
+Albox	Andalusia	town	37.3880	-2.1456	12872
+Montgat	Catalonia	town	41.4669	2.2790	12835
+Valverde del Camino	Andalusia	town	37.5740	-6.7544	12739
+Salobreña	Andalusia	town	36.7464	-3.5873	12711
+Benaguasil	Valencian Community	town	39.5943	-0.5888	12707
+Fuensalida	Castile-La Mancha	town	40.0531	-4.2088	12662
+l'Alcúdia	Valencian Community	town	39.1947	-0.5042	12574
+Torroella de Montgrí	Catalonia	town	42.0410	3.1262	12507
+Mutilva / Mutiloa	Navarre	town	42.7894	-1.6171	12473
+Fene	Galicia	town	43.4737	-8.1626	12462
+Estepa	Andalusia	town	37.2920	-4.8782	12437
+Baiona	Galicia	town	42.1195	-8.8502	12366
+Alcalá del Río	Andalusia	town	37.5181	-5.9820	12353
+Villafranca de los Barros	Extremadura	town	38.5613	-6.3392	12285
+Huétor Vega	Andalusia	town	37.1452	-3.5695	12276
+Villamartín	Andalusia	town	36.8592	-5.6435	12264
+Benifaió	Valencian Community	town	39.2854	-0.4263	12238
+Socuéllamos	Castile-La Mancha	town	39.2834	-2.7905	12236
+Haro	Rioja	town	42.5769	-2.8467	12153
+Bolaños de Calatrava	Castile-La Mancha	town	38.9063	-3.6630	12121
+Estación de Cártama	Andalusia	town	36.7365	-4.6127	12115
+Lardero	Rioja	town	42.4273	-2.4624	12100
+Deltebre	Catalonia	town	40.7204	0.7243	12074
+Santa Ponça	Balearic Islands	town	39.5148	2.4820	12056
+Etxebarri	Autonomous Community of the Basque Country	town	43.2461	-2.8913	12035
+Coria	Extremadura	town	39.9832	-6.5367	12004
+Bullas	Region of Murcia	town	38.0497	-1.6706	11999
+Béjar	Castile and León	town	40.3866	-5.7650	11990
+Pallejà	Catalonia	town	41.4223	1.9967	11976
+Arrigorriaga	Autonomous Community of the Basque Country	town	43.2066	-2.8874	11938
+Sant Andreu de Llavaneres	Catalonia	town	41.5740	2.4828	11910
+Castalla	Valencian Community	town	38.5957	-0.6703	11900
+Picanya	Valencian Community	town	39.4354	-0.4359	11899
+La Puebla del Río	Andalusia	town	37.2698	-6.0627	11897
+Medina Sidonia	Andalusia	town	36.4577	-5.9273	11870
+Bueu	Galicia	town	42.3273	-8.7864	11829
+Valle de Trápaga-Trapagaran	Autonomous Community of the Basque Country	town	43.3031	-3.0392	11795
+Olivenza	Extremadura	town	38.6855	-7.0996	11775
+Azkoitia	Autonomous Community of the Basque Country	town	43.1782	-2.3115	11768
+Ciudad Rodrigo	Castile and León	town	40.5975	-6.5337	11733
+la Bisbal d'Empordà	Catalonia	town	41.9599	3.0396	11731
+Elgoibar	Autonomous Community of the Basque Country	town	43.2144	-2.4169	11709
+Peligros	Andalusia	town	37.2307	-3.6280	11705
+O Carballiño	Galicia	town	42.4300	-8.0780	11684
+Utiel	Valencian Community	town	39.5681	-1.2052	11639
+Fortuna	Region of Murcia	town	38.1801	-1.1259	11563
+Vilamarxant	Valencian Community	town	39.5681	-0.6228	11552
+Beniel	Region of Murcia	town	38.0468	-1.0014	11548
+Cabanillas del Campo	Castile-La Mancha	town	40.6363	-3.2337	11538
+Oñati	Autonomous Community of the Basque Country	town	43.0329	-2.4137	11518
+Tegueste	Canary Islands	town	28.5233	-16.3408	11513
+Cocentaina	Valencian Community	town	38.7442	-0.4401	11486
+Mancha Real	Andalusia	town	37.7864	-3.6125	11479
+Bollullos de la Mitación	Andalusia	town	37.3399	-6.1377	11443
+Sonseca	Castile-La Mancha	town	39.6798	-3.9776	11419
+Bargas	Castile-La Mancha	town	39.9393	-4.0202	11325
+Quintanar de la Orden	Castile-La Mancha	town	39.5943	-3.0397	11321
+Berriozar	Navarre	town	42.8356	-1.6746	11317
+Cangas del Narcea	Asturias	town	43.1774	-6.5500	11290
+Jódar	Andalusia	town	37.8407	-3.3549	11279
+Cassà de la Selva	Catalonia	town	41.8875	2.8742	11167
+Alberic	Valencian Community	town	39.1164	-0.5202	11109
+Sant Joan de Vilatorrada	Catalonia	town	41.7422	1.8036	11109
+O Barco	Galicia	town	42.4165	-6.9843	11093
+Meliana	Valencian Community	town	39.5285	-0.3489	11046
+la Roca del Vallès	Catalonia	town	41.5873	2.3261	11021
+Los Corrales de Buelna	Cantabria	town	43.2620	-4.0668	10950
+Santoña	Cantabria	town	43.4449	-3.4554	10881
+O Grove	Galicia	town	42.4964	-8.8651	10877
+Tarazona	Aragon	town	41.9065	-1.7216	10872
+Tafalla	Navarre	town	42.5278	-1.6745	10867
+Sedaví	Valencian Community	town	39.4247	-0.3835	10862
+La Palma del Condado	Andalusia	town	37.3842	-6.5518	10858
+Pego	Valencian Community	town	38.8422	-0.1179	10852
+Alcàsser	Valencian Community	town	39.3677	-0.4447	10843
+La Puebla de Cazalla	Andalusia	town	37.2220	-5.3120	10837
+Garrucha	Andalusia	town	37.1854	-1.8203	10823
+Ripoll	Catalonia	town	42.1982	2.1932	10812
+Ordizia	Autonomous Community of the Basque Country	town	43.0540	-2.1795	10792
+Griñón	Community of Madrid	town	40.2137	-3.8581	10785
+Cantillana	Andalusia	town	37.6089	-5.8244	10768
+Huétor Tájar	Andalusia	town	37.1967	-4.0466	10760
+Daganzo de Arriba	Community of Madrid	town	40.5452	-3.4579	10758
+Rianxo	Galicia	town	42.6489	-8.8174	10755
+Laredo	Cantabria	town	43.4106	-3.4173	10675
+Ansoáin / Antsoain	Navarre	town	42.8338	-1.6397	10656
+l'Alcora	Valencian Community	town	40.0747	-0.2142	10646
+l'Escala	Catalonia	town	42.1135	3.1387	10641
+Massanassa	Valencian Community	town	39.4109	-0.4001	10634
+Salvaterra de Miño	Galicia	town	42.0827	-8.4990	10632
+Torrejón de la Calzada	Community of Madrid	town	40.2007	-3.7993	10618
+Premià de Dalt	Catalonia	town	41.5059	2.3459	10601
+El Álamo	Community of Madrid	town	40.2307	-3.9906	10590
+Gelves	Andalusia	town	37.3396	-6.0260	10558
+Alcarràs	Catalonia	town	41.5633	0.5240	10556
+Alhendín	Andalusia	town	37.1078	-3.6457	10507
+Caudete	Castile-La Mancha	town	38.7063	-0.9868	10481
+Oiartzun	Autonomous Community of the Basque Country	town	43.3027	-1.8609	10468
+Alguazas	Region of Murcia	town	38.0519	-1.2444	10419
+Foz	Galicia	town	43.5689	-7.2550	10415
+El Espinar	Castile and León	town	40.7171	-4.2460	10410
+Caspe	Aragon	town	41.2368	-0.0395	10405
+Calasparra	Region of Murcia	town	38.2309	-1.7000	10384
+Pizarra	Andalusia	town	36.7668	-4.7077	10383
+Sax	Valencian Community	town	38.5350	-0.8189	10360
+Amurrio	Autonomous Community of the Basque Country	town	43.0510	-2.9998	10346
+La Bañeza	Castile and León	town	42.2998	-5.8970	10326
+Villacarrillo	Andalusia	town	38.1160	-3.0839	10323
+El Parador de las Hortichuelas	Andalusia	town	36.8055	-2.5978	10302
+Astorga	Castile and León	town	42.4554	-6.0529	10300
+Mengíbar	Andalusia	town	37.9680	-3.8088	10278
+Peñarroya-Pueblonuevo	Andalusia	town	38.3026	-5.2715	10252
+Alella	Catalonia	town	41.4939	2.2943	10251
+Verín	Galicia	town	41.9406	-7.4406	10214
+Alcaudete	Andalusia	town	37.5881	-4.0813	10182
+Vilanova de Arousa	Galicia	town	42.5622	-8.8266	10182
+Mora	Castile-La Mancha	town	39.6832	-3.7728	10174
+Binéfar	Aragon	town	41.8492	0.2964	10169
+Zumaia	Autonomous Community of the Basque Country	town	43.2966	-2.2571	10154
+Bigues i Riells del Fai	Catalonia	town	41.6865	2.2074	10124
+Madridejos	Castile-La Mancha	town	39.4700	-3.5324	10072
+Puigcerdà	Catalonia	town	42.4318	1.9279	10053
+Palafolls	Catalonia	town	41.6674	2.7499	10026
+San Juan del Puerto	Andalusia	town	37.3142	-6.8408	10006
+Ribadeo	Galicia	town	43.5362	-7.0437	9996
+A Guarda	Galicia	town	41.9012	-8.8741	9994
+Sarria	Galicia	town	42.7784	-7.4147	9981
+Alfaro	Rioja	town	42.1786	-1.7492	9969
+Palamós	Catalonia	town	41.8495	3.1279	9926
+Íllora	Andalusia	town	37.2885	-3.8795	9925
+Villava / Atarrabia	Navarre	town	42.8319	-1.6071	9918
+Buñol	Valencian Community	town	39.4190	-0.7910	9912
+Rute	Andalusia	town	37.3253	-4.3700	9816
+Segorbe	Valencian Community	town	39.8519	-0.4896	9814
+Consuegra	Castile-La Mancha	town	39.4609	-3.6071	9806
+Fuente Álamo	Region of Murcia	town	37.7225	-1.1729	9803
+As Pontes de García Rodríguez	Galicia	town	43.4501	-7.8531	9787
+Solsona	Catalonia	town	41.9946	1.5184	9741
+Zumarraga	Autonomous Community of the Basque Country	town	43.0860	-2.3141	9689
+Padul	Andalusia	town	37.0223	-3.6275	9676
+Sabiñánigo	Aragon	town	42.5184	-0.3648	9665
+San Sebastián de la Gomera	Canary Islands	town	28.0910	-17.1110	9665
+Burela	Galicia	town	43.6606	-7.3588	9658
+Xinzo de Limia	Galicia	town	42.0638	-7.7245	9655
+Cervera	Catalonia	town	41.6731	1.2729	9630
+Villacañas	Castile-La Mancha	town	39.6214	-3.3393	9531
+La Cistérniga	Castile and León	town	41.6121	-4.6852	9483
+La Victoria de Acentejo	Canary Islands	town	28.4348	-16.4682	9452
+Cuéllar	Castile and León	town	41.3998	-4.3151	9451
+el Puig de Santa Maria	Valencian Community	town	39.5888	-0.3063	9450
+Bertamiráns	Galicia	town	42.8595	-8.6502	9447
+Santa Comba	Galicia	town	43.0340	-8.8067	9437
+Cervera	Catalonia	town	41.6704	1.2680	9400
+Miajadas	Extremadura	town	39.1502	-5.9091	9393
+Abanto y Ciérvana-Abanto Zierbena	Autonomous Community of the Basque Country	town	43.3189	-3.0754	9389
+Villamediana de Iregua	Rioja	town	42.4260	-2.4188	9243
+Almagro	Castile-La Mancha	town	38.8882	-3.7118	9238
+Piedrasblancas	Asturias	town	43.5595	-5.9774	9176
+A Pobra do Caramiñal	Galicia	town	42.6035	-8.9380	9122
+La Matanza de Acentejo	Canary Islands	town	28.4505	-16.4523	9116
+Jerez de los Caballeros	Extremadura	town	38.3202	-6.7713	9104
+O Porto do Son	Galicia	town	42.7263	-9.0050	9059
+Platja d'Aro	Catalonia	town	41.8185	3.0688	9044
+Montoro	Andalusia	town	38.0216	-4.3827	9012
+Fernán Núñez	Andalusia	town	37.6699	-4.7253	8972
+Tudela de Duero	Castile and León	town	41.5837	-4.5796	8933
+Silleda	Galicia	town	42.6980	-8.2466	8908
+Ca'n Picafort	Balearic Islands	town	39.7680	3.1493	8869
+Tordesillas	Castile and León	town	41.5009	-5.0005	8801
+El Cuervo de Sevilla	Andalusia	town	36.8535	-6.0388	8779
+Ortuella	Autonomous Community of the Basque Country	town	43.3106	-3.0556	8741
+Zuera	Aragon	town	41.8659	-0.7886	8714
+Tineo	Asturias	town	43.3340	-6.4165	8705
+Trujillo	Extremadura	town	39.4606	-5.8817	8660
+Campillos	Andalusia	town	37.0470	-4.8622	8553
+Reinosa	Cantabria	town	43.0010	-4.1378	8548
+Aracena	Andalusia	town	37.8949	-6.5625	8451
+Corró d'Avall	Catalonia	town	41.6359	2.2971	8436
+Toro	Castile and León	town	41.5217	-5.3940	8349
+Dolores	Valencian Community	town	38.1392	-0.7693	8335
+Padrón	Galicia	town	42.7390	-8.6603	8324
+Villanueva de Córdoba	Andalusia	town	38.3230	-4.6280	8322
+Nájera	Rioja	town	42.4167	-2.7337	8313
+Berango	Autonomous Community of the Basque Country	town	43.3629	-2.9958	8257
+Trigueros	Andalusia	town	37.3831	-6.8341	8195
+La Puebla de Montalbán	Castile-La Mancha	town	39.8644	-4.3593	8172
+Onil	Valencian Community	town	38.6298	-0.6741	8145
+La Pola Llaviana / Pola de Laviana	Asturias	town	43.2465	-5.5659	8112
+Los Santos de Maimona	Extremadura	town	38.4494	-6.3818	8101
+Archidona	Andalusia	town	37.0946	-4.3907	8098
+Ondarroa	Autonomous Community of the Basque Country	town	43.3221	-2.4222	8092
+Bembibre	Castile and León	town	42.6154	-6.4170	8075
+La Almunia de Doña Godina	Aragon	town	41.4778	-1.3733	8044
+Navia	Asturias	town	43.5391	-6.7234	8039
+Moya	Canary Islands	town	28.1108	-15.5832	8002
+Lorquí	Region of Murcia	town	38.0815	-1.2536	7932
+Vega de San Mateo	Canary Islands	town	28.0096	-15.5325	7904
+Arévalo	Castile and León	town	41.0633	-4.7199	7875
+Melide	Galicia	town	42.9146	-8.0136	7840
+Olvera	Andalusia	town	36.9349	-5.2601	7838
+Rocafort	Valencian Community	town	39.5301	-0.4109	7810
+Pravia	Asturias	town	43.4896	-6.1139	7786
+Firgas	Canary Islands	town	28.1072	-15.5632	7757
+Villamayor	Castile and León	town	40.9984	-5.6958	7740
+Balmaseda	Autonomous Community of the Basque Country	town	43.1940	-3.1945	7737
+Cee	Galicia	town	42.9576	-9.1917	7731
+Altsasu / Alsasua	Navarre	town	42.8950	-2.1685	7705
+Azuaga	Extremadura	town	38.2592	-5.6769	7594
+Villablino	Castile and León	town	42.9389	-6.3183	7587
+Montblanc	Catalonia	town	41.3762	1.1621	7568
+Alagón	Aragon	town	41.7711	-1.1189	7520
+Moratalla	Region of Murcia	town	38.1884	-1.8909	7515
+Muskiz	Autonomous Community of the Basque Country	town	43.3230	-3.1243	7468
+Pontedeume	Galicia	town	43.4073	-8.1719	7428
+La Aldea de San Nicolás	Canary Islands	town	27.9827	-15.7797	7425
+San Miguel de Salinas	Valencian Community	town	37.9769	-0.7891	7364
+Posadas	Andalusia	town	37.8017	-5.1070	7279
+Huéscar	Andalusia	town	37.8086	-2.5398	7244
+Andorra	Aragon	town	40.9753	-0.4443	7192
+La Pola	Asturias	town	43.1617	-5.8283	7148
+Negreira	Galicia	town	42.9110	-8.7350	6963
+Aguilar de Campoo	Castile and León	town	42.7928	-4.2605	6932
+Cazorla	Andalusia	town	37.9129	-3.0039	6913
+Moià	Catalonia	town	41.8130	2.0978	6807
+Vimianzo	Galicia	town	43.1103	-9.0327	6754
+San Clemente	Castile-La Mancha	town	39.4035	-2.4281	6730
+Briviesca	Castile and León	town	42.5498	-3.3218	6711
+Vélez-Rubio	Andalusia	town	37.6483	-2.0745	6670
+María de Huerva	Aragon	town	41.5382	-0.9974	6592
+Candás	Asturias	town	43.5900	-5.7642	6578
+Cedeira	Galicia	town	43.6602	-8.0547	6573
+Moraleja	Extremadura	town	40.0685	-6.6604	6566
+Íscar	Castile and León	town	41.3634	-4.5339	6554
+Allariz	Galicia	town	42.1893	-7.8019	6505
+Motilla del Palancar	Castile-La Mancha	town	39.5633	-1.9115	6485
+Arenas de San Pedro	Castile and León	town	40.2107	-5.0869	6480
+les Borges Blanques	Catalonia	town	41.5203	0.8684	6458
+Santo Domingo de la Calzada	Rioja	town	42.4407	-2.9536	6428
+Venta de Baños	Castile and León	town	41.9207	-4.4932	6379
+Abanilla	Region of Murcia	town	38.2058	-1.0392	6283
+Ares	Galicia	town	43.4263	-8.2440	6263
+Peñaranda de Bracamonte	Castile and León	town	40.9025	-5.2006	6164
+Medina de Pomar	Castile and León	town	42.9322	-3.4861	6157
+Tremp	Catalonia	town	42.1670	0.8950	6156
+Peralta / Azkoien	Navarre	town	42.3384	-1.7966	6063
+Móra d'Ebre	Catalonia	town	41.0893	0.6413	5841
+Los Yébenes	Castile-La Mancha	town	39.5823	-3.8702	5787
+Órgiva	Andalusia	town	36.9005	-3.4239	5763
+Agaete	Canary Islands	town	28.1008	-15.7023	5711
+Celanova	Galicia	town	42.1522	-7.9581	5695
+Llerena	Extremadura	town	38.2379	-6.0150	5663
+Haría	Canary Islands	town	29.1459	-13.5001	5650
+Ponte Caldelas	Galicia	town	42.3888	-8.5017	5589
+Almazán	Castile and León	town	41.4871	-2.5336	5534
+Guardo	Castile and León	town	42.7895	-4.8463	5500
+Guijuelo	Castile and León	town	40.5579	-5.6704	5483
+Talavera la Real	Extremadura	town	38.8767	-6.7722	5483
+Castuera	Extremadura	town	38.7252	-5.5461	5453
+Ortigueira	Galicia	town	43.6843	-7.8544	5424
+Luanco / Lluanco	Asturias	town	43.6156	-5.7937	5372
+Corral de Almaguer	Castile-La Mancha	town	39.7608	-3.1684	5340
+Ayora	Valencian Community	town	39.0597	-1.0572	5309
+Valverde	Canary Islands	town	27.8097	-17.9151	5305
+Mugardos	Galicia	town	43.4618	-8.2571	5199
+Borja	Aragon	town	41.8348	-1.5330	5192
+Guitiriz	Galicia	town	43.1808	-7.8943	5178
+Agurain / Salvatierra	Autonomous Community of the Basque Country	town	42.8493	-2.3891	5173
+Peñafiel	Castile and León	town	41.5966	-4.1216	5163
+Valencia de Alcántara	Extremadura	town	39.4132	-7.2421	5140
+Alba de Tormes	Castile and León	town	40.8266	-5.5143	5100
+Torrelaguna	Community of Madrid	town	40.8277	-3.5383	5076
+Camariñas	Galicia	town	43.1311	-9.1826	5067
+Ribadavia	Galicia	town	42.2880	-8.1430	4917
+Sigüenza	Castile-La Mancha	town	41.0680	-2.6406	4898
+Sangüesa / Zangoza	Navarre	town	42.5755	-1.2833	4876
+Almadén	Castile-La Mancha	town	38.7742	-4.8328	4851
+Salas	Asturias	town	43.4082	-6.2569	4766
+Buenavista del Norte	Canary Islands	town	28.3721	-16.8513	4724
+Villanueva de los Infantes	Castile-La Mancha	town	38.7340	-3.0136	4722
+Fregenal de la Sierra	Extremadura	town	38.1664	-6.6526	4712
+Fuentes de Ebro	Aragon	town	41.5114	-0.6287	4674
+Cazalla de la Sierra	Andalusia	town	37.9322	-5.7595	4637
+Caldas de Reis	Galicia	town	42.6041	-8.6422	4633	Caldas
+Calamocha	Aragon	town	40.9199	-1.2994	4628
+Casas-Ibáñez	Castile-La Mancha	town	39.2869	-1.4707	4614
+Medina de Rioseco	Castile and León	town	41.8837	-5.0434	4613
+Sineu	Balearic Islands	town	39.6431	3.0116	4552
+Cuntis	Galicia	town	42.6353	-8.5618	4450
+Muxía	Galicia	town	43.1068	-9.2185	4326
+Sigüeiro	Galicia	town	42.9688	-8.4417	4223
+A Rúa de Valdeorras	Galicia	town	42.3953	-7.1142	4119
+Sariñena	Aragon	town	41.7932	-0.1564	4119
+Villarcayo de Merindad de Castilla la Vieja	Castile and León	town	42.9389	-3.5720	4082
+San Vicente de la Barquera	Cantabria	town	43.3832	-4.4003	3989
+Valleseco	Canary Islands	town	28.0502	-15.5745	3789
+Vielha	Catalonia	town	42.7018	0.7955	3685
+Cariño	Galicia	town	43.7412	-7.8698	3651
+El Burgo de Osma	Castile and León	town	41.5869	-3.0674	3637
+Navahermosa	Castile-La Mancha	town	39.6334	-4.4692	3615
+Cariñena	Aragon	town	41.3382	-1.2263	3601
+Luarca / Ḷḷuarca	Asturias	town	43.5439	-6.5357	3406
+Graus	Aragon	town	42.1904	0.3390	3401
+Herrera del Duque	Extremadura	town	39.1676	-5.0505	3389
+Molina de Aragón	Castile-La Mancha	town	40.8441	-1.8889	3331
+Mondoñedo	Galicia	town	43.4297	-7.3639	3301
+Elizondo	Navarre	town	43.1463	-1.5184	3293
+Palas de Rei	Galicia	town	42.8739	-7.8698	3245
+Castropol	Asturias	town	43.5277	-7.0301	3201
+Gandesa	Catalonia	town	41.0520	0.4389	3151
+Aoiz / Agoitz	Navarre	town	42.7863	-1.3695	3083
+Utrillas	Aragon	town	40.8128	-0.8439	3073
+Gálvez	Castile-La Mancha	town	39.7006	-4.2737	3049
+Leitza	Navarre	town	43.0807	-1.9163	3025
+Puente la Reina / Gares	Navarre	town	42.6717	-1.8155	2969
+Falset	Catalonia	town	41.1451	0.8196	2892
+Cistierna	Castile and León	town	42.8031	-5.1256	2855
+Becerreá	Galicia	town	42.8545	-7.1616	2828
+Illueca	Aragon	town	41.5378	-1.6280	2776
+Prats de Lluçanès	Catalonia	town	42.0085	2.0299	2759
+Orozko	Autonomous Community of the Basque Country	town	43.1074	-2.9121	2665
+Orgaz	Castile-La Mancha	town	39.6486	-3.8747	2652
+Lerma	Castile and León	town	42.0262	-3.7559	2648
+Valderrobres / Vall de Roures	Aragon	town	40.8734	0.1551	2537
+el Pont de Suert	Catalonia	town	42.4080	0.7402	2425
+Sahagún	Castile and León	town	42.3719	-5.0313	2380
+Vitigudino	Castile and León	town	41.0087	-6.4354	2342
+Sort	Catalonia	town	42.4114	1.1298	2287
+Cervera de Pisuerga	Castile and León	town	42.8635	-4.4972	2276
+Morea / Moreda	Asturias	town	43.1684	-5.7384	2270
+Arriondas / Les Arriondes	Asturias	town	43.3892	-5.1849	2267
+Riaza	Castile and León	town	41.2794	-3.4773	2131
+Antzuola	Autonomous Community of the Basque Country	town	43.0986	-2.3811	2049
+Mendaro	Autonomous Community of the Basque Country	town	43.2525	-2.3858	2024
+Carrión de los Condes	Castile and León	town	42.3385	-4.6017	1993
+Salas de los Infantes	Castile and León	town	42.0220	-3.2881	1974
+A Pobra de Trives	Galicia	town	42.3406	-7.2548	1925
+Daroca	Aragon	town	41.1133	-1.4171	1900
+Quinto	Aragon	town	41.4249	-0.4976	1889
+Malpica	Galicia	town	43.3226	-8.8107	1860
+Logrosán	Extremadura	town	39.3370	-5.4925	1856
+Híjar	Aragon	town	41.1747	-0.4516	1756
+Mora de Rubielos	Aragon	town	40.2516	-0.7534	1755
+L'Infiestu	Asturias	town	43.3479	-5.3639	1744
+Corcubión	Galicia	town	42.9445	-9.1942	1656
+Piedrahíta	Castile and León	town	40.4635	-5.3277	1655
+Purchena	Andalusia	town	37.3477	-2.3608	1568
+Viana	Galicia	town	42.1804	-7.1132	1509
+Belchite	Aragon	town	41.3061	-0.7547	1497
+Muros	Galicia	town	42.7744	-9.0575	1482
+Laguardia	Autonomous Community of the Basque Country	town	42.5535	-2.5851	1468
+Bande	Galicia	town	42.0316	-7.9749	1459
+Quiroga	Galicia	town	42.4751	-7.2698	1429
+Villalpando	Castile and León	town	41.8649	-5.4112	1427
+Puebla de Sanabria	Castile and León	town	42.0546	-6.6342	1388
+Albocàsser	Valencian Community	town	40.3578	0.0242	1370
+Pastriz	Aragon	town	41.6184	-0.7836	1321
+Cala en Porter	Balearic Islands	town	39.8687	4.1351	1318
+Alcaraz	Castile-La Mancha	town	38.6647	-2.4911	1281
+Combarro	Galicia	town	42.4317	-8.7052	1220
+Ribabellosa	Autonomous Community of the Basque Country	town	42.7123	-2.9181	1179
+Murgia	Autonomous Community of the Basque Country	town	42.9563	-2.8197	1126
+A Fonsagrada	Galicia	town	43.1248	-7.0677	1100
+Boltaña	Aragon	town	42.4460	0.0676	1091
+Albarracín	Aragon	town	40.4073	-1.4443	1001
+Sepúlveda	Castile and León	town	41.2972	-3.7487	977
+Meira	Galicia	town	43.2136	-7.2937	974
+Santa María la Real de Nieva	Castile and León	town	41.0706	-4.4065	910
+Campolugar	Extremadura	town	39.1953	-5.7727	856
+Santa Cruz de Campezo / Santikurutze Kanpezu	Autonomous Community of the Basque Country	town	42.6691	-2.3521	794
+Cantavieja	Aragon	town	40.5253	-0.4062	727
+Ubide	Autonomous Community of the Basque Country	town	43.0239	-2.6890	173
+Arakaldo	Autonomous Community of the Basque Country	town	43.1528	-2.9349	156
+Andalusia	Andalusia	state	37.3400	-4.5812	8476718	Andalucía	AN
+Catalonia	Catalonia	state	41.8523	1.5745	7739758	Catalunya	CT
+Valencian Community	Valencian Community	state	39.6820	-0.7654	5057353	Comunitat Valenciana	VC
+Galicia	Galicia	state	42.6195	-7.8631	2690464		GA
+Autonomous Community of the Basque Country	Autonomous Community of the Basque Country	state	42.9912	-2.5543	2220504	Euskadi	PV
+Canary Islands	Canary Islands	state	28.5306	-15.7464	2175952	Canarias	CN
+Navarre	Navarre	state	42.6125	-1.8308	661537	Navarra / Nafarroa	NC
+Cantabria	Cantabria	state	43.1596	-4.0878	584507		CB
+Rioja	Rioja	state	42.3286	-2.4675	319796	La Rioja	RI
+Melilla	Melilla	state	35.2919	-2.9409	86261		ML
+Ceuta	Ceuta	state	35.8944	-5.3558	83517		CE
+Aragon	Aragon	state	41.3787	-0.7639		Aragón	AR
+Asturias	Asturias	state	43.3134	-5.9419		Asturias / Asturies	AS
+Balearic Islands	Balearic Islands	state	39.5491	3.3682		Illes Balears	IB
+Castile and León	Castile and León	state	41.5500	-5.1387		Castilla y León	CL
+Castile-La Mancha	Castile-La Mancha	state	39.4178	-2.6232		Castilla-La Mancha	CM
+Community of Madrid	Community of Madrid	state	40.5248	-3.7716		Comunidad de Madrid	MD
+Extremadura	Extremadura	state	39.1748	-6.1530			EX
+Plazas de Soberanía	Plazas de Soberanía	state	35.1792	-2.4418
+Region of Murcia	Region of Murcia	state	37.9166	-1.4780		Región de Murcia	MC

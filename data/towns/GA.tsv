@@ -1,0 +1,62 @@
+Libreville	Estuaire Province	city	0.4087	9.4419	850000
+Port-Gentil	Ogooué-Maritime Province	city	-0.7152	8.7788	136462
+Franceville	Haut-Ogooué Province	city	-1.6344	13.5895	56000
+Moanda	Haut-Ogooué Province	city	-1.5548	13.2219	39300
+Oyem	Woleu-Ntem	city	1.5998	11.5751	35000
+Mouila	Ngounié Province	city	-1.8627	11.0587	22469
+Lastoursville	Ogooué-Lolo Province	city	-0.8104	12.7304	11990
+Mayumba	Nyanga Province	city	-3.4316	10.6546	5208
+Lékoni	Haut-Ogooué Province	city	-1.5846	14.2651	5075
+Akanda	Estuaire Province	city	0.5164	9.3882
+Bitam	Woleu-Ntem	city	2.0786	11.4944
+Booué	Ogooué-Ivindo	city	-0.1016	11.9481
+Gamba	Ogooué-Maritime Province	city	-2.7201	10.0189
+Koulamoutou	Ogooué-Lolo Province	city	-1.1341	12.4673
+Lambarene	Moyen-Ogooué Province	city	-0.6943	10.2236		Lambaréné
+Makokou	Ogooué-Ivindo	city	0.5619	12.8525
+Ndjolé	Moyen-Ogooué Province	city	-0.1838	10.7658
+Okondja	Haut-Ogooué Province	city	-0.6532	13.6793
+Owendo	Estuaire Province	city	0.3208	9.4953
+Tchibanga	Nyanga Province	city	-2.9171	10.9956
+Mounana	Haut-Ogooué Province	town	-1.3833	13.1565	6372
+Bongoville	Haut-Ogooué Province	town	-1.6457	13.8600	6000
+Aboumi	Haut-Ogooué Province	town	-0.6582	14.1373
+Akam Essatouk	Woleu-Ntem	town	1.8068	11.4261
+Akiéni	Haut-Ogooué Province	town	-1.1726	13.8753
+Bakoumba	Haut-Ogooué Province	town	-1.8257	13.0102
+Bifoun	Moyen-Ogooué Province	town	-0.2513	10.4148
+Boumango	Haut-Ogooué Province	town	-2.2267	13.6135
+Cocobeach	Estuaire Province	town	1.0056	9.5842
+Fougamou	Ngounié Province	town	-1.2165	10.5914
+Guiétsou	Ngounié Province	town	-2.1885	10.6684
+Iboundji	Ngounié Province	town	-1.2200	11.8215
+Kango	Estuaire Province	town	0.1910	10.0870
+Lébamba	Ngounié Province	town	-2.2125	11.4706
+Mabanda	Nyanga Province	town	-2.8270	11.5300
+Malinga	Ngounié Province	town	-2.4552	12.1670
+Mandji	Ngounié Province	town	-1.7058	10.3886
+Mbigou	Ngounié Province	town	-1.8961	11.9096
+Medouneu	Woleu-Ntem	town	1.0180	10.7962
+Mimongo	Ngounié Province	town	-1.6252	11.6004
+Minvoul	Woleu-Ntem	town	2.1523	12.1332
+Mitzic	Woleu-Ntem	town	0.7826	11.5486
+Moabi	Nyanga Province	town	-2.4452	10.9240
+Mékambo	Ogooué-Ivindo	town	1.0150	13.9565
+Ndendé	Ngounié Province	town	-2.3963	11.3581
+Ndougou	Ogooué-Maritime Province	town	-1.6542	9.6663
+Ndzomoe	Estuaire Province	town	-0.0697	9.4342
+Ngouoni	Haut-Ogooué Province	town	-1.4963	13.7922
+Ntoum	Estuaire Province	town	0.3913	9.7589
+Nzenzélé	Ngounié Province	town	-2.2518	11.7066
+Omboué	Ogooué-Maritime Province	town	-1.5744	9.2606
+Popa	Ogooué-Lolo Province	town	-1.6026	12.3046
+Sindara	Ngounié Province	town	-1.0395	10.6614
+Estuaire Province	Estuaire Province	state	0.2483	9.9269		Estuaire	1
+Haut-Ogooué Province	Haut-Ogooué Province	state	-1.2307	13.8309		Haut-Ogooué	2
+Moyen-Ogooué Province	Moyen-Ogooué Province	state	-0.4979	10.1828		Moyen-Ogooué	3
+Ngounié Province	Ngounié Province	state	-1.5527	10.9481		Ngounié	4
+Nyanga Province	Nyanga Province	state	-3.1731	10.9437		Nyanga	5
+Ogooué-Ivindo	Ogooué-Ivindo	state	0.3383	12.7056			6
+Ogooué-Lolo Province	Ogooué-Lolo Province	state	-0.8072	12.5246		Ogooué-Lolo	7
+Ogooué-Maritime Province	Ogooué-Maritime Province	state	-1.6019	9.4351		Ogooué-Maritime	8
+Woleu-Ntem	Woleu-Ntem	state	1.2696	12.2576			9

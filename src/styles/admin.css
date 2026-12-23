@@ -636,7 +636,7 @@ summary {
 
 .find-form {
   display: grid;
-  grid-template-columns: 1.4fr 1fr 1.4fr 0.7fr auto;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
   align-items: end;
   gap: 16px;
 }
@@ -689,6 +689,45 @@ summary {
   }
 }
 
-.find-others {
+.find-others,
+.find-pages {
   justify-content: flex-start;
+}
+
+.find-pages {
+  margin-top: 14px;
+}
+
+.find-form .button {
+  justify-self: start;
+}
+
+.find-social {
+  margin-block: 18px;
+}
+
+.find-social > div {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 12px;
+}
+
+.find-social h2 {
+  margin-top: 0;
+}
+
+.find-links {
+  max-width: 300px;
+  overflow-wrap: anywhere;
+}
+
+.find-contact {
+  min-width: 280px;
+}
+
+.find-links > a,
+.find-links details a {
+  display: block;
+  width: fit-content;
 }

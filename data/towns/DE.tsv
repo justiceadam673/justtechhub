@@ -1,0 +1,2326 @@
+Berlin	Berlin	city	52.5174	13.3951	3769962
+Hamburg	Hamburg	city	53.5502	10.0013	1862565
+Munich	Bavaria	city	48.1371	11.5754	1505036	München
+Cologne	North Rhine-Westphalia	city	50.9384	6.9600	1069200	Köln
+Frankfurt	Hesse	city	50.1106	8.6821	701350	Frankfurt am Main
+Dusseldorf	North Rhine-Westphalia	city	51.2254	6.7763	653253	Düsseldorf
+Leipzig	Saxony	city	51.3406	12.3747	628718
+Stuttgart	Baden-Württemberg	city	48.7784	9.1800	613392
+Dortmund	North Rhine-Westphalia	city	51.5142	7.4653	600933
+Dresden	Saxony	city	51.0493	13.7381	572240
+Essen	North Rhine-Westphalia	city	51.4582	7.0158	569884
+Hanover	Lower Saxony	city	52.3745	9.7386	555372	Hannover
+Bremen	Bremen	city	53.0758	8.8072	551415
+Nuremberg	Bavaria	city	49.4539	11.0773	531159	Nürnberg
+Duisburg	North Rhine-Westphalia	city	51.4350	6.7596	486855
+Bochum	North Rhine-Westphalia	city	51.4818	7.2197	371075
+Wuppertal	North Rhine-Westphalia	city	51.2640	7.1780	361077
+Bonn	North Rhine-Westphalia	city	50.7353	7.1025	335913
+Bielefeld	North Rhine-Westphalia	city	52.0191	8.5310	328864
+Münster	North Rhine-Westphalia	city	51.9625	7.6252	314332
+Mannheim	Baden-Württemberg	city	49.4893	8.4673	310000
+Augsburg	Bavaria	city	48.3690	10.8980	301033
+Wiesbaden	Hesse	city	50.0820	8.2417	299946
+Karlsruhe	Baden-Württemberg	city	49.0069	8.4034	283959
+Gelsenkirchen	North Rhine-Westphalia	city	51.5110	7.0960	260368
+Mönchengladbach	North Rhine-Westphalia	city	51.1947	6.4354	255430
+Brunswick	Lower Saxony	city	52.2647	10.5236	252962	Braunschweig
+Kiel	Schleswig-Holstein	city	54.3227	10.1356	246306
+Magdeburg	Saxony-Anhalt	city	52.1315	11.6401	244329
+Chemnitz	Saxony	city	50.8324	12.9189	243089
+Aachen	North Rhine-Westphalia	city	50.7763	6.0839	241683
+Halle (Saale)	Saxony-Anhalt	city	51.4824	11.9713	231565
+Mainz	Rhineland-Palatinate	city	49.9995	8.2736	227277
+Krefeld	North Rhine-Westphalia	city	51.3331	6.5623	222058
+Freiburg im Breisgau	Baden-Württemberg	city	47.9961	7.8494	220286
+Erfurt	Thuringia	city	50.9778	11.0287	213332
+Lübeck	Schleswig-Holstein	city	53.8664	10.6847	212958
+Oberhausen	North Rhine-Westphalia	city	51.4696	6.8514	209292
+Rostock	Mecklenburg-Vorpommern	city	54.0887	12.1400	207830
+Kassel	Hesse	city	51.3158	9.4978	204021
+Hagen	North Rhine-Westphalia	city	51.3583	7.4733	186000
+Potsdam	Brandenburg	city	52.4009	13.0591	178089
+Saarbrücken	Saarland	city	49.2344	6.9964	177201
+Hamm	North Rhine-Westphalia	city	51.6813	7.8191	176048
+Osnabrück	Lower Saxony	city	52.2720	8.0476	167730
+Mülheim an der Ruhr	North Rhine-Westphalia	city	51.4273	6.8829	167108
+Solingen	North Rhine-Westphalia	city	51.1722	7.0846	164205
+Oldenburg	Lower Saxony	city	53.1390	8.2146	163830
+Ludwigshafen am Rhein	Rhineland-Palatinate	city	49.4704	8.4382	163340
+Leverkusen	North Rhine-Westphalia	city	51.0325	6.9881	160819
+Darmstadt	Hesse	city	49.8728	8.6512	159631
+Neuss	North Rhine-Westphalia	city	51.1982	6.6916	159122
+Herne	North Rhine-Westphalia	city	51.5380	7.2200	156449
+Heidelberg	Baden-Württemberg	city	49.4094	8.6947	152113
+Paderborn	North Rhine-Westphalia	city	51.7177	8.7527	151633
+Regensburg	Bavaria	city	49.0195	12.0975	151517
+Offenbach am Main	Hesse	city	50.1055	8.7611	136824
+Göttingen	Lower Saxony	city	51.5328	9.9352	135887
+Fürth	Bavaria	city	49.4772	10.9894	135082
+Heilbronn	Baden-Württemberg	city	49.1423	9.2187	131653
+Ingolstadt	Bavaria	city	48.7630	11.4250	127886
+Würzburg	Bavaria	city	49.7934	9.9310	124700
+Wolfsburg	Lower Saxony	city	52.4206	10.7862	122457
+Ulm	Baden-Württemberg	city	48.3985	9.9912	121648
+Erlangen	Bavaria	city	49.5977	11.0037	120028
+Pforzheim	Baden-Württemberg	city	48.8909	8.7026	117754
+Bremerhaven	Bremen	city	53.5505	8.5852	117281
+Remscheid	North Rhine-Westphalia	city	51.1799	7.1944	116827
+Bottrop	North Rhine-Westphalia	city	51.5216	6.9292	116055
+Recklinghausen	North Rhine-Westphalia	city	51.6144	7.1979	115320
+Reutlingen	Baden-Württemberg	city	48.4919	9.2114	112099
+Jena	Thuringia	city	50.9282	11.5879	111343
+Koblenz	Rhineland-Palatinate	city	50.3533	7.5944	110643
+Bergisch Gladbach	North Rhine-Westphalia	city	50.9929	7.1277	109425
+Trier	Rhineland-Palatinate	city	49.7596	6.6442	107233
+Moers	North Rhine-Westphalia	city	51.4513	6.6284	105102
+Salzgitter	Lower Saxony	city	52.1504	10.3593	103694
+Gütersloh	North Rhine-Westphalia	city	51.9064	8.3782	103603
+Hanau	Hesse	city	50.1329	8.9170	101364
+Siegen	North Rhine-Westphalia	city	50.8751	8.0256	99403
+Flensburg	Schleswig-Holstein	city	54.7833	9.4333	99307
+Cottbus - Chóśebuz	Brandenburg	city	51.7567	14.3357	98693
+Schwerin	Mecklenburg-Vorpommern	city	53.6288	11.4148	98596
+Hildesheim	Lower Saxony	city	52.1527	9.9518	98510
+Kaiserslautern	Rhineland-Palatinate	city	49.4432	7.7690	97162
+Witten	North Rhine-Westphalia	town	51.4370	7.3351	97986
+Iserlohn	North Rhine-Westphalia	town	51.3747	7.7000	94536
+Zwickau	Saxony	town	50.7190	12.4920	93128
+Gera	Thuringia	town	50.8766	12.0833	93125
+Ratingen	North Rhine-Westphalia	town	51.2973	6.8493	93099
+Esslingen am Neckar	Baden-Württemberg	town	48.7428	9.3072	92261
+Ludwigsburg	Baden-Württemberg	town	48.8954	9.1895	91116
+Lünen	North Rhine-Westphalia	town	51.6142	7.5228	90800
+Tübingen	Baden-Württemberg	town	48.5203	9.0536	89447
+Duren	North Rhine-Westphalia	town	50.8032	6.4821	88953	Düren
+Worms	Rhineland-Palatinate	town	49.6303	8.3621	86283
+Constance	Baden-Württemberg	town	47.6592	9.1751	85692	Konstanz
+Velbert	North Rhine-Westphalia	town	51.3407	7.0440	84579
+Marl	North Rhine-Westphalia	town	51.6486	7.0829	83634
+Villingen-Schwenningen	Baden-Württemberg	town	48.0631	8.4930	81128
+Norderstedt	Schleswig-Holstein	town	53.7090	9.9892	80420
+Minden	North Rhine-Westphalia	town	52.2881	8.9169	79969
+Neumünster	Schleswig-Holstein	town	54.0757	9.9815	79197
+Troisdorf	North Rhine-Westphalia	town	50.8153	7.1593	79026
+Dorsten	North Rhine-Westphalia	town	51.6604	6.9647	77294
+Wilhelmshaven	Lower Saxony	town	53.5279	8.1063	75728
+Viersen	North Rhine-Westphalia	town	51.2562	6.3905	74941
+Lüneburg	Lower Saxony	town	53.2487	10.4079	74125
+Brandenburg an der Havel	Brandenburg	town	52.4108	12.5498	74113
+Delmenhorst	Lower Saxony	town	53.0481	8.6286	74052
+Gladbeck	North Rhine-Westphalia	town	51.5719	6.9877	74011
+Castrop-Rauxel	North Rhine-Westphalia	town	51.5646	7.3106	73751
+Arnsberg	North Rhine-Westphalia	town	51.4002	8.0606	73501
+Rheine	North Rhine-Westphalia	town	52.2798	7.4374	73484
+Detmold	North Rhine-Westphalia	town	51.9363	8.8792	73449
+Marburg	Hesse	town	50.8090	8.7705	73125
+Lüdenscheid	North Rhine-Westphalia	town	51.2181	7.6397	72923
+Bamberg	Bavaria	town	49.8916	10.8868	72821
+Bayreuth	Bavaria	town	49.9446	11.5744	72295
+Landshut	Bavaria	town	48.5362	12.1517	71922
+Bocholt	North Rhine-Westphalia	town	51.8383	6.6149	70856
+Celle	Lower Saxony	town	52.6241	10.0811	68712
+Dessau	Saxony-Anhalt	town	51.8310	12.2431	68116
+Fulda	Hesse	town	50.5515	9.6762	67980
+Aschaffenburg	Bavaria	town	49.9738	9.1447	67844
+Kempten (Allgäu)	Bavaria	town	47.7267	10.3169	67645
+Dinslaken	North Rhine-Westphalia	town	51.5624	6.7345	67190
+Plauen	Saxony	town	50.4951	12.1347	66703
+Aalen	Baden-Württemberg	town	48.8376	10.0930	66503
+Herford	North Rhine-Westphalia	town	52.1152	8.6711	66495
+Neuwied	Rhineland-Palatinate	town	50.4302	7.4663	66455
+Grevenbroich	North Rhine-Westphalia	town	51.0906	6.5835	66314
+Lippstadt	North Rhine-Westphalia	town	51.6747	8.3472	66312
+Weimar	Thuringia	town	50.9793	11.3298	65566
+Kerpen	North Rhine-Westphalia	town	50.8696	6.6947	63784
+Neubrandenburg	Mecklenburg-Vorpommern	town	53.5574	13.2603	63437
+Neu-Ulm	Bavaria	town	48.3953	10.0005	62610
+Bergheim	North Rhine-Westphalia	town	50.9540	6.6410	62454
+Dormagen	North Rhine-Westphalia	town	51.0934	6.8416	62312
+Frankfurt (Oder)	Brandenburg	town	52.3412	14.5495	61969
+Rosenheim	Bavaria	town	47.8558	12.1273	61844
+Sindelfingen	Baden-Württemberg	town	48.7084	9.0035	61669
+Schwäbisch Gmünd	Baden-Württemberg	town	48.7999	9.7978	60682
+Herten	North Rhine-Westphalia	town	51.5942	7.1368	60582
+Wesel	North Rhine-Westphalia	town	51.6577	6.6171	60070
+Garbsen	Lower Saxony	town	52.4277	9.6005	59912
+Sankt Augustin	North Rhine-Westphalia	town	50.7753	7.1895	59450
+Unna	North Rhine-Westphalia	town	51.5349	7.6890	58856
+Offenburg	Baden-Württemberg	town	48.4696	7.9429	58769
+Euskirchen	North Rhine-Westphalia	town	50.6613	6.7872	58435
+Friedrichshafen	Baden-Württemberg	town	47.6500	9.4801	58099
+Stolberg	North Rhine-Westphalia	town	50.7703	6.2296	57755
+Eschweiler	North Rhine-Westphalia	town	50.8175	6.2631	57534
+Görlitz	Saxony	town	51.1563	14.9910	57304
+Stralsund	Mecklenburg-Vorpommern	town	54.3096	13.0821	57301
+Hürth	North Rhine-Westphalia	town	50.8807	6.8766	57040
+Langenfeld (Rheinland)	North Rhine-Westphalia	town	51.1009	6.9459	56982
+Bad Homburg vor der Höhe	Hesse	town	50.2284	8.6130	56688
+Schweinfurt	Bavaria	town	50.0451	10.2341	56625
+Greifswald	Mecklenburg-Vorpommern	town	54.0958	13.3815	56445
+Hattingen	North Rhine-Westphalia	town	51.4007	7.1862	56263
+Hamelin	Lower Saxony	town	52.1041	9.3564	56260	Hameln
+Göppingen	Baden-Württemberg	town	48.7031	9.6541	55846
+Waiblingen	Baden-Württemberg	town	48.8326	9.3164	55000
+Wetzlar	Hesse	town	50.5706	8.5312	54959
+Hilden	North Rhine-Westphalia	town	51.1674	6.9307	54737
+Baden-Baden	Baden-Württemberg	town	48.7611	8.2400	54454
+Passau	Bavaria	town	48.5748	13.4610	54401
+Meerbusch	North Rhine-Westphalia	town	51.2652	6.6761	54318
+Pulheim	North Rhine-Westphalia	town	50.9980	6.8025	54200
+Bad Salzuflen	North Rhine-Westphalia	town	52.0837	8.7462	54000
+Menden (Sauerland)	North Rhine-Westphalia	town	51.4378	7.7954	53354
+Nordhorn	Lower Saxony	town	52.4360	7.0708	53285
+Gummersbach	North Rhine-Westphalia	town	51.0278	7.5631	53183
+Bergkamen	North Rhine-Westphalia	town	51.6149	7.6363	52517
+Ahlen	North Rhine-Westphalia	town	51.7628	7.8909	52503
+Neustadt an der Weinstraße	Rhineland-Palatinate	town	49.3536	8.1360	52400
+Bad Kreuznach	Rhineland-Palatinate	town	49.8432	7.8658	52385
+Langenhagen	Lower Saxony	town	52.4431	9.7390	51847
+Willich	North Rhine-Westphalia	town	51.2641	6.5447	51846
+Wolfenbüttel	Lower Saxony	town	52.1625	10.5348	51569
+Lingen (Ems)	Lower Saxony	town	52.5225	7.3166	51177
+Frechen	North Rhine-Westphalia	town	50.9096	6.8082	51080
+Ravensburg	Baden-Württemberg	town	47.7811	9.6125	50776
+Goslar	Lower Saxony	town	51.9060	10.4266	50681
+Emden	Lower Saxony	town	53.3671	7.2058	50535
+Ibbenbüren	North Rhine-Westphalia	town	52.2775	7.7151	50438
+Speyer	Rhineland-Palatinate	town	49.3166	8.4336	50284
+Elmshorn	Schleswig-Holstein	town	53.7532	9.6525	49948
+Peine	Lower Saxony	town	52.3209	10.2349	49810
+Rheda-Wiedenbrück	North Rhine-Westphalia	town	51.8428	8.2986	49722
+Cuxhaven	Lower Saxony	town	53.8688	8.6983	49697
+Lörrach	Baden-Württemberg	town	47.6121	7.6607	48307
+Bornheim	North Rhine-Westphalia	town	50.7628	6.9890	48300
+Bad Oeynhausen	North Rhine-Westphalia	town	52.2014	8.7981	48294
+Rodgau	Hesse	town	50.0177	8.8853	47946
+Dülmen	North Rhine-Westphalia	town	51.8284	7.2791	47479
+Soest	North Rhine-Westphalia	town	51.5725	8.1061	47460
+Rastatt	Baden-Württemberg	town	48.8585	8.2040	47110
+Herzogenrath	North Rhine-Westphalia	town	50.8685	6.0951	47054
+Frankenthal (Pfalz)	Rhineland-Palatinate	town	49.5353	8.3541	47002
+Hennef	North Rhine-Westphalia	town	50.7754	7.2848	46902	Hennef (Sieg)
+Schwerte	North Rhine-Westphalia	town	51.4455	7.5675	46763
+Böblingen	Baden-Württemberg	town	48.6850	9.0113	46714
+Landau in der Pfalz	Rhineland-Palatinate	town	49.1983	8.1123	46677
+Oberursel (Taunus)	Hesse	town	50.2033	8.5834	46545
+Heidenheim an der Brenz	Baden-Württemberg	town	48.6768	10.1529	46419
+Gotha	Thuringia	town	50.9495	10.7014	46030
+Gronau	North Rhine-Westphalia	town	52.2086	7.0264	45998
+Kamen	North Rhine-Westphalia	town	51.5918	7.6617	45931
+Freising	Bavaria	town	48.4008	11.7440	45857
+Melle	Lower Saxony	town	52.2008	8.3387	45844
+Alsdorf	North Rhine-Westphalia	town	50.8771	6.1621	45721
+Stade	Lower Saxony	town	53.5998	9.4754	45682
+Dachau	Bavaria	town	48.2595	11.4347	45621
+Singen (Hohentwiel)	Baden-Württemberg	town	47.7617	8.8349	45531
+Leonberg	Baden-Württemberg	town	48.8013	9.0150	45458
+Memmingen	Bavaria	town	47.9863	10.1808	45343
+Bünde	North Rhine-Westphalia	town	52.2005	8.5829	45189
+Neustadt am Rübenberge	Lower Saxony	town	52.5046	9.4617	45000
+Straubing	Bavaria	town	48.8820	12.5697	44741
+Hof	Bavaria	town	50.3187	11.9163	44522
+Fellbach	Baden-Württemberg	town	48.8145	9.2745	44403
+Lahr/Schwarzwald	Baden-Württemberg	town	48.3389	7.8711	44195
+Brühl	North Rhine-Westphalia	town	50.8291	6.9037	44029
+Erkrath	North Rhine-Westphalia	town	51.2210	6.9056	43639
+Rottenburg am Neckar	Baden-Württemberg	town	48.4770	8.9337	43615
+Pinneberg	Schleswig-Holstein	town	53.6615	9.7968	43603
+Amberg	Bavaria	town	49.4453	11.8582	43529
+Borken	North Rhine-Westphalia	town	51.8445	6.8583	43367
+Siegburg	North Rhine-Westphalia	town	50.7928	7.2071	43333
+Weinheim	Baden-Württemberg	town	49.5462	8.6717	43272
+Lehrte	Lower Saxony	town	52.3749	9.9749	43048
+Gifhorn	Lower Saxony	town	52.4882	10.5453	42993
+Aurich	Lower Saxony	town	53.4696	7.4824	42970
+Bruchsal	Baden-Württemberg	town	49.1241	8.5980	42911
+Erkelenz	North Rhine-Westphalia	town	51.0810	6.3161	42792
+Wismar	Mecklenburg-Vorpommern	town	53.8910	11.4648	42557
+Weiden in der Oberpfalz	Bavaria	town	49.6753	12.1632	42444
+Buchholz in der Nordheide	Lower Saxony	town	53.3333	9.8667	42276
+Eisenach	Thuringia	town	50.9747	10.3194	42250
+Bietigheim-Bissingen	Baden-Württemberg	town	48.9493	9.1364	42210
+Homburg	Saarland	town	49.3215	7.3409	42040
+Oranienburg	Brandenburg	town	52.7529	13.2458	42028
+Kaarst	North Rhine-Westphalia	town	51.2267	6.6194	42001
+Bitterfeld-Wolfen	Saxony-Anhalt	town	51.6425	12.3076	41816
+Kaufbeuren	Bavaria	town	47.8804	10.6222	41759
+Coburg	Bavaria	town	50.2582	10.9646	41405
+Nürtingen	Baden-Württemberg	town	48.6266	9.3365	41154
+Freiberg	Saxony	town	50.9169	13.3429	41031
+Heinsberg	North Rhine-Westphalia	town	51.0654	6.0984	40908
+Falkensee	Brandenburg	town	52.5606	13.0882	40900
+Neumarkt in der Oberpfalz	Bavaria	town	49.2800	11.4585	40808
+Nordhausen	Thuringia	town	51.5051	10.7925	40767
+Neu-Isenburg	Hesse	town	50.0464	8.6718	40751
+Lemgo	North Rhine-Westphalia	town	52.0281	8.9013	40717
+Wunstorf	Lower Saxony	town	52.4258	9.4294	40639
+Ansbach	Bavaria	town	49.3029	10.5722	40554
+Niederkassel	North Rhine-Westphalia	town	50.8137	7.0352	40506
+Schwabach	Bavaria	town	49.3291	11.0208	40428
+Laatzen	Lower Saxony	town	52.3078	9.8146	40254
+Buxtehude	Lower Saxony	town	53.4767	9.7004	40173
+Pirmasens	Rhineland-Palatinate	town	49.1997	7.6088	40101
+Monheim am Rhein	North Rhine-Westphalia	town	51.0909	6.8812	40098
+Halberstadt	Saxony-Anhalt	town	51.8953	11.0521	40000
+Königswinter	North Rhine-Westphalia	town	50.6740	7.1931	39976
+Weißenfels	Saxony-Anhalt	town	51.2000	11.9668	39918
+Bensheim	Hesse	town	49.6810	8.6228	39642
+Löhne	North Rhine-Westphalia	town	52.1990	8.7142	39512
+Freital	Saxony	town	51.0163	13.6530	39440
+Kirchheim unter Teck	Baden-Württemberg	town	48.6480	9.4510	39389
+Schorndorf	Baden-Württemberg	town	48.8055	9.5273	39323
+Ilmenau	Thuringia	town	50.6868	10.9142	39000
+Stendal	Saxony-Anhalt	town	52.6051	11.8594	38946
+Eberswalde	Brandenburg	town	52.8351	13.7997	38844
+Ettlingen	Baden-Württemberg	town	48.9414	8.4076	38819
+Hoyerswerda - Wojerecy	Saxony	town	51.4333	14.2501	38777
+Hückelhoven	North Rhine-Westphalia	town	51.0552	6.2247	38709
+Haltern am See	North Rhine-Westphalia	town	51.7430	7.1872	38686
+Erding	Bavaria	town	48.3064	11.9077	38644
+Germering	Bavaria	town	48.1374	11.3614	38478
+Völklingen	Saarland	town	49.2523	6.8595	38468
+Ahaus	North Rhine-Westphalia	town	52.0762	7.0049	38262
+Backnang	Baden-Württemberg	town	48.9468	9.4304	38184
+Mettmann	North Rhine-Westphalia	town	51.2528	6.9778	37867
+Saarlouis	Saarland	town	49.3165	6.7498	37667
+Würselen	North Rhine-Westphalia	town	50.8179	6.1341	37654
+Pirna	Saxony	town	50.9617	13.9387	37645
+Suhl	Thuringia	town	50.6087	10.6926	37300
+Sinsheim	Baden-Württemberg	town	49.2531	8.8770	37036
+Kamp-Lintfort	North Rhine-Westphalia	town	51.5018	6.5479	36973
+Warendorf	North Rhine-Westphalia	town	51.9532	7.9912	36886
+Deggendorf	Bavaria	town	48.8333	12.9620	36854
+Beckum	North Rhine-Westphalia	town	51.7555	8.0411	36815
+Schwäbisch Hall	Baden-Württemberg	town	49.1124	9.7371	36801
+Winsen (Luhe)	Lower Saxony	town	53.3636	10.2059	36754
+Coesfeld	North Rhine-Westphalia	town	51.9459	7.1691	36729
+Königs Wusterhausen	Brandenburg	town	52.2994	13.6244	36706
+Merseburg	Saxony-Anhalt	town	51.3564	11.9961	36392
+Voerde	North Rhine-Westphalia	town	51.5975	6.6812	36282
+Sankt Ingbert	Saarland	town	49.2788	7.1157	36254
+Meppen	Lower Saxony	town	52.6947	7.2910	35935
+Wesseling	North Rhine-Westphalia	town	50.8247	6.9811	35859
+Langen	Hesse	town	49.9915	8.6667	35845
+Emsdetten	North Rhine-Westphalia	town	52.1747	7.5302	35447
+Porta Westfalica	North Rhine-Westphalia	town	52.2394	8.9248	35374
+Greven	North Rhine-Westphalia	town	52.0929	7.6120	35278
+Bernau	Brandenburg	town	52.6787	13.5881	34866
+Steinfurt	North Rhine-Westphalia	town	52.1377	7.3581	34822
+Riesa	Saxony	town	51.3038	13.3088	34777
+Hemer	North Rhine-Westphalia	town	51.3854	7.7662	34678
+Lage	North Rhine-Westphalia	town	51.9914	8.7920	34671
+Fürstenfeldbruck	Bavaria	town	48.1795	11.2547	34648
+Kempen	North Rhine-Westphalia	town	51.3642	6.4195	34618
+Wermelskirchen	North Rhine-Westphalia	town	51.1406	7.2157	34472
+Papenburg	Lower Saxony	town	53.0773	7.4110	34440
+Dietzenbach	Hesse	town	50.0172	8.7843	34429
+Datteln	North Rhine-Westphalia	town	51.6515	7.3386	34332
+Kehl	Baden-Württemberg	town	48.5734	7.8114	34330
+Limburg an der Lahn	Hesse	town	50.3880	8.0635	34255
+Ahrensburg	Schleswig-Holstein	town	53.6737	10.2359	34201
+Zweibrücken	Rhineland-Palatinate	town	49.2487	7.3642	34084
+Leer (Ostfriesland)	Lower Saxony	town	53.2332	7.4568	34025
+Radebeul	Saxony	town	51.1000	13.6768	34008
+Uelzen	Lower Saxony	town	52.9650	10.5605	33991
+Jülich	North Rhine-Westphalia	town	50.9221	6.3611	33948
+Bernburg	Saxony-Anhalt	town	51.7940	11.7374	33879
+Tuttlingen	Baden-Württemberg	town	47.9844	8.8187	33394
+Balingen	Baden-Württemberg	town	48.2738	8.8558	33270
+Barsinghausen	Lower Saxony	town	52.3022	9.4624	33231
+Korschenbroich	North Rhine-Westphalia	town	51.1903	6.5144	33078
+Geldern	North Rhine-Westphalia	town	51.5170	6.3228	33064
+Goch	North Rhine-Westphalia	town	51.6756	6.1593	33063
+Crailsheim	Baden-Württemberg	town	49.1366	10.0720	32960
+Altenburg	Thuringia	town	50.9852	12.4341	32910
+Forchheim	Bavaria	town	49.7201	11.0579	32907
+Viernheim	Hesse	town	49.5401	8.5785	32884
+Naumburg (Saale)	Saxony-Anhalt	town	51.1526	11.8099	32804
+Cloppenburg	Lower Saxony	town	52.8461	8.0439	32600
+Stuhr	Lower Saxony	town	53.0274	8.7498	32556
+Lampertheim	Hesse	town	49.6239	8.4093	32400
+Seelze	Lower Saxony	town	52.3965	9.5943	32397
+Friedberg	Hesse	town	50.3366	8.7537	32348
+Wedel	Schleswig-Holstein	town	53.5810	9.7039	32289
+Rheinfelden (Baden)	Baden-Württemberg	town	47.5603	7.7868	32245
+Kornwestheim	Baden-Württemberg	town	48.8611	9.1874	32177
+Vechta	Lower Saxony	town	52.7311	8.2873	32104
+Achim	Lower Saxony	town	53.0121	9.0360	31923
+Geestland	Lower Saxony	town	53.6097	8.5944	31713
+Georgsmarienhütte	Lower Saxony	town	52.2000	8.0500	31616
+Burgdorf	Lower Saxony	town	52.4438	10.0078	31615
+Einbeck	Lower Saxony	town	51.8183	9.8670	31591
+Schönebeck (Elbe)	Saxony-Anhalt	town	52.0206	11.7383	31582
+Geesthacht	Schleswig-Holstein	town	53.4375	10.3678	31539
+Biberach an der Riß	Baden-Württemberg	town	48.0984	9.7900	31419
+Neuruppin	Brandenburg	town	52.9244	12.8093	31037
+Northeim	Lower Saxony	town	51.7057	10.0004	30973
+Fürstenwalde/Spree	Brandenburg	town	52.3580	14.0650	30967
+Gevelsberg	North Rhine-Westphalia	town	51.3207	7.3405	30949
+Weyhe	Lower Saxony	town	52.9821	8.8496	30920
+Kreuztal	North Rhine-Westphalia	town	50.9599	7.9896	30899
+Bad Hersfeld	Hesse	town	50.8604	9.6768	30846
+Delbrück	North Rhine-Westphalia	town	51.7649	8.5595	30828
+Nienburg/Weser	Lower Saxony	town	52.6386	9.2056	30677
+Rendsburg	Schleswig-Holstein	town	54.3003	9.6650	30633
+Rheinberg	North Rhine-Westphalia	town	51.5459	6.6014	30610
+Oer-Erkenschwick	North Rhine-Westphalia	town	51.6398	7.2606	30550
+Ganderkesee	Lower Saxony	town	53.0345	8.5451	30460
+Herrenberg	Baden-Württemberg	town	48.5964	8.8702	30373
+Köthen (Anhalt)	Saxony-Anhalt	town	51.7510	11.9737	30345
+Schwandorf	Bavaria	town	49.3304	12.1077	30239
+Eisenhüttenstadt	Brandenburg	town	52.1449	14.6294	30234
+Bramsche	Lower Saxony	town	52.4075	7.9792	30134
+Oelde	North Rhine-Westphalia	town	51.8261	8.1455	30129
+Emmerich on the Rhine	North Rhine-Westphalia	town	51.8322	6.2428	30105	Emmerich am Rhein
+Meschede	North Rhine-Westphalia	town	51.3436	8.2859	30103
+Walsrode	Lower Saxony	town	52.8625	9.5883	30100
+Werl	North Rhine-Westphalia	town	51.5533	7.9156	30061
+Höxter	North Rhine-Westphalia	town	51.7939	9.3489	30000
+Weil am Rhein	Baden-Württemberg	town	47.5933	7.6116	30000
+Haan	North Rhine-Westphalia	town	51.1955	7.0085	29985
+Osterholz-Scharmbeck	Lower Saxony	town	53.2282	8.7948	29942
+Ennepetal	North Rhine-Westphalia	town	51.2967	7.3693	29825
+Lohmar	North Rhine-Westphalia	town	50.8402	7.2127	29679
+Merzig	Saarland	town	49.4427	6.6375	29668
+Zeitz	Saxony-Anhalt	town	51.0492	12.1350	29557
+Güstrow	Mecklenburg-Vorpommern	town	53.7936	12.1765	29556
+Werne	North Rhine-Westphalia	town	51.6627	7.6355	29448
+Andernach	Rhineland-Palatinate	town	50.4392	7.4023	29416
+Vaihingen an der Enz	Baden-Württemberg	town	48.9321	8.9568	29350
+Friedberg	Bavaria	town	48.3552	10.9786	29339
+Springe	Lower Saxony	town	52.2099	9.5582	29301
+Sangerhausen	Saxony-Anhalt	town	51.4730	11.2982	29240
+Königsbrunn	Bavaria	town	48.2679	10.8884	29207
+Waltrop	North Rhine-Westphalia	town	51.6237	7.4010	28885
+Wangen im Allgäu	Baden-Württemberg	town	47.6857	9.8342	28784
+Baesweiler	North Rhine-Westphalia	town	50.9075	6.1826	28718
+Rietberg	North Rhine-Westphalia	town	51.8074	8.4287	28696
+Bretten	Baden-Württemberg	town	49.0366	8.7068	28589
+Bühl	Baden-Württemberg	town	48.6945	8.1344	28566
+Gaggenau	Baden-Württemberg	town	48.8030	8.3202	28546
+Schwelm	North Rhine-Westphalia	town	51.2841	7.2925	28537
+Winnenden	Baden-Württemberg	town	48.8761	9.3993	28373
+Olching	Bavaria	town	48.2078	11.3279	28347
+Idar-Oberstein	Rhineland-Palatinate	town	49.7107	7.3137	28323
+Neuburg an der Donau	Bavaria	town	48.7374	11.1786	28184
+Henstedt-Ulzburg	Schleswig-Holstein	town	53.7927	9.9808	28182
+Reinbek	Schleswig-Holstein	town	53.5099	10.2511	28146
+Emmendingen	Baden-Württemberg	town	48.1207	7.8510	28065
+Sundern	North Rhine-Westphalia	town	51.3298	8.0073	28022
+Grimma	Saxony	town	51.2366	12.7289	28000
+Mühlheim am Main	Hesse	town	50.1081	8.8467	28000
+Baunatal	Hesse	town	51.2551	9.4119	27929
+Aschersleben	Saxony-Anhalt	town	51.7560	11.4621	27793
+Rösrath	North Rhine-Westphalia	town	50.8964	7.1825	27792
+Geislingen an der Steige	Baden-Württemberg	town	48.6230	9.8357	27791
+Butzbach	Hesse	town	50.4177	8.6387	27757
+Meissen	Saxony	town	51.1631	13.4705	27736	Meißen
+Wegberg	North Rhine-Westphalia	town	51.1424	6.2777	27713
+Leichlingen	North Rhine-Westphalia	town	51.1060	7.0140	27646
+Kevelaer	North Rhine-Westphalia	town	51.5803	6.2456	27635
+Bad Neuenahr-Ahrweiler	Rhineland-Palatinate	town	50.5444	7.1187	27628
+Wetter (Ruhr)	North Rhine-Westphalia	town	51.3879	7.3952	27596
+Kulmbach	Bavaria	town	50.1071	11.4582	27592
+Griesheim	Hesse	town	49.8616	8.5762	27357
+Pfaffenhofen an der Ilm	Bavaria	town	48.5297	11.5085	27318
+Landsberg am Lech	Bavaria	town	48.0497	10.8769	27140
+Verden (Aller)	Lower Saxony	town	52.9219	9.2287	27117
+Leimen	Baden-Württemberg	town	49.3491	8.6910	27031
+Overath	North Rhine-Westphalia	town	50.9320	7.2839	27022
+Delitzsch	Saxony	town	51.5256	12.3429	26958
+Neukirchen-Vluyn	North Rhine-Westphalia	town	51.4414	6.5468	26846
+Rheinbach	North Rhine-Westphalia	town	50.6257	6.9491	26790
+Mechernich	North Rhine-Westphalia	town	50.5910	6.6525	26763
+Geilenkirchen	North Rhine-Westphalia	town	50.9636	6.1200	26626
+Strausberg	Brandenburg	town	52.5814	13.8834	26593
+Lauf an der Pegnitz	Bavaria	town	49.5118	11.2813	26515
+Hamminkeln	North Rhine-Westphalia	town	51.7307	6.5909	26369
+Unterschleißheim	Bavaria	town	48.2731	11.5703	26363
+Espelkamp	North Rhine-Westphalia	town	52.3778	8.6157	26350
+Schloß Holte-Stukenbrock	North Rhine-Westphalia	town	51.9017	8.6353	26318
+Nordenham	Lower Saxony	town	53.4974	8.4820	26262
+Wiesloch	Baden-Württemberg	town	49.2943	8.6987	26122
+Garmisch-Partenkirchen	Bavaria	town	47.4924	11.0963	26102
+Mühlacker	Baden-Württemberg	town	48.9467	8.8413	26093
+Lübbecke	North Rhine-Westphalia	town	52.3027	8.6183	26027
+Zirndorf	Bavaria	town	49.4458	10.9560	25957
+Horb am Neckar	Baden-Württemberg	town	48.4448	8.6915	25935
+Lennestadt	North Rhine-Westphalia	town	51.1246	8.0569	25908
+Sankt Wendel	Saarland	town	49.4670	7.1696	25890
+Friedrichsdorf	Hesse	town	50.2621	8.6249	25871
+Herzogenaurach	Bavaria	town	49.5690	10.8820	25835
+Hennigsdorf	Brandenburg	town	52.6376	13.2057	25800
+Neckarsulm	Baden-Württemberg	town	49.1917	9.2249	25754
+Helmstedt	Lower Saxony	town	52.2277	11.0105	25739
+Idstein	Hesse	town	50.2147	8.2902	25736
+Olpe	North Rhine-Westphalia	town	51.0295	7.8435	25714
+Rottweil	Baden-Württemberg	town	48.1678	8.6270	25701
+Plettenberg	North Rhine-Westphalia	town	51.2137	7.8746	25684
+Bingen	Rhineland-Palatinate	town	49.9675	7.8944	25659
+Bingen am Rhein	Rhineland-Palatinate	town	49.9675	7.8944	25659
+Meiningen	Thuringia	town	50.5676	10.4153	25582
+Harsewinkel	North Rhine-Westphalia	town	51.9617	8.2252	25575
+Selm	North Rhine-Westphalia	town	51.7006	7.4686	25553
+Brilon	North Rhine-Westphalia	town	51.3956	8.5678	25499
+Zittau	Saxony	town	50.8961	14.8065	25499
+Petershagen	North Rhine-Westphalia	town	52.3757	8.9668	25451
+Heiligenhaus	North Rhine-Westphalia	town	51.3266	6.9710	25419
+Rinteln	Lower Saxony	town	52.1874	9.0805	25187
+Rudolstadt	Thuringia	town	50.7206	11.3402	25115
+Quedlinburg	Saxony-Anhalt	town	51.7855	11.1520	25055
+Wiehl	North Rhine-Westphalia	town	50.9478	7.5530	25047
+Saalfeld/Saale	Thuringia	town	50.6479	11.3610	25041
+Hohen Neuendorf	Brandenburg	town	52.6733	13.2807	25001
+Ronnenberg	Lower Saxony	town	52.3167	9.6532	25000
+Schmallenberg	North Rhine-Westphalia	town	51.1526	8.2836	25000
+Glauchau	Saxony	town	50.8199	12.5398	24990
+Sprockhövel	North Rhine-Westphalia	town	51.3666	7.2486	24989
+Verl	North Rhine-Westphalia	town	51.8830	8.5093	24947
+Weingarten	Baden-Württemberg	town	47.8075	9.6431	24940
+Geretsried	Bavaria	town	47.8647	11.4794	24892
+Norden	Lower Saxony	town	53.5942	7.2067	24887
+Pfungstadt	Hesse	town	49.7943	8.5877	24885
+Schleswig	Schleswig-Holstein	town	54.5185	9.5653	24846
+Bad Honnef	North Rhine-Westphalia	town	50.6449	7.2273	24845
+Bad Oldesloe	Schleswig-Holstein	town	53.8097	10.3734	24841
+Hachenburg	Rhineland-Palatinate	town	50.6679	7.7856	24827
+Ehingen (Donau)	Baden-Württemberg	town	48.2828	9.7262	24786
+Mosbach	Baden-Württemberg	town	49.3521	9.1460	24726
+Achern	Baden-Württemberg	town	48.6300	8.0736	24618
+Ellwangen	Baden-Württemberg	town	48.9616	10.1320	24589	Ellwangen (Jagst)
+Senftenberg - Zły Komorow	Brandenburg	town	51.5192	14.0047	24558
+Salzkotten	North Rhine-Westphalia	town	51.6718	8.6069	24544
+Rathenow	Brandenburg	town	52.6064	12.3382	24387
+Attendorn	North Rhine-Westphalia	town	51.1251	7.9011	24336
+Ingelheim am Rhein	Rhineland-Palatinate	town	49.9753	8.0547	24283
+Salzwedel	Saxony-Anhalt	town	52.8528	11.1540	24282
+Ditzingen	Baden-Württemberg	town	48.8264	9.0658	24272
+Lutherstadt Eisleben	Saxony-Anhalt	town	51.5283	11.5466	24198
+Ludwigsfelde	Brandenburg	town	52.3016	13.2610	24168
+Limbach-Oberfrohna	Saxony	town	50.8608	12.7545	24107
+Lüdinghausen	North Rhine-Westphalia	town	51.7718	7.4446	24053
+Markkleeberg	Saxony	town	51.2786	12.3719	24020
+Wertheim	Baden-Württemberg	town	49.7600	9.5167	24008
+Übach-Palenberg	North Rhine-Westphalia	town	50.9214	6.1129	23948
+Hann. Münden	Lower Saxony	town	51.4162	9.6550	23825
+Dillenburg	Hesse	town	50.7521	8.3157	23728
+Freudenstadt	Baden-Württemberg	town	48.4638	8.4112	23690
+Syke	Lower Saxony	town	52.9131	8.8199	23666
+Meckenheim	North Rhine-Westphalia	town	50.6257	7.0216	23628
+Varel	Lower Saxony	town	53.3958	8.1372	23554
+Unterhaching	Bavaria	town	48.0662	11.6102	23217
+Gelnhausen	Hesse	town	50.2024	9.1874	23208
+Sehnde	Lower Saxony	town	52.3144	9.9647	23181
+Werdau	Saxony	town	50.7361	12.3764	23146
+Starnberg	Bavaria	town	47.9987	11.3411	23115
+Haren (Ems)	Lower Saxony	town	52.7906	7.2400	23090
+Haar	Bavaria	town	48.1096	11.7265	23056
+Bad Harzburg	Lower Saxony	town	51.8803	10.5644	23053
+Netphen	North Rhine-Westphalia	town	50.9126	8.1026	23051
+Blieskastel	Saarland	town	49.2371	7.2599	23020
+Weilheim in Oberbayern	Bavaria	town	47.8395	11.1416	23000
+Neheim	North Rhine-Westphalia	town	51.4530	7.9608	22980
+Friesoythe	Lower Saxony	town	53.0206	7.8592	22945
+Staßfurt	Saxony-Anhalt	town	51.8514	11.5929	22900
+Bad Soden am Taunus	Hesse	town	50.1517	8.4900	22871
+Wallenhorst	Lower Saxony	town	52.3506	8.0156	22860
+Bedburg	North Rhine-Westphalia	town	50.9972	6.5768	22846
+Öhringen	Baden-Württemberg	town	49.2005	9.5024	22811
+Büdingen	Hesse	town	50.2972	9.0991	22808
+Neuwulmstorf	Lower Saxony	town	53.4682	9.7917	22800
+Vreden	North Rhine-Westphalia	town	52.0359	6.8236	22758
+Cleves	North Rhine-Westphalia	town	51.7896	6.1376	22643	Kleve
+Herdecke	North Rhine-Westphalia	town	51.4001	7.4330	22572
+Überlingen	Baden-Württemberg	town	47.7664	9.1605	22572
+Jüchen	North Rhine-Westphalia	town	51.1017	6.5037	22556
+Rastede	Lower Saxony	town	53.2467	8.2019	22531
+Waldkraiburg	Bavaria	town	48.2062	12.4022	22525
+Bad Mergentheim	Baden-Württemberg	town	49.4908	9.7732	22505
+Heide	Schleswig-Holstein	town	54.1949	9.0928	22467
+Husum	Schleswig-Holstein	town	54.4854	9.0538	22430
+Ilsede	Lower Saxony	town	52.2602	10.2155	22424
+Burg	Saxony-Anhalt	town	52.2706	11.8588	22406
+Calw	Baden-Württemberg	town	48.7143	8.7398	22374
+Senden	Bavaria	town	48.3252	10.0471	22332
+Osterode am Harz	Lower Saxony	town	51.7278	10.2508	22317
+Annaberg-Buchholz	Saxony	town	50.5789	13.0106	22248
+Vaterstetten	Bavaria	town	48.1058	11.7710	22087
+Radevormwald	North Rhine-Westphalia	town	51.2029	7.3571	22025
+St. Tönis	North Rhine-Westphalia	town	51.3211	6.4926	22000
+Waghäusel	Baden-Württemberg	town	49.2486	8.5163	22000
+Lengerich	North Rhine-Westphalia	town	52.1885	7.8504	21978
+Zerbst/Anhalt	Saxony-Anhalt	town	51.9640	12.0855	21975
+Westerstede	Lower Saxony	town	53.2575	7.9273	21919
+Rees	North Rhine-Westphalia	town	51.7581	6.3957	21892
+Metzingen	Baden-Württemberg	town	48.5397	9.2831	21889
+Neusäß	Bavaria	town	48.3929	10.8355	21858
+Apolda	Thuringia	town	51.0228	11.5130	21738
+Coswig	Saxony	town	51.1267	13.5784	21727
+Gersthofen	Bavaria	town	48.4248	10.8779	21685
+Bad Kissingen	Bavaria	town	50.1999	10.0767	21650
+Waren (Müritz)	Mecklenburg-Vorpommern	town	53.5156	12.6851	21637
+Stadthagen	Lower Saxony	town	52.3290	9.2053	21594
+Eckernförde	Schleswig-Holstein	town	54.4716	9.8375	21573
+Büren	North Rhine-Westphalia	town	51.5525	8.5592	21548
+Haßloch	Rhineland-Palatinate	town	49.3630	8.2566	21527
+Sonthofen	Bavaria	town	47.5135	10.2819	21500
+Aichach	Bavaria	town	48.4591	11.1310	21488
+Wipperfürth	North Rhine-Westphalia	town	51.1155	7.3879	21481
+Donaueschingen	Baden-Württemberg	town	47.9534	8.4959	21434
+Stadtallendorf	Hesse	town	50.8252	9.0292	21407
+Crimmitschau	Saxony	town	50.8162	12.3867	21392
+Edewecht	Lower Saxony	town	53.1284	7.9855	21291
+Nagold	Baden-Württemberg	town	48.5512	8.7235	21241
+Seligenstadt	Hesse	town	50.0347	8.9594	21226
+Borna	Saxony	town	51.1242	12.4999	21211
+Xanten	North Rhine-Westphalia	town	51.6615	6.4543	21186
+Wildeshausen	Lower Saxony	town	52.8971	8.4364	21171
+Halle (Westf.)	North Rhine-Westphalia	town	52.0604	8.3616	21167
+Schwetzingen	Baden-Württemberg	town	49.3833	8.5735	21147
+Soltau	Lower Saxony	town	52.9844	9.8399	21120
+Hockenheim	Baden-Württemberg	town	49.3189	8.5475	21108
+Herborn	Hesse	town	50.6820	8.2852	21083
+Lindlar	North Rhine-Westphalia	town	51.0186	7.3780	21038
+Günzburg	Bavaria	town	48.4555	10.2766	21028
+Wülfrath	North Rhine-Westphalia	town	51.2819	7.0328	20946
+Traunreut	Bavaria	town	47.9623	12.5924	20935
+Eppingen	Baden-Württemberg	town	49.1369	8.9096	20919
+Dingolfing	Bavaria	town	48.6301	12.4977	20890
+Ottobrunn	Bavaria	town	48.0648	11.6648	20784
+Versmold	North Rhine-Westphalia	town	52.0417	8.1494	20753
+Schramberg	Baden-Württemberg	town	48.2255	8.3852	20716
+Fröndenberg/Ruhr	North Rhine-Westphalia	town	51.4739	7.7655	20705
+Waldkirch	Baden-Württemberg	town	48.0939	7.9610	20638
+Steinhagen	North Rhine-Westphalia	town	51.9996	8.3836	20614
+Geseke	North Rhine-Westphalia	town	51.6395	8.5126	20573
+Nidderau	Hesse	town	50.2290	8.8762	20556
+Meinerzhagen	North Rhine-Westphalia	town	51.1063	7.6409	20554
+Duderstadt	Lower Saxony	town	51.5124	10.2611	20553
+Nördlingen	Bavaria	town	48.8511	10.4884	20546
+Döbeln	Saxony	town	51.1167	13.1167	20527
+Puchheim	Bavaria	town	48.1705	11.3526	20524
+Tettnang	Baden-Württemberg	town	47.6716	9.5891	20520
+Bruchköbel	Hesse	town	50.1845	8.9369	20512
+Mühldorf a. Inn	Bavaria	town	48.2405	12.5251	20500
+Kitzingen	Bavaria	town	49.7381	10.1601	20449
+Neustrelitz	Mecklenburg-Vorpommern	town	53.3617	13.0630	20426
+Mössingen	Baden-Württemberg	town	48.4069	9.0603	20416
+Kirchhellen	North Rhine-Westphalia	town	51.6037	6.9201	20398
+Neu Wulmstorf	Lower Saxony	town	53.4682	9.7917	20384
+Wittmund	Lower Saxony	town	53.5793	7.7815	20363
+Nottuln	North Rhine-Westphalia	town	51.9297	7.3533	20358
+Uetze	Lower Saxony	town	52.4644	10.2024	20333
+Schwanewede	Lower Saxony	town	53.2255	8.5943	20329
+Ochtrup	North Rhine-Westphalia	town	52.2102	7.1888	20267
+Senden	North Rhine-Westphalia	town	51.8550	7.4883	20267
+Bad Schwartau	Schleswig-Holstein	town	53.9196	10.6979	20264
+Reichshof	North Rhine-Westphalia	town	50.9508	7.6911	20232
+Enger	North Rhine-Westphalia	town	52.1394	8.5589	20228
+Laupheim	Baden-Württemberg	town	48.2301	9.8837	20213
+Germersheim	Rhineland-Palatinate	town	49.2223	8.3666	20201
+Bad Rappenau	Baden-Württemberg	town	49.2393	9.1013	20193
+Schortens	Lower Saxony	town	53.5366	7.9467	20191
+Luckenwalde	Brandenburg	town	52.0902	13.1742	20185
+Dillingen/Saar	Saarland	town	49.3553	6.7243	20183
+Lichtenfels	Bavaria	town	50.1462	11.0638	20169
+Lilienthal	Lower Saxony	town	53.1414	8.9068	20148
+Panketal	Brandenburg	town	52.6480	13.5412	20131
+Burgwedel	Lower Saxony	town	52.5000	9.8667	20123
+Kürten	North Rhine-Westphalia	town	51.0540	7.2613	20116
+Gauting	Bavaria	town	48.0668	11.3803	20097
+Kaltenkirchen	Schleswig-Holstein	town	53.8372	9.9615	20080
+Rheinstetten	Baden-Württemberg	town	48.9685	8.3097	20074
+Quickborn	Schleswig-Holstein	town	53.7329	9.9029	20042
+Hiddenhausen	North Rhine-Westphalia	town	52.1531	8.6395	20013
+Stadtlohn	North Rhine-Westphalia	town	51.9928	6.9173	20005
+Greiz	Thuringia	town	50.6478	12.1735	20000
+Großenhain	Saxony	town	51.2912	13.5317	20000
+Holzminden	Lower Saxony	town	51.8288	9.4467	20000
+Traunstein	Bavaria	town	47.8695	12.6485	20000
+Zülpich	North Rhine-Westphalia	town	50.6922	6.6473	20000
+Torgau	Saxony	town	51.5581	13.0047	19992
+Marsberg	North Rhine-Westphalia	town	51.4602	8.8552	19908
+Eislingen/Fils	Baden-Württemberg	town	48.6987	9.7065	19840
+Kleinmachnow	Brandenburg	town	52.4064	13.2237	19777
+Wittlich	Rhineland-Palatinate	town	49.9850	6.8884	19740
+Oberkirch	Baden-Württemberg	town	48.5309	8.0787	19665
+Selb	Bavaria	town	50.1696	12.1309	19615
+Bad Waldsee	Baden-Württemberg	town	47.9209	9.7543	19596
+Donauwörth	Bavaria	town	48.7180	10.7807	19590
+Wolfratshausen	Bavaria	town	47.9105	11.4266	19589
+Neunkirchen-Seelscheid	North Rhine-Westphalia	town	50.8545	7.3295	19546
+Teltow	Brandenburg	town	52.3806	13.2685	19541
+Wenden	North Rhine-Westphalia	town	50.9691	7.8733	19528
+Ennigerloh	North Rhine-Westphalia	town	51.8359	8.0256	19526
+Hörstel	North Rhine-Westphalia	town	52.2974	7.5862	19491
+Lebach	Saarland	town	49.4132	6.9091	19388
+Seesen	Lower Saxony	town	51.8906	10.1704	19386
+Schifferstadt	Rhineland-Palatinate	town	49.3865	8.3714	19277
+Bad Berleburg	North Rhine-Westphalia	town	51.0478	8.3918	19236
+Engelskirchen	North Rhine-Westphalia	town	50.9873	7.4084	19211
+Haiger	Hesse	town	50.7753	8.2129	19210
+Haldensleben	Saxony-Anhalt	town	52.2911	11.4133	19188
+Bückeburg	Lower Saxony	town	52.2611	9.0489	19182
+Dillingen an der Donau	Bavaria	town	48.5772	10.4944	19149
+Gerlingen	Baden-Württemberg	town	48.7984	9.0624	19068
+Rhede	North Rhine-Westphalia	town	51.8363	6.6961	19051
+Giengen an der Brenz	Baden-Württemberg	town	48.6208	10.2442	19018
+Telgte	North Rhine-Westphalia	town	51.9835	7.7849	18996
+Alfeld (Leine)	Lower Saxony	town	51.9869	9.8253	18974
+Prenzlau	Brandenburg	town	53.3167	13.8666	18970
+Vlotho	North Rhine-Westphalia	town	52.1665	8.8619	18970
+Bad Pyrmont	Lower Saxony	town	51.9851	9.2435	18909
+Reichenbach	Saxony	town	50.6200	12.2993	18879
+Waldbröl	North Rhine-Westphalia	town	50.8752	7.6159	18872
+Bergneustadt	North Rhine-Westphalia	town	51.0207	7.6491	18835
+Bad Dürkheim	Rhineland-Palatinate	town	49.4633	8.1705	18830
+Mayen	Rhineland-Palatinate	town	50.3284	7.2215	18818
+Püttlingen	Saarland	town	49.2873	6.8828	18748
+Schwarzenberg/Erzgebirge	Saxony	town	50.5382	12.7827	18747
+Hechingen	Baden-Württemberg	town	48.3525	8.9642	18741
+Windeck	North Rhine-Westphalia	town	50.7977	7.5746	18724
+Schneverdingen	Lower Saxony	town	53.1188	9.7873	18723
+Bremervörde	Lower Saxony	town	53.4850	9.1362	18701
+Renningen	Baden-Württemberg	town	48.7648	8.9347	18700
+Schenefeld	Schleswig-Holstein	town	53.6003	9.8364	18672
+Vilshofen an der Donau	Bavaria	town	48.6338	13.1868	18654
+Hemmingen	Lower Saxony	town	52.3212	9.7455	18644
+Bad Friedrichshall	Baden-Württemberg	town	49.2280	9.2101	18615
+Eitorf	North Rhine-Westphalia	town	50.7710	7.4504	18585
+Weißenburg in Bayern	Bavaria	town	49.0306	10.9719	18578
+Mölln	Schleswig-Holstein	town	53.6289	10.6880	18520
+Buchen (Odenwald)	Baden-Württemberg	town	49.5219	9.3251	18506
+Alzenau	Bavaria	town	50.0859	9.0814	18500
+Marktoberdorf	Bavaria	town	47.7781	10.6189	18487
+Uetersen	Schleswig-Holstein	town	53.6852	9.6698	18478
+Müllheim im Markgräflerland	Baden-Württemberg	town	47.8100	7.6257	18454
+Weil der Stadt	Baden-Württemberg	town	48.7501	8.8707	18415
+Heusenstamm	Hesse	town	50.0538	8.8236	18401
+Gilching	Bavaria	town	48.1140	11.2922	18388
+Glinde	Schleswig-Holstein	town	53.5411	10.2136	18376
+Bad Driburg	North Rhine-Westphalia	town	51.7366	9.0175	18338
+Radeberg	Saxony	town	51.1151	13.9175	18338
+Kronberg im Taunus	Hesse	town	50.1796	8.5086	18255
+Sarstedt	Lower Saxony	town	52.2340	9.8534	18237
+Freilassing	Bavaria	town	47.8410	12.9824	18233
+Bad Tölz	Bavaria	town	47.7610	11.5596	18185
+Sulzbach-Rosenberg	Bavaria	town	49.4992	11.7470	18139
+Wörth am Rhein	Rhineland-Palatinate	town	49.0543	8.2667	18123
+Hessisch Oldendorf	Lower Saxony	town	52.1698	9.2507	18114
+Burscheid	North Rhine-Westphalia	town	51.0825	7.1212	18108
+Marktredwitz	Bavaria	town	50.0010	12.0856	18087
+Werdohl	North Rhine-Westphalia	town	51.2577	7.7642	18073
+Kolbermoor	Bavaria	town	47.8557	12.0596	18065
+Sindorf	North Rhine-Westphalia	town	50.9077	6.6721	18050
+Auerbach/Vogtland	Saxony	town	50.5088	12.4002	18000
+Bönen	North Rhine-Westphalia	town	51.5981	7.7589	17980
+Halstenbek	Schleswig-Holstein	town	53.6333	9.8500	17961
+Schkeuditz	Saxony	town	51.3939	12.2209	17908
+Freudenberg	North Rhine-Westphalia	town	50.8984	7.8774	17873
+Frankenberg, Hesse	Hesse	town	51.0772	8.7908	17855	Frankenberg (Eder)
+Munster	Lower Saxony	town	52.9878	10.0860	17845
+Bexbach	Saarland	town	49.3473	7.2549	17757
+Taufkirchen	Bavaria	town	48.0460	11.6152	17724
+Burghausen	Bavaria	town	48.1589	12.8329	17715
+Vellmar	Hesse	town	51.3622	9.4692	17663
+Garching bei München	Bavaria	town	48.2514	11.6510	17656
+Bad Aibling	Bavaria	town	47.8640	12.0098	17633
+Konz	Rhineland-Palatinate	town	49.6985	6.5736	17628
+Zossen	Brandenburg	town	52.2159	13.4489	17600
+Pfullingen	Baden-Württemberg	town	48.4657	9.2255	17584
+Lahnstein	Rhineland-Palatinate	town	50.3090	7.6045	17573
+Alzey	Rhineland-Palatinate	town	49.7454	8.1130	17516
+Bad Reichenhall	Bavaria	town	47.7223	12.8761	17513
+Vechelde	Lower Saxony	town	52.2609	10.3694	17464
+Trossingen	Baden-Württemberg	town	48.0751	8.6363	17463
+Bad Krozingen	Baden-Württemberg	town	47.9159	7.7000	17448
+Nümbrecht	North Rhine-Westphalia	town	50.9034	7.5409	17429
+Moosburg an der Isar	Bavaria	town	48.4667	11.9333	17363
+Altena	North Rhine-Westphalia	town	51.2990	7.6735	17339
+Aue	Saxony	town	50.5870	12.6993	17326
+Bad Münder	Lower Saxony	town	52.1953	9.4634	17325
+Nidda	Hesse	town	50.4267	9.0286	17314
+Oerlinghausen	North Rhine-Westphalia	town	51.9604	8.6639	17228
+Oberasbach	Bavaria	town	49.4303	10.9676	17183
+Wassenberg	North Rhine-Westphalia	town	51.1007	6.1561	17182
+Guben	Brandenburg	town	51.9503	14.7154	17174
+Sinzig	Rhineland-Palatinate	town	50.5452	7.2491	17135
+Parchim	Mecklenburg-Vorpommern	town	53.4258	11.8475	17129
+Rennerod	Rhineland-Palatinate	town	50.6144	8.0915	17120
+Holzwickede	North Rhine-Westphalia	town	51.5007	7.6186	17081
+Eilenburg	Saxony	town	51.4587	12.6344	17072
+Kreuzau	North Rhine-Westphalia	town	50.7468	6.4893	17071
+Ribnitz-Damgarten	Mecklenburg-Vorpommern	town	54.2474	12.4609	17053
+Eltville am Rhein	Hesse	town	50.0220	8.1044	17031
+Schönefeld	Brandenburg	town	52.3885	13.5048	17017
+Cham	Bavaria	town	49.2178	12.6664	17013
+Bad Saulgau	Baden-Württemberg	town	48.0158	9.5010	17011
+Wurzen	Saxony	town	51.3710	12.7411	16992
+Eutin	Schleswig-Holstein	town	54.1365	10.6159	16948
+Wittenberge	Brandenburg	town	52.9984	11.7507	16925
+Babenhausen	Hesse	town	49.9562	8.9460	16920
+Kamenz - Kamjenc	Saxony	town	51.2701	14.0949	16918
+Gescher	North Rhine-Westphalia	town	51.9569	7.0039	16887
+Bad Salzungen	Thuringia	town	50.8123	10.2321	16868
+Kronach	Bavaria	town	50.2405	11.3244	16808
+Illertissen	Bavaria	town	48.2229	10.1053	16775
+Hünfeld	Hesse	town	50.6555	9.7765	16748
+Königstein im Taunus	Hesse	town	50.1951	8.4628	16744
+Kirchlengern	North Rhine-Westphalia	town	52.1983	8.6440	16719
+Kirchhain	Hesse	town	50.8398	8.9153	16683
+Bad Säckingen	Baden-Württemberg	town	47.5530	7.9489	16673
+Bendorf	Rhineland-Palatinate	town	50.4238	7.5733	16636
+Nauen	Brandenburg	town	52.6061	12.8773	16616
+Bobingen	Bavaria	town	48.2688	10.8338	16574
+Stockelsdorf	Schleswig-Holstein	town	53.8982	10.6438	16543
+Diepholz	Lower Saxony	town	52.6101	8.3694	16542
+Brakel	North Rhine-Westphalia	town	51.7169	9.1842	16535
+Wardenburg	Lower Saxony	town	53.0645	8.1925	16484
+Finsterwalde	Brandenburg	town	51.6315	13.7074	16409
+Heidenau	Saxony	town	50.9736	13.8754	16405
+Damme	Lower Saxony	town	52.5213	8.1958	16397
+Reinheim	Hesse	town	49.8365	8.8238	16385
+Sulzbach/Saar	Saarland	town	49.2996	7.0614	16294
+Schmelz	Saarland	town	49.4424	6.8525	16264
+Gunzenhausen	Bavaria	town	49.1147	10.7546	16222
+Halver	North Rhine-Westphalia	town	51.1874	7.4987	16218
+Stockach	Baden-Württemberg	town	47.8531	9.0135	16182
+Bad Neustadt an der Saale	Bavaria	town	50.3226	10.2165	16179
+Schrobenhausen	Bavaria	town	48.5613	11.2654	16172
+Hövelhof	North Rhine-Westphalia	town	51.8204	8.6588	16144
+Kierspe	North Rhine-Westphalia	town	51.1278	7.6007	16116
+Penzberg	Bavaria	town	47.7519	11.3763	16092
+Remagen	Rhineland-Palatinate	town	50.5792	7.2287	16036
+Freiberg am Neckar	Baden-Württemberg	town	48.9345	9.1923	16024
+Großostheim	Bavaria	town	49.9133	9.0685	16000
+Hude (Oldenburg)	Lower Saxony	town	53.1132	8.4561	16000
+Poing	Bavaria	town	48.1667	11.8037	16000
+Beckingen	Saarland	town	49.3877	6.7041	15999
+Bargteheide	Schleswig-Holstein	town	53.7280	10.2618	15987
+Gehrden	Lower Saxony	town	52.3135	9.6008	15985
+Marbach am Neckar	Baden-Württemberg	town	48.9402	9.2564	15985
+Rahden	North Rhine-Westphalia	town	52.4333	8.6167	15974
+Frankenberg/Sachsen	Saxony	town	50.9110	13.0331	15945
+Bruckmühl	Bavaria	town	47.8828	11.9146	15878
+Hettstedt	Saxony-Anhalt	town	51.6500	11.5000	15855
+Wadern	Saarland	town	49.5410	6.8889	15850
+Ebersbach an der Fils	Baden-Württemberg	town	48.7149	9.5259	15835
+Baiersbronn	Baden-Württemberg	town	48.5070	8.3720	15826
+Losheim am See	Saarland	town	49.5082	6.7447	15821
+Preetz	Schleswig-Holstein	town	54.2359	10.2818	15807
+Holzkirchen	Bavaria	town	47.8772	11.7016	15804
+Schiffweiler	Saarland	town	49.3704	7.1294	15754
+Weener	Lower Saxony	town	53.1646	7.3536	15714
+Spenge	North Rhine-Westphalia	town	52.1419	8.4830	15707
+Bad Essen	Lower Saxony	town	52.3196	8.3441	15668
+Königslutter am Elm	Lower Saxony	town	52.2499	10.8172	15666
+Erwitte	North Rhine-Westphalia	town	51.6143	8.3397	15663
+Oschatz	Saxony	town	51.2980	13.1081	15662
+Kelheim	Bavaria	town	48.9185	11.8723	15648
+Schneeberg	Saxony	town	50.5951	12.6417	15625
+Ahrensfelde	Brandenburg	town	52.5782	13.5739	15612
+Sigmaringen	Baden-Württemberg	town	48.0869	9.2165	15593
+Simmerath	North Rhine-Westphalia	town	50.6072	6.3005	15592
+Wendlingen am Neckar	Baden-Württemberg	town	48.6728	9.3838	15554
+Löbau	Saxony	town	51.0947	14.6692	15531
+Bassum	Lower Saxony	town	52.8496	8.7284	15529
+Mainburg	Bavaria	town	48.6410	11.7864	15517
+Alsfeld	Hesse	town	50.7652	9.3014	15500
+Dieburg	Hesse	town	49.8982	8.8396	15500
+Brüggen	North Rhine-Westphalia	town	51.2431	6.1812	15469
+Eberbach	Baden-Württemberg	town	49.4635	8.9855	15448
+Clausthal-Zellerfeld	Lower Saxony	town	51.8070	10.3364	15413
+Oyten	Lower Saxony	town	53.0594	9.0189	15413
+Straelen	North Rhine-Westphalia	town	51.4439	6.2694	15401
+Bürstadt	Hesse	town	49.6532	8.4747	15354
+Bad Laasphe	North Rhine-Westphalia	town	50.9271	8.4124	15347
+Bad Bentheim	Lower Saxony	town	52.3026	7.1605	15311
+Odenthal	North Rhine-Westphalia	town	51.0327	7.1172	15258
+Bitburg	Rhineland-Palatinate	town	49.9733	6.5249	15228
+Neustadt bei Coburg	Bavaria	town	50.3273	11.1240	15227
+Ismaning	Bavaria	town	48.2242	11.6715	15221
+Boppard	Rhineland-Palatinate	town	50.2313	7.5886	15181
+Markranstädt	Saxony	town	51.3026	12.2205	15153
+Bad Bramstedt	Schleswig-Holstein	town	53.9167	9.8833	15149
+Brake (Unterweser)	Lower Saxony	town	53.3256	8.4806	15149
+Blaustein	Baden-Württemberg	town	48.4159	9.9188	15113
+Hückeswagen	North Rhine-Westphalia	town	51.1505	7.3414	15102
+Landsberg	Saxony-Anhalt	town	51.5254	12.1624	15068
+Ascheberg	North Rhine-Westphalia	town	51.7887	7.6197	15052
+Lohr am Main	Bavaria	town	49.9948	9.5738	15012
+Blomberg	North Rhine-Westphalia	town	51.9434	9.0968	15000
+Hilchenbach	North Rhine-Westphalia	town	50.9936	8.1074	14993
+Hohenstein-Ernstthal	Saxony	town	50.8011	12.7099	14950
+Mittweida	Saxony	town	50.9855	12.9810	14946
+Olsberg	North Rhine-Westphalia	town	51.3551	8.4893	14931
+Künzelsau	Baden-Württemberg	town	49.2804	9.6902	14925
+Bad Lippspringe	North Rhine-Westphalia	town	51.7833	8.8167	14922
+Schriesheim	Baden-Württemberg	town	49.4752	8.6611	14897
+Schwarzenbek	Schleswig-Holstein	town	53.5031	10.4786	14864
+Drensteinfurt	North Rhine-Westphalia	town	51.7973	7.7418	14823
+Karlstadt	Bavaria	town	49.9614	9.7642	14810
+Landau an der Isar	Bavaria	town	48.6700	12.6912	14776
+Grefrath	North Rhine-Westphalia	town	51.3361	6.3437	14760
+Stadtbergen	Bavaria	town	48.3666	10.8443	14749
+Langwedel	Lower Saxony	town	52.9760	9.1911	14716
+Oberndorf am Neckar	Baden-Württemberg	town	48.2909	8.5711	14693
+Groß-Zimmern	Hesse	town	49.8865	8.8015	14691
+Winterberg	North Rhine-Westphalia	town	51.1933	8.5334	14687
+Ottweiler	Saarland	town	49.4030	7.1631	14680
+Walldorf	Baden-Württemberg	town	49.3033	8.6432	14663
+Wittstock/Dosse	Brandenburg	town	53.1630	12.4869	14631
+Lengede	Lower Saxony	town	52.2057	10.3104	14625
+Neu-Anspach	Hesse	town	50.2963	8.5066	14619
+Wennigsen (Deister)	Lower Saxony	town	52.2763	9.5672	14598
+Dippoldiswalde	Saxony	town	50.8950	13.6633	14564
+Pocking	Bavaria	town	48.4015	13.3108	14560
+Bad Salzdetfurth	Lower Saxony	town	52.0595	10.0065	14527
+Riegelsberg	Saarland	town	49.3023	6.9454	14514
+Münsingen	Baden-Württemberg	town	48.4129	9.4948	14497
+Markgröningen	Baden-Württemberg	town	48.9051	9.0808	14483
+Breisach am Rhein	Baden-Württemberg	town	48.0291	7.5806	14464
+Rellingen	Schleswig-Holstein	town	53.6512	9.8299	14437
+Kalkar	North Rhine-Westphalia	town	51.7389	6.2928	14389
+Bovenden	Lower Saxony	town	51.5869	9.9266	14376
+Uslar	Lower Saxony	town	51.6589	9.6348	14376
+Zeven	Lower Saxony	town	53.2954	9.2816	14376
+Brühl	Baden-Württemberg	town	49.3953	8.5340	14375
+Taucha	Saxony	town	51.3800	12.4936	14364
+Jessen (Elster)	Saxony-Anhalt	town	51.7931	12.9591	14360
+Eppelheim	Baden-Württemberg	town	49.4019	8.6284	14345
+Niedernhausen	Hesse	town	50.1732	8.2931	14345
+Wiefelstede	Lower Saxony	town	53.2559	8.1150	14335
+Bergen auf Rügen	Mecklenburg-Vorpommern	town	54.4173	13.4306	14328
+Bad Camberg	Hesse	town	50.3056	8.2805	14324
+Markdorf	Baden-Württemberg	town	47.7206	9.3917	14318
+Gernsbach	Baden-Württemberg	town	48.7636	8.3380	14307
+Bissendorf	Lower Saxony	town	52.2356	8.1688	14299
+Sandhausen	Baden-Württemberg	town	49.3424	8.6595	14292
+Murrhardt	Baden-Württemberg	town	48.9798	9.5795	14248
+Langenau	Baden-Württemberg	town	48.4996	10.1211	14244
+Mindelheim	Bavaria	town	48.0464	10.4882	14232
+Neckargemünd	Baden-Württemberg	town	49.3954	8.7966	14221
+Lohfelden	Hesse	town	51.2723	9.5535	14220
+Eckental	Bavaria	town	49.5765	11.2059	14154
+Füssen	Bavaria	town	47.5676	10.6993	14139
+Pegnitz	Bavaria	town	49.7565	11.5409	14137
+Aßlar	Hesse	town	50.6092	8.4476	14099
+Grafing	Bavaria	town	48.0454	11.9661	14096	Grafing bei München
+Burglengenfeld	Bavaria	town	49.2071	12.0400	14086
+Wolgast	Mecklenburg-Vorpommern	town	54.0536	13.7758	14055
+Dorfen	Bavaria	town	48.2728	12.1505	14052
+Stein	Bavaria	town	49.4142	11.0153	14025
+Abensberg	Bavaria	town	48.8332	11.8571	14000
+Lauchhammer	Brandenburg	town	51.4978	13.7401	14000
+Lobberich	North Rhine-Westphalia	town	51.3062	6.2763	14000
+Meerane	Saxony	town	50.8428	12.4582	14000
+Ritterhude	Lower Saxony	town	53.1886	8.7521	13997
+Wulfen	North Rhine-Westphalia	town	51.7243	7.0220	13975
+Schmölln	Thuringia	town	50.8971	12.3520	13953
+Uhingen	Baden-Württemberg	town	48.7042	9.5856	13931
+Bad Wörishofen	Bavaria	town	48.0048	10.5926	13925
+Steinheim	North Rhine-Westphalia	town	51.8660	9.0943	13907
+Pattensen	Lower Saxony	town	52.2636	9.7607	13885
+Schwentinental	Schleswig-Holstein	town	54.2900	10.2254	13873
+Beverungen	North Rhine-Westphalia	town	51.6677	9.3759	13859
+Hilpoltstein	Bavaria	town	49.1894	11.1921	13852
+Jever	Lower Saxony	town	53.5736	7.9021	13829
+Ratzeburg	Schleswig-Holstein	town	53.7011	10.7743	13785
+Wiesmoor	Lower Saxony	town	53.4114	7.7309	13768
+Usingen	Hesse	town	50.3508	8.5232	13743
+Wilsdruff	Saxony	town	51.0524	13.5363	13710
+Plochingen	Baden-Württemberg	town	48.7112	9.4185	13689
+Templin	Brandenburg	town	53.1193	13.5006	13681
+Neustadt an der Donau	Bavaria	town	48.8093	11.7638	13670
+Meckenbeuren	Baden-Württemberg	town	47.6999	9.5606	13651
+Schermbeck	North Rhine-Westphalia	town	51.6926	6.8702	13633
+Angermünde	Brandenburg	town	53.0173	13.9981	13600
+Belm	Lower Saxony	town	52.3029	8.1247	13581
+Schöningen	Lower Saxony	town	52.1388	10.9671	13570
+Langenselbold	Hesse	town	50.1781	9.0433	13553
+Haßfurt	Bavaria	town	50.0319	10.5066	13539
+Preußisch Oldendorf	North Rhine-Westphalia	town	52.3048	8.4972	13536
+Marienheide	North Rhine-Westphalia	town	51.0833	7.5318	13514
+Ergolding	Bavaria	town	48.5763	12.1715	13511
+Bergen	Lower Saxony	town	52.8074	9.9628	13491
+Neubiberg	Bavaria	town	48.0770	11.6615	13480
+Marienberg	Saxony	town	50.6507	13.1632	13478
+Oberhaching	Bavaria	town	48.0262	11.5962	13462
+Frohburg	Saxony	town	51.0567	12.5577	13438
+Zeulenroda	Thuringia	town	50.6487	11.9795	13433
+Genthin	Saxony-Anhalt	town	52.4064	12.1562	13416
+Langelsheim	Lower Saxony	town	51.9357	10.3297	13366
+Langelsheim (Innenstadt)	Lower Saxony	town	51.9357	10.3297	13366
+Hösbach	Bavaria	town	50.0040	9.2024	13359
+Feucht	Bavaria	town	49.3753	11.2158	13357
+Tostedt	Lower Saxony	town	53.2826	9.7124	13323
+Denzlingen	Baden-Württemberg	town	48.0669	7.8863	13318
+Grünstadt	Rhineland-Palatinate	town	49.5654	8.1635	13288
+Schleiden	North Rhine-Westphalia	town	50.5286	6.4762	13272
+Bohmte	Lower Saxony	town	52.3667	8.3135	13267
+Bad Dürrheim	Baden-Württemberg	town	48.0222	8.5300	13260
+Holzgerlingen	Baden-Württemberg	town	48.6392	9.0116	13258
+Neutraubling	Bavaria	town	48.9926	12.1991	13255
+Weißenhorn	Bavaria	town	48.3045	10.1601	13252
+Erbach	Baden-Württemberg	town	48.3275	9.8914	13224
+Sendenhorst	North Rhine-Westphalia	town	51.8444	7.8274	13222
+Pfullendorf	Baden-Württemberg	town	47.9243	9.2560	13214
+Hagen am Teutoburger Wald	Lower Saxony	town	52.1971	7.9792	13208
+Tauberbischofsheim	Baden-Württemberg	town	49.6230	9.6627	13176
+Lotte	North Rhine-Westphalia	town	52.2752	7.9159	13160
+Höchstadt an der Aisch	Bavaria	town	49.7036	10.8047	13158
+Schwabmünchen	Bavaria	town	48.1805	10.7578	13153
+Schöneiche bei Berlin	Brandenburg	town	52.4783	13.6972	13145
+Herzberg	Lower Saxony	town	51.6565	10.3428	13140	Herzberg am Harz
+Herbrechtingen	Baden-Württemberg	town	48.6227	10.1762	13128
+Rödental	Bavaria	town	50.2960	11.0432	13116
+Eggenfelden	Bavaria	town	48.4032	12.7626	13090
+Löningen	Lower Saxony	town	52.7363	7.7571	13088
+Biedenkopf	Hesse	town	50.9196	8.5377	13087
+St. Georgen im Schwarzwald	Baden-Württemberg	town	48.1258	8.3330	13086
+Rosbach vor der Höhe	Hesse	town	50.2991	8.6967	13084
+Vöhringen	Bavaria	town	48.2833	10.0833	13084
+Roding	Bavaria	town	49.1964	12.5167	13060
+Gräfelfing	Bavaria	town	48.1212	11.4300	13058
+Kirchhundem	North Rhine-Westphalia	town	51.0865	8.0894	13051
+Lichtenstein/Sachsen	Saxony	town	50.7556	12.6346	13017
+Kirchheim bei München	Bavaria	town	48.1806	11.7530	13000
+Burladingen	Baden-Württemberg	town	48.2893	9.1135	12999
+Neustadt in Sachsen	Saxony	town	51.0249	14.2141	12976
+Jüterbog	Brandenburg	town	51.9960	13.0749	12961
+Anklam	Mecklenburg-Vorpommern	town	53.8561	13.6881	12930
+Möckern	Saxony-Anhalt	town	52.1406	11.9526	12930
+Coswig (Anhalt)	Saxony-Anhalt	town	51.8847	12.4563	12917
+Thale	Saxony-Anhalt	town	51.7528	11.0377	12903
+Liblar	North Rhine-Westphalia	town	50.8123	6.8174	12900
+Barsbüttel	Schleswig-Holstein	town	53.5664	10.1654	12899
+Tornesch	Schleswig-Holstein	town	53.6959	9.7115	12876
+Asperg	Baden-Württemberg	town	48.9059	9.1351	12842
+Dinklage	Lower Saxony	town	52.6629	8.1224	12815
+Bad Urach	Baden-Württemberg	town	48.4938	9.3979	12807
+Brunsbüttel	Schleswig-Holstein	town	53.8972	9.1395	12758
+Lorsch	Hesse	town	49.6547	8.5683	12752
+Sulingen	Lower Saxony	town	52.6828	8.8019	12742
+Krumbach (Schwaben)	Bavaria	town	48.2431	10.3631	12729
+Scheeßel	Lower Saxony	town	53.1668	9.4841	12728
+Winsen (Aller)	Lower Saxony	town	52.6799	9.9114	12720
+Markt Schwaben	Bavaria	town	48.1901	11.8689	12703
+Mering	Bavaria	town	48.2678	10.9869	12676
+Wickede (Ruhr)	North Rhine-Westphalia	town	51.4960	7.8696	12658
+Sulz am Neckar	Baden-Württemberg	town	48.3617	8.6314	12638
+Östringen	Baden-Württemberg	town	49.2187	8.7102	12627
+Altötting	Bavaria	town	48.2268	12.6758	12613
+Hirschaid	Bavaria	town	49.8166	10.9898	12586
+Monschau	North Rhine-Westphalia	town	50.5545	6.2408	12577
+Montabaur	Rhineland-Palatinate	town	50.4362	7.8302	12558
+Philippsburg	Baden-Württemberg	town	49.2367	8.4547	12558
+Haselünne	Lower Saxony	town	52.6719	7.4831	12543
+Quakenbrück	Lower Saxony	town	52.6757	7.9567	12534
+Gladenbach	Hesse	town	50.7814	8.5789	12533
+Zella-Mehlis	Thuringia	town	50.6561	10.6640	12532
+Mettlach	Saarland	town	49.4904	6.5942	12531
+Gaildorf	Baden-Württemberg	town	49.0003	9.7699	12527
+Twistringen	Lower Saxony	town	52.7993	8.6421	12518
+Peißenberg	Bavaria	town	47.7997	11.0655	12516
+Harsefeld	Lower Saxony	town	53.4532	9.5027	12500
+Hungen	Hesse	town	50.4696	8.9171	12500
+Manching	Bavaria	town	48.7171	11.4941	12500
+Waltershausen	Thuringia	town	50.8977	10.5036	12500
+Rosdorf	Lower Saxony	town	51.5052	9.8984	12485
+Neustadt an der Aisch	Bavaria	town	49.5800	10.6088	12479
+Hersbruck	Bavaria	town	49.5086	11.4285	12470
+Mutterstadt	Rhineland-Palatinate	town	49.4422	8.3542	12456
+Wasserburg am Inn	Bavaria	town	48.0615	12.2200	12439
+Neuenrade	North Rhine-Westphalia	town	51.2831	7.7830	12424
+Wernau (Neckar)	Baden-Württemberg	town	48.6889	9.4211	12418
+Burgstädt	Saxony	town	50.9200	12.8057	12412
+Spaichingen	Baden-Württemberg	town	48.0731	8.7392	12409
+Hauzenberg	Bavaria	town	48.6516	13.6237	12408
+Bad Freienwalde (Oder)	Brandenburg	town	52.7875	14.0301	12403
+Plattling	Bavaria	town	48.7767	12.8734	12401
+Murnau am Staffelsee	Bavaria	town	47.6779	11.2012	12395
+Wittingen	Lower Saxony	town	52.7289	10.7357	12383
+Altenstadt	Hesse	town	50.2849	8.9568	12363
+Hemsbach	Baden-Württemberg	town	49.5920	8.6460	12329
+Mömbris	Bavaria	town	50.0691	9.1660	12320
+Bopfingen	Baden-Württemberg	town	48.8578	10.3523	12299
+Bad Wünnenberg	North Rhine-Westphalia	town	51.5169	8.6987	12298
+Regen	Bavaria	town	48.9701	13.1263	12298
+Hagenow	Mecklenburg-Vorpommern	town	53.4306	11.1905	12295
+Feuchtwangen	Bavaria	town	49.1679	10.3313	12293
+Roth	Bavaria	town	49.2459	11.0909	12292
+Waldbronn	Baden-Württemberg	town	48.9293	8.4719	12284
+Balve	North Rhine-Westphalia	town	51.3326	7.8671	12230
+Stahnsdorf	Brandenburg	town	52.3870	13.2077	12216
+Stollberg	Saxony	town	50.7088	12.7763	12200
+Kronshagen	Schleswig-Holstein	town	54.3316	10.0851	12195
+Pößneck	Thuringia	town	50.6947	11.5953	12148
+Steinheim an der Murr	Baden-Württemberg	town	48.9652	9.2789	12122
+Tamm	Baden-Württemberg	town	48.9204	9.1158	12112
+Bad Windsheim	Bavaria	town	49.5023	10.4176	12102
+Ludwigslust	Mecklenburg-Vorpommern	town	53.3300	11.4994	12095
+Gaimersheim	Bavaria	town	48.8085	11.3700	12086
+Perleberg	Brandenburg	town	53.0763	11.8628	12046
+Bad Lauterberg im Harz	Lower Saxony	town	51.6314	10.4707	12023
+Schongau	Bavaria	town	47.8119	10.8972	12023
+Beelitz	Brandenburg	town	52.2288	12.9569	12000
+Buchloe	Bavaria	town	48.0374	10.7283	11983
+Ettenheim	Baden-Württemberg	town	48.2552	7.8135	11950
+Havixbeck	North Rhine-Westphalia	town	51.9751	7.4136	11945
+Schalksmühle	North Rhine-Westphalia	town	51.2412	7.5289	11944
+Zschopau	Saxony	town	50.7470	13.0696	11939
+Olfen	North Rhine-Westphalia	town	51.7076	7.3788	11930
+Hammelburg	Bavaria	town	50.1152	9.8904	11925
+Zwönitz	Saxony	town	50.6301	12.8132	11905
+Pritzwalk	Brandenburg	town	53.1493	12.1762	11879
+Walldürn	Baden-Württemberg	town	49.5833	9.3667	11848
+Blaubeuren	Baden-Württemberg	town	48.4121	9.7847	11845
+Pfarrkirchen	Bavaria	town	48.4320	12.9386	11816
+Weinsberg	Baden-Württemberg	town	49.1504	9.2865	11812
+Bad Fallingbostel	Lower Saxony	town	52.8654	9.6930	11808
+Oberderdingen	Baden-Württemberg	town	49.0627	8.8021	11804
+Besigheim	Baden-Württemberg	town	48.9996	9.1418	11797
+Röthenbach an der Pegnitz	Bavaria	town	49.4850	11.2475	11792
+Bad Doberan	Mecklenburg-Vorpommern	town	54.1059	11.9026	11785
+Harrislee	Schleswig-Holstein	town	54.8047	9.3915	11779
+Bad Iburg	Lower Saxony	town	52.1544	8.0448	11733
+Neuenburg am Rhein	Baden-Württemberg	town	47.8156	7.5628	11710
+Lechenich	North Rhine-Westphalia	town	50.8001	6.7653	11700
+Peiting	Bavaria	town	47.7960	10.9229	11678
+Zetel	Lower Saxony	town	53.4159	7.9705	11677
+Lauenburg/Elbe	Schleswig-Holstein	town	53.3790	10.5514	11671
+Scharbeutz	Schleswig-Holstein	town	54.0266	10.7559	11668
+Hildburghausen	Thuringia	town	50.4266	10.7300	11660
+Dinkelsbühl	Bavaria	town	49.0692	10.3194	11657
+Erkner	Brandenburg	town	52.4260	13.7543	11641
+Dossenheim	Baden-Württemberg	town	49.4492	8.6732	11616
+Braunfels	Hesse	town	50.5017	8.4013	11561
+Flöha	Saxony	town	50.8503	13.0772	11561
+Bad Dürrenberg	Saxony-Anhalt	town	51.2999	12.0665	11534
+Bad Schwalbach	Hesse	town	50.1335	8.0487	11532
+Eisenberg	Thuringia	town	50.9691	11.8961	11532
+Gundelfingen	Baden-Württemberg	town	48.0425	7.8672	11527
+Ochsenfurt	Bavaria	town	49.6643	10.0648	11522
+Münchberg	Bavaria	town	50.1911	11.7914	11521
+Ladenburg	Baden-Württemberg	town	49.4724	8.6106	11520
+Raesfeld	North Rhine-Westphalia	town	51.7694	6.8382	11514
+Schüttorf	Lower Saxony	town	52.3216	7.2221	11507
+Morsbach	North Rhine-Westphalia	town	50.8643	7.7283	11506
+Miesbach	Bavaria	town	47.7900	11.8335	11500
+Wolmirstedt	Saxony-Anhalt	town	52.2485	11.6267	11477
+Velten	Brandenburg	town	52.6882	13.1776	11475
+Egelsbach	Hesse	town	49.9668	8.6659	11452
+Burgthann	Bavaria	town	49.3570	11.3170	11436
+Vilsbiburg	Bavaria	town	48.4485	12.3558	11426
+Dassel	Lower Saxony	town	51.8020	9.6900	11409
+Bad Belzig	Brandenburg	town	52.1406	12.5866	11407
+Billerbeck	North Rhine-Westphalia	town	51.9774	7.2909	11406
+Gardelegen	Saxony-Anhalt	town	52.5269	11.3927	11400
+Braunsbedra	Saxony-Anhalt	town	51.2841	11.8855	11399
+Demmin	Mecklenburg-Vorpommern	town	53.9070	13.0328	11393
+Geisenheim	Hesse	town	50.0392	7.9415	11369
+Oberschleißheim	Bavaria	town	48.2549	11.5546	11353
+Bockenem	Lower Saxony	town	52.0111	10.1331	11349
+Osterhofen	Bavaria	town	48.7020	13.0201	11334
+Calbe (Saale)	Saxony-Anhalt	town	51.9034	11.7761	11319
+Wilkau-Haßlau	Saxony	town	50.6750	12.5116	11304
+Rothenburg ob der Tauber	Bavaria	town	49.3772	10.1790	11273
+Welzheim	Baden-Württemberg	town	48.8749	9.6347	11257
+Handewitt	Schleswig-Holstein	town	54.7675	9.3257	11250
+Bad Nenndorf	Lower Saxony	town	52.3355	9.3771	11214
+Aerzen	Lower Saxony	town	52.0496	9.2638	11204
+Altensteig	Baden-Württemberg	town	48.5852	8.6015	11180
+Bestwig	North Rhine-Westphalia	town	51.3610	8.4006	11171
+Morbach	Rhineland-Palatinate	town	49.8105	7.1230	11162
+Lorch	Baden-Württemberg	town	48.7982	9.6899	11149
+Lauffen am Neckar	Baden-Württemberg	town	49.0761	9.1507	11138
+Ebersberg	Bavaria	town	48.0783	11.9694	11132
+Meitingen	Bavaria	town	48.5455	10.8523	11121
+Kemberg	Saxony-Anhalt	town	51.7736	12.6359	11111
+Gengenbach	Baden-Württemberg	town	48.4035	8.0153	11086
+Grünwald	Bavaria	town	48.0486	11.5301	11086
+Schkopau	Saxony-Anhalt	town	51.3903	11.9854	11023
+Diez	Rhineland-Palatinate	town	50.3694	8.0175	11011
+Hermsdorf	Thuringia	town	50.8984	11.8551	11000
+Raubling	Bavaria	town	47.7893	12.1100	11000
+Schleusingen	Thuringia	town	50.5417	10.7670	11000
+Trostberg	Bavaria	town	48.0321	12.5654	11000
+Waldshut	Baden-Württemberg	town	47.6227	8.2125	11000
+Werther (Westf.)	North Rhine-Westphalia	town	52.0856	8.4279	11000
+Schwaigern	Baden-Württemberg	town	49.1414	9.0571	10998
+Zehdenick	Brandenburg	town	52.9795	13.3349	10974
+Laichingen	Baden-Württemberg	town	48.4897	9.6861	10968
+Oelsnitz	Saxony	town	50.7224	12.6989	10954
+Wolnzach	Bavaria	town	48.6030	11.6270	10942
+Haigerloch	Baden-Württemberg	town	48.3675	8.7985	10935
+Eningen unter Achalm	Baden-Württemberg	town	48.4864	9.2584	10890
+Bad Malente-Gremsmühlen	Schleswig-Holstein	town	54.1708	10.5593	10877
+Hüsten	North Rhine-Westphalia	town	51.4287	7.9916	10853
+Brand-Erbisdorf	Saxony	town	50.8705	13.3248	10840
+Donzdorf	Baden-Württemberg	town	48.6866	9.8111	10800
+Herbolzheim	Baden-Württemberg	town	48.2213	7.7778	10783
+Glückstadt	Schleswig-Holstein	town	53.7879	9.4238	10779
+Salzhemmendorf	Lower Saxony	town	52.0670	9.5851	10755
+Lauingen (Donau)	Bavaria	town	48.5711	10.4305	10736
+Boizenburg/Elbe	Mecklenburg-Vorpommern	town	53.3751	10.7232	10731
+Schwieberdingen	Baden-Württemberg	town	48.8750	9.0778	10720
+Visselhövede	Lower Saxony	town	52.9850	9.5778	10707
+Burgkirchen an der Alz	Bavaria	town	48.1677	12.7308	10690
+Steinbach (Taunus)	Hesse	town	50.1674	8.5720	10665
+Bad Staffelstein	Bavaria	town	50.1028	10.9992	10662
+Bischofswerda	Saxony	town	51.1278	14.1796	10648
+Grevesmühlen	Mecklenburg-Vorpommern	town	53.8645	11.1899	10594
+Barmstedt	Schleswig-Holstein	town	53.7889	9.7704	10542
+Maxhütte-Haidhof	Bavaria	town	49.1987	12.0960	10513
+Prien am Chiemsee	Bavaria	town	47.8542	12.3455	10512
+Meßstetten	Baden-Württemberg	town	48.1806	8.9619	10472
+Planegg	Bavaria	town	48.1037	11.4220	10459
+Osterburg	Saxony-Anhalt	town	52.7899	11.7526	10458	Osterburg (Altmark)
+Waldkirchen	Bavaria	town	48.7300	13.6016	10456
+Querfurt	Saxony-Anhalt	town	51.3787	11.5974	10454
+Kirchlinteln	Lower Saxony	town	52.9390	9.3150	10446
+Langenzenn	Bavaria	town	49.4946	10.7949	10443
+Dissen am Teutoburger Wald	Lower Saxony	town	52.1154	8.2036	10440
+Leingarten	Baden-Württemberg	town	49.1434	9.1241	10429
+Mülheim-Kärlich	Rhineland-Palatinate	town	50.3869	7.4975	10416
+Herxheim bei Landau/Pfalz	Rhineland-Palatinate	town	49.1463	8.2156	10397
+Weilheim an der Teck	Baden-Württemberg	town	48.6154	9.5383	10397
+Bad Wildbad	Baden-Württemberg	town	48.7502	8.5503	10393
+Riedlingen	Baden-Württemberg	town	48.1534	9.4749	10384
+Büdelsdorf	Schleswig-Holstein	town	54.3164	9.6711	10371
+Höhenkirchen-Siegertsbrunn	Bavaria	town	48.0198	11.7206	10368
+Gemünden am Main	Bavaria	town	50.0565	9.6899	10290
+Rödinghausen	North Rhine-Westphalia	town	52.2532	8.4817	10266
+Olbernhau	Saxony	town	50.6564	13.3452	10261
+Dießen am Ammersee	Bavaria	town	47.9478	11.1050	10239
+Erlenbach am Main	Bavaria	town	49.8046	9.1595	10235
+Friedrichsthal	Saarland	town	49.3219	7.0964	10232
+Diedorf	Bavaria	town	48.3546	10.7776	10229
+Engen	Baden-Württemberg	town	47.8532	8.7704	10226
+Herrsching am Ammersee	Bavaria	town	47.9993	11.1748	10206
+Mengen	Baden-Württemberg	town	48.0499	9.3321	10175
+Niesky	Saxony	town	51.2921	14.8251	10168
+Höchst im Odenwald	Hesse	town	49.7891	8.9790	10165
+Cadolzburg	Bavaria	town	49.4591	10.8564	10160
+Wunsiedel	Bavaria	town	50.0373	12.0027	10154
+Bleicherode	Thuringia	town	51.4401	10.5727	10151
+Süßen	Baden-Württemberg	town	48.6827	9.7586	10137
+Rutesheim	Baden-Württemberg	town	48.8081	8.9453	10112
+Roßtal	Bavaria	town	49.3978	10.8849	10102
+Wildau	Brandenburg	town	52.3214	13.6349	10093
+Gommern	Saxony-Anhalt	town	52.0739	11.8307	10090
+Lenggries	Bavaria	town	47.6832	11.5764	10077
+Pasewalk	Mecklenburg-Vorpommern	town	53.5054	13.9889	10047
+Heubach	Baden-Württemberg	town	48.7889	9.9346	10041
+Kirchzarten	Baden-Württemberg	town	47.9651	7.9573	10030
+Werlte	Lower Saxony	town	52.8519	7.6764	10007
+Aulendorf	Baden-Württemberg	town	47.9528	9.6409	10001
+Betzdorf	Rhineland-Palatinate	town	50.7880	7.8724	10000
+Bogen	Bavaria	town	48.9083	12.7185	10000
+Kaldenkirchen	North Rhine-Westphalia	town	51.3207	6.1979	10000
+Lügde	North Rhine-Westphalia	town	51.9088	9.2716	10000
+Ottendorf-Okrilla	Saxony	town	51.1827	13.8361	10000
+Waldniel	North Rhine-Westphalia	town	51.2130	6.2730	10000
+Penig	Saxony	town	50.9332	12.7076	9968
+Meuselwitz	Thuringia	town	51.0475	12.2975	9954
+Blumberg	Baden-Württemberg	town	47.8401	8.5341	9948
+Bad Gandersheim	Lower Saxony	town	51.8705	10.0298	9946
+Hohenmölsen	Saxony-Anhalt	town	51.1574	12.0982	9941
+Wildberg	Baden-Württemberg	town	48.6233	8.7471	9941
+Rehau	Bavaria	town	50.2481	12.0345	9929
+Fürstenau	Lower Saxony	town	52.5168	7.6750	9928
+Kirchberg	Saxony	town	50.6227	12.5261	9895
+Kaufering	Bavaria	town	48.0871	10.8605	9880
+Bad König	Hesse	town	49.7435	9.0262	9861
+Kappeln	Schleswig-Holstein	town	54.6642	9.9318	9840
+Goldbach	Bavaria	town	49.9989	9.1828	9823
+Borgentreich	North Rhine-Westphalia	town	51.5702	9.2363	9796
+Oldenburg in Holstein	Schleswig-Holstein	town	54.2923	10.8810	9794
+Simbach am Inn	Bavaria	town	48.2663	13.0280	9781
+Eisenberg (Pfalz)	Rhineland-Palatinate	town	49.5589	8.0732	9777
+Laubach	Hesse	town	50.5431	9.0349	9775
+Lößnitz	Saxony	town	50.6211	12.7308	9736
+Dörverden	Lower Saxony	town	52.8472	9.2299	9721
+Tangermünde	Saxony-Anhalt	town	52.5431	11.9723	9714
+Geisenfeld	Bavaria	town	48.6842	11.6134	9704
+Markt Indersdorf	Bavaria	town	48.3614	11.3743	9693
+Worpswede	Lower Saxony	town	53.2230	8.9283	9687
+Barntrup	North Rhine-Westphalia	town	51.9909	9.1128	9646
+Brandis	Saxony	town	51.3347	12.6089	9618
+Grimmen	Mecklenburg-Vorpommern	town	54.1129	13.0430	9606
+Lüchow	Lower Saxony	town	52.9685	11.1574	9588
+Ostercappeln	Lower Saxony	town	52.3448	8.2268	9566
+Luckau	Brandenburg	town	51.8524	13.7150	9533
+Neustadt (Hessen)	Hesse	town	50.8811	9.0897	9521
+Neuenstadt am Kocher	Baden-Württemberg	town	49.2362	9.3293	9517
+Tutzing	Bavaria	town	47.9086	11.2798	9506
+Zwiesel	Bavaria	town	49.0130	13.2308	9502
+Schmitten im Taunus	Hesse	town	50.2703	8.4426	9487
+Bad Liebenwerda	Brandenburg	town	51.5158	13.3927	9486
+Sassnitz	Mecklenburg-Vorpommern	town	54.5167	13.6441	9481
+Lauta	Saxony	town	51.4550	14.0950	9476
+Gnarrenburg	Lower Saxony	town	53.3844	9.0026	9473
+Helmbrechts	Bavaria	town	50.2350	11.7163	9470
+Tecklenburg	North Rhine-Westphalia	town	52.2202	7.8134	9461
+Volkach	Bavaria	town	49.8657	10.2262	9444
+Bleckede	Lower Saxony	town	53.2933	10.7300	9420
+Zörbig	Saxony-Anhalt	town	51.6291	12.1175	9417
+Heilsbronn	Bavaria	town	49.3375	10.7890	9413
+Bad Orb	Hesse	town	50.2268	9.3479	9395
+Großhansdorf	Schleswig-Holstein	town	53.6636	10.2836	9394
+Wahlstedt	Schleswig-Holstein	town	53.9529	10.2121	9391
+Höhr-Grenzhausen	Rhineland-Palatinate	town	50.4389	7.6704	9346
+Eslohe	North Rhine-Westphalia	town	51.2547	8.1714	9342
+Bad Breisig	Rhineland-Palatinate	town	50.5098	7.2984	9341
+Höchberg	Bavaria	town	49.7818	9.8787	9329
+Neuenhaus	Lower Saxony	town	52.5000	6.9667	9329
+Storkow (Mark)	Brandenburg	town	52.2058	13.9050	9300
+Heiligenhafen	Schleswig-Holstein	town	54.3717	10.9809	9283
+Taufkirchen (Vils)	Bavaria	town	48.3442	12.1311	9265
+Trebbin	Brandenburg	town	52.2150	13.2140	9250
+Breckerfeld	North Rhine-Westphalia	town	51.2603	7.4668	9229
+Neustadt an der Orla	Thuringia	town	50.7364	11.7458	9198
+Elsfleth	Lower Saxony	town	53.2357	8.4571	9195
+Niebüll	Schleswig-Holstein	town	54.7869	8.8256	9183
+Bad Schmiedeberg	Saxony-Anhalt	town	51.6884	12.7409	9162
+Herzberg (Elster)	Brandenburg	town	51.6924	13.2359	9161
+Kyritz	Brandenburg	town	52.9431	12.3967	9152
+Falkenstein/Vogtland	Saxony	town	50.4773	12.3692	9150
+Neustadt	Baden-Württemberg	town	47.9168	8.2107	9150
+Warstein	North Rhine-Westphalia	town	51.4458	8.3537	9117
+Auerbach in der Oberpfalz	Bavaria	town	49.6926	11.6303	9115
+Teisendorf	Bavaria	town	47.8490	12.8218	9115
+Mittenwalde	Brandenburg	town	52.2642	13.5361	9104
+Endingen am Kaiserstuhl	Baden-Württemberg	town	48.1411	7.7031	9098
+Kenzingen	Baden-Württemberg	town	48.1918	7.7689	9098
+Freystadt	Bavaria	town	49.1990	11.3286	9089
+Mansfeld	Saxony-Anhalt	town	51.5929	11.4529	9089
+Klingenthal	Saxony	town	50.3581	12.4679	9078
+Westerland	Schleswig-Holstein	town	54.9065	8.3072	9078
+Hainichen	Saxony	town	50.9726	13.1230	9038
+Laufenburg (Baden)	Baden-Württemberg	town	47.5672	8.0599	9029
+Bad Ems	Rhineland-Palatinate	town	50.3352	7.7129	9010
+Furtwangen	Baden-Württemberg	town	48.0512	8.2074	9004
+Furtwangen im Schwarzwald	Baden-Württemberg	town	48.0512	8.2074	9004
+Fehrbellin	Brandenburg	town	52.8142	12.7652	9000
+Gerstungen	Thuringia	town	50.9364	10.2024	9000
+Schleiz	Thuringia	town	50.5590	11.8040	9000
+Bad Liebenzell	Baden-Württemberg	town	48.7713	8.7321	8996
+Mücheln (Geiseltal)	Saxony-Anhalt	town	51.3016	11.8039	8994
+Ochsenhausen	Baden-Württemberg	town	48.0711	9.9512	8985
+Essen (Oldenburg)	Lower Saxony	town	52.7221	7.9356	8958
+Landstuhl	Rhineland-Palatinate	town	49.4143	7.5722	8956
+Furth im Wald	Bavaria	town	49.3082	12.8453	8953
+Elsenfeld	Bavaria	town	49.8473	9.1619	8947
+Plön	Schleswig-Holstein	town	54.1581	10.4177	8943
+Barby	Saxony-Anhalt	town	51.9666	11.8860	8900
+Tiengen	Baden-Württemberg	town	47.6352	8.2769	8900
+Wertingen	Bavaria	town	48.5620	10.6826	8871
+Leinefelde	Thuringia	town	51.3878	10.3213	8857
+Bad Bevensen	Lower Saxony	town	53.0800	10.5811	8852
+Ueckermünde	Mecklenburg-Vorpommern	town	53.7371	14.0459	8846
+Bruchhausen-Vilsen	Lower Saxony	town	52.8289	8.9889	8837
+Zwenkau	Saxony	town	51.2183	12.3242	8829
+Borgholzhausen	North Rhine-Westphalia	town	52.1007	8.3024	8818
+Biblis	Hesse	town	49.6927	8.4217	8814
+Dörentrup	North Rhine-Westphalia	town	52.0408	9.0034	8786
+Elze	Lower Saxony	town	52.1190	9.7370	8767
+Doberlug-Kirchhain	Brandenburg	town	51.6220	13.5660	8759
+Kösching	Bavaria	town	48.8109	11.5009	8748
+Treuen	Saxony	town	50.5389	12.3070	8740
+Rauenberg	Baden-Württemberg	town	49.2672	8.7036	8736
+Dannenberg (Elbe)	Lower Saxony	town	53.0989	11.0961	8727
+Osthofen	Rhineland-Palatinate	town	49.7053	8.3249	8726
+Waldenbuch	Baden-Württemberg	town	48.6374	9.1312	8726
+Mendig	Rhineland-Palatinate	town	50.3721	7.2812	8725
+Lützen	Saxony-Anhalt	town	51.2586	12.1460	8720
+Hemmoor	Lower Saxony	town	53.6887	9.1595	8714
+Barth	Mecklenburg-Vorpommern	town	54.3691	12.7259	8706
+Garching an der Alz	Bavaria	town	48.1318	12.5827	8704
+Schellerten	Lower Saxony	town	52.1846	10.1025	8701
+Sebnitz	Saxony	town	50.9710	14.2727	8701
+Eichstätt	Bavaria	town	48.8933	11.1839	8692
+Ottobeuren	Bavaria	town	47.9417	10.3000	8672
+Teterow	Mecklenburg-Vorpommern	town	53.7710	12.5754	8671
+Meßkirch	Baden-Württemberg	town	47.9939	9.1121	8659
+Naunhof	Saxony	town	51.2780	12.5883	8653
+Rain	Bavaria	town	48.6901	10.9159	8627
+Torgelow	Mecklenburg-Vorpommern	town	53.6304	14.0113	8618
+Neuötting	Bavaria	town	48.2406	12.6867	8612
+Großräschen	Brandenburg	town	51.5883	14.0123	8602
+Großbottwar	Baden-Württemberg	town	49.0013	9.2930	8600
+Waldheim	Saxony	town	51.0771	13.0158	8597
+Hemau	Bavaria	town	49.0517	11.7825	8592
+Ichenhausen	Bavaria	town	48.3711	10.3052	8529
+Neunkirchen am Brand	Bavaria	town	49.6126	11.1300	8520
+Uedem	North Rhine-Westphalia	town	51.6686	6.2736	8503
+Obernburg am Main	Bavaria	town	49.8422	9.1480	8500
+Schieder-Schwalenberg	North Rhine-Westphalia	town	51.8980	9.1752	8500
+Grafenau	Bavaria	town	48.8562	13.3969	8498
+Heikendorf	Schleswig-Holstein	town	54.3692	10.2026	8498
+Hallstadt	Bavaria	town	49.9288	10.8755	8494
+Vallendar	Rhineland-Palatinate	town	50.4001	7.6142	8487
+Bad Griesbach i.Rottal	Bavaria	town	48.4513	13.1931	8485
+Bad Schussenried	Baden-Württemberg	town	48.0047	9.6561	8477
+Aschendorf	Lower Saxony	town	53.0509	7.3320	8463
+Allstedt	Saxony-Anhalt	town	51.4027	11.3874	8452
+Nieder-Olm	Rhineland-Palatinate	town	49.9191	8.1775	8452
+Reinfeld (Holstein)	Schleswig-Holstein	town	53.8301	10.4870	8451
+Bad Düben	Saxony	town	51.5912	12.5856	8450
+Premnitz	Brandenburg	town	52.5281	12.3394	8414
+Kirn	Rhineland-Palatinate	town	49.7861	7.4584	8406
+Burgau	Bavaria	town	48.4317	10.4072	8399
+Schwarzenbruck	Bavaria	town	49.3582	11.2560	8397
+Siegsdorf	Bavaria	town	47.8234	12.6428	8382
+Kandel	Rhineland-Palatinate	town	49.0810	8.1971	8351
+Baiersdorf	Bavaria	town	49.6569	11.0311	8349
+Arnstein	Bavaria	town	49.9783	9.9685	8343
+Möckmühl	Baden-Württemberg	town	49.3233	9.3611	8341
+Allersberg	Bavaria	town	49.2513	11.2357	8337
+Medebach	North Rhine-Westphalia	town	51.1975	8.7045	8312
+Könnern	Saxony-Anhalt	town	51.6707	11.7714	8295
+Elsterwerda	Brandenburg	town	51.4615	13.5205	8287
+Neunburg vorm Wald	Bavaria	town	49.3487	12.3820	8267
+Willebadessen	North Rhine-Westphalia	town	51.5974	9.1290	8267
+Groitzsch	Saxony	town	51.1500	12.2833	8262
+Kandern	Baden-Württemberg	town	47.7147	7.6611	8250
+Kuppenheim	Baden-Württemberg	town	48.8272	8.2546	8224
+Altdorf bei Nürnberg	Bavaria	town	49.3858	11.3564	8223
+Malchin	Mecklenburg-Vorpommern	town	53.7383	12.7644	8208
+Bad Lausick	Saxony	town	51.1442	12.6416	8207
+Hausham	Bavaria	town	47.7507	11.8394	8200
+Altlandsberg	Brandenburg	town	52.5615	13.7246	8189
+Tirschenreuth	Bavaria	town	49.8780	12.3372	8189
+Naila	Bavaria	town	50.3296	11.7084	8162
+Rheinsberg	Brandenburg	town	53.0983	12.8910	8120
+Ramstein-Miesenbach	Rhineland-Palatinate	town	49.4519	7.5543	8107
+Neresheim	Baden-Württemberg	town	48.7539	10.3344	8079
+Miltenberg	Bavaria	town	49.7018	9.2560	8050
+Dornstetten	Baden-Württemberg	town	48.4664	8.5013	8045
+Oberkochen	Baden-Württemberg	town	48.7840	10.1060	8040
+Hardegsen	Lower Saxony	town	51.6528	9.8322	8038
+Bad Sulza	Thuringia	town	51.0879	11.6234	8037
+Kellinghusen	Schleswig-Holstein	town	53.9495	9.7189	8037
+Coppenbrügge	Lower Saxony	town	52.1196	9.5483	8016
+Kirchheimbolanden	Rhineland-Palatinate	town	49.6644	8.0107	8010
+Viechtach	Bavaria	town	49.0801	12.8863	8002
+Daun	Rhineland-Palatinate	town	50.1962	6.8305	7994
+Hartha	Saxony	town	51.0985	12.9716	7991
+Ballenstedt	Saxony-Anhalt	town	51.7225	11.2290	7978
+Bad Liebenstein	Thuringia	town	50.8184	10.3492	7971
+Beeskow	Brandenburg	town	52.1721	14.2471	7964
+Löffingen	Baden-Württemberg	town	47.8839	8.3447	7962
+Schnaittach	Bavaria	town	49.5596	11.3401	7949
+Postbauer-Heng	Bavaria	town	49.3036	11.3527	7936
+Mittenwald	Bavaria	town	47.4418	11.2614	7926
+Simmern	Rhineland-Palatinate	town	49.9837	7.5228	7914
+Werneuchen	Brandenburg	town	52.6335	13.7341	7900
+Aken (Elbe)	Saxony-Anhalt	town	51.8500	12.0500	7891
+Nierstein	Rhineland-Palatinate	town	49.8711	8.3365	7877
+Zell am Harmersbach	Baden-Württemberg	town	48.3482	8.0653	7870
+Gundelfingen an der Donau	Bavaria	town	48.5534	10.3678	7854
+Bad Rothenfelde	Lower Saxony	town	52.1110	8.1615	7839
+Neuendettelsau	Bavaria	town	49.2851	10.7887	7828
+Geithain	Saxony	town	51.0543	12.6947	7820
+Weißenthurm	Rhineland-Palatinate	town	50.4145	7.4558	7803
+Hüfingen	Baden-Württemberg	town	47.9269	8.4892	7792
+Lengenfeld	Saxony	town	50.5694	12.3653	7783
+Parsberg	Bavaria	town	49.1599	11.7188	7783
+Rodewisch	Saxony	town	50.5309	12.4048	7762
+Staufen im Breisgau	Baden-Württemberg	town	47.8832	7.7329	7756
+Bersenbrück	Lower Saxony	town	52.5553	7.9472	7751
+Bad Berka	Thuringia	town	50.9003	11.2830	7741
+Berchtesgaden	Bavaria	town	47.6330	13.0020	7741
+Oederan	Saxony	town	50.8615	13.1694	7740
+Radeburg	Saxony	town	51.2149	13.7241	7740
+Bad Grund	Lower Saxony	town	51.8098	10.2363	7738
+Herrieden	Bavaria	town	49.2331	10.4976	7726
+Vohenstrauß	Bavaria	town	49.6238	12.3414	7722
+Neuenbürg	Baden-Württemberg	town	48.8465	8.5886	7720
+Bad Sachsa	Lower Saxony	town	51.5956	10.5530	7679
+Herscheid	North Rhine-Westphalia	town	51.1796	7.7444	7672
+Rottenburg an der Laaber	Bavaria	town	48.7025	12.0273	7658
+Knittlingen	Baden-Württemberg	town	49.0239	8.7579	7656
+Meldorf	Schleswig-Holstein	town	54.0899	9.0706	7655
+Belgern-Schildau	Saxony	town	51.4828	13.1246	7647
+Leck	Schleswig-Holstein	town	54.7739	8.9725	7646
+Bad Bergzabern	Rhineland-Palatinate	town	49.1028	7.9991	7641
+Trittau	Schleswig-Holstein	town	53.6117	10.4044	7639
+Gerolstein	Rhineland-Palatinate	town	50.2234	6.6619	7617
+Bützow	Mecklenburg-Vorpommern	town	53.8500	11.9833	7614
+Pulsnitz	Saxony	town	51.1826	14.0140	7610
+Stolzenau	Lower Saxony	town	52.5139	9.0700	7588
+Bad Abbach	Bavaria	town	48.9357	12.0402	7585
+Wörrstadt	Rhineland-Palatinate	town	49.8454	8.1200	7577
+Gettorf	Schleswig-Holstein	town	54.4053	9.9786	7563
+Otterndorf	Lower Saxony	town	53.8074	8.8957	7555
+Unterföhring	Bavaria	town	48.1921	11.6402	7553
+Gräfenhainichen	Saxony-Anhalt	town	51.7309	12.4589	7550
+Großkrotzenburg	Hesse	town	50.0826	8.9837	7548
+Weikersheim	Baden-Württemberg	town	49.4806	9.8977	7512
+Waldsassen	Bavaria	town	50.0040	12.3082	7501
+Bad Kötzting	Bavaria	town	49.1698	12.8783	7500
+Großröhrsdorf	Saxony	town	51.1457	14.0199	7491
+Treuenbrietzen	Brandenburg	town	52.0966	12.8735	7490
+Kahla	Thuringia	town	50.8026	11.5877	7489
+Kühlungsborn	Mecklenburg-Vorpommern	town	54.1484	11.7442	7489
+Bad Herrenalb	Baden-Württemberg	town	48.7990	8.4383	7478
+Gundelsheim	Baden-Württemberg	town	49.2844	9.1619	7460
+Ebern	Bavaria	town	50.0946	10.7935	7434
+Heroldsberg	Bavaria	town	49.5332	11.1527	7417
+Teublitz	Bavaria	town	49.2212	12.0853	7408
+Holle	Lower Saxony	town	52.0873	10.1606	7407
+Pleinfeld	Bavaria	town	49.1054	10.9856	7405
+Havelberg	Saxony-Anhalt	town	52.8250	12.0742	7400
+Saarburg	Rhineland-Palatinate	town	49.6082	6.5487	7381
+Wriezen	Brandenburg	town	52.7168	14.1366	7379
+Ransbach-Baumbach	Rhineland-Palatinate	town	50.4667	7.7333	7373
+Gröditz	Saxony	town	51.4122	13.4473	7366
+Friedrichroda	Thuringia	town	50.8569	10.5679	7352
+Glashütte	Saxony	town	50.8502	13.7767	7323
+Waldmünchen	Bavaria	town	49.3776	12.7062	7319
+Ortenburg	Bavaria	town	48.5463	13.2231	7307
+Renchen	Baden-Württemberg	town	48.5874	8.0144	7298
+Markneukirchen	Saxony	town	50.3119	12.3292	7297
+Nortorf	Schleswig-Holstein	town	54.1685	9.8560	7251
+Nordholz	Lower Saxony	town	53.7857	8.6115	7248
+Esens	Lower Saxony	town	53.6468	7.6118	7221
+Freyung	Bavaria	town	48.8082	13.5474	7212
+Grömitz	Schleswig-Holstein	town	54.1441	10.9588	7205
+Bönnigheim	Baden-Württemberg	town	49.0417	9.0934	7204
+Bad Feilnbach	Bavaria	town	47.7746	12.0071	7199
+Scheßlitz	Bavaria	town	49.9762	11.0332	7184
+Friedland	Mecklenburg-Vorpommern	town	53.6716	13.5488	7172
+Herdorf	Rhineland-Palatinate	town	50.7788	7.9514	7166
+Marktheidenfeld	Bavaria	town	49.8444	9.6004	7158
+Elzach	Baden-Württemberg	town	48.1739	8.0713	7157
+Roßwein	Saxony	town	51.0651	13.1845	7153
+Rednitzhembach	Bavaria	town	49.3015	11.0783	7136
+Schwarzenbach an der Saale	Bavaria	town	50.2226	11.9325	7127
+Greding	Bavaria	town	49.0460	11.3526	7121
+Neustadt	Hesse	town	50.8515	9.1173	7112
+Kremmen	Brandenburg	town	52.7605	13.0295	7110
+Schlangenbad	Hesse	town	50.0949	8.0437	7108
+Boxberg	Baden-Württemberg	town	49.4811	9.6412	7092
+Thalheim/Erzgebirge	Saxony	town	50.7024	12.8514	7081
+Moringen	Lower Saxony	town	51.6982	9.8692	7045
+Bad Königshofen	Bavaria	town	50.2993	10.4675	7043
+Nieheim	North Rhine-Westphalia	town	51.8039	9.1112	7022
+Ankum	Lower Saxony	town	52.5423	7.8680	7011
+Beilstein	Baden-Württemberg	town	49.0404	9.3138	7000
+Gerbstedt	Saxony-Anhalt	town	51.6187	11.6367	7000
+Horn	North Rhine-Westphalia	town	51.8728	8.9454	7000
+Oelsnitz	Saxony	town	50.4155	12.1723	7000
+Römhild	Thuringia	town	50.3928	10.5678	7000
+Türkheim	Bavaria	town	48.0626	10.6403	6998
+Bad Füssing	Bavaria	town	48.3507	13.3095	6994
+Annweiler am Trifels	Rhineland-Palatinate	town	49.2027	7.9682	6987
+Immenhausen	Hesse	town	51.4195	9.5093	6985
+Leuna	Saxony-Anhalt	town	51.3233	12.0242	6977
+Bernkastel-Kues	Rhineland-Palatinate	town	49.9157	7.0708	6972
+Treuchtlingen	Bavaria	town	48.9553	10.9108	6957
+Dettelbach	Bavaria	town	49.8019	10.1612	6949
+Stavenhagen	Mecklenburg-Vorpommern	town	53.6953	12.9083	6944
+Bad Wimpfen	Baden-Württemberg	town	49.2303	9.1622	6924
+Eibenstock	Saxony	town	50.4952	12.5984	6924
+Birkenfeld	Rhineland-Palatinate	town	49.6488	7.1647	6922
+Burgkunstadt	Bavaria	town	50.1429	11.2516	6915
+Grafenwöhr	Bavaria	town	49.7213	11.9044	6907
+Gerolzhofen	Bavaria	town	49.9010	10.3494	6902
+Waging am See	Bavaria	town	47.9336	12.7341	6888
+Dingelstädt	Thuringia	town	51.3158	10.3210	6887
+Böhlen	Saxony	town	51.2027	12.3860	6886
+Bonndorf im Schwarzwald	Baden-Württemberg	town	47.8190	8.3415	6876
+Haslach im Kinzigtal	Baden-Württemberg	town	48.2769	8.0872	6874
+Oppenheim	Rhineland-Palatinate	town	49.8528	8.3549	6863
+Ebermannstadt	Bavaria	town	49.7802	11.1875	6839
+Schönkirchen	Schleswig-Holstein	town	54.3372	10.2231	6811
+Leipheim	Bavaria	town	48.4487	10.2214	6800
+Arnstein	Saxony-Anhalt	town	51.6963	11.4573	6790
+Jerichow	Saxony-Anhalt	town	52.4976	12.0258	6773
+Maulbronn	Baden-Württemberg	town	48.9987	8.8038	6766
+Höchstädt an der Donau	Bavaria	town	48.6114	10.5671	6765
+Wilthen Stadt	Saxony	town	51.0953	14.3947	6761
+Alpirsbach	Baden-Württemberg	town	48.3456	8.4033	6757
+Geiselhöring	Bavaria	town	48.8259	12.3926	6755
+Brackenheim	Baden-Württemberg	town	49.0784	9.0674	6751
+Bienenbüttel	Lower Saxony	town	53.1406	10.4904	6728
+Müncheberg	Brandenburg	town	52.5037	14.1405	6722
+Aschheim	Bavaria	town	48.1713	11.7160	6684
+Osterburken	Baden-Württemberg	town	49.4306	9.4274	6684
+Edenkoben	Rhineland-Palatinate	town	49.2822	8.1284	6655
+Dinkelscherben	Bavaria	town	48.3485	10.5910	6647
+Stadtroda	Thuringia	town	50.8583	11.7264	6646
+Arnstorf	Bavaria	town	48.5611	12.8175	6627
+Leisnig	Saxony	town	51.1600	12.9266	6626
+Dietenheim	Baden-Württemberg	town	48.2111	10.0701	6622
+Mallersdorf-Pfaffenberg	Bavaria	town	48.7743	12.2378	6622
+Polch	Rhineland-Palatinate	town	50.2987	7.3130	6607
+Kall	North Rhine-Westphalia	town	50.5410	6.5556	6600
+Trochtelfingen	Baden-Württemberg	town	48.3078	9.2448	6598
+Rosenfeld	Baden-Württemberg	town	48.2864	8.7233	6578
+Weidenberg	Bavaria	town	49.9397	11.7224	6568
+Falkenberg/Elster	Brandenburg	town	51.5855	13.2435	6561
+Malchow	Mecklenburg-Vorpommern	town	53.4776	12.4245	6555
+Emlichheim	Lower Saxony	town	52.6120	6.8527	6553
+Cölbe	Hesse	town	50.8754	8.8232	6530
+Rheurdt	North Rhine-Westphalia	town	51.4678	6.4691	6526
+Sögel	Lower Saxony	town	52.8418	7.5196	6526
+Schweich	Rhineland-Palatinate	town	49.8224	6.7515	6502
+Fürstenberg/Havel	Brandenburg	town	53.1852	13.1457	6500
+Oberlungwitz	Saxony	town	50.7894	12.7344	6497
+Bad Sobernheim	Rhineland-Palatinate	town	49.7844	7.6520	6470
+Obergünzburg	Bavaria	town	47.8459	10.4193	6469
+Burgebrach	Bavaria	town	49.8282	10.7413	6468
+Regenstauf	Bavaria	town	49.1240	12.1278	6465
+Boostedt	Schleswig-Holstein	town	54.0077	10.0287	6443
+Gau-Algesheim	Rhineland-Palatinate	town	49.9252	8.0348	6431
+Grünhain-Beierfeld	Saxony	town	50.5690	12.7956	6420
+Haag in Oberbayern	Bavaria	town	48.1615	12.1828	6411
+Untergriesbach	Bavaria	town	48.5735	13.6679	6408
+Bad Brückenau	Bavaria	town	50.3101	9.7912	6400
+Wusterhausen / Dosse	Brandenburg	town	52.8902	12.4618	6400
+Wusterhausen/Dosse	Brandenburg	town	52.8902	12.4618	6400
+Uffenheim	Bavaria	town	49.5448	10.2305	6393
+Vilseck	Bavaria	town	49.6124	11.8070	6387
+Stadtoldendorf	Lower Saxony	town	51.8842	9.6252	6360
+Rochlitz	Saxony	town	51.0457	12.7991	6350
+Zusmarshausen	Bavaria	town	48.3997	10.5964	6348
+Altenkirchen	Rhineland-Palatinate	town	50.6880	7.6477	6345	Altenkirchen (Westerwald)
+Bodenwerder	Lower Saxony	town	51.9752	9.5139	6337
+Bad Rodach	Bavaria	town	50.3411	10.7785	6336
+Nossen	Saxony	town	51.0566	13.2981	6336
+Ilsenburg (Harz)	Saxony-Anhalt	town	51.8667	10.6832	6334
+Neumarkt-Sankt Veit	Bavaria	town	48.3608	12.5084	6334
+Glücksburg	Schleswig-Holstein	town	54.8345	9.5471	6326
+Neuhaus am Rennweg	Thuringia	town	50.5106	11.1408	6323
+Bad Blankenburg	Thuringia	town	50.6830	11.2726	6322
+Mitterteich	Bavaria	town	49.9510	12.2430	6317
+Gammertingen	Baden-Württemberg	town	48.2493	9.2157	6312
+Klingenberg am Main	Bavaria	town	49.7824	9.1828	6305
+Neuenstein	Baden-Württemberg	town	49.2050	9.5813	6291
+Adelebsen	Lower Saxony	town	51.5795	9.7524	6254
+Neuffen	Baden-Württemberg	town	48.5546	9.3765	6251
+Speichersdorf	Bavaria	town	49.8744	11.7835	6250
+Zeithain	Saxony	town	51.3324	13.3383	6233
+Bräunlingen	Baden-Württemberg	town	47.9301	8.4483	6200
+Windsbach	Bavaria	town	49.2469	10.8264	6175
+Dohna	Saxony	town	50.9552	13.8587	6161
+Dornhan	Baden-Württemberg	town	48.3503	8.5079	6160
+Ilshofen	Baden-Württemberg	town	49.1701	9.9186	6149
+Dietfurt an der Altmühl	Bavaria	town	49.0350	11.5877	6139
+Wassertrüdingen	Bavaria	town	49.0399	10.5977	6129
+Geisingen	Baden-Württemberg	town	47.9230	8.6492	6119
+Rötha	Saxony	town	51.1972	12.4172	6118
+Nabburg	Bavaria	town	49.4544	12.1807	6107
+Neustadt an der Waldnaab	Bavaria	town	49.7310	12.1725	6106
+Eggesin	Mecklenburg-Vorpommern	town	53.6821	14.0779	6098
+Braunlage	Lower Saxony	town	51.7266	10.6095	6082
+Rodenberg	Lower Saxony	town	52.3129	9.3584	6077
+Großbreitenbach	Thuringia	town	50.5806	11.0045	6072
+Zell im Wiesental	Baden-Württemberg	town	47.7080	7.8523	6067
+Bernsdorf	Saxony	town	51.3711	14.0694	6065
+Schirgiswalde-Kirschau	Saxony	town	51.0861	14.4321	6057
+Arzberg	Bavaria	town	50.0573	12.1859	6043
+Gadebusch	Mecklenburg-Vorpommern	town	53.7019	11.1177	6042
+Schöppenstedt	Lower Saxony	town	52.1440	10.7752	6032
+Riedenburg	Bavaria	town	48.9717	11.6927	6030
+Fredenbeck	Lower Saxony	town	53.5227	9.3982	6027
+Plau am See	Mecklenburg-Vorpommern	town	53.4601	12.2632	6022
+Großschirma	Saxony	town	50.9665	13.2784	6020
+Lübz	Mecklenburg-Vorpommern	town	53.4623	12.0294	6018
+Marne	Schleswig-Holstein	town	53.9521	9.0107	6018
+Tangerhütte	Saxony-Anhalt	town	52.4348	11.8061	6016
+Wittichenau - Kulow	Saxony	town	51.3851	14.2436	6009
+Burg auf Fehmarn	Schleswig-Holstein	town	54.4394	11.1969	6000
+Mügeln	Saxony	town	51.2367	13.0476	6000
+Treffurt	Thuringia	town	51.1104	10.2174	6000
+Weida	Thuringia	town	50.7737	12.0607	6000
+Geislingen	Baden-Württemberg	town	48.2886	8.8135	5990
+Sittensen	Lower Saxony	town	53.2842	9.5077	5980
+Barnstorf	Lower Saxony	town	52.7089	8.5053	5970
+Karstädt	Brandenburg	town	53.1581	11.7470	5967
+Schrozberg	Baden-Württemberg	town	49.3457	9.9815	5965
+Linz am Rhein	Rhineland-Palatinate	town	50.5662	7.2813	5962
+Thannhausen	Bavaria	town	48.2829	10.4682	5955
+Hohenlockstedt	Schleswig-Holstein	town	53.9667	9.6167	5946
+Sanitz	Mecklenburg-Vorpommern	town	54.0766	12.3770	5946
+Stolpen	Saxony	town	51.0492	14.0830	5904
+Meersburg	Baden-Württemberg	town	47.6956	9.2720	5893
+Bad Marienberg	Rhineland-Palatinate	town	50.6505	7.9524	5877
+Norderney	Lower Saxony	town	53.7056	7.1438	5875
+Schlüsselfeld	Bavaria	town	49.7569	10.6186	5871
+Eltmann	Bavaria	town	49.9725	10.6662	5844
+Haiterbach	Baden-Württemberg	town	48.5250	8.6473	5844
+Wolfach	Baden-Württemberg	town	48.2986	8.2226	5843
+Zeil am Main	Bavaria	town	50.0138	10.5948	5840
+Schwarmstedt	Lower Saxony	town	52.6778	9.6171	5834
+Heitersheim	Baden-Württemberg	town	47.8735	7.6590	5833
+Tittmoning	Bavaria	town	48.0622	12.7676	5826
+Ingelfingen	Baden-Württemberg	town	49.3014	9.6513	5821
+Rohrbach an der Ilm	Bavaria	town	48.6137	11.5632	5818
+Feldkirchen	Bavaria	town	48.1476	11.7299	5817
+Lauda	Baden-Württemberg	town	49.5703	9.7028	5814
+Hausach	Baden-Württemberg	town	48.2836	8.1750	5807
+Grabow	Mecklenburg-Vorpommern	town	53.2789	11.5625	5800
+Neubulach	Baden-Württemberg	town	48.6617	8.6959	5796
+Wemding	Bavaria	town	48.8745	10.7240	5757
+Tarp	Schleswig-Holstein	town	54.6642	9.4027	5752
+Rockenhausen	Rhineland-Palatinate	town	49.6290	7.8206	5749
+Drebkau - Drjowk	Brandenburg	town	51.6577	14.2205	5734
+Westerburg	Rhineland-Palatinate	town	50.5623	7.9693	5730
+Kitzscher	Saxony	town	51.1645	12.5530	5729
+Gransee	Brandenburg	town	53.0073	13.1589	5721
+Hermeskeil	Rhineland-Palatinate	town	49.6554	6.9482	5720
+Traben-Trarbach	Rhineland-Palatinate	town	49.9530	7.1233	5711
+Dietenhofen	Bavaria	town	49.4002	10.6885	5703
+Artern	Thuringia	town	51.3628	11.2935	5700
+Tharandt	Saxony	town	50.9853	13.5795	5700
+Waibstadt	Baden-Württemberg	town	49.2979	8.9206	5700
+Herrnhut	Saxony	town	51.0165	14.7438	5695
+Dierdorf	Rhineland-Palatinate	town	50.5479	7.6564	5691
+Loxstedt	Lower Saxony	town	53.4699	8.6479	5687
+Wermsdorf	Saxony	town	51.2800	12.9390	5685
+Wilthen	Saxony	town	51.0953	14.3947	5684
+Horstmar	North Rhine-Westphalia	town	52.0811	7.3034	5682
+Schwarzheide	Brandenburg	town	51.4858	13.8307	5679
+Bad Hönningen	Rhineland-Palatinate	town	50.5157	7.3066	5659
+Leutershausen	Bavaria	town	49.3000	10.4076	5642
+Wendelstein	Bavaria	town	49.3555	11.1433	5642
+Thum	Saxony	town	50.6699	12.9522	5637
+Horneburg	Lower Saxony	town	53.5088	9.5772	5633
+Lathen	Lower Saxony	town	52.8637	7.3163	5618
+Adorf/Vogtland	Saxony	town	50.3207	12.2536	5600
+Biesenthal	Brandenburg	town	52.7665	13.6290	5600
+Lommatzsch	Saxony	town	51.1953	13.3112	5600
+Bad Birnbach	Bavaria	town	48.4431	13.0894	5583
+Windischeschenbach	Bavaria	town	49.8008	12.1566	5566
+Borkum	Lower Saxony	town	53.5903	6.6682	5559
+Külsheim	Baden-Württemberg	town	49.6697	9.5207	5541
+Himmelpforten	Lower Saxony	town	53.6159	9.3082	5540
+Guxhagen	Hesse	town	51.2017	9.4975	5500
+Kemnath	Bavaria	town	49.8581	11.9355	5500
+Lugau	Saxony	town	50.7374	12.7468	5500
+Gronau (Leine)	Lower Saxony	town	52.0842	9.7752	5487
+Schwaan	Mecklenburg-Vorpommern	town	53.9401	12.1071	5483
+Drochtersen	Lower Saxony	town	53.7095	9.3854	5470
+Prüm	Rhineland-Palatinate	town	50.2069	6.4249	5427
+Ebstorf	Lower Saxony	town	53.0274	10.4178	5416
+Pfreimd	Bavaria	town	49.4936	12.1799	5412
+Altenberg	Saxony	town	50.7666	13.7523	5401
+Hohenwestedt	Schleswig-Holstein	town	54.0898	9.6514	5397
+Hambergen	Lower Saxony	town	53.3106	8.8245	5389
+Wanzleben	Saxony-Anhalt	town	52.0593	11.4432	5387
+Oberammergau	Bavaria	town	47.5973	11.0641	5379
+Erbendorf	Bavaria	town	49.8383	12.0484	5369
+Klötze	Saxony-Anhalt	town	52.6276	11.1651	5369
+Pottenstein	Bavaria	town	49.7711	11.4093	5363
+Laboe	Schleswig-Holstein	town	54.4023	10.2257	5344
+Adelsheim	Baden-Württemberg	town	49.4054	9.3903	5340
+Altentreptow	Mecklenburg-Vorpommern	town	53.6929	13.2512	5325
+Stadt Elbingerode (Harz)	Saxony-Anhalt	town	51.7706	10.8009	5317
+Seelow	Brandenburg	town	52.5318	14.3807	5316
+Beilngries	Bavaria	town	49.0352	11.4738	5302
+Lütjenburg	Schleswig-Holstein	town	54.2928	10.5905	5269
+Niederstetten	Baden-Württemberg	town	49.4003	9.9190	5262
+Otterberg	Rhineland-Palatinate	town	49.5009	7.7724	5256
+Ellrich	Thuringia	town	51.5873	10.6649	5239
+Heimsheim	Baden-Württemberg	town	48.8059	8.8619	5233
+Spalt	Bavaria	town	49.1753	10.9254	5227
+Steyerberg	Lower Saxony	town	52.5675	9.0263	5218
+Waldmohr	Rhineland-Palatinate	town	49.3877	7.3352	5194
+Kusel	Rhineland-Palatinate	town	49.5400	7.4008	5183
+Hollfeld	Bavaria	town	49.9390	11.2919	5180
+Schwarzenbach am Wald	Bavaria	town	50.2836	11.6272	5169
+Wirges	Rhineland-Palatinate	town	50.4701	7.7956	5169
+Cochem	Rhineland-Palatinate	town	50.1484	7.1663	5162
+Neudenau	Baden-Württemberg	town	49.2941	9.2732	5157
+Kastellaun	Rhineland-Palatinate	town	50.0713	7.4422	5155
+Munderkingen	Baden-Württemberg	town	48.2358	9.6442	5142
+Röbel/Müritz	Mecklenburg-Vorpommern	town	53.3768	12.6060	5136
+Ehrenfriedersdorf	Saxony	town	50.6443	12.9675	5108
+Ronneburg	Thuringia	town	50.8630	12.1809	5100
+Oettingen in Bayern	Bavaria	town	48.9530	10.6039	5093
+Uebigau	Brandenburg	town	51.5949	13.3003	5092
+Bredstedt	Schleswig-Holstein	town	54.6236	8.9641	5089
+Hofheim in Unterfranken	Bavaria	town	50.1367	10.5232	5079
+Todtnau	Baden-Württemberg	town	47.8303	7.9452	5077
+Hitzacker (Elbe)	Lower Saxony	town	53.1512	11.0441	5069
+Tönning	Schleswig-Holstein	town	54.3189	8.9437	5059
+Vacha	Thuringia	town	50.8273	10.0214	5055
+Wittenburg	Mecklenburg-Vorpommern	town	53.5060	11.0848	5055
+Augustusburg	Saxony	town	50.8144	13.1010	5050
+Lauchheim	Baden-Württemberg	town	48.8716	10.2455	5050
+Naumburg	Hesse	town	51.2270	9.1773	5026
+Forchtenberg	Baden-Württemberg	town	49.2889	9.5608	5020
+Bad Münstereifel	North Rhine-Westphalia	town	50.5546	6.7637	5000
+Hilter am Teutoburger Wald	Lower Saxony	town	52.1381	8.1465	5000
+Neustadt-Glewe	Mecklenburg-Vorpommern	town	53.3828	11.5848	5000
+Oebisfelde	Saxony-Anhalt	town	52.4295	10.9873	5000
+Reichertshofen	Bavaria	town	48.6530	11.4949	5000
+Worbis	Thuringia	town	51.4216	10.3611	5000
+Zarrentin am Schaalsee	Mecklenburg-Vorpommern	town	53.5498	10.9170	4984
+Marlow	Mecklenburg-Vorpommern	town	54.1556	12.5725	4978
+Trendelburg	Hesse	town	51.5702	9.3937	4965
+Oppenau	Baden-Württemberg	town	48.4752	8.1647	4949
+Lunzenau	Saxony	town	50.9618	12.7559	4940
+Wörth am Main	Bavaria	town	49.7955	9.1575	4936
+Hartenstein	Saxony	town	50.6618	12.6712	4934
+Bad Lauchstädt	Saxony-Anhalt	town	51.3874	11.8680	4933
+Colditz	Saxony	town	51.1295	12.8066	4927
+Oberviechtach	Bavaria	town	49.4603	12.4190	4918
+Pegau	Saxony	town	51.1667	12.2555	4917
+Nordstemmen	Lower Saxony	town	52.1605	9.7839	4908
+Büsum	Schleswig-Holstein	town	54.1298	8.8587	4880
+Crivitz	Mecklenburg-Vorpommern	town	53.5782	11.6471	4872
+Dahme/Mark	Brandenburg	town	51.8699	13.4285	4863
+Johanngeorgenstadt	Saxony	town	50.4310	12.7147	4856
+Laage	Mecklenburg-Vorpommern	town	53.9259	12.3502	4854
+Drolshagen	North Rhine-Westphalia	town	51.0237	7.7772	4853
+Weismain	Bavaria	town	50.0850	11.2400	4845
+Dahlen	Saxony	town	51.3661	12.9984	4843
+Bischofsheim in der Rhön	Bavaria	town	50.4011	10.0075	4825
+Creglingen	Baden-Württemberg	town	49.4689	10.0298	4802
+Geringswalde	Saxony	town	51.0760	12.9049	4800
+Gefrees	Bavaria	town	50.0950	11.7387	4798
+Schöllnach	Bavaria	town	48.7557	13.1797	4780
+Creußen	Bavaria	town	49.8438	11.6253	4778
+Dahn	Rhineland-Palatinate	town	49.1507	7.7788	4772
+Lauter	Saxony	town	50.5630	12.7369	4766
+Scheinfeld	Bavaria	town	49.6653	10.4626	4762
+Uchte	Lower Saxony	town	52.4987	8.9068	4745
+Kröpelin	Mecklenburg-Vorpommern	town	54.0720	11.7936	4742
+Selbitz	Bavaria	town	50.3140	11.7486	4740
+Emmelshausen	Rhineland-Palatinate	town	50.1558	7.5558	4732
+Vohburg an der Donau	Bavaria	town	48.7707	11.6168	4724
+Geisa	Thuringia	town	50.7145	9.9498	4698
+Burg Stargard	Mecklenburg-Vorpommern	town	53.4957	13.3097	4682
+Fischach	Bavaria	town	48.2892	10.6559	4678
+Tengen	Baden-Württemberg	town	47.8166	8.6594	4676
+Liebenwalde	Brandenburg	town	52.8726	13.3944	4670
+Pressath	Bavaria	town	49.7698	11.9343	4670
+Heideck	Bavaria	town	49.1327	11.1260	4659
+Strasburg (Uckermark)	Mecklenburg-Vorpommern	town	53.5084	13.7434	4635
+Bad Berneck im Fichtelgebirge	Bavaria	town	50.0493	11.6753	4630
+Schömberg	Baden-Württemberg	town	48.2111	8.7605	4620
+Kranenburg	North Rhine-Westphalia	town	51.7896	6.0074	4614
+Nassau (Lahn)	Rhineland-Palatinate	town	50.3149	7.8001	4594
+Dargun	Mecklenburg-Vorpommern	town	53.9000	12.8500	4580
+Freyburg (Unstrut)	Saxony-Anhalt	town	51.2126	11.7697	4571
+Rabenau	Saxony	town	50.9631	13.6418	4561
+Hankensbüttel	Lower Saxony	town	52.7308	10.6033	4489
+Wörth an der Donau	Bavaria	town	49.0012	12.4042	4488
+Thedinghausen	Lower Saxony	town	52.9624	9.0203	4482
+Müllrose	Brandenburg	town	52.2468	14.4181	4463
+Nienburg (Saale)	Saxony-Anhalt	town	51.8372	11.7676	4449
+Schönau	Baden-Württemberg	town	49.4367	8.8091	4449
+Wyk auf Föhr	Schleswig-Holstein	town	54.6902	8.5683	4449
+Dransfeld	Lower Saxony	town	51.5012	9.7583	4446
+Harzgerode	Saxony-Anhalt	town	51.6381	11.1466	4439
+Iphofen	Bavaria	town	49.7042	10.2608	4419
+Nastätten	Rhineland-Palatinate	town	50.1991	7.8582	4409
+Schönberg	Mecklenburg-Vorpommern	town	53.8456	10.9336	4398
+Beverstedt	Lower Saxony	town	53.4341	8.8183	4393
+Lengefeld	Saxony	town	50.7193	13.1928	4389
+Wilster	Schleswig-Holstein	town	53.9234	9.3741	4389
+Kirchberg an der Jagst	Baden-Württemberg	town	49.2045	9.9817	4367
+Königsbrück	Saxony	town	51.2637	13.9028	4362
+Loitz	Mecklenburg-Vorpommern	town	53.9691	13.1286	4352
+Glonn	Bavaria	town	47.9879	11.8656	4343
+Seifhennersdorf	Saxony	town	50.9346	14.6092	4343
+Putbus	Mecklenburg-Vorpommern	town	54.3545	13.4749	4330
+Graal-Müritz	Mecklenburg-Vorpommern	town	54.2553	12.2517	4300
+Gerabronn	Baden-Württemberg	town	49.2495	9.9208	4297
+Waldershof	Bavaria	town	49.9829	12.0664	4294
+Seehausen (Altmark)	Saxony-Anhalt	town	52.8892	11.7521	4289
+Gößnitz	Thuringia	town	50.8891	12.4315	4285
+Neukloster	Mecklenburg-Vorpommern	town	53.8645	11.6824	4256
+Vellberg	Baden-Württemberg	town	49.0864	9.8812	4251
+Hornberg	Baden-Württemberg	town	48.2128	8.2316	4233
+Brück	Brandenburg	town	52.1885	12.7580	4222
+Tessin	Mecklenburg-Vorpommern	town	54.0263	12.4684	4215
+Altenmarkt an der Alz	Bavaria	town	48.0024	12.5360	4200
+Regis-Breitingen	Saxony	town	51.0889	12.4396	4180
+Kirchberg	Rhineland-Palatinate	town	49.9432	7.4084	4177
+Burg (Dithmarschen)	Schleswig-Holstein	town	53.9977	9.2567	4173
+Baruth/Mark	Brandenburg	town	52.0463	13.5019	4171
+Trebsen/Mulde	Saxony	town	51.2895	12.7518	4166
+Wolkenstein	Saxony	town	50.6557	13.0665	4165
+Güsten	Saxony-Anhalt	town	51.7941	11.6076	4161
+Amorbach	Bavaria	town	49.6447	9.2197	4145
+Gräfenberg	Bavaria	town	49.6449	11.2495	4106
+Süderbrarup	Schleswig-Holstein	town	54.6354	9.7752	4105
+Waldenburg	Saxony	town	50.8744	12.6004	4104
+Gößweinstein	Bavaria	town	49.7694	11.3370	4082
+Seßlach	Bavaria	town	50.1876	10.8430	4082
+Rheinböllen	Rhineland-Palatinate	town	50.0087	7.6725	4081
+St. Blasien	Baden-Württemberg	town	47.7602	8.1314	4080
+Rheinbrohl	Rhineland-Palatinate	town	50.4977	7.3302	4079
+Woldegk	Mecklenburg-Vorpommern	town	53.4593	13.5833	4074
+Bad Buchau	Baden-Württemberg	town	48.0656	9.6098	4070
+Egeln	Saxony-Anhalt	town	51.9401	11.4274	4061
+Rothenburg/Oberlausitz	Saxony	town	51.3333	14.9667	4047
+Strehla	Saxony	town	51.3521	13.2210	4040
+Zell (Mosel)	Rhineland-Palatinate	town	50.0276	7.1813	4038
+Sternberg	Mecklenburg-Vorpommern	town	53.7118	11.8288	4031
+Bad Bodenteich	Lower Saxony	town	52.8333	10.6813	4025
+Baumholder	Rhineland-Palatinate	town	49.6158	7.3362	4017
+Eschenbach in der Oberpfalz	Bavaria	town	49.7531	11.8295	4015
+Baunach	Bavaria	town	49.9853	10.8511	4013
+Neckarbischofsheim	Baden-Württemberg	town	49.2925	8.9609	4010
+Elsterberg	Saxony	town	50.6036	12.1766	4000
+Mirow	Mecklenburg-Vorpommern	town	53.2852	12.8477	4000
+Sandkrug	Lower Saxony	town	53.0543	8.2542	3976
+Mühlberg/Elbe	Brandenburg	town	51.4344	13.2172	3969
+Geyer	Saxony	town	50.6236	12.9250	3962
+Eschede	Lower Saxony	town	52.7340	10.2348	3961
+Tegernsee	Bavaria	town	47.7099	11.7543	3944
+Ketzin	Brandenburg	town	52.4769	12.8444	3942
+Ketzin/Havel	Brandenburg	town	52.4769	12.8444	3942
+Osterwieck	Saxony-Anhalt	town	51.9690	10.7135	3932
+Lübtheen	Mecklenburg-Vorpommern	town	53.3024	11.0843	3931
+Wildenfels	Saxony	town	50.6660	12.6091	3926
+Hoya	Lower Saxony	town	52.8065	9.1396	3914
+Niedernhall	Baden-Württemberg	town	49.2947	9.6162	3914
+Schönberg	Bavaria	town	48.8397	13.3377	3906
+Freudenberg	Baden-Württemberg	town	49.7486	9.3261	3901
+Neubukow	Mecklenburg-Vorpommern	town	54.0314	11.6721	3866
+Goldberg	Mecklenburg-Vorpommern	town	53.5903	12.0883	3826
+Schiltach	Baden-Württemberg	town	48.2902	8.3436	3803
+Ludwigsstadt	Bavaria	town	50.4842	11.3895	3797
+Tittling	Bavaria	town	48.7278	13.3806	3775
+Albersdorf	Schleswig-Holstein	town	54.1458	9.2858	3772
+Netzschkau	Saxony	town	50.6133	12.2487	3764
+Annaburg	Saxony-Anhalt	town	51.7328	13.0434	3762
+Ellingen	Bavaria	town	49.0608	10.9677	3761
+Marktbreit	Bavaria	town	49.6669	10.1436	3757
+Bad Kleinen	Mecklenburg-Vorpommern	town	53.7706	11.4728	3753
+Ruhland	Brandenburg	town	51.4591	13.8656	3747
+Gröningen	Saxony-Anhalt	town	51.9364	11.2166	3718
+Münnerstadt	Bavaria	town	50.2490	10.1943	3705
+Goldkronach	Bavaria	town	50.0115	11.6874	3698
+Schönwald	Bavaria	town	50.1981	12.0908	3697
+Bad Elster	Saxony	town	50.2812	12.2369	3692
+Bodenfelde	Lower Saxony	town	51.6387	9.5592	3679
+Bad Karlshafen	Hesse	town	51.6253	9.4431	3641
+Marktleuthen	Bavaria	town	50.1280	11.9945	3623
+Hagen im Bremischen	Lower Saxony	town	53.3577	8.6456	3619
+Hohnstein	Saxony	town	50.9798	14.1111	3619
+Bad Steben	Bavaria	town	50.3661	11.6437	3618
+Schöneck	Saxony	town	50.3931	12.3299	3600
+Dorum	Lower Saxony	town	53.6892	8.5695	3588
+Teuchern	Saxony-Anhalt	town	51.1185	12.0224	3557
+Wasungen	Thuringia	town	50.6643	10.3671	3550
+Stadt Gernrode	Saxony-Anhalt	town	51.7241	11.1386	3533
+Rötz	Bavaria	town	49.3421	12.5279	3528
+Schildau	Saxony	town	51.4562	12.9319	3522
+Münstermaifeld	Rhineland-Palatinate	town	50.2471	7.3633	3519
+Oberwesel	Rhineland-Palatinate	town	50.1075	7.7266	3508
+Tarmstedt	Lower Saxony	town	53.2261	9.0820	3507
+Krakow am See	Mecklenburg-Vorpommern	town	53.6500	12.2668	3505
+Mühlheim an der Donau	Baden-Württemberg	town	48.0248	8.8895	3504
+Schlotheim	Thuringia	town	51.2468	10.6567	3500
+Tanna	Thuringia	town	50.4896	11.8607	3500
+Sankt Michaelisdonn	Schleswig-Holstein	town	53.9833	9.1167	3498
+Eschershausen	Lower Saxony	town	51.9270	9.6384	3457
+Joachimsthal	Brandenburg	town	52.9771	13.7453	3448
+Ostheim vor der Rhön	Bavaria	town	50.4603	10.2330	3425
+Weißenberg	Saxony	town	51.1968	14.6587	3418
+Bad Schandau	Saxony	town	50.9181	14.1534	3409
+Neustadt (Dosse)	Brandenburg	town	52.8550	12.4405	3403
+Lamspringe	Lower Saxony	town	51.9598	10.0099	3380
+Sonnewalde	Brandenburg	town	51.6951	13.6451	3359
+Bürgel	Thuringia	town	50.9425	11.7574	3330
+Lamstedt	Lower Saxony	town	53.6360	9.0976	3317
+Warin	Mecklenburg-Vorpommern	town	53.7998	11.7044	3316
+Speicher	Rhineland-Palatinate	town	49.9355	6.6390	3313
+Kirchenlamitz	Bavaria	town	50.1515	11.9503	3303
+Bismark (Altmark)	Saxony-Anhalt	town	52.6612	11.5546	3292
+Wesenberg	Mecklenburg-Vorpommern	town	53.2819	12.9695	3289
+Ulmen	Rhineland-Palatinate	town	50.2083	6.9800	3268
+Dassow	Mecklenburg-Vorpommern	town	53.9090	10.9757	3237
+Dommitzsch	Saxony	town	51.6401	12.8818	3234
+Neusalza-Spremberg	Saxony	town	51.0371	14.5307	3211
+Lindow (Mark)	Brandenburg	town	52.9744	12.9872	3200
+Ruhla	Thuringia	town	50.8916	10.3668	3200
+Waischenfeld	Bavaria	town	49.8466	11.3450	3195
+Stromberg	Rhineland-Palatinate	town	49.9448	7.7764	3177
+Jöhstadt	Saxony	town	50.5142	13.0900	3174
+Bernstadt auf dem Eigen	Saxony	town	51.0474	14.8269	3173
+Brüel	Mecklenburg-Vorpommern	town	53.7345	11.7158	3169
+Frauenstein	Saxony	town	50.8024	13.5382	3160
+Hillesheim	Rhineland-Palatinate	town	50.2917	6.6680	3158
+Bruck in der Oberpfalz	Bavaria	town	49.2501	12.3082	3144
+Lebus	Brandenburg	town	52.4271	14.5338	3144
+Wustrow	Lower Saxony	town	52.9252	11.1190	3141
+Stadtsteinach	Bavaria	town	50.1617	11.5055	3138
+Wegeleben	Saxony-Anhalt	town	51.8849	11.1731	3128
+Jarmen	Mecklenburg-Vorpommern	town	53.9221	13.3374	3127
+Elterlein	Saxony	town	50.5769	12.8689	3116
+Tribsees	Mecklenburg-Vorpommern	town	54.0946	12.7584	3116
+Lychen	Brandenburg	town	53.2083	13.3165	3114
+Wesselburen	Schleswig-Holstein	town	54.2123	8.9218	3112
+Kaisersesch	Rhineland-Palatinate	town	50.2308	7.1405	3103
+Klütz	Mecklenburg-Vorpommern	town	53.9669	11.1657	3100
+Löwenstein	Baden-Württemberg	town	49.0953	9.3809	3083
+Kirtorf	Hesse	town	50.7856	9.1259	3063
+Eslarn	Bavaria	town	49.5828	12.5214	3050
+Braubach	Rhineland-Palatinate	town	50.2751	7.6511	3037
+Schkölen	Thuringia	town	51.0409	11.8212	3028
+Sankt Goar	Rhineland-Palatinate	town	50.1500	7.7167	3024
+Zingst	Mecklenburg-Vorpommern	town	54.4387	12.6821	3023
+Friedland	Brandenburg	town	52.1054	14.2641	3017
+Waldenburg	Baden-Württemberg	town	49.1894	9.6430	3016
+Bad Weißenstadt	Bavaria	town	50.1015	11.8847	3010
+Bad Kösen	Saxony-Anhalt	town	51.1336	11.7221	3000
+Brehna	Saxony-Anhalt	town	51.5572	12.2129	3000
+Oranienbaum	Saxony-Anhalt	town	51.7980	12.4045	3000
+Perlesreut	Bavaria	town	48.7791	13.4423	2981
+Gnoien	Mecklenburg-Vorpommern	town	53.9704	12.7054	2977
+Adenau	Rhineland-Palatinate	town	50.3823	6.9304	2942
+Meisenheim	Rhineland-Palatinate	town	49.7066	7.6701	2936
+Elstra - Halštrow	Saxony	town	51.2216	14.1335	2930
+Zöblitz	Saxony	town	50.6580	13.2313	2918
+Ebeleben	Thuringia	town	51.2828	10.7302	2915
+Friesack	Brandenburg	town	52.7395	12.5783	2904
+Bad Kohlgrub	Bavaria	town	47.6659	11.0519	2900
+Rhens	Rhineland-Palatinate	town	50.2815	7.6163	2900
+Wolframs-Eschenbach	Bavaria	town	49.2265	10.7259	2877
+Eibelstadt	Bavaria	town	49.7243	10.0003	2873
+Arendsee	Saxony-Anhalt	town	52.8808	11.4922	2864
+Merkendorf	Bavaria	town	49.2037	10.7018	2840
+Schillingsfürst	Bavaria	town	49.2868	10.2606	2835
+Kalbe (Milde)	Saxony-Anhalt	town	52.6562	11.3872	2832
+Laucha an der Unstrut	Saxony-Anhalt	town	51.2239	11.6754	2831
+Schönewalde	Brandenburg	town	51.8142	13.2279	2827
+Rehna	Mecklenburg-Vorpommern	town	53.7811	11.0487	2810
+Sibbesse	Lower Saxony	town	52.0541	9.9046	2800
+Ulrichstein	Hesse	town	50.5708	9.1764	2766
+Alsleben	Saxony-Anhalt	town	51.7015	11.6784	2738
+Fischbachtal	Hesse	town	49.7673	8.8097	2722
+Selters (Westerwald)	Rhineland-Palatinate	town	50.5299	7.7567	2719
+Pleystein	Bavaria	town	49.6459	12.4100	2703
+Wallenfels	Bavaria	town	50.2677	11.4731	2700
+Gützkow	Mecklenburg-Vorpommern	town	53.9379	13.4100	2685
+Nebra (Unstrut)	Saxony-Anhalt	town	51.2873	11.5788	2679
+Garding	Schleswig-Holstein	town	54.3296	8.7794	2667
+Putlitz	Brandenburg	town	53.2506	12.0410	2664
+Ostritz	Saxony	town	51.0149	14.9328	2663
+Lengerich	Lower Saxony	town	52.5534	7.5338	2656
+Schlettau	Saxony	town	50.5576	12.9502	2655
+Sulzburg	Baden-Württemberg	town	47.8405	7.7078	2640
+Friedrichstadt	Schleswig-Holstein	town	54.3760	9.0898	2593
+Dömitz	Mecklenburg-Vorpommern	town	53.1385	11.2609	2570
+Golßen	Brandenburg	town	51.9709	13.6045	2567
+Penzlin	Mecklenburg-Vorpommern	town	53.5056	13.0843	2567
+Monsheim	Rhineland-Palatinate	town	49.6363	8.2109	2560
+Betzenstein	Bavaria	town	49.6808	11.4178	2555
+Bad Wilsnack	Brandenburg	town	52.9557	11.9449	2533
+Schönau im Schwarzwald	Baden-Württemberg	town	47.7862	7.8934	2523
+Ziesar	Brandenburg	town	52.2653	12.2899	2510
+Rethem (Aller)	Lower Saxony	town	52.7835	9.3780	2509
+Creuzburg	Thuringia	town	51.0548	10.2451	2500
+Gartz (Oder)	Brandenburg	town	53.2086	14.3914	2492
+Schönsee	Bavaria	town	49.5103	12.5466	2439
+Schlieben	Brandenburg	town	51.7241	13.3848	2422
+Königstein	Saxony	town	50.9185	14.0732	2398
+Bad Eilsen	Lower Saxony	town	52.2407	9.0998	2353
+Löbejün	Saxony-Anhalt	town	51.6368	11.9011	2352
+Gebesee	Thuringia	town	51.1167	10.9333	2341
+Monheim	Bavaria	town	48.8424	10.8563	2340
+Mainbernheim	Bavaria	town	49.7088	10.2178	2314
+Fladungen	Bavaria	town	50.5210	10.1458	2296
+Wiesensteig	Baden-Württemberg	town	48.5621	9.6264	2291
+Eilsleben	Saxony-Anhalt	town	52.1470	11.2122	2288
+Scheibenberg	Saxony	town	50.5404	12.9144	2288
+Lauterecken	Rhineland-Palatinate	town	49.6500	7.5918	2274
+Katzenelnbogen	Rhineland-Palatinate	town	50.2676	7.9768	2235
+Pöttmes	Bavaria	town	48.5821	11.0893	2226
+Garz/Rügen	Mecklenburg-Vorpommern	town	54.3165	13.3510	2220
+Ortrand	Brandenburg	town	51.3761	13.7577	2196
+Schafstädt	Saxony-Anhalt	town	51.3822	11.7745	2187
+Bad Bibra	Saxony-Anhalt	town	51.2065	11.5836	2177
+Lehesten	Thuringia	town	50.4754	11.4492	2161
+Colmberg	Bavaria	town	49.3548	10.4094	2154
+Rerik	Mecklenburg-Vorpommern	town	54.1068	11.6171	2153
+Hayingen	Baden-Württemberg	town	48.2752	9.4781	2141
+Wettin	Saxony-Anhalt	town	51.5876	11.8020	2118
+Oderberg	Brandenburg	town	52.8659	14.0450	2107
+Pappenheim	Bavaria	town	48.9348	10.9744	2107
+Sachsenhagen	Lower Saxony	town	52.3966	9.2663	2091
+Burgbernheim	Bavaria	town	49.4513	10.3230	2089
+Sayda	Saxony	town	50.7124	13.4194	2088
+Lenzen (Elbe)	Brandenburg	town	53.0908	11.4749	2071
+Meyenburg	Brandenburg	town	53.3140	12.2426	2065
+Straußfurt	Thuringia	town	51.1624	10.9895	2047
+Nordhalben	Bavaria	town	50.3741	11.5119	2040
+Loburg	Saxony-Anhalt	town	52.1141	12.0770	2034
+Wolfstein	Rhineland-Palatinate	town	49.5830	7.6065	2019
+Rhinow	Brandenburg	town	52.7509	12.3411	2012
+Auma	Thuringia	town	50.6987	11.8993	2000
+Ermsleben	Saxony-Anhalt	town	51.7337	11.3446	2000
+Nachterstedt	Saxony-Anhalt	town	51.8013	11.3342	2000
+Oberwiesenthal	Saxony	town	50.4194	12.9710	2000
+Niemegk	Brandenburg	town	52.0748	12.6893	1999
+Neukalen	Mecklenburg-Vorpommern	town	53.8229	12.7918	1974
+Markt Bibart	Bavaria	town	49.6478	10.4264	1905
+Eckartsberga	Saxony-Anhalt	town	51.1232	11.5604	1891
+Prettin	Saxony-Anhalt	town	51.6607	12.9265	1889
+Oberweißbach	Thuringia	town	50.5810	11.1425	1887
+Teupitz	Brandenburg	town	52.1349	13.6147	1880
+Usedom	Mecklenburg-Vorpommern	town	53.8731	13.9205	1854
+Harburg (Schwaben)	Bavaria	town	48.7872	10.6890	1811
+Brüssow	Brandenburg	town	53.3995	14.1267	1800
+Langenburg	Baden-Württemberg	town	49.2532	9.8478	1784
+Siegenburg	Bavaria	town	48.7546	11.8492	1783
+Penkun	Mecklenburg-Vorpommern	town	53.2978	14.2413	1775
+Marktsteft	Bavaria	town	49.6967	10.1351	1768
+Nittenau	Bavaria	town	49.1974	12.2716	1766
+Oberwiesenthal	Saxony	town	50.4194	12.9710	1750
+Arneburg	Saxony-Anhalt	town	52.6745	12.0035	1728
+Bad Sülze	Mecklenburg-Vorpommern	town	54.1120	12.6581	1723
+Ranis	Thuringia	town	50.6638	11.5675	1709
+Wehlen	Saxony	town	50.9571	14.0308	1705
+Thalmässing	Bavaria	town	49.0880	11.2200	1697
+Hornbach	Rhineland-Palatinate	town	49.1875	7.3688	1667
+Bacharach	Rhineland-Palatinate	town	50.0598	7.7684	1575
+Neuerburg	Rhineland-Palatinate	town	50.0108	6.2948	1563
+Aub	Bavaria	town	49.5525	10.0653	1545
+Hohenberg an der Eger	Bavaria	town	50.0969	12.2230	1531
+Lassan	Mecklenburg-Vorpommern	town	53.9487	13.8491	1515
+Buckow (Märkische Schweiz)	Brandenburg	town	52.5672	14.0762	1500
+Kelbra	Saxony-Anhalt	town	51.4358	11.0414	1500
+Bärnau	Bavaria	town	49.8110	12.4305	1492
+Osterfeld	Saxony-Anhalt	town	51.0806	11.9306	1368
+Franzburg	Mecklenburg-Vorpommern	town	54.1872	12.8781	1367
+Liebstadt	Saxony	town	50.8635	13.8570	1357
+Schraplau	Saxony-Anhalt	town	51.4384	11.6668	1341
+Richtenberg	Mecklenburg-Vorpommern	town	54.2007	12.8857	1319
+Neustadt am Kulm	Bavaria	town	49.8257	11.8353	1318
+Thierstein	Bavaria	town	50.1071	12.1033	1311
+Sankt Goarshausen	Rhineland-Palatinate	town	50.1549	7.7161	1307
+Helgoland	Schleswig-Holstein	town	54.1821	7.8876	1297
+Geising	Saxony	town	50.7565	13.7938	1214
+Obermoschel	Rhineland-Palatinate	town	49.7268	7.7720	1205
+Werben (Elbe)	Saxony-Anhalt	town	52.8612	11.9822	1151
+Sandau (Elbe)	Saxony-Anhalt	town	52.7891	12.0480	1047
+Kaub	Rhineland-Palatinate	town	50.0881	7.7621	1027
+Ziegenrück	Thuringia	town	50.6143	11.6507	828
+Märkisch Buchholz	Brandenburg	town	52.1099	13.7638	804
+Schnackenburg	Lower Saxony	town	53.0365	11.5645	577
+Ummerstadt	Thuringia	town	50.2593	10.8117	452
+Allendorf (Eder)	Hesse	town	51.0669	8.6271
+Altusried	Bavaria	town	47.8053	10.2137
+Arnstadt	Thuringia	town	50.8337	10.9456
+Babenhausen	Bavaria	town	48.1432	10.2541
+Bad Arolsen	Hesse	town	51.3650	9.0376
+Bad Camberg-Kernstadt	Hesse	town	50.2996	8.2673
+Bad Endorf	Bavaria	town	47.9064	12.3014
+Bad Frankenhausen/Kyffhäuser	Thuringia	town	51.3560	11.1005
+Bad Hindelang	Bavaria	town	47.5063	10.3699
+Bad Langensalza	Thuringia	town	51.1086	10.6454
+Bad Lobenstein	Thuringia	town	50.4493	11.6381
+Bad Marienberg (Westerwald)	Rhineland-Palatinate	town	50.6612	7.9437
+Bad Segeberg	Schleswig-Holstein	town	53.9369	10.3045
+Bad Soden	Hesse	town	50.2890	9.3656
+Bad Sooden-Allendorf	Hesse	town	51.2695	9.9720
+Bad Tennstedt	Thuringia	town	51.1540	10.8369
+Bad Vilbel	Hesse	town	50.1934	8.7492
+Bad Wildungen	Hesse	town	51.1029	9.0941
+Bad Wurzach	Baden-Württemberg	town	47.9084	9.8966
+Bad Zwischenahn	Lower Saxony	town	53.1614	8.0460
+Barchfeld-Immelborn	Thuringia	town	50.7963	10.2941
+Battenberg	Hesse	town	51.0135	8.6442
+Bebra	Hesse	town	50.9835	9.8388
+Berching	Bavaria	town	49.1063	11.4404
+Bischofsheim	Hesse	town	49.9899	8.3548
+Bischofsheim	Hesse	town	50.1482	8.8023
+Blankenhain	Thuringia	town	50.8605	11.3418
+Borken	Hesse	town	51.0495	9.2819
+Borken (Hessen)	Hesse	town	51.0579	9.2919
+Breitungen/Werra	Thuringia	town	50.7582	10.3337
+Brotterode-Trusetal	Thuringia	town	50.7860	10.4063
+Buttlar	Thuringia	town	50.7554	9.9530
+Bösingfeld	North Rhine-Westphalia	town	52.0677	9.1276
+Büchen	Schleswig-Holstein	town	53.4833	10.6167
+Clenze	Lower Saxony	town	52.9374	10.9560
+Dermbach	Thuringia	town	50.7164	10.1174
+Dörnigheim	Hesse	town	50.1334	8.8393
+Dülken	North Rhine-Westphalia	town	51.2516	6.3348
+Eisfeld	Thuringia	town	50.4270	10.9075
+Elsdorf	North Rhine-Westphalia	town	50.9371	6.5698
+Elz	Hesse	town	50.4208	8.0081
+Erbach (Odenwald)	Hesse	town	49.6587	8.9952
+Eschborn	Hesse	town	50.1505	8.5608
+Eschwege	Hesse	town	51.1734	10.0681
+Feldberg	Mecklenburg-Vorpommern	town	53.3307	13.4339
+Felsberg	Hesse	town	51.1502	9.4512
+Flörsheim	Hesse	town	50.0168	8.4233
+Flörsheim am Main	Hesse	town	50.0168	8.4233
+Freden (Leine)	Lower Saxony	town	51.9282	9.8967
+Frielendorf	Hesse	town	50.9478	9.3258
+Fritzlar	Hesse	town	51.1537	9.2645
+Förderstedt	Saxony-Anhalt	town	51.8973	11.6343
+Fürth	Hesse	town	49.6599	8.7809
+Gedern	Hesse	town	50.4051	9.2135
+Gefell	Thuringia	town	50.4442	11.8410
+Gemünden	Hesse	town	50.9769	8.9683
+Gernsheim	Hesse	town	49.7466	8.5112
+Giessen	Hesse	town	50.5862	8.6742		Gießen
+Grebenstein	Hesse	town	51.4558	9.4262
+Greußen	Thuringia	town	51.2284	10.9482
+Groß-Gerau	Hesse	town	49.9193	8.4853
+Groß-Umstadt	Hesse	town	49.8648	8.9567
+Großalmerode	Hesse	town	51.2440	9.8054
+Gräfenthal	Thuringia	town	50.5259	11.3058
+Gröbzig	Saxony-Anhalt	town	51.6834	11.8762
+Grünberg	Hesse	town	50.6137	8.9459
+Grünhain	Saxony	town	50.5817	12.8067
+Gudensberg	Hesse	town	51.1879	9.3673
+Hamm	Rhineland-Palatinate	town	50.7654	7.6735
+Hattersheim am Main	Hesse	town	50.0560	8.4819
+Hausen	Hesse	town	50.0778	8.8672
+Heilbad Heiligenstadt	Thuringia	town	51.3788	10.1370
+Heldburg	Thuringia	town	50.2809	10.7448
+Heppenheim	Hesse	town	49.6500	8.6677
+Heringen (Werra)	Hesse	town	50.8869	9.9747
+Heringen/Helme	Thuringia	town	51.4472	10.8809
+Hessisch Lichtenau	Hesse	town	51.1927	9.7517
+Hirschberg	Thuringia	town	50.4034	11.8207
+Hirschhorn (Neckar)	Hesse	town	49.4481	8.8974
+Hochheim	Hesse	town	50.0165	8.3507
+Hochheim am Main	Hesse	town	50.0165	8.3507
+Hofgeismar	Hesse	town	51.4972	9.4281
+Hofheim am Taunus	Hesse	town	50.0866	8.4471
+Hohenhausen	North Rhine-Westphalia	town	52.1068	8.9482
+Homberg	Hesse	town	50.7276	8.9977
+Homberg (Efze)	Hesse	town	51.0117	9.4048
+Immenstadt im Allgäu	Bavaria	town	47.5598	10.2190
+Isny im Allgäu	Baden-Württemberg	town	47.6920	10.0395
+Itzehoe	Schleswig-Holstein	town	53.9194	9.5172
+Jeßnitz (Anhalt)	Saxony-Anhalt	town	51.6833	12.3002
+Kaltennordheim	Thuringia	town	50.6263	10.1583
+Kaufungen	Hesse	town	51.2836	9.6198
+Kelkheim (Taunus)	Hesse	town	50.1344	8.4532
+Kelsterbach	Hesse	town	50.0651	8.5297
+Korbach	Hesse	town	51.2559	8.8427
+Kranichfeld	Thuringia	town	50.8526	11.1999
+Kronberg	Hesse	town	50.1796	8.5086
+Kölleda	Thuringia	town	51.1878	11.2444
+Königsee	Thuringia	town	50.6615	11.0980
+Königstein	Hesse	town	50.1831	8.4636
+Langen (Hessen)	Hesse	town	49.9915	8.6667
+Laufen	Bavaria	town	47.9354	12.9303
+Lauscha	Thuringia	town	50.4755	11.1608
+Lauterbach	Hesse	town	50.6368	9.3969
+Lensahn	Schleswig-Holstein	town	54.2209	10.8860
+Leutkirch im Allgäu	Baden-Württemberg	town	47.8266	10.0228
+Lich	Hesse	town	50.5052	8.8416
+Lindau (Bodensee)	Bavaria	town	47.5507	9.6927
+Lindenberg im Allgäu	Bavaria	town	47.6016	9.8864
+Lindenfels	Hesse	town	49.6840	8.7806
+Linnich	North Rhine-Westphalia	town	50.9806	6.2676
+Lollar	Hesse	town	50.6696	8.6940
+Lorch	Hesse	town	50.0827	7.8524
+Lucka	Thuringia	town	51.0951	12.3353
+Magdala	Thuringia	town	50.9065	11.4463
+Marksuhl	Thuringia	town	50.9131	10.2000
+Mellrichstadt	Bavaria	town	50.4282	10.3021
+Melsungen	Hesse	town	51.1426	9.5833
+Michelstadt	Hesse	town	49.6884	9.0565
+Mörfelden	Hesse	town	49.9761	8.5639
+Mühlhausen/Thüringen	Thuringia	town	51.2094	10.4589
+Neustadt	Schleswig-Holstein	town	54.1030	10.8187
+Niedenstein	Hesse	town	51.2153	9.3061
+Niederkrüchten	North Rhine-Westphalia	town	51.2000	6.2197
+Ober-Ramstadt	Hesse	town	49.8152	8.7548
+Oberhof	Thuringia	town	50.7068	10.7257
+Obernkirchen	Lower Saxony	town	52.2701	9.1287
+Oberstdorf	Bavaria	town	47.4104	10.2774
+Obertshausen	Hesse	town	50.0731	8.8733
+Ohrdruf	Thuringia	town	50.8270	10.7319
+Ortenberg	Hesse	town	50.3584	9.0840
+Pausa	Saxony	town	50.5802	11.9971
+Pfronten	Bavaria	town	47.5814	10.5580
+Plaue	Thuringia	town	50.7788	10.8978
+Radolfzell am Bodensee	Baden-Württemberg	town	47.7373	8.9703
+Raguhn	Saxony-Anhalt	town	51.7105	12.2907
+Raunheim	Hesse	town	50.0098	8.4499
+Rotenburg an der Fulda	Hesse	town	51.0181	9.7488
+Roßdorf	Hesse	town	49.8665	8.7643
+Rüdesheim	Hesse	town	49.9789	7.9234
+Rüsselsheim am Main	Hesse	town	49.9949	8.4117
+Salmünster	Hesse	town	50.2737	9.3689
+Schalkau	Thuringia	town	50.3938	11.0056
+Schlüchtern	Hesse	town	50.3517	9.5613
+Schmalkalden	Thuringia	town	50.7214	10.4510
+Schopfheim	Baden-Württemberg	town	47.6501	7.8217
+Schotten	Hesse	town	50.4873	9.1619
+Schwalbach am Taunus	Hesse	town	50.1490	8.5357
+Schwallungen	Thuringia	town	50.6912	10.3548
+Schwedt	Brandenburg	town	53.0586	14.2841
+Schönberg	Schleswig-Holstein	town	54.3911	10.3761
+Seeheim	Hesse	town	49.7699	8.6429
+Sondershausen	Thuringia	town	51.3666	10.8668
+Sonneberg	Thuringia	town	50.3575	11.1692
+Sontra	Hesse	town	51.0831	9.9543
+Spangenberg	Hesse	town	51.1265	9.7014
+Sprendlingen	Hesse	town	50.0248	8.6937
+Stadtilm	Thuringia	town	50.7741	11.0805
+Steinach	Thuringia	town	50.4319	11.1578
+Steinau an der Straße	Hesse	town	50.3556	9.4227
+Steinbach	Hesse	town	50.1674	8.5720
+Steinbach-Hallenberg	Thuringia	town	50.7010	10.5676
+Steinfeld (Oldenburg)	Lower Saxony	town	52.5874	8.2171
+Sömmerda	Thuringia	town	51.1618	11.1175
+Süchteln	North Rhine-Westphalia	town	51.2860	6.3705
+Tambach-Dietharz	Thuringia	town	50.7945	10.6168
+Themar	Thuringia	town	50.5033	10.6151
+Timmendorfer Strand	Schleswig-Holstein	town	53.9982	10.7799
+Trappenkamp	Schleswig-Holstein	town	54.0390	10.2170
+Trebur	Hesse	town	49.9133	8.3853
+Treysa	Hesse	town	50.9122	9.1895
+Triberg	Baden-Württemberg	town	48.1298	8.2323
+Triberg im Schwarzwald	Baden-Württemberg	town	48.1298	8.2323
+Triebes	Thuringia	town	50.6855	12.0217
+Triptis	Thuringia	town	50.7354	11.8632
+Unterbreizbach	Thuringia	town	50.8168	9.9768
+Volkmarsen	Hesse	town	51.4231	9.0971
+Wabern	Hesse	town	51.0941	9.3292
+Waldkappel	Hesse	town	51.1352	9.8569
+Waldkirch	Baden-Württemberg	town	48.0957	7.9597
+Walldorf	Hesse	town	50.0045	8.5818
+Wanfried	Hesse	town	51.1714	10.1842
+Warburg	North Rhine-Westphalia	town	51.4886	9.1488
+Wehr	Baden-Württemberg	town	47.6286	7.9046
+Weißensee	Thuringia	town	51.2003	11.0668
+Werder (Havel)	Brandenburg	town	52.3716	12.9329
+Wernigerode	Saxony-Anhalt	town	51.8344	10.7863
+Wetter	Hesse	town	50.9012	8.7225
+Willingen	Hesse	town	51.2954	8.6097
+Willingen (Upland)	Hesse	town	51.2952	8.6648
+Wissen	Rhineland-Palatinate	town	50.7829	7.7345
+Witzenhausen	Hesse	town	51.3332	9.8434
+Wolfhagen	Hesse	town	51.3333	9.1969
+Wurzbach	Thuringia	town	50.4637	11.5372
+Wächtersbach	Hesse	town	50.2724	9.2857
+Ziegenhain	Hesse	town	50.9112	9.2391
+Zierenberg	Hesse	town	51.3870	9.2759
+Zwingenberg	Hesse	town	49.7242	8.5915
+North Rhine-Westphalia	North Rhine-Westphalia	state	51.4789	7.5544	17993000	Nordrhein-Westfalen	NW
+Baden-Württemberg	Baden-Württemberg	state	48.5377	9.0412	10750000		BW
+Lower Saxony	Lower Saxony	state	52.8399	9.0760	8027031	Niedersachsen	NI
+Hesse	Hesse	state	50.6081	9.0285	6018000	Hessen	HE
+Saxony	Saxony	state	50.9296	13.4585	4193000	Sachsen	SN
+Rhineland-Palatinate	Rhineland-Palatinate	state	49.9532	7.3106	4028000	Rheinland-Pfalz	RP
+Berlin	Berlin	state	52.5069	13.3975	3769962		BE
+Schleswig-Holstein	Schleswig-Holstein	state	54.1854	9.8220	2834000		SH
+Brandenburg	Brandenburg	state	52.8455	13.2461	2522000		BB
+Thuringia	Thuringia	state	50.9037	11.0264	2268000	Thüringen	TH
+Saarland	Saarland	state	49.3842	6.9537	1050000		SL
+Bavaria	Bavaria	state	48.9175	12.0480		Bayern	BY
+Bremen	Bremen	state	53.1449	8.6932			HB
+Hamburg	Hamburg	state	53.5673	9.9417			HH
+Mecklenburg-Vorpommern	Mecklenburg-Vorpommern	state	53.7735	12.5755			MV
+Saxony-Anhalt	Saxony-Anhalt	state	51.9281	11.6812		Sachsen-Anhalt	ST

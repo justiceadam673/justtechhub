@@ -1,0 +1,533 @@
+Dhaka	Dhaka Division	city	23.7644	90.3890	21741000	ঢাকা
+Chattogram	Chattogram Division	city	22.3338	91.8344	2592439	চট্টগ্রাম
+Khulna	Khulna Division	city	22.8172	89.5638	664728	খুলনা
+Sylhet	Sylhet Division	city	24.8992	91.8685	526412	সিলেট
+Rajshahi	Rajshahi Division	city	24.3715	88.5921	451425	রাজশাহী
+Cumilla	Chattogram Division	city	23.4610	91.1812	407901	কুমিল্লা
+Bogura	Rajshahi Division	city	24.8501	89.3728	400983	বগুড়া
+Mymensingh	Mymensingh Division	city	24.7482	90.4099	389918	ময়মনসিংহ
+Barishal	Barishal Division	city	22.7048	90.3707	339308	বরিশাল
+Rangpur	Rangpur Division	city	25.7570	89.2414	307053	রংপুর
+Narayanganj	Dhaka Division	city	23.6237	90.4988	286330	নারায়ণগঞ্জ
+Brahmanbaria	Chattogram Division	city	23.9691	91.1104	268279	ব্রাহ্মণবাড়িয়া
+Jashore	Khulna Division	city	23.1665	89.2094	237478	যশোর
+Cox's Bazar	Chattogram Division	city	21.4420	91.9812	223522	কক্সবাজার
+Gazipur	Dhaka Division	city	23.9997	90.4184	213061	গাজীপুর
+Adamdighi	Rajshahi Division	city	24.8209	89.0430	206797	আদমদিঘী
+Dinajpur	Rangpur Division	city	25.6261	88.6346	191329	দিনাজপুর
+Dinajpur Paurashava	Rangpur Division	city	25.6261	88.6346	191329	দিনাজপুর শহর
+Narsingdi	Dhaka Division	city	23.9197	90.7153	185128	নরসিংদী
+Chapainawabganj	Rajshahi Division	city	24.5954	88.2708	180731	চাঁপাইনবাবগঞ্জ
+Chandpur	Chattogram Division	city	23.2260	90.6550	171065	চাঁদপুর
+Tangail	Dhaka Division	city	24.2507	89.9151	167412	টাঙ্গাইল
+Sirajganj	Rajshahi Division	city	24.4572	89.7057	167200	সিরাজগঞ্জ
+Feni	Chattogram Division	city	23.0068	91.3965	156971	ফেনী
+Naogaon	Rajshahi Division	city	24.8073	88.9445	150549	নওগাঁ
+Jamalpur	Mymensingh Division	city	24.9256	89.9437	150172	জামালপুর
+Pabna	Rajshahi Division	city	24.0068	89.2448	144442	পাবনা
+Saidpur	Rangpur Division	city	25.7798	88.8952	143538	সৈয়দপুর
+Saidpur Paurashava	Rangpur Division	city	25.7798	88.8952	143538	সৈয়দপুর শহর
+Noakhali	Chattogram Division	city	22.8642	91.1001	132185	নোয়াখালী
+Chuadanga	Khulna Division	city	23.6437	88.8464	128865	চুয়াডাঙ্গা
+Faridpur	Dhaka Division	city	23.6040	89.8416	122425	ফরিদপুর
+Jhenaidah	Khulna Division	city	23.5447	89.1732	110541	ঝিনাইদহ
+Satkhira	Khulna Division	city	22.7167	89.0750	110500	সাতক্ষীরা
+Kushtia	Khulna Division	city	23.8988	89.1295	108423	কুষ্টিয়া
+Kishoreganj	Dhaka Division	city	24.4340	90.7857	103798	কিশোরগঞ্জ
+Kurigram	Rangpur Division	city	25.8130	89.6431	77252	কুড়িগ্রাম
+Kurigram Paurashava	Rangpur Division	city	25.8130	89.6431	77252	কুড়িগ্রাম শহর
+Rangamati	Chattogram Division	city	22.6509	92.1814	66836	রাঙ্গামাটি
+Jhalokathi	Barishal Division	city	22.6426	90.1990	54029	ঝালকাঠী
+Munshiganj	Dhaka Division	city	23.5484	90.5350	53202	মুন্সিগঞ্জ
+Birampur	Rangpur Division	city	25.3906	88.9913	34718	বিরামপুর
+PANCHAGARH	Rangpur Division	city	26.3261	88.5494	10000
+Betkandi	Rajshahi Division	city	24.3256	89.6057	8000	বেতকান্দি
+Bagerhat	Khulna Division	city	22.6555	89.7942		বাগেরহাট
+Bandarban	Chattogram Division	city	22.1973	92.2217		বান্দরবান
+Barguna	Barishal Division	city	22.1591	90.1178		বরগুনা
+Bhola	Barishal Division	city	22.6891	90.6406		ভোলা
+Bishnandi	Dhaka Division	city	23.7738	90.7215		বিশনন্দী
+Boda	Rangpur Division	city	26.2007	88.5559		বোদা
+Gaibandha	Rangpur Division	city	25.3313	89.5480		গাইবান্ধা
+Gaibandha Paurashava	Rangpur Division	city	25.3313	89.5480		গাইবান্ধা শহর
+Gopalganj	Dhaka Division	city	23.0050	89.8303		গোপালগঞ্জ
+Habiganj	Sylhet Division	city	24.3875	91.4120		হবিগঞ্জ
+Joypurhat	Rajshahi Division	city	25.1038	89.0229		জয়পুরহাট
+Khagrachhari	Chattogram Division	city	23.1078	91.9890		খাগড়াছড়ি
+Lakshmipur	Chattogram Division	city	22.9445	90.8276		লক্ষ্মীপুর
+Lalmonirhat	Rangpur Division	city	25.9163	89.4461		লালমনিরহাট
+Lalmonirhat Paurashava	Rangpur Division	city	25.9163	89.4461		লালমনিরহাট শহর
+Madaripur	Dhaka Division	city	23.1675	90.2047		মাদারীপুর
+Magura	Khulna Division	city	23.4881	89.4202		মাগুরা
+Manikganj	Dhaka Division	city	23.8696	89.9995		মানিকগঞ্জ
+Moulvibazar	Sylhet Division	city	24.4881	91.7630		মৌলভীবাজার
+Narail	Khulna Division	city	23.1750	89.5050		নড়াইল
+Natore	Rajshahi Division	city	24.4132	88.9867		নাটোর
+Netrokona	Mymensingh Division	city	24.8846	90.7328		নেত্রকোনা
+Nilphamari	Rangpur Division	city	25.9339	88.8534		নীলফামারী
+Panchagarh	Rangpur Division	city	26.3319	88.5559		PANCHAGARH
+Panchagarh Paurashava	Rangpur Division	city	26.3319	88.5559		পঞ্চগড় শহর
+Pangsha	Dhaka Division	city	23.7874	89.4166		পাংশা
+Patuakhali	Barishal Division	city	22.3590	90.3310		পটুয়াখালী
+Pirojpur	Barishal Division	city	22.5786	89.9692		পিরোজপুর
+Rajbari	Dhaka Division	city	23.7539	89.6478		রাজবাড়ী
+Shariatpur	Dhaka Division	city	23.2133	90.3481		শরিয়তপুর
+Sherpur	Mymensingh Division	city	25.0228	90.0150		শেরপুর
+Sunamganj	Sylhet Division	city	25.0671	91.3986		সুনামগঞ্জ
+Thakurgaon	Rangpur Division	city	26.0326	88.4628		ঠাকুরগাঁও
+Thakurgaon Paurashava	Rangpur Division	city	26.0326	88.4628		ঠাকুরগাঁও শহর
+Tongi	Dhaka Division	town	23.9085	90.3980	406420	টঙ্গী
+Sreemangal	Sylhet Division	town	24.3099	91.7309	361801	শ্রীমঙ্গল
+Sarishabari	Mymensingh Division	town	24.7499	89.8332	316007	সরিষাবাড়ী
+Savar	Dhaka Division	town	23.8477	90.2587	296851	সাভার
+Mohadevpur	Rajshahi Division	town	24.9174	88.7518	292859	মহাদেবপুর
+Bijoynagar	Chattogram Division	town	24.0176	91.2233	290431	বিজয়নগর
+Monohorganj	Chattogram Division	town	23.1620	91.0571	244943	মনোহরগঞ্জ
+Barlekha	Sylhet Division	town	24.7049	92.1930	200674	বড়লেখা
+Tongibari	Dhaka Division	town	23.5103	90.4660	176881	টঙ্গীবাড়ী
+Bandar	Dhaka Division	town	23.6170	90.5128	166291	বন্দর
+Kaliakair	Dhaka Division	town	24.0776	90.2097	163498	কালিয়াকৈর
+Basail	Dhaka Division	town	24.2297	90.0517	159870	বাসাইল
+Tarabo	Dhaka Division	town	23.7216	90.5040	150709	তারাবো
+Sreepur	Dhaka Division	town	24.1989	90.4782	126249	শ্রীপুর
+Bhairab	Dhaka Division	town	24.0568	90.9800	118992	ভৈরব
+Jaintiapur	Sylhet Division	town	25.1356	92.1234	98270	জৈন্তাপুর
+Zakiganj	Sylhet Division	town	24.8775	92.3699	85935	জকিগঞ্জ
+Zianagar	Barishal Division	town	22.4840	89.9644	77674	জিয়ানগর
+Ghorashal	Dhaka Division	town	23.9396	90.6200	58319	ঘোড়াশাল
+Hatiya	Chattogram Division	town	22.2909	91.1405	57458	হাতিয়া
+Dhamrai	Dhaka Division	town	23.9183	90.2142	56777	ধামরাই
+Narayanpur	Chattogram Division	town	23.3713	90.7713	49068	নারায়ণপুর
+Palash	Dhaka Division	town	23.9786	90.6507	42124	পলাশ
+Ghatail	Dhaka Division	town	24.4782	89.9735	35245	ঘাটাইল
+Dashmina	Barishal Division	town	22.2832	90.5622	25500	দশমিনা
+Homna	Chattogram Division	town	23.6825	90.7801	24193	হোমনা
+Nazirpur	Barishal Division	town	22.7294	89.9609	23588	নাজিরপুর
+Kendua	Mymensingh Division	town	24.6617	90.8454	19060	কেন্দুয়া
+Hossainpur	Dhaka Division	town	24.4169	90.6554	15573	হোসেনপুর
+Tarail	Dhaka Division	town	24.5492	90.8913	8549	তাড়াইল
+Haripur	Rangpur Division	town	25.8314	88.1297	3400	হরিপুর
+Adamdighi	Rajshahi Division	town	24.8192	89.0440		আদমদিঘী
+Aditmari	Rangpur Division	town	25.9238	89.3479		আদিতমারী
+Agailjhara	Barishal Division	town	22.9718	90.1588		আগৈলঝাড়া
+Ahsanganj	Rajshahi Division	town	24.6141	88.9767		আহসানগঞ্জ
+Ajmiriganj	Sylhet Division	town	24.5579	91.2362		আজমিরীগঞ্জ
+Akhaura	Chattogram Division	town	23.8681	91.2089		আখাউড়া
+Akkelpur	Rajshahi Division	town	24.9667	89.0169		আক্কেলপুর
+Alamdanga	Khulna Division	town	23.7656	88.9447		আলমডাঙ্গা
+Alfadanga	Dhaka Division	town	23.2915	89.7039		আলফাডাঙ্গা
+Alikadam	Chattogram Division	town	21.6588	92.3186		আলীকদম
+Amtoli	Barishal Division	town	22.1331	90.2307		আমতলী
+Anwara	Chattogram Division	town	22.2251	91.9022		আনোয়ারা
+Araihazar	Dhaka Division	town	23.7927	90.6532		আড়াইহাজার
+Ashashuni	Khulna Division	town	22.5252	89.1474		আশাশুনি
+Ashuganj	Chattogram Division	town	24.0369	91.0103		আশুগঞ্জ
+Atghoria	Rajshahi Division	town	24.1144	89.2432		আটঘরিয়া
+Atpara	Mymensingh Division	town	24.8107	90.8606		আটপাড়া
+Austagram	Dhaka Division	town	24.2743	91.1050		অষ্টগ্রাম
+Badalgachhi	Rajshahi Division	town	24.9636	88.9042		বদলগাছী
+Badarganj	Rangpur Division	town	25.6751	89.0609		বদরগঞ্জ
+Badarganj Municipality	Rangpur Division	town	25.6751	89.0609		বদরগঞ্জ পৌরসভা
+Bagatipara	Rajshahi Division	town	24.3023	88.9627		বাগাতিপাড়া
+Bagha	Rajshahi Division	town	24.1919	88.8361		বাঘা
+Baghaichari	Chattogram Division	town	23.1678	92.1948		বাঘাইছড়ি
+Bagharpara	Khulna Division	town	23.2205	89.3465		বাঘারপাড়া
+Bagmara	Rajshahi Division	town	24.5833	88.8223		ভবানীগঞ্জ
+Bahadurabad	Mymensingh Division	town	25.2254	89.7574		বাহাদুরাবাদ
+Bahubal	Sylhet Division	town	24.3386	91.5386		বাহুবল
+Bajitpur	Dhaka Division	town	24.2147	90.9523		বাজিতপুর
+Bakerganj	Barishal Division	town	22.5409	90.3331		বাকেরগঞ্জ
+Balaganj	Sylhet Division	town	24.6579	91.8414		বালাগঞ্জ
+Balapara	Rangpur Division	town	25.7717	89.4234		বালাপাড়া
+Baliadangi	Rangpur Division	town	26.0856	88.2764		বালিয়াডাঙ্গী
+Baliakandi	Dhaka Division	town	23.6352	89.5485		বালিয়াকান্দি
+Bamna	Barishal Division	town	22.3088	90.0938		বামনা
+Bamundi	Khulna Division	town	23.8939	88.8046		বামুন্দী
+Banaripara	Barishal Division	town	22.7835	90.1594		বানারীপাড়া
+Bancharampur	Chattogram Division	town	23.7783	90.8059		বাঞ্ছারামপুর
+Bangora	Chattogram Division	town	23.7157	90.9841		বাঙ্গরা
+Baniachong	Sylhet Division	town	24.5259	91.3627		বানিয়াচং
+Banshkhali	Chattogram Division	town	22.0085	91.9478		বাঁশখালী
+Baraiyarhat	Chattogram Division	town	22.8948	91.5337		বারৈয়ারহাট
+Barguna	Barishal Division	town	22.1603	90.1190
+Barhatta	Mymensingh Division	town	24.8917	90.8909		বারহাট্টা
+Barkal	Chattogram Division	town	22.7258	92.3743		বরকল
+Barura	Chattogram Division	town	23.3762	91.0543		বরুড়া
+Basurhat	Chattogram Division	town	22.8731	91.2784		বসুরহাট
+Batiaghata	Khulna Division	town	22.7403	89.5180		বটিয়াঘাটা
+Bauphal	Barishal Division	town	22.4168	90.5589		বাউফল
+Beanibazar	Sylhet Division	town	24.8215	92.1590		বিয়ানীবাজার
+Belabo	Dhaka Division	town	24.1048	90.8520		বেলাবো
+Belaichhari	Chattogram Division	town	22.5007	92.3363		বিলাইছড়ি
+Belkuchi	Rajshahi Division	town	24.2933	89.6968		বেলকুচি
+Benapole	Khulna Division	town	23.0446	88.9040		বেনাপোল
+Bera	Rajshahi Division	town	24.0780	89.6104		বেড়া
+Betagi	Barishal Division	town	22.4108	90.1598		বেতাগী
+Bhaluka	Mymensingh Division	town	24.4045	90.3864		ভালুকা
+Bhandaria	Barishal Division	town	22.4877	90.0644		ভাণ্ডারিয়া
+Bhanga	Dhaka Division	town	23.3849	89.9803		ভাঙ্গা
+Bhangura	Rajshahi Division	town	24.2169	89.3787		ভাঙ্গুড়া
+Bhedarganj	Dhaka Division	town	23.1968	90.4454		ভেদরগঞ্জ
+Bheramara	Khulna Division	town	24.0202	88.9971		ভেড়ামারা
+Bholarhat	Rajshahi Division	town	24.9434	88.2186		ভোলারহাট
+Bhuapur	Dhaka Division	town	24.4613	89.8728		ভুয়াপুর
+Bhurungamari	Rangpur Division	town	26.1119	89.6685		ভূরুঙ্গামারী
+Birampur	Rangpur Division	town	25.3809	88.9924		বিরামপুর
+Birampur Paurashava	Rangpur Division	town	25.3809	88.9924		বিরামপুর শহর
+Birganj	Rangpur Division	town	25.8623	88.6532		বীরগঞ্জ
+Birganj Paurashava	Rangpur Division	town	25.8623	88.6532		বীরগঞ্জ শহর
+Birol	Rangpur Division	town	25.6356	88.5514		বিরল
+Birol Paurashava	Rangpur Division	town	25.6356	88.5514		বিরল শহর
+Bishwamvarpur	Sylhet Division	town	25.1055	91.3036		বিশ্বম্ভরপুর
+Biswanath	Sylhet Division	town	24.8116	91.7534		বিশ্বনাথ
+Boalkhali	Chattogram Division	town	22.3717	91.9095		বোয়ালখালী
+Boalmari	Dhaka Division	town	23.3855	89.6816		বোয়ালমারী
+Bonarpara	Rangpur Division	town	25.1638	89.5246		বোনারপাড়া
+Boraigram	Rajshahi Division	town	24.3134	89.1693		বড়াইগ্রাম
+Brahmanpara	Chattogram Division	town	23.6148	91.1071		ব্রাহ্মণপাড়া
+Burhanuddin	Barishal Division	town	22.5013	90.7293		বুরহানুদ্দিন
+Burichang	Chattogram Division	town	23.5598	91.1259		বুড়িচং
+Chagalnaiya	Chattogram Division	town	23.0399	91.5148		ছাগলনাইয়া
+Chakaria	Chattogram Division	town	21.7663	92.0760		চকরিয়া
+Chalna	Khulna Division	town	22.6038	89.5211		চালনা
+Chandanaish	Chattogram Division	town	22.2106	92.0113		চন্দনাইশ
+Chandina	Chattogram Division	town	23.4868	91.0054		চান্দিনা
+Charbhadrasan	Dhaka Division	town	23.5644	89.9930		চরভদ্রাসন
+Charfasson	Barishal Division	town	22.1863	90.7600		চরফ্যাশন
+Charghat	Rajshahi Division	town	24.2819	88.7506		চারঘাট
+Chatmohar	Rajshahi Division	town	24.2314	89.2902		চাটমোহর
+Chauddagram	Chattogram Division	town	23.2248	91.3135		চৌদ্দগ্রাম
+Chaugacha	Khulna Division	town	23.2702	89.0219		চৌগাছা
+Chengarchar	Chattogram Division	town	23.4322	90.6184		ছেংগারচর
+Chhatak	Sylhet Division	town	25.0337	91.6618		ছাতক
+Chilmari	Rangpur Division	town	25.5830	89.6599		চিলমারী
+Chitalmari	Khulna Division	town	22.7882	89.8786		চিতলমারী
+Chuknagar	Khulna Division	town	22.8407	89.2962		চুকনগর
+Chunarughat	Sylhet Division	town	24.1973	91.5202		চুনারুঘাট
+Companyganj	Sylhet Division	town	25.0859	91.7568		কোম্পানিগঞ্জ
+Daganbhuiyan	Chattogram Division	town	22.9372	91.3027		দাগনভূঁইয়া
+Damudya	Dhaka Division	town	23.1394	90.4404		ডামুড্যা
+Damurhuda	Khulna Division	town	23.6046	88.7748		দামুড়হুদা
+Darsana	Khulna Division	town	23.5311	88.8002		দর্শনা
+Daudkandi	Chattogram Division	town	23.5373	90.7152		দাউদকান্দি
+Daulatkhan	Barishal Division	town	22.6014	90.7460		দৌলতখান
+Daulatpur	Dhaka Division	town	23.9687	89.8337		দৌলতপুর
+Debhata	Khulna Division	town	22.5795	88.9937		দেবহাটা
+Debidwar	Chattogram Division	town	23.6030	90.9872		দেবিদ্বার
+Debiganj	Rangpur Division	town	26.1214	88.7591		দেবীগঞ্জ
+Debiganj Paurashava	Rangpur Division	town	26.1214	88.7591		দেবীগঞ্জ শহর
+Delduar	Dhaka Division	town	24.1692	89.9683		দেলদুয়ার
+Dewanganj	Mymensingh Division	town	25.1648	89.7628		দেওয়ানগঞ্জ
+Dhamoirhat	Rajshahi Division	town	25.1560	88.8329		ধামইরহাট
+Dhanbari	Dhaka Division	town	24.6774	89.9519		ধনবাড়ী
+Dharmapasha	Sylhet Division	town	24.8961	91.0088		ধর্মপাশা
+Dhobaura	Mymensingh Division	town	25.0900	90.5207		ধোবাউড়া
+Dhunat	Rajshahi Division	town	24.6836	89.5397		ধুনট
+Dighinala	Chattogram Division	town	23.2426	92.0667		দিঘীনালা
+Dimla	Rangpur Division	town	26.1505	88.9203		ডিমলা
+Dirai	Sylhet Division	town	24.7865	91.3557		দিরাই
+Dohar	Dhaka Division	town	23.6174	90.1209		দোহার
+Dohazari	Chattogram Division	town	22.1609	92.0660		দোহাজারি
+Domar	Rangpur Division	town	26.1012	88.8218		ডোমার
+Doulatpur	Khulna Division	town	24.0033	88.8765		দৌলতপুর
+Dowarabazar	Sylhet Division	town	25.0492	91.5579		দোয়ারাবাজার
+Dumki	Barishal Division	town	22.4604	90.3877		দুমকি
+Dumuria	Khulna Division	town	22.8063	89.4177		ডুমুরিয়া
+Dupchachia	Rajshahi Division	town	24.8740	89.1776		দুপচাঁচিয়া
+Durgapur	Mymensingh Division	town	25.1238	90.6781		দূর্গাপুর
+Durgapur	Rangpur Division	town	25.5385	89.2831		দুর্গাপুর
+Eidgaon	Chattogram Division	town	21.5536	92.0669		ঈদগাঁও
+Elenga	Dhaka Division	town	24.3352	89.9252		এলেঙ্গা
+Enayetpur	Rajshahi Division	town	24.8451	88.3996		এনায়েতপুর
+Fakirhat	Khulna Division	town	22.7753	89.7124		ফকিরহাট
+Faridganj	Chattogram Division	town	23.1283	90.7548		ফরিদগঞ্জ
+Faridpur	Rajshahi Division	town	24.1606	89.4427		ফরিদপুর
+Fatikchhari	Chattogram Division	town	22.6873	91.7906		ফটিকছড়ি
+Fenchuganj	Sylhet Division	town	24.6942	91.9392		ফেঞ্চুগঞ্জ
+Fulbari	Rangpur Division	town	25.4975	88.9565		ফুলবাড়ী
+Fulbari	Rangpur Division	town	25.9487	89.5540		ফুলবাড়ী
+Fulbari Paurashava	Rangpur Division	town	25.4975	88.9565		ফুলবাড়ী শহর
+Fulchhari	Rangpur Division	town	25.1900	89.5931		ফুলছড়ি
+Fulgazi	Chattogram Division	town	23.1555	91.4326		ফুলগাজী
+Gabtali	Rajshahi Division	town	24.8770	89.4513		গাবতলী
+Gafargaon	Mymensingh Division	town	24.4551	90.5499		গফরগাঁও
+Gaibandha	Rangpur Division	town	25.3315	89.5481
+Gangachara	Rangpur Division	town	25.8505	89.2193		গংগাচড়া
+Gangni	Khulna Division	town	23.8179	88.7497		গাংনী
+Gazaria	Dhaka Division	town	23.5577	90.6524		গজারিয়া
+Ghior	Dhaka Division	town	23.8996	89.8720		ঘিওর
+Ghoraghat	Rangpur Division	town	25.2391	89.2817		ঘোড়াঘাট
+Ghoraghat Paurashava	Rangpur Division	town	25.2391	89.2817		ঘোড়াঘাট শহর
+Goainghat	Sylhet Division	town	25.0935	91.9829		গোয়াইনঘাট
+Goalanda	Dhaka Division	town	23.7200	89.7589		গোয়ালন্দ
+Gobindaganj	Rangpur Division	town	25.1351	89.3878		গোবিন্দগঞ্জ
+Gobindaganj Paurashava	Rangpur Division	town	25.1351	89.3878		গোবিন্দগঞ্জ শহর
+Godagari	Rajshahi Division	town	24.4582	88.3285		গোদাগাড়ী
+Golachipa	Barishal Division	town	22.1670	90.4094		গলাচিপা
+Golapganj	Sylhet Division	town	24.8569	92.0130		গোলাপগঞ্জ
+Gopaldi	Dhaka Division	town	23.8026	90.7138		গোপালদী
+Gopalpur	Dhaka Division	town	24.5638	89.9283		গোপালপুর
+Goshairhat	Dhaka Division	town	23.0987	90.4521		গোসাইরহাট
+Gouripur	Mymensingh Division	town	24.7601	90.5704		গৌরীপুর
+Gournadi	Barishal Division	town	22.9751	90.2310		গৌরনদী
+Gurudaspur	Rajshahi Division	town	24.3680	89.2325		গুরুদাসপুর
+Hajiganj	Chattogram Division	town	23.2513	90.8526		হাজীগঞ্জ
+Hakimpur	Rangpur Division	town	25.2811	89.0101		হাকিমপুর
+Haluaghat	Mymensingh Division	town	25.1223	90.3396		হালুয়াঘাট
+Haragachh	Rangpur Division	town	25.8126	89.3265		হারাগাছ
+Haragachh Paurashava	Rangpur Division	town	25.8126	89.3265		হারাগাছ শহর
+Harinakundu	Khulna Division	town	23.6514	89.0487		হরিণাকুণ্ডু
+Harirampur	Dhaka Division	town	23.7495	89.9745		হরিরামপুর
+Hathazari	Chattogram Division	town	22.5051	91.8088		হাটহাজারী
+Hatibandha	Rangpur Division	town	26.1230	89.1425		হাতীবান্ধা
+Hazrabari	Mymensingh Division	town	24.9248	89.8252		হাজরাবাড়ী
+Hijla	Barishal Division	town	22.9261	90.5549		হিজলা
+Ishwardi	Rajshahi Division	town	24.1287	89.0671		ঈশ্বরদী
+Ishwarganj	Mymensingh Division	town	24.6889	90.5965		ঈশ্বরগঞ্জ
+Islampur	Mymensingh Division	town	25.0800	89.7918		ইসলামপুর
+Itna	Dhaka Division	town	24.5270	91.0970		ইটনা
+Jagannathpur	Sylhet Division	town	24.7819	91.5570		জগন্নাথপুর
+Jaldhaka	Rangpur Division	town	26.0199	89.0168		জলঢাকা
+Jaldhaka Paurashava	Rangpur Division	town	26.0199	89.0168		জলঢাকা শহর
+Jamalganj	Sylhet Division	town	24.9970	91.2321		জামালগঞ্জ
+Jhaudia	Khulna Division	town	23.7732	89.0614		ঝাউদিয়া
+Jhenaigati	Mymensingh Division	town	25.1845	90.0671		ঝিনাইগাতী
+Jhikargacha	Khulna Division	town	23.1015	89.1001		ঝিকরগাছা
+Jibannagar	Khulna Division	town	23.4224	88.8213		জীবননগর
+Juraichari	Chattogram Division	town	22.6739	92.3811		জুরাছড়ি
+Juri	Sylhet Division	town	24.5973	92.1188		জুড়ী
+Kabirhat	Chattogram Division	town	22.8357	91.2033		কবিরহাট
+Kachua	Khulna Division	town	22.6499	89.8802		কচুয়া
+Kahalu	Rajshahi Division	town	24.8307	89.2659		কাহালু
+Kalai	Rajshahi Division	town	25.0615	89.1659		কালাই
+Kalapara	Barishal Division	town	21.9860	90.2232		কলাপাড়া
+Kalia	Khulna Division	town	23.0449	89.6305		কালিয়া
+Kaliganj	Khulna Division	town	22.4579	89.0287		কালীগঞ্জ
+Kaliganj	Khulna Division	town	23.4079	89.1359		কালীগঞ্জ
+Kaliganj	Dhaka Division	town	23.9215	90.5652		কালিগঞ্জ
+Kaliganj	Rangpur Division	town	25.9692	89.2213		কালীগঞ্জ
+Kalihati	Dhaka Division	town	24.3873	89.9948		কালিহাতী
+Kalkini	Dhaka Division	town	23.0781	90.2217		কালকিনি
+Kalmakanda	Mymensingh Division	town	25.0772	90.8882		কলমাকান্দা
+Kanaighat	Sylhet Division	town	25.0073	92.2559		কানাইঘাট
+Kanchon	Dhaka Division	town	23.8296	90.5556		কাঞ্চন
+Kapashia	Dhaka Division	town	24.1119	90.5663		কাপাসিয়া
+Kaptai	Chattogram Division	town	22.5001	92.2156		কাপ্তাই
+Karimganj	Dhaka Division	town	24.4651	90.8690		করিমগঞ্জ
+Karpasdanga	Khulna Division	town	23.5843	88.7066		কার্পাশডাঙ্গা
+Kasba	Chattogram Division	town	23.7467	91.1459		কসবা
+Kashiani	Dhaka Division	town	23.2365	89.7205		কাশিয়ানী
+Kathalia	Barishal Division	town	22.4019	90.1228		কাঠালিয়া
+Katiadi	Dhaka Division	town	24.2503	90.7962		কটিয়াদী
+Kaukhali	Chattogram Division	town	22.6274	92.0361		কাউখালী
+Kawkhali	Barishal Division	town	22.6261	90.0593		কাউখালী
+Kazipur	Rajshahi Division	town	24.6479	89.6419		কাজীপুর
+Keraniganj	Dhaka Division	town	23.7005	90.3826		কেরানীগঞ্জ
+Keshabpur	Khulna Division	town	22.9070	89.2187		কেশবপুর
+Khaliajuri	Mymensingh Division	town	24.6913	91.1412		খালিয়াজুরী
+Khoksha	Khulna Division	town	23.8064	89.2836		খোকসা
+Kishoreganj	Rangpur Division	town	25.8993	89.0169		কিশোরগঞ্চ
+Kochua	Chattogram Division	town	23.3429	90.8916		কচুয়া
+Kolaroa	Khulna Division	town	22.8578	89.0423		কলারোয়া
+Komolgonj	Sylhet Division	town	24.3525	91.8556		কমলগঞ্জ
+Kotalipara	Dhaka Division	town	22.9920	90.0004		কোটালিপাড়া
+Kotchadpur	Khulna Division	town	23.4119	89.0115		কোটচাঁদপুর
+Koyra	Khulna Division	town	22.3486	89.2893		কয়রা
+Kuakata	Barishal Division	town	21.8190	90.1203		কুয়াকাটা
+Kulaura	Sylhet Division	town	24.5226	92.0341		কুলাউড়া
+Kuliarchar	Dhaka Division	town	24.1515	90.9322		কুলিয়ারচর
+Kumarkhali	Khulna Division	town	23.8616	89.2413		কুমারখালী
+Lakhai	Sylhet Division	town	24.2848	91.2507		লাখাই
+Laksam	Chattogram Division	town	23.2363	91.1198		লাকসাম
+Lakshmichhari	Chattogram Division	town	22.7955	91.9099		লক্ষীছড়ি
+Lalmai	Chattogram Division	town	23.3587	91.1464		লালমাই
+Lalmohan	Barishal Division	town	22.3411	90.7334		লালমোহন
+Lalpur	Rajshahi Division	town	24.1825	88.9565		লালপুর
+Lama	Chattogram Division	town	21.7553	92.2129		লামা
+Langadu	Chattogram Division	town	22.9730	92.1984		লংগদু
+Lohagara	Chattogram Division	town	22.0443	92.1079		লোহাগাড়া
+Lohagora	Khulna Division	town	23.1882	89.6499		লোহাগড়া
+Louhajang	Dhaka Division	town	23.4691	90.3357		লৌহজং
+Madan	Mymensingh Division	town	24.7159	90.9475		মদন
+Madarganj	Mymensingh Division	town	24.9049	89.7169		মাদারগঞ্জ
+Madhabdi	Dhaka Division	town	23.8517	90.6737		মাধবদী
+Madhabpur	Sylhet Division	town	24.0957	91.2888		মাধবপুর
+Madhukhali	Dhaka Division	town	23.5434	89.6255		মধুখালী
+Madhupur	Dhaka Division	town	24.6072	90.0289		মধুপুর
+Maheshpur	Khulna Division	town	23.3565	88.9180		মহেশপুর
+Mahimaganj	Rangpur Division	town	25.1076	89.4894		মহিমাগঞ্জ
+Manikchari	Chattogram Division	town	22.8473	91.8371		মানিকছড়ি
+Manpura	Barishal Division	town	22.2307	90.9719		মনপুরা
+Mathbaria	Barishal Division	town	22.2876	89.9593		মঠবাড়ীয়া
+Matiranga	Chattogram Division	town	23.0444	91.8685		মাটিরাঙ্গা
+Matlab	Chattogram Division	town	23.3460	90.7063		মতলব
+Mehendiganj	Barishal Division	town	22.8233	90.5276		মেহেন্দীগঞ্জ
+Meherpur	Khulna Division	town	23.7818	88.6369		মেহেরপুর
+Melandaha	Mymensingh Division	town	24.9811	89.8283		মেলান্দহ
+Mirkadim	Dhaka Division	town	23.5575	90.4831		মিরকাদিম
+Mirpur	Khulna Division	town	23.9363	88.9978		মিরপুর
+Mirsharai	Chattogram Division	town	22.7763	91.5699		মীরসরাই
+Mirzaganj	Barishal Division	town	22.3553	90.2209		মির্জাগঞ্জ
+Mirzapur	Dhaka Division	town	24.1043	90.0979		মির্জাপুর
+Mithamoin	Dhaka Division	town	24.4148	91.0547		মিঠামইন
+Mithapukur	Rangpur Division	town	25.5678	89.2767		মিঠাপুকুর
+Mohalchari	Chattogram Division	town	22.9360	92.0294		মহালছড়ি
+Mohammadpur	Khulna Division	town	23.4003	89.5975		মহম্মদপুর
+Mohanganj	Mymensingh Division	town	24.8756	90.9771		মোহনগঞ্জ
+Mohanpur	Rajshahi Division	town	24.5475	88.6475		মোহনপুর
+Moheshkhali	Chattogram Division	town	21.5197	91.9678		মহেশখালী
+Mollahat	Khulna Division	town	22.9275	89.8023		মোল্লাহাট
+Mongla	Khulna Division	town	22.4679	89.6040		মোংলা
+Monirampur	Khulna Division	town	23.0246	89.2330		মণিরামপুর
+Monohardi	Dhaka Division	town	24.1420	90.6976		মনোহরদী
+Morelganj	Khulna Division	town	22.4516	89.8551		মোরেলগঞ্জ
+Muksudpur	Dhaka Division	town	23.3147	89.8697		মুকসুদপুর
+Muktagacha	Mymensingh Division	town	24.7652	90.2584		মুক্তাগাছা
+Muladi	Barishal Division	town	22.9133	90.4108		মুলাদি
+Muradnagar	Chattogram Division	town	23.6390	90.9304		মুরাদনগর
+Nabiganj	Sylhet Division	town	24.5670	91.5160		নবীগঞ্জ
+Nabinagar	Chattogram Division	town	23.8847	90.9700		নবীনগর
+Nachol	Rajshahi Division	town	24.7289	88.4235		নাচোল
+Nagarkanda	Dhaka Division	town	23.4170	89.8902		নগরকান্দা
+Nagarpur	Dhaka Division	town	24.0533	89.8740		নাগরপুর
+Nageshwari	Rangpur Division	town	25.9681	89.6896		নাগেশ্বরী
+Nageshwari Paurashava	Rangpur Division	town	25.9681	89.6896		নাগেশ্বরী শহর
+Naikhongchari	Chattogram Division	town	21.4276	92.1780		নাইক্ষ্যংছড়ি
+Nakla	Mymensingh Division	town	24.9692	90.1833		নকলা
+Nalchity	Barishal Division	town	22.6347	90.2703		নলছিটি
+Nalitabari	Mymensingh Division	town	25.0897	90.1943		নালিতাবাড়ী
+Nandail	Mymensingh Division	town	24.5703	90.6867		নান্দাইল
+Nandigram	Rajshahi Division	town	24.6574	89.2709		নন্দীগ্রাম
+Nangalkot	Chattogram Division	town	23.1696	91.1982		নাঙ্গলকোট
+Naniarchar	Chattogram Division	town	22.8526	92.1051		নানিয়ারচর
+Naria	Dhaka Division	town	23.3063	90.4068		নড়িয়া
+Nasirnagar	Chattogram Division	town	24.1928	91.1946		নাসিরনগর
+Nawabganj	Dhaka Division	town	23.6605	90.1605		নবাবগঞ্জ
+Nazirdaha	Rangpur Division	town	25.7956	89.3550		নাজিরদহ
+Nazirhat	Chattogram Division	town	22.6329	91.7944		নাজিরহাট
+Niamatpur	Rajshahi Division	town	24.8260	88.5785		নিয়ামতপুর
+Nikli	Dhaka Division	town	24.3314	90.9339		নিকলী
+Noapara	Khulna Division	town	23.0288	89.3968		নওয়াপাড়া
+Pabna Municipality	Rajshahi Division	town	24.0125	89.2350		পাবনা পৌরসভা
+Paikgacha	Khulna Division	town	22.5893	89.3190		পাইকগাছা
+Pakundia	Dhaka Division	town	24.3288	90.6805		পাকুন্দিয়া
+Palashbari	Rangpur Division	town	25.2757	89.3539		পলাশবাড়ী
+Palashbari Paurashava	Rangpur Division	town	25.2757	89.3539		পলাশবাড়ী শহর
+Panchari	Chattogram Division	town	23.2951	91.8969		পানছড়ি
+Panchbibi	Rajshahi Division	town	25.1873	89.0197		পাচঁবিবি
+Parbatipur	Rangpur Division	town	25.6575	88.9164		পার্বতীপুর
+Parbatipur Paurashava	Rangpur Division	town	25.6575	88.9164		পার্বতীপুর শহর
+Parshuram	Chattogram Division	town	23.2151	91.4437		পরশুরাম
+Patgram	Rangpur Division	town	26.3458	89.0208		পাটগ্রাম
+Patgram Paurashava	Rangpur Division	town	26.3458	89.0208		পাটগ্রাম শহর
+Patharghata	Barishal Division	town	22.0373	89.9687		পাথরঘাটা
+Patiya	Chattogram Division	town	22.2991	91.9776		পটিয়া
+Patkelghata	Khulna Division	town	22.7679	89.1646		পাটকেলঘাটা
+Patnitola	Rajshahi Division	town	25.0427	88.7596		পত্নীতলা
+Phulbaria	Mymensingh Division	town	24.6361	90.2718		ফুলবাড়ীয়া
+Phulpur	Mymensingh Division	town	24.9525	90.3588		ফুলপুর
+Phultala	Khulna Division	town	22.9736	89.4746		ফুলতলা
+Pirgachha	Rangpur Division	town	25.6583	89.4059		পীরগাছা
+Pirganj	Rangpur Division	town	25.4163	89.3164		পীরগঞ্জ
+Pirganj	Rangpur Division	town	25.8523	88.3617		পীরগঞ্জ
+Pirganj Paurashava	Rangpur Division	town	25.4163	89.3164		পীরগঞ্জ শহর
+Pirganj Paurashava	Rangpur Division	town	25.8523	88.3617		পীরগঞ্জ শহর
+Porsha	Rajshahi Division	town	25.0245	88.4551		পোরশা
+Purbachal	Dhaka Division	town	23.8534	90.5014		পূর্বাচল
+Purbadhala	Mymensingh Division	town	24.9399	90.6023		পূর্বধলা
+Puthia	Rajshahi Division	town	24.3693	88.8421		পুঠিয়া
+Raipura	Dhaka Division	town	23.9864	90.8761		রায়পুরা
+Rajapur	Barishal Division	town	22.5704	90.1436		রাজাপুর
+Rajarhat	Rangpur Division	town	25.7967	89.5446		রাজারহাট
+Rajasthali	Chattogram Division	town	22.3602	92.2520		রাজস্থলী
+Rajibpur	Rangpur Division	town	25.4441	89.7947		রাজিবপুর
+Rajnagar	Sylhet Division	town	24.5229	91.8722		রাজনগর
+Rajoir	Dhaka Division	town	23.2095	90.0474		রাজৈর
+Ramganj	Chattogram Division	town	23.1027	90.8588		রামগঞ্জ
+Ramgarh	Chattogram Division	town	22.9962	91.7373		রামগড়
+Ramgati	Chattogram Division	town	22.6559	90.9123		রামগতি
+Rampal	Khulna Division	town	22.5813	89.6723		রামপাল
+Ramu	Chattogram Division	town	21.4455	92.0996		রামু
+Rangunia	Chattogram Division	town	22.4693	92.0562		রাঙ্গুনিয়া
+Raninagar	Rajshahi Division	town	24.7359	88.9661		রাণীনগর
+Ranirbandar	Rangpur Division	town	25.7743	88.7843		রাণীরবন্দর
+Ranishankail	Rangpur Division	town	25.8913	88.2643		রাণীশংকৈল
+Ranishankail Paurashava	Rangpur Division	town	25.8913	88.2643		রাণীশংকৈল শহর
+Raozan	Chattogram Division	town	22.5356	91.9138		রাউজান
+Rayganj	Rajshahi Division	town	24.5270	89.5384		রায়গঞ্জ
+Raypur	Chattogram Division	town	23.0384	90.7681		রায়পুর
+Rohanpur	Rajshahi Division	town	24.8197	88.3242		রহনপুর
+Roumari	Rangpur Division	town	25.5768	89.8348		রৌমারী
+Rowangchari	Chattogram Division	town	22.1786	92.3354		রোয়াংছড়ি
+Ruma	Chattogram Division	town	22.0493	92.4092		রুমা
+Rupganj	Dhaka Division	town	23.7924	90.5203		রূপগঞ্জ
+Sadarpur	Dhaka Division	town	23.4708	90.0251		সদরপুর
+Sadullapur	Rangpur Division	town	25.3911	89.4652		সাদুল্লাপুর
+Saghata	Rangpur Division	town	25.1106	89.5827		সাঘাটা
+Sandwip	Chattogram Division	town	22.4859	91.4675		সন্দ্বীপ
+Santahar	Rajshahi Division	town	24.8091	88.9850		সান্তাহার
+Saraigachi	Rajshahi Division	town	25.0167	88.5283		সরাইগাছি
+Sarail	Chattogram Division	town	24.0742	91.1123		সরাইল
+Sariakandi	Rajshahi Division	town	24.8875	89.5689		সারিয়াকান্দি
+Sathiya	Rajshahi Division	town	24.0551	89.5499		সাঁথিয়া
+Satkania	Chattogram Division	town	22.0742	92.0576		সাতকানিয়া
+Saturia	Dhaka Division	town	23.9714	90.0372		সাটুরিয়া
+Senbagh	Chattogram Division	town	22.9893	91.2339		সেনবাগ
+Setabganj	Rangpur Division	town	25.8017	88.4595		সেতাবগঞ্জ
+Setabganj Paurashava	Rangpur Division	town	25.8017	88.4595		সেতাবগঞ্জ শহর
+Shahajadpur	Rajshahi Division	town	24.1768	89.5930		শাহজাদপুর
+Shahrasti	Chattogram Division	town	23.2290	90.9503		শাহরাস্তি
+Shailkupa	Khulna Division	town	23.6883	89.2541		শৈলকুপা
+Shaistaganj	Sylhet Division	town	24.2772	91.4502		শায়েস্তাগঞ্জ
+Shakhipur	Dhaka Division	town	24.3194	90.1710		সখীপুর
+Shalikha	Khulna Division	town	23.3013	89.3760		শালিখা
+Shalla	Sylhet Division	town	24.6714	91.2702		শাল্লা
+Shamganj	Mymensingh Division	town	24.8430	90.5810		শ্যামগঞ্জ
+Sherpur	Rajshahi Division	town	24.6649	89.4202		শেরপুর
+Shibalaya	Dhaka Division	town	23.8466	89.8208		শিবালয়
+Shibchar	Dhaka Division	town	23.3473	90.1697		শিবচর
+Shibganj	Rajshahi Division	town	24.6814	88.1583		শিবগঞ্জ
+Shibganj	Rajshahi Division	town	25.0140	89.3598		শিবগঞ্জ
+Shibpur	Dhaka Division	town	24.0388	90.7372		শিবপুর
+Shibpur	Rajshahi Division	town	25.0099	88.6619		শিবপুর
+Shreepur	Khulna Division	town	23.5922	89.3959		শ্রীপুর
+Shymnagar	Khulna Division	town	22.3430	89.1054		শ্যামনগর
+Singair	Dhaka Division	town	23.8152	90.1384		সিংগাইর
+Singra	Rajshahi Division	town	24.5047	89.1452		সিংড়া
+Sirajdikhan	Dhaka Division	town	23.5729	90.3802		সিরাজদীখান
+Sitakunda	Chattogram Division	town	22.6180	91.6587		সীতাকুণ্ড
+Sonagazi	Chattogram Division	town	22.8486	91.3892		সোনাগাজী
+Sonargaon	Dhaka Division	town	23.6382	90.5992		সোনারগাঁও
+Sonatala	Rajshahi Division	town	25.0439	89.4974		সোনাতলা
+Sreebardi	Mymensingh Division	town	25.1511	89.9345		শ্রীবরদী
+Sreenagar	Dhaka Division	town	23.5379	90.2845		শ্রীনগর
+Suhati	Rajshahi Division	town	25.0115	88.4636		সুহাতি
+Sujanagar	Rajshahi Division	town	23.9422	89.4071		সুজানগর
+Sundarganj	Rangpur Division	town	25.5653	89.5213		সুন্দরগঞ্জ
+Sundarganj Paurashava	Rangpur Division	town	25.5653	89.5213		সুন্দরগঞ্জ শহর
+Swarupkathi	Barishal Division	town	22.7473	90.1014		স্বরূপকাঠী
+Tahirpur	Sylhet Division	town	25.0989	91.1797		তাহিরপুর
+Tala	Khulna Division	town	22.7521	89.2569		তালা
+Tanore	Rajshahi Division	town	24.5891	88.5761		তানোর
+Tarakanda	Mymensingh Division	town	24.8629	90.4264		তারাকান্দা
+Tarakandi	Mymensingh Division	town	24.6761	89.8259		তারাকান্দি
+Tazumoddin	Barishal Division	town	22.4162	90.8417		তজুমদ্দিন
+Teknaf	Chattogram Division	town	20.8685	92.2987		টেকনাফ
+Terokhada	Khulna Division	town	22.9402	89.6683		তেরখাদা
+Thanchi	Chattogram Division	town	21.8226	92.4309		থানচি
+Trishal	Mymensingh Division	town	24.5823	90.3952		ত্রিশাল
+Tungipara	Dhaka Division	town	22.9054	89.8991		টুঙ্গিপাড়া
+Ukhia	Chattogram Division	town	21.2421	92.1399		উখিয়া
+Ulipur	Rangpur Division	town	25.6596	89.6179		উলিপুর
+Ulipur Paurashava	Rangpur Division	town	25.6596	89.6179		উলিপুর শহর
+Ullapara	Rajshahi Division	town	24.3133	89.5697		উল্লাপাড়া
+Wazirpur	Barishal Division	town	22.8238	90.2506		উজিরপুর
+Zajira	Dhaka Division	town	23.3346	90.3219		জাজিরা
+Barishal Division	Barishal Division	state	22.4934	90.3548	8325666	বরিশাল বিভাগ	A
+Chattogram Division	Chattogram Division	state	22.6800	91.8840		চট্টগ্রাম বিভাগ	B
+Dhaka Division	Dhaka Division	state	23.9456	90.2526		ঢাকা বিভাগ	C
+Khulna Division	Khulna Division	state	22.9372	89.2853		খুলনা বিভাগ	D
+Mymensingh Division	Mymensingh Division	state	24.8889	90.3845		ময়মনসিংহ বিভাগ	H
+Rajshahi Division	Rajshahi Division	state	24.6285	89.0377		রাজশাহী বিভাগ	E
+Rangpur Division	Rangpur Division	state	25.6376	89.0826		রংপুর বিভাগ	F
+Sylhet Division	Sylhet Division	state	24.7359	91.6852		সিলেট বিভাগ	G

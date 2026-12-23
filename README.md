@@ -110,11 +110,15 @@ Every project has a private payment page at `/pay/…`, linked from its agreemen
 
 ## How Find clients works
 
-It searches [Overture Maps](https://overturemaps.org) for businesses of one kind around a town and puts those with no website and a way to reach them first. For a business with no phone or email on the map, **Find their contact** opens a web search for its name and town. Each search is kept for 7 days, so repeating it doesn't download anything.
+It searches [Overture Maps](https://overturemaps.org) for businesses in a city, a state, a country, a continent or the whole world. Everyone shown has a phone number or an email. Each search is kept for 7 days, so repeating it doesn't download anything.
 
 - **Source:** Overture is a free, open map run by the Linux Foundation. Its business data comes mostly from Facebook pages, and its licences allow commercial use. It needs no account or key.
-- **How a search works:** Overture publishes files on Amazon S3, split into groups of places that lie close together. The site reads only the groups around the town. It keeps the list of groups in `map_releases` and checks once a day for a new release, so the first search after a new release takes longer.
+- **How a search works:** Overture publishes files on Amazon S3, split into groups of places that lie close together. The site reads only the groups that hold the area's towns, 24 at a time, the biggest cities first. A bigger area has more steps, and each step keeps its best 1,000 businesses. A continent or the whole world covers cities only.
+- **The map's index:** the list of groups is kept in `map_index` and checked once a day for a new release, so the first search after a new release takes longer.
 - **Towns:** `data/towns` lists the towns of each country, so finding a town needs no outside service. They come from OpenStreetMap contributors through Overture, under the [Open Database License](https://opendatacommons.org/licenses/odbl/). Run `node scripts/update-towns.mts` to refresh them.
+- **States:** most entries don't name their state, so the nearest town decides.
+- **WhatsApp:** the link is made from the phone number. The map doesn't say whether that number is on WhatsApp.
+- **Social media:** the results link to the pages the map knows. The networks don't let a site like this search them for businesses, so the other buttons open a Google search of one network in your own browser.
 - **Left out:** businesses the map marks as closed, belonging to a brand, or less than 50% likely to exist.
 
 A business can have a website the map doesn't know about, so check before you say it has none.

@@ -1,0 +1,812 @@
+Addis Ababa	Addis Ababa	city	9.0358	38.7524	3500000	አዲስ አበባ
+Wolaita Sodo	Central Ethiopia Regional State	city	6.8578	37.7578	512498	ወላይታ ሶዶ Wolaita Sodo ولايتا سودو
+Dire Dawa	Dire Dawa	city	9.5913	41.8566	398000	Dirree Dhawaa / Dir Dhabe / ድሬዳዋ
+Adama	Oromia Region	city	8.5410	39.2705	228623	አዳማ
+Gonder	Amhara Region	city	12.6104	37.4668	213434	ጎንደር
+Jimma	Oromia Region	city	7.6756	36.8479	207573	ጂማ / Jimma
+Mek'elē	Tigray	city	13.4967	39.4768	185207	መቐለ Mek'elē
+Hossana	Central Ethiopia Regional State	city	7.5501	37.8527	179761
+Dessie	Amhara Region	city	11.1226	39.6350	169104	ደሴ / Dessie
+Hawassa	Sidama	city	7.0481	38.4786	160000	ሀዋሳ / Hawassa
+Harar	Harar	city	9.3118	42.1284	132042	Harar / ሐረር
+Asella	Oromia Region	city	7.9500	39.1333	110088	አሰላ / Asella
+Jijiga	Somali Region	city	9.3509	42.8004	107122	Jigjiga
+Arba Minch	Central Ethiopia Regional State	city	6.0215	37.5540	101000	አርባ ምንጭ / Arba Minch
+Debre Markos	Amhara Region	city	10.3359	37.7286	93780	ደብረ ማርቆስ / Debre Markos
+Naqamte	Oromia Region	city	9.0905	36.5482	92700	ነቀምት / Nekemte
+Kombolcha	Amhara Region	city	11.0814	39.7409	75434	ኮምቦልቻ / Kombolcha
+Gode	Somali Region	city	5.9527	43.5522	74546
+Debre Birhan	Amhara Region	city	9.6752	39.5325	73697
+Dilla	Central Ethiopia Regional State	city	6.4100	38.3103	67036	ዲላ / Dilla
+Ambo	Oromia Region	city	8.9821	37.8554	54211	አምቦ / Ambo
+Bati	Amhara Region	city	11.1916	40.0197	43500
+Gambela	Gambela Region	city	8.2504	34.5877	31282	ጋምቤላ / Gambela
+Fiche	Oromia Region	city	9.7720	38.7389	27493
+Fitche	Oromia Region	city	9.7833	38.7333	27493
+Asosa	Benishangul-Gumuz Region	city	10.0646	34.5437	20226	አሶሳ / Asosa
+Abobo	Gambela Region	city	7.8979	34.5408		Abobo/አቦቦ
+Addi Hamli	Tigray	city	13.6242	37.2722
+Areka	Central Ethiopia Regional State	city	7.0732	37.7078
+Awareh	Somali Region	city	8.2591	44.1588
+Badessa	Central Ethiopia Regional State	city	6.8784	37.9352
+Bahir Dar	Amhara Region	city	11.5914	37.3900
+Bahir Dar	Amhara Region	city	11.5950	37.3882		ባሕር-ዳር
+Bale Hawassa	Central Ethiopia Regional State	city	6.9181	37.5267		በሌ ሀዋሳ
+Beklo Segno	Central Ethiopia Regional State	city	6.8317	37.6191		Baqulo Sagno
+Boditi	Central Ethiopia Regional State	city	6.9549	37.8575
+Bombe	Central Ethiopia Regional State	city	7.1376	37.5819
+Dambidollo	Oromia Region	city	8.5353	34.8003
+Dimtu	Central Ethiopia Regional State	city	6.9315	38.1252
+Elanle	Somali Region	city	6.5605	45.7858
+Fogera	Amhara Region	city	11.9492	37.5859
+Fogera	Amhara Region	city	11.9498	37.5858
+Gara Godo	Central Ethiopia Regional State	city	7.0807	37.7780
+Gasuba	Central Ethiopia Regional State	city	6.7239	37.5552
+Geladi	Somali Region	city	6.9730	46.4140
+Gununo	Central Ethiopia Regional State	city	6.9268	37.6522
+Hara Gebeya	Amhara Region	city	11.8418	39.7387
+Ksad Gimel	Tigray	city	13.6145	37.3663
+Maya City	Oromia Region	city	9.3972	42.0013		Magaalaa Maayyaa
+Robe	Oromia Region	city	7.1243	40.0081		ሮቤ / Robe
+Shanto	Central Ethiopia Regional State	city	7.0232	37.8608
+Shashamane	Oromia Region	city	7.2039	38.6090
+Shilabo	Somali Region	city	6.0943	44.7688
+Tebela	Central Ethiopia Regional State	city	6.7063	37.7666
+Togechane ቶግ ዋጃሌ	Somali Region	city	9.5977	43.3306
+Toon Barwaaqo	Somali Region	city	7.3200	45.6826
+Tsenghidiba	Tigray	city	13.5758	37.1736
+Werder	Somali Region	city	6.9745	45.3431
+Semera	Afar Region	town	11.7923	41.0089	100000	ሰመራ / Semera
+Molale	Amhara Region	town	10.1192	39.6607	93800
+Adigrat	Tigray	town	14.2774	39.4615	71453	ዓዲግራት / Adigrat
+`Alemaya	Oromia Region	town	9.3833	41.9333	63700
+Axum	Tigray	town	14.1221	38.7322	51790	አክሱም / Aksum
+Bona Qabelanka	Sidama	town	6.5287	38.7121	50000
+Shire	Tigray	town	14.1024	38.2825	47284	ሽረ እንዳ ሥላሴ / Shire
+Batu	Oromia Region	town	7.9358	38.7165	35931
+Degehabur	Somali Region	town	8.2203	43.5584	32000
+Dolo	Somali Region	town	4.1786	42.0589	30970
+Shewa Robit	Amhara Region	town	9.9915	39.8998	30000
+Bule Hora	Oromia Region	town	5.6400	38.2394	27820
+አዲስ ዘመን / Adis Zemen	Amhara Region	town	12.1253	37.7775	24849
+Asaita	Afar Region	town	11.5653	41.4386	22718
+Metu	Oromia Region	town	8.2956	35.5834	22103	Mettu / Metu
+Humera	Tigray	town	14.2877	36.6088	21653	ሑሞራ / Humera
+Adet	Amhara Region	town	11.2644	37.4888	21117	አዴት / Adet
+Denboya	Central Ethiopia Regional State	town	7.3455	37.9513	20000
+Bechena	Amhara Region	town	10.4481	38.2017	19916	ብቸና / Bichena
+Ab'aala	Afar Region	town	13.3555	39.7549	14470
+Mieso	Oromia Region	town	9.2331	40.7548	12000	Mi'eessoo
+Mai-Aini Refugee Camp	Tigray	town	13.6571	38.1544	11718
+Awash	Afar Region	town	8.9925	40.1677	11053
+Zalambessa	Tigray	town	14.5256	39.3871	10551	ዛላአንበሳ / Zalambessa
+Lalibela	Amhara Region	town	12.0361	39.0457	8484	ላሊበላ
+Rama	Tigray	town	14.4120	38.7864	7824	ራማ / Rama
+Gerba	Oromia Region	town	5.7789	38.2710	7425
+Finchawa	Oromia Region	town	5.3941	38.2707	5560	ፊንጫዋ / Finchawa
+Melka Chireti	Somali Region	town	5.3370	41.8827	5152
+Tore	Oromia Region	town	5.9384	38.1566	3405
+Gish Abay	Amhara Region	town	10.9802	37.2100	3385
+Derba	Oromia Region	town	9.4333	38.6500	2188
+Dawa Digati	Oromia Region	town	5.3288	38.7923	1264
+Abadra	Amhara Region	town	11.3229	36.7828
+Abay Yilas	Amhara Region	town	12.3710	38.8483
+Abba Jimma	Oromia Region	town	8.3742	39.9062
+Abe dongooroo	Oromia Region	town	9.6094	36.9371
+Abertege	Amhara Region	town	12.7432	37.4140
+Abiy Addi	Tigray	town	13.6230	39.0000		ዓብይ ዓዲ Abiy Addi
+Abomsa	Oromia Region	town	8.4891	39.8341
+Abora	Oromia Region	town	9.9926	37.0293
+Achamo	Central Ethiopia Regional State	town	7.6656	38.0389
+Achano	Amhara Region	town	11.0585	37.3172
+Achura	Central Ethiopia Regional State	town	7.1564	37.7004
+Achuwa	South West Ethiopia Peoples	town	7.6488	36.0326
+Adaba	Oromia Region	town	7.0073	39.3917		አዳባ / Adaba
+Adagalla	Somali Region	town	10.4264	42.2388
+Addi Hirdi	Tigray	town	13.9077	37.1349
+Addi Khaye	Tigray	town	14.2786	38.5945
+Addis Alem	Oromia Region	town	9.0466	38.4124
+Addis Kidan	Amhara Region	town	11.0750	36.8893
+Adebay	Tigray	town	14.2022	36.7588		አደባይ / Adebai
+Adele	Oromia Region	town	7.7929	39.9043
+Adi Abun	Tigray	town	14.1880	38.8831
+Adi Arkay	Amhara Region	town	13.4479	38.0607		ዓዲ ኣርቃይ / Adi Arkay
+Adi Bidera (1)	Tigray	town	12.7670	39.8125
+Adi Da`Iro	Tigray	town	14.3096	38.1715
+Adi Goshu	Tigray	town	14.1643	37.3096		ዓዲ ጎሹ / Adi Goshu
+Adi Mehameday	Tigray	town	13.9950	37.8267		ዓዲ መሓመዳይ
+Adi Ramets	Tigray	town	13.7517	37.3214		ዓዲ ረመፅ
+Adi Shahu	Tigray	town	12.9356	39.5162
+Adi-Nebried	Tigray	town	14.4155	38.1870		ከተማ ዓዲነብርኢድ / Adi-Nebried
+Adulala	Oromia Region	town	8.5344	38.9058
+Adwa	Tigray	town	14.1671	38.8912		ዓድዋ / Adwa
+Agarfa	Oromia Region	town	7.2689	39.8228
+Agaro	Oromia Region	town	7.8566	36.5896
+Agena	Central Ethiopia Regional State	town	8.1357	38.0034
+Agre Salam	Sidama	town	6.4884	38.5252
+Agula	Tigray	town	13.6941	39.5858		ኣጉላዕ
+Aira	Oromia Region	town	9.0997	35.3985
+Akesta	Amhara Region	town	10.8705	39.1777
+Alamata	Tigray	town	12.4176	39.5603		ኣላማጣ / Alamata
+Aleltu	Oromia Region	town	8.4653	38.2539
+Alem Gebeya	Central Ethiopia Regional State	town	7.5649	38.1781
+Alem Ketema	Amhara Region	town	10.0581	38.9962
+Alem Teferi	Oromia Region	town	8.9047	35.2272
+Alemtena	Oromia Region	town	8.2974	38.9489
+Aleta Wendo	Sidama	town	6.6037	38.4233		አለታ ወንዶ / Aleta Wondo
+Alga	Oromia Region	town	8.5809	37.1096
+Ali	Oromia Region	town	7.2433	39.9305
+Alibo	Oromia Region	town	9.8853	37.0780
+Alimu	Benishangul-Gumuz Region	town	11.2597	36.3873
+Almahal	Benishangul-Gumuz Region	town	11.5463	35.1568
+Aman	South West Ethiopia Peoples	town	6.9556	35.5537
+Amanuel	Amhara Region	town	10.4392	37.5667		አማኑኤል
+Amaya	South West Ethiopia Peoples	town	7.1066	36.6772
+Amba Georgis	Amhara Region	town	12.7681	37.6232		አምባ ጊዮርጊስ
+Amba Madre	Tigray	town	13.6941	38.1748		እምባ ማድረ / Amba Madre
+Amber	Amhara Region	town	10.2526	37.8422
+Ambuye	Oromia Region	town	7.9812	36.9010
+Amde Werq	Amhara Region	town	12.4295	38.7161
+Amedber	Amhara Region	town	11.9135	37.8846
+Angacha	Central Ethiopia Regional State	town	7.3490	37.8627		አንጋጫ Angacha
+Angiyo Kolla	South West Ethiopia Peoples	town	7.2500	36.5500
+Anka Oruwa	Central Ethiopia Regional State	town	6.8815	38.0150
+Araarso	Somali Region	town	8.7520	43.3680
+Arb Gebeya	Amhara Region	town	11.6093	38.5392
+Arbe Gona	Sidama	town	6.6887	38.7165
+Arboye	Oromia Region	town	8.3824	39.6852
+Arema	Tigray	town	13.3599	37.0204
+Arerti	Amhara Region	town	8.9285	39.4252		አረርቲ / Arerti
+Arsi Negelle	Oromia Region	town	7.3533	38.6757		አርሲ ነገሌ / Arsi Negelle
+Asassa	Oromia Region	town	7.0993	39.1953
+Asebot	Oromia Region	town	9.1742	40.6661
+Asela	Oromia Region	town	7.9534	39.1327		አሰላ
+Asendabo	Oromia Region	town	7.7567	37.2222		አሰንዳቦ / Asendabo
+Ashenat	Amhara Region	town	11.4632	38.9143
+Ashoka Velag	Oromia Region	town	7.0258	38.8965
+Asigori	Oromia Region	town	8.7896	38.3311
+Asketama	Amhara Region	town	12.4098	39.0148
+Ataye	Amhara Region	town	10.3449	39.9575
+Atsbi	Tigray	town	13.8768	39.7405
+Ayesha	Somali Region	town	10.7538	42.5703
+Aykel	Amhara Region	town	12.5479	37.0632
+Azena	Amhara Region	town	10.7632	36.8147		አዛና
+Azezo	Amhara Region	town	12.5491	37.4270		አዘዞ
+Babich	Oromia Region	town	8.9726	37.5430
+Babille	Oromia Region	town	9.2256	42.3322		Babiillee
+Babo Tower	Oromia Region	town	9.4744	35.1962
+Bako	Oromia Region	town	9.1217	37.0656
+Balchi	Amhara Region	town	8.9152	39.3710		ባልጪ / Balchi
+Bale	Oromia Region	town	7.7309	39.9999
+Balemi	Oromia Region	town	9.1279	37.5184
+Balo	Oromia Region	town	9.2947	36.2174
+Bambasi	Benishangul-Gumuz Region	town	9.7604	34.7299
+Banitu	Oromia Region	town	8.6151	38.3632
+Bareda	Oromia Region	town	9.2300	36.2509
+Bedele	Oromia Region	town	8.4556	36.3525
+Bedeno	Oromia Region	town	9.1131	41.6343
+Bedessa	Oromia Region	town	8.9032	40.7765		Bedesa
+Begi	Oromia Region	town	9.3508	34.5304
+Beke	Oromia Region	town	9.1619	39.0475		በኬ
+Beke Kelate	Oromia Region	town	9.6147	37.9824
+Bekoji	Oromia Region	town	7.5333	39.2500		በቆጂ / Bekoji
+Beleho	Tigray	town	14.1703	39.1078
+Belessa	Central Ethiopia Regional State	town	7.5887	37.9200
+Bendi	South West Ethiopia Peoples	town	7.0712	35.6442
+Berehed	Amhara Region	town	9.1974	39.7093
+Betmara	Tigray	town	13.0222	39.5268
+Beto	Central Ethiopia Regional State	town	6.0556	36.8844
+Bidre	Oromia Region	town	5.9113	39.6388
+Bike	Somali Region	town	9.5309	41.1974
+Bikita	Amhara Region	town	10.0105	38.8876
+Bila	Oromia Region	town	9.2892	37.0258
+Bila	Oromia Region	town	9.3693	35.5986
+Bilbala	Amhara Region	town	12.1676	38.9844
+Bilo	Oromia Region	town	8.8978	37.0001
+Birbirsa	Oromia Region	town	7.8982	35.2904
+Bishoftu	Oromia Region	town	8.7500	38.9817		Bishooftuu
+Bitahora	South West Ethiopia Peoples	town	7.4019	35.8916
+Bitana	Central Ethiopia Regional State	town	6.9664	38.0341
+Bode Ameda	Oromia Region	town	7.2126	38.2082
+Bofa Town	Oromia Region	town	8.4667	39.4500
+Boke Tiko	Oromia Region	town	8.7266	40.6435
+Boko	Oromia Region	town	9.1356	42.0776
+Bokoksa	Amhara Region	town	11.4410	39.8793
+Bole	Oromia Region	town	8.6503	39.7541
+Bollo Silassie	Amhara Region	town	8.8782	39.3966		ቦሎ ሲላሴ / Bollo Selassie
+Bolo	Oromia Region	town	8.2444	39.5805
+Bombas	Oromia Region	town	9.2180	42.4635		Bombaas
+Bonga	South West Ethiopia Peoples	town	7.2645	36.2461		ቦንጋ / Bonga
+Bonosha	Central Ethiopia Regional State	town	7.5112	38.0905
+Bookh	Somali Region	town	7.4369	46.6469
+Bordode	Oromia Region	town	9.0131	40.3890
+Bore	Oromia Region	town	6.3596	38.6222
+Boreda	Central Ethiopia Regional State	town	6.4728	37.6356		ቦረዳ / Boreda
+Boreda	Oromia Region	town	9.3341	41.2903		Booredaa
+Buee	Central Ethiopia Regional State	town	8.3194	38.5499
+Bulala	Oromia Region	town	7.9857	39.5681
+Bulki	Central Ethiopia Regional State	town	6.2818	36.8106
+Burayu	Oromia Region	town	9.0360	38.6608
+Bure	Oromia Region	town	8.2863	35.0992
+Burgesole	Somali Region	town	6.3622	45.9561
+Burie	Amhara Region	town	10.7130	37.0669		ቡሬ / Burie
+Burka	Oromia Region	town	8.8194	41.5683
+Busa	Oromia Region	town	8.7765	38.1462
+Butajira	Central Ethiopia Regional State	town	8.1206	38.3777
+Buundada	Somali Region	town	6.6157	42.0226
+Ch'Emero	Tigray	town	12.6192	39.6508
+Ch'Erch'Er	Tigray	town	12.5406	39.7714
+Chagni	Amhara Region	town	10.9583	36.4990
+Chancho	Oromia Region	town	9.3039	38.7514		ጫንጮ
+Chanka	Oromia Region	town	8.8619	35.0720
+Cha´cha´	Amhara Region	town	9.5338	39.4552
+Chefedonsa	Oromia Region	town	8.9700	39.1249
+Chelala	Amhara Region	town	13.4439	38.2530
+Chele	Central Ethiopia Regional State	town	6.4336	37.6155		ጨሌ / Chele
+Chelena	Tigray	town	12.8951	39.3410
+Chelenko	Oromia Region	town	9.3966	41.5603		Calanqoo
+Chencha	Central Ethiopia Regional State	town	6.2511	37.5729		ጨንቻ / Chencha
+Chifra	Afar Region	town	11.6033	40.0162
+Chinaksen	Oromia Region	town	9.5060	42.6089
+Chiro	Oromia Region	town	9.0875	40.8663		Ciroo
+Chitu	Oromia Region	town	8.6080	37.9238
+Chole	Oromia Region	town	8.1380	39.9008
+Chole	Oromia Region	town	8.2490	39.8921
+Chucko	Sidama	town	6.5873	38.3366
+Ciogguar Cudo	Amhara Region	town	13.3520	37.3858
+Dabat	Amhara Region	town	12.9841	37.7651		ዳባት / Dabat
+Dahana	Amhara Region	town	12.4456	38.8422
+Daka	South West Ethiopia Peoples	town	7.5938	35.7606
+Dalbo	Central Ethiopia Regional State	town	6.8999	37.8305
+Daleti	Benishangul-Gumuz Region	town	9.8784	36.0914
+Dalifage	Afar Region	town	10.6272	40.3131
+Dandi Gudi	Oromia Region	town	9.6787	35.2966
+Dangla	Amhara Region	town	11.2569	36.8498
+Dansha	Tigray	town	13.5662	36.9724		ዳንሻ / Dansha
+Daratoole	Somali Region	town	7.3021	45.4369
+Darechera	Amhara Region	town	11.4001	37.8817
+Daror	Somali Region	town	8.2245	44.6951
+Dawo	Oromia Region	town	9.2923	41.8771		Daawwee / Dawo
+Debark	Amhara Region	town	13.1585	37.8990		ደባርቅ / Debark
+Debre Gelan	Oromia Region	town	8.8333	38.8333		Dabra Galaan
+Debre Libanos	Oromia Region	town	9.7296	38.8168
+Debre Sina	Amhara Region	town	9.8505	39.7635
+Debre Tabor	Amhara Region	town	11.8566	38.0083
+Debre Tsige	Oromia Region	town	9.6331	38.8316
+Debre Work	Amhara Region	town	10.6578	38.1645		ደብረ ወርቅ / Debre Work
+Debrè Kerbe	Tigray	town	13.9504	38.4545
+Dedai	Afar Region	town	11.9140	41.5735
+Dedebit	Tigray	town	14.0700	37.7623		ደደቢት
+Dedecha Bela	Oromia Region	town	6.8966	41.1264
+Deder	Oromia Region	town	9.3123	41.4428
+Degan	Amhara Region	town	11.1485	39.9022
+Degem Hambiso	Oromia Region	town	9.8136	38.6329
+Degolo	Amhara Region	town	10.4221	39.2539
+Dejen	Amhara Region	town	10.1641	38.1500
+Dekebora	Oromia Region	town	8.7158	39.2052
+Deksis	Oromia Region	town	8.0572	39.5577
+Del	South West Ethiopia Peoples	town	7.8281	35.8221
+Delosebro	Oromia Region	town	7.2562	40.4681
+Demebecha	Amhara Region	town	10.5643	37.4920		ደምበጫ
+Demobasho	Amhara Region	town	11.2694	37.3923
+Denan	Somali Region	town	6.5091	43.4937
+Deneba	Oromia Region	town	7.8417	37.3675
+Deneba	Amhara Region	town	9.7620	39.1925
+Dengolat	Tigray	town	13.3086	39.3274
+Dera	Oromia Region	town	8.3309	39.3180
+Derek' Amba	Amhara Region	town	10.7000	39.2667
+Dewele	Somali Region	town	11.0329	42.6319
+Dhagahle	Somali Region	town	9.2397	42.5979		Dhagaxle
+Dhagxanya Cado	Somali Region	town	7.2317	45.5049
+Dhudub	Somali Region	town	6.9298	46.6949
+Dibdibo	Tigray	town	14.2697	39.0896		ድብድቦ
+Digo Tsion	Amhara Region	town	10.8474	37.7388
+Dil Yibza	Amhara Region	town	13.1194	38.4426
+Dilela	Oromia Region	town	8.6401	38.0511
+Dima	Gambela Region	town	6.5094	35.1841
+Dima	Oromia Region	town	8.8993	38.5880		ዲማ / Dima
+Dimbra	South West Ethiopia Peoples	town	7.2952	35.9884
+Dimeka	Central Ethiopia Regional State	town	5.1744	36.5485
+Dimtu Hambella	Oromia Region	town	5.9971	38.4263
+Dinsho	Oromia Region	town	7.1082	39.7802		ዲንሾ / Dinsho
+Dire	Oromia Region	town	9.1823	38.9236
+Diri	South West Ethiopia Peoples	town	7.3817	36.2873
+Do'esha	Central Ethiopia Regional State	town	7.5929	38.0687
+Doba	Oromia Region	town	9.2857	41.0914
+Dodolla	Oromia Region	town	6.9789	39.1833		Magaalaa Dodola/ዶዶላ
+Doni	Oromia Region	town	8.5073	39.5525
+Dorze	Central Ethiopia Regional State	town	6.1949	37.5743
+Doyogena	Central Ethiopia Regional State	town	7.3531	37.7831
+Duber	Oromia Region	town	9.4623	38.8805		ዱበር
+Dubti	Afar Region	town	11.7368	41.0840
+Dubuluk	Oromia Region	town	4.3655	38.2751
+Dugda	Central Ethiopia Regional State	town	8.1668	38.6407
+Dula Bota	Amhara Region	town	13.4614	38.2972
+Durame	Central Ethiopia Regional State	town	7.2439	37.9050		ዱራሜ / Durame
+Duuban	Somali Region	town	6.6790	46.0669
+East Imi	Somali Region	town	6.4663	42.1753		Iimeey Bari
+Ebbenat	Amhara Region	town	12.1241	38.0502
+Edaga Hamus	Tigray	town	14.1860	39.5634		ዕዳጋ ሓሙስ
+Edjere	Oromia Region	town	8.7788	39.2615
+Edo	Oromia Region	town	7.0121	39.0442
+Edo	Central Ethiopia Regional State	town	7.0127	37.9925
+Ehsaa	Tigray	town	14.3497	38.9659		እሕስኣ
+Ejaji	Oromia Region	town	8.9980	37.3282
+Ejere	Oromia Region	town	9.9143	38.5181
+Ejersa	Oromia Region	town	8.4802	39.0622
+El Dere	Somali Region	town	6.6680	45.9501
+El Ley	Oromia Region	town	3.7709	39.2271
+Elias	Amhara Region	town	10.2999	37.4619		ኤልያስ / Elias
+Elida'ar	Afar Region	town	12.0530	41.9238
+Emdibir	Central Ethiopia Regional State	town	8.1200	37.9283
+Enchini	Oromia Region	town	8.8195	37.6636
+Enferaz	Amhara Region	town	12.2556	37.6291
+Enseno	Central Ethiopia Regional State	town	8.0600	38.4804
+Enwari	Amhara Region	town	9.8928	39.1487
+Erbti town	Afar Region	town	13.2576	40.0019
+Erer	Somali Region	town	9.5572	41.3854
+Erestino	Somali Region	town	3.4577	39.5556
+Esara (Balle)	South West Ethiopia Peoples	town	6.8945	37.0160
+Eso	Central Ethiopia Regional State	town	6.3507	37.5898
+Fadhigaradle	Somali Region	town	6.1759	45.2987
+Fatsi	Tigray	town	14.4019	39.3781		ፋጺ / Fatsi
+Felege Birhan	Amhara Region	town	10.7470	38.0650
+Feres Bet	Amhara Region	town	10.8500	37.6000
+Fiche Gelila	Oromia Region	town	9.2396	39.1936
+Fik'	Somali Region	town	8.1384	42.2946
+Filakit Gereger	Amhara Region	town	11.7623	38.7502		Filakit
+Filiklik	Oromia Region	town	10.0506	38.2486		ፍልቅልቅ / Filiklik
+Finicha'a	Oromia Region	town	9.5675	37.3614
+Finote Selam	Amhara Region	town	10.6800	37.2601		ፍኖተ ሰላም
+Fint'Al Feres	Amhara Region	town	12.1653	38.8409
+Finyano	Amhara Region	town	11.8043	39.8022
+Fireselam	Tigray	town	14.1121	36.9499		ፍረሰላም / Fireselam
+Fital	Oromia Region	town	9.6229	38.6463
+Fofa	Central Ethiopia Regional State	town	7.8508	37.5201
+Freweyni	Tigray	town	14.0542	39.5772		ፍረወይኒ
+Gacheno	Central Ethiopia Regional State	town	7.0343	37.9194
+Gado	Sidama	town	6.8459	38.2975		ጋዶ / Gado
+Gado Dona	Oromia Region	town	7.5288	39.4737
+Galcha	Central Ethiopia Regional State	town	6.9426	37.9239
+Galladi	Somali Region	town	6.9719	46.4152
+Galma	Central Ethiopia Regional State	town	6.2504	37.0180
+Galma Town	Central Ethiopia Regional State	town	6.2467	37.0182
+Garanuugle	Somali Region	town	8.2232	45.8200
+Garasse	Central Ethiopia Regional State	town	5.9181	37.3088
+Garbo	Somali Region	town	7.3127	43.2964
+Gasay	Amhara Region	town	11.7951	38.1417
+Gasera	Oromia Region	town	7.3712	40.1910
+Gashamo	Somali Region	town	8.1171	45.3463
+Gatira	Oromia Region	town	8.0424	36.3410
+Gazer	Central Ethiopia Regional State	town	5.9026	36.5774
+Geber Shengo	Amhara Region	town	10.1200	39.1806
+Gebeze Mariam	Amhara Region	town	10.9991	37.4248		ገበዘ ማርያም
+Gebre Guracha	Oromia Region	town	9.8039	38.4241		ገብረ ጉራች
+Geche	South West Ethiopia Peoples	town	7.5631	35.4035
+Gechi	Oromia Region	town	8.3330	36.4187
+Gedo	Oromia Region	town	9.0119	37.4508
+Gelawdiwos	Amhara Region	town	11.6335	37.8168
+Gelegu	Amhara Region	town	12.2157	35.8942
+Gelemso	Oromia Region	town	8.8127	40.5220
+Gelgel Beles	Benishangul-Gumuz Region	town	11.1592	36.3440
+Gelila	Oromia Region	town	9.8461	36.4776
+Gembe	Oromia Region	town	7.8356	36.6701
+Gende Woin	Amhara Region	town	10.9270	38.0879		ጉንደ ወይን / Gunde Weyn
+Genet	Oromia Region	town	8.1000	36.9500
+Gera	Oromia Region	town	7.7791	36.3386
+Gerba	Amhara Region	town	11.1634	39.9347
+Gerbo	Oromia Region	town	8.4925	38.1424
+Gerhu Sirnay	Tigray	town	14.4902	39.1727		ገርሁ ስርናይ
+Gesa	South West Ethiopia Peoples	town	7.0124	37.2740
+Geshena	Amhara Region	town	11.6883	38.9240
+Getema	Oromia Region	town	8.9008	36.4873
+Gewane	Afar Region	town	10.1592	40.6616
+Ghimbi	Oromia Region	town	9.1690	35.8345
+Gida Ayana	Oromia Region	town	9.8779	36.6205
+Gidole	Central Ethiopia Regional State	town	5.6505	37.3661
+Gijet	Tigray	town	13.3235	39.1740		ጊጀት
+Ginido	Oromia Region	town	8.5980	37.7581
+Ginir	Oromia Region	town	7.1384	40.7117
+Ginsi	Oromia Region	town	9.0313	38.1474
+Giraara	Central Ethiopia Regional State	town	6.8462	37.8754
+Girja	Sidama	town	6.2482	38.9345
+Giundu	Oromia Region	town	8.4220	37.5212
+Goba	Oromia Region	town	7.0073	39.9694
+Goben	Oromia Region	town	9.1725	37.3089
+Gobesa	Oromia Region	town	7.6211	39.4949
+Gocho	Central Ethiopia Regional State	town	6.8093	37.3745
+Gohala	Amhara Region	town	12.4067	38.0834		ጎሃላ
+Gohatsion	Oromia Region	town	10.0073	38.2469
+Gojeb	South West Ethiopia Peoples	town	7.4123	36.3728
+Gojo Town	Oromia Region	town	9.2666	38.0838
+Gore	Oromia Region	town	8.1526	35.5371
+Gorki	Oromia Region	town	8.4574	38.0841
+Goro	Oromia Region	town	6.9914	40.4799
+Goru	Oromia Region	town	8.4005	37.8687		ጎሩ / Goru
+Gosh Bado	Amhara Region	town	9.7303	39.4569
+Gouder	Oromia Region	town	8.9767	37.7656
+Guia	Tigray	town	13.6194	38.8181
+Gulisso	Oromia Region	town	9.1638	35.4725
+Gumar	Amhara Region	town	10.5282	36.8901
+Gundo Meskel	Oromia Region	town	10.2241	38.7057
+Gursum	Oromia Region	town	9.3530	42.4008
+Gurura	Oromia Region	town	8.4395	37.9237
+Gutin	Oromia Region	town	9.5647	36.6320
+Gwyane Diriye	Somali Region	town	6.1029	45.7620
+Habe	Oromia Region	town	7.8223	39.7864
+Hadero	Central Ethiopia Regional State	town	7.1964	37.6639
+Hagere Selam	Tigray	town	13.6497	39.1729		ሃገረ ሰላም Hagere Selam
+Haike Meshal	Tigray	town	13.7541	39.7070
+Halaba Kulito	Central Ethiopia Regional State	town	7.3130	38.0879		ሀላባ ቁሊቶ / Halaba Kulito
+Halale	Central Ethiopia Regional State	town	6.7534	37.3423
+Hanaze	Central Ethiopia Regional State	town	6.8578	37.5027
+Hantate	Sidama	town	6.6915	38.2602
+Harbu	Amhara Region	town	10.9235	39.7850
+Hare Wacha	Oromia Region	town	9.1778	41.3390
+Hareto	Oromia Region	town	9.3677	37.1190
+Hargele	Somali Region	town	5.2218	42.1805
+Haro	Oromia Region	town	9.8446	36.3130
+Haro Adi	Oromia Region	town	8.8690	39.9172
+Haro Dumal	Oromia Region	town	6.7504	40.1743
+Harodibe	Oromia Region	town	6.6183	40.4809
+Hawzen	Tigray	town	13.9797	39.4301		ሓውዜን
+Hayq	Amhara Region	town	11.3132	39.6770		Hyke
+Hembecho	Central Ethiopia Regional State	town	7.1502	37.6611
+Hidilola	Oromia Region	town	3.7418	38.5788
+Hidmo	Tigray	town	13.4218	38.8316
+Hinde	Oromia Region	town	9.9737	36.4526
+Hirna	Oromia Region	town	9.2174	41.1018
+Hitsats	Tigray	town	14.0948	37.9609		ከተማ ሕፃፅ
+Hiwane	Tigray	town	13.1050	39.4961		ሕዋኔ
+Hiyadima	Oromia Region	town	5.5345	38.8095
+Hobicha Bada	Central Ethiopia Regional State	town	6.7641	37.8746
+Holeta Genet	Oromia Region	town	9.0652	38.4937		ሆለታ / Holeta
+Holota	Central Ethiopia Regional State	town	7.0655	38.0552
+Hudat	Oromia Region	town	4.7573	39.2368
+Hurta	Oromia Region	town	8.1327	39.4332
+Huruta / ሁሩታ	Oromia Region	town	8.1487	39.3535
+Huse	Oromia Region	town	8.6578	41.8465
+Ilimo	Oromia Region	town	8.4667	35.8167
+Imiye	Amhara Region	town	10.7238	39.4247
+Inagabile	Somali Region	town	6.0768	45.8539
+Inango	Oromia Region	town	9.1678	35.6828
+InchIni	Oromia Region	town	9.3146	38.3802
+Inda Aba Guna	Tigray	town	13.9492	38.1842		እንዳባጉና / Indabaguna
+Indabaguna	Tigray	town	13.5655	38.2811
+Injibara	Amhara Region	town	10.9592	36.9341		እንጂባራ
+Inticho	Tigray	town	14.2781	39.1506		እንትጮ
+Irgalem	Sidama	town	6.7469	38.4058		ይርጋለም / Yirgalem
+Islamge	Amhara Region	town	12.9659	38.2675
+Itang	Gambela Region	town	8.1969	34.2677
+Itiya	Oromia Region	town	8.1333	39.2333
+Jaja	Oromia Region	town	9.0813	41.3652
+Jamaya	Central Ethiopia Regional State	town	7.4421	38.0164
+Jara	Oromia Region	town	7.3679	40.4983
+Jarso Tower	Oromia Region	town	9.4506	35.3180
+Jawi	Amhara Region	town	11.5650	36.4882
+Jeba	South West Ethiopia Peoples	town	6.2527	35.2243
+Jere	Oromia Region	town	9.2167	37.0679
+Jibri	Oromia Region	town	6.6418	40.4369
+Jiga	Amhara Region	town	10.6767	37.3773
+Jihur	Amhara Region	town	10.0208	39.2502
+Jima	Amhara Region	town	10.1387	37.8902
+Jimata	Oromia Region	town	9.0298	36.6725
+Jinka	Central Ethiopia Regional State	town	5.7862	36.5654
+Jole	Central Ethiopia Regional State	town	8.1887	38.4709
+K'Ojora	Oromia Region	town	7.0333	40.1000
+K'Ore / Qoree	Oromia Region	town	7.2193	38.9270
+Kachise	Oromia Region	town	9.5996	37.8462
+Kamisee	Amhara Region	town	10.7164	39.8670
+Karakore	Amhara Region	town	10.4226	39.9352
+Karamile	Oromia Region	town	9.3743	41.3698		Karramillee
+Karati	Central Ethiopia Regional State	town	5.3398	37.4424
+Kasagita	Afar Region	town	11.2516	40.2139
+Kebri Beyah	Somali Region	town	9.1001	43.1787
+Kebri Dehar	Somali Region	town	6.7389	44.2804
+Kefole	Oromia Region	town	7.0773	38.7817
+Kela	Oromia Region	town	7.7327	39.5722
+Kele	Central Ethiopia Regional State	town	5.8339	37.8977
+Kelisha	Tigray	town	13.6468	39.7187
+Kella	Central Ethiopia Regional State	town	8.2543	38.4951
+Kellafo	Somali Region	town	5.5922	44.2029
+Kelo	Oromia Region	town	10.0996	36.4651
+Kemashi	Benishangul-Gumuz Region	town	9.5044	35.8628
+Kemba	Central Ethiopia Regional State	town	6.0598	37.1755
+Kercha	Oromia Region	town	5.7805	38.4053
+Kercheche	Central Ethiopia Regional State	town	6.9525	37.9853
+Kersa	Oromia Region	town	7.5307	38.9855
+Kersa	Oromia Region	town	9.4549	41.8669		Qarsaa
+Ketema Nigus	Tigray	town	13.3929	37.4012		ከተማ ንጉሥ
+Keyafer	Central Ethiopia Regional State	town	5.5226	36.7348
+Khiret	Tigray	town	14.4560	37.9826
+Khundi	Oromia Region	town	6.2490	40.8358
+Kibet	Central Ethiopia Regional State	town	8.0265	38.3301
+Kibre Mengist	Oromia Region	town	5.8734	38.9954
+Kilaj	Amhara Region	town	10.7107	36.4938		ቂላ
+Kile	Oromia Region	town	8.9164	35.3557
+Kiltu Kara	Oromia Region	town	9.6892	35.2612
+Kimir Dingay	Amhara Region	town	11.8143	38.2165
+Kiremu	Oromia Region	town	9.9595	36.8668
+Kobo	Oromia Region	town	9.3764	41.4744		Qobboo
+Kobo	Amhara Region	town	12.1506	39.6288
+Koche	Oromia Region	town	7.8965	36.6596
+Koibi	Central Ethiopia Regional State	town	5.7727	36.7977
+Kokosa	Oromia Region	town	6.7394	38.7912
+Kola Diba	Amhara Region	town	12.4253	37.3340
+Kolango	Central Ethiopia Regional State	town	5.4918	37.2178
+Kombosha	Oromia Region	town	9.5052	37.4749
+Komona	Oromia Region	town	8.9507	40.5558
+Kon	Amhara Region	town	11.6097	38.9313
+Korem	Tigray	town	12.5057	39.5223		ኮረም / Korem
+Korem	Tigray	town	12.5126	39.5169
+Koshe	Central Ethiopia Regional State	town	8.0133	38.5321
+Kossober	Amhara Region	town	10.9552	36.9347
+Kuergeng	Gambela Region	town	8.3326	33.9566
+Kula	Oromia Region	town	7.9783	39.6881
+Kulubi	Oromia Region	town	9.4269	41.6830		Qullubii
+Kurfa Chele	Oromia Region	town	9.2376	41.8247
+Kurmuk	Benishangul-Gumuz Region	town	10.5569	34.2961
+Kuta Ber	Amhara Region	town	11.2745	39.5445
+Kuyera	Oromia Region	town	7.2786	38.6523		ኩየራ / Kuyera
+Kuyi	Amhara Region	town	10.4978	37.9909
+Ladisa	Central Ethiopia Regional State	town	6.9579	37.7321
+Laha	Central Ethiopia Regional State	town	6.4695	36.5864
+Lasarat	Somali Region	town	10.6651	42.4547
+Lasho	Central Ethiopia Regional State	town	6.7856	37.4739
+Lasoano	Somali Region	town	6.2555	45.3850
+Leera	Central Ethiopia Regional State	town	7.0856	37.8718
+Leka	Oromia Region	town	8.0883	35.6675
+Lemen	Oromia Region	town	8.6080	38.6075
+Lemi	Amhara Region	town	9.8028	38.9074
+Lera	Central Ethiopia Regional State	town	7.7468	37.8946
+Liben	Amhara Region	town	11.6971	36.9415
+Libo	Amhara Region	town	12.2042	37.8720		ሊቦ
+Limushay	Oromia Region	town	7.9743	36.6906
+Logiya	Afar Region	town	11.7231	40.9761		ሎግያ
+Lumame	Amhara Region	town	10.2518	37.9389
+Magaala Dabbasoo	Oromia Region	town	8.8497	35.6507
+Maheber Dego	Tigray	town	14.0284	38.7799
+Mai Kadra	Tigray	town	14.0722	36.5657		ማይ ኻድራ
+Maiwoini	Tigray	town	14.0816	37.2120		ማይ ወይኒ / Maiwoini
+Majete	Amhara Region	town	10.4927	39.8645
+Maksegnit	Amhara Region	town	12.3796	37.5561
+Malek Sanca	Amhara Region	town	11.0351	38.7700
+Manasebo	Benishangul-Gumuz Region	town	10.6313	35.6645
+Manbuk	Benishangul-Gumuz Region	town	11.3000	36.2476
+Mancusa	Amhara Region	town	10.6999	37.1768
+Mare	Central Ethiopia Regional State	town	7.4301	37.8151
+Masha	South West Ethiopia Peoples	town	7.7475	35.4760
+Matar	Gambela Region	town	8.3567	33.4456
+May Hansse	Tigray	town	14.1258	37.8781		ከተማ ማይሓንሰ
+May Tsebri	Tigray	town	13.5614	38.1315		ላዕላይ ማይጸብሪ
+Maychew	Tigray	town	12.7841	39.5393		ማይ ጨው / Maychew
+Maymekden	Tigray	town	13.5809	39.5669		ማይ መኽደን
+Mechara	Oromia Region	town	8.5998	40.3245
+Mechara	Oromia Region	town	8.7358	34.9954
+Mechitu	Oromia Region	town	7.4371	39.4779
+Medina	Amhara Region	town	10.9202	40.0227
+Mega	Oromia Region	town	4.0588	38.3209
+Mehal Meda	Amhara Region	town	10.3122	39.6580
+Mekane Berhan	Amhara Region	town	13.0047	38.1042		መካነ ብርሃን
+Mekane Birhan	Amhara Region	town	13.0091	38.1071
+Mekane Eyesus	Amhara Region	town	11.6096	38.0640
+Mekane Selam	Amhara Region	town	10.7478	38.7552
+Meki	Oromia Region	town	8.1518	38.8211
+Meko	Oromia Region	town	8.6833	36.0333
+Mekoni	Tigray	town	12.8035	39.6460		መኾኒ
+Meliyu	Oromia Region	town	7.0228	40.3584
+Melka Awash	Oromia Region	town	8.7071	38.6116		መልካ አዋሽና / Melka Awash
+Melka Jebdu	Dire Dawa	town	9.6193	41.7837		መልካ ጀብዱ
+Melkasa	Oromia Region	town	8.4049	39.3365
+Menagesha	Oromia Region	town	9.0544	38.5707		መናገሻ / Menagesha
+Menangasha	Oromia Region	town	9.0556	38.5693
+Mendi	Oromia Region	town	9.8000	35.1000
+Mengie	Benishangul-Gumuz Region	town	10.3846	34.7656
+Meraro	Oromia Region	town	7.4079	39.2417		መራሮ / Meraro
+Merawi	Amhara Region	town	11.4179	37.1603
+Mersa	Amhara Region	town	11.6667	39.6593
+Mertule Mariam	Amhara Region	town	10.8676	38.2709
+Mesela	Oromia Region	town	9.0800	41.1739
+Metehara	Oromia Region	town	8.9025	39.9181		Matahaaraa
+Metemma	Amhara Region	town	12.9538	36.1564		መተማ / Metema
+Metemmeli	Tigray	town	13.8647	36.8874
+Meti	Oromia Region	town	8.9752	37.9796		ሜጢ
+Meti Chafi / Tilk u Meti	Gambela Region	town	7.2341	35.3153
+Micha Biliso	Oromia Region	town	7.4562	40.9793
+Micheta	Oromia Region	town	8.5728	40.3173
+Midre Genet	Amhara Region	town	13.6964	36.4734		ምድረ ገነት
+Minare	Oromia Region	town	9.6011	38.2763
+Mindeera	Benishangul-Gumuz Region	town	11.2523	36.3772
+Mintamir	Amhara Region	town	9.1288	39.5579
+Mirab Abaya	Central Ethiopia Regional State	town	6.2923	37.7690
+Mistima	Amhara Region	town	11.3392	39.7721
+Mito	Central Ethiopia Regional State	town	7.6816	38.3608
+Mizan Aman	South West Ethiopia Peoples	town	6.9953	35.5869
+Moje	Oromia Region	town	8.2828	39.8523
+Mojo	Oromia Region	town	8.5870	39.1250		Moojoo
+Mota	Amhara Region	town	11.0814	37.8810
+Mote	Oromia Region	town	8.8243	36.9236
+Moyale	Oromia Region	town	3.5242	39.0513
+Mudula	Central Ethiopia Regional State	town	7.2852	37.5450
+Muger	Oromia Region	town	9.4427	38.3429
+Muja	Amhara Region	town	12.0094	39.2912
+Muketuri	Oromia Region	town	9.5501	38.8727		ሙከጡሪ / Mukaturi
+Mulo	Oromia Region	town	9.2966	38.5649
+Mustakhil'	Somali Region	town	5.2455	44.7318
+Namelafen	Afar Region	town	10.9266	40.2080
+Nedjo	Oromia Region	town	9.5045	35.5020
+Nefas Meewcha	Amhara Region	town	11.7386	38.4727		ነፋስ መውጫ / Nefas Mewcha
+Negash	Tigray	town	13.8800	39.5981		ነጋሽ
+Negele	Oromia Region	town	5.3328	39.5807
+Nunu	Oromia Region	town	8.7647	36.6399
+Obera Bota	Oromia Region	town	7.1741	40.1779
+Oda	South West Ethiopia Peoples	town	7.0993	36.5187
+Ombole	Oromia Region	town	8.3667	38.7833
+Omonada	Oromia Region	town	7.6338	37.2515
+Omorate	Central Ethiopia Regional State	town	4.8032	36.0504
+Pagak(Gambella, Ethiopia)	Gambela Region	town	8.4595	34.0055
+Paracho	Central Ethiopia Regional State	town	6.6635	37.8386
+Pawi	Benishangul-Gumuz Region	town	11.3250	36.4088
+Pinyudo	Gambela Region	town	7.6470	34.2572
+Qoqa	Oromia Region	town	8.4410	39.0347
+Qorof	Somali Region	town	6.5842	46.4353
+Quiha	Tigray	town	13.4765	39.5463		ኲሓ
+Raaso	Somali Region	town	6.5469	41.7970
+Raqo	Somali Region	town	6.4193	45.8526
+Rob Gebeya	Oromia Region	town	8.6876	34.8800
+Robe	Oromia Region	town	7.8656	39.6299
+Robe Gerjeda	Oromia Region	town	7.1905	39.4302
+Ropi	Oromia Region	town	7.1407	38.1092
+Sagure	Oromia Region	town	7.7512	39.1564		ሳጉሬ / Sagure
+Saja	South West Ethiopia Peoples	town	7.5045	36.0702
+Saja	Central Ethiopia Regional State	town	7.9690	37.4392
+Samre	Tigray	town	13.1882	39.2091		ሳምረ Samre
+Sanja	Amhara Region	town	12.9928	37.2953		ሳንጃ / Sanja
+Sawla	Central Ethiopia Regional State	town	6.3000	36.8833
+Sebeta	Oromia Region	town	8.9122	38.6240		ሰበታ / Sebeta
+Segen	Central Ethiopia Regional State	town	5.5887	37.5465
+Seka	Oromia Region	town	7.6028	36.7239
+Sekoro	Oromia Region	town	9.6741	39.0223
+Selam Ber ሰላምበር	Central Ethiopia Regional State	town	6.4753	37.4633
+Sele	Tigray	town	13.5390	39.0393
+Selekleka	Tigray	town	14.1155	38.4718		ሰለኽለኻ / Selekleka
+Sendafa	Oromia Region	town	9.1559	39.0238		ሰንዳፋ / Sendafa
+Serera	Central Ethiopia Regional State	town	7.3075	37.7896
+Seru	Oromia Region	town	7.6756	40.2014
+Seyo	Oromia Region	town	8.7652	37.2641
+Shahadi	Amhara Region	town	12.7799	36.4047
+Shahura (Alefa)	Amhara Region	town	11.9341	36.8725		Shahura
+Shakiso	Oromia Region	town	5.7747	38.9028
+Shambu	Oromia Region	town	9.5667	37.1007
+Shano	Amhara Region	town	9.3333	39.3000
+Shebe	Oromia Region	town	7.5034	36.5113
+Shebel	Oromia Region	town	8.4891	34.5841
+Sheik Hussein	Oromia Region	town	7.7463	40.7036		ሼክ ሁሴን / Shiekh Hussein
+Shenen	Oromia Region	town	8.7285	37.4746
+Sheno	Oromia Region	town	9.3161	38.2722
+Sheraro	Tigray	town	14.3931	37.7714		ሸራሮ / Sheraro
+Shime	Amhara Region	town	11.4134	37.9536
+Shimelba	Tigray	town	14.1771	37.7244
+Shinile	Somali Region	town	9.6881	41.8447
+Shinshicho	Central Ethiopia Regional State	town	7.2062	37.7769		ሺንሺቾ/ Shinshicho
+Shira	Oromia Region	town	7.7446	36.2501
+Shoa Robit	Amhara Region	town	9.9938	39.9009
+Shoboka	Oromia Region	town	9.0933	37.1234
+Shone	Central Ethiopia Regional State	town	7.1442	37.9556		ሾኔ / Shone
+Shufune	Oromia Region	town	9.1324	38.7447
+Shukute	Oromia Region	town	9.3808	38.0253
+Shul	Amhara Region	town	10.4832	37.0235
+Sibo	Oromia Region	town	8.2406	35.2398
+Sigmo	Oromia Region	town	7.9105	36.0975
+Sirambi	Oromia Region	town	8.5363	37.4293
+Sire	Oromia Region	town	8.2764	39.4927
+Sire Robe	Oromia Region	town	8.4755	39.1599
+Sof Omar	Oromia Region	town	6.9013	40.8438		ሶፍ-ዑመር / Sof Omar
+Softu	Somali Region	town	3.9711	41.8554
+Soge	Benishangul-Gumuz Region	town	9.3598	36.1885
+Sokoru	Oromia Region	town	7.9257	37.4179		ሰኮሩ / Sokoru
+Solemo	Oromia Region	town	6.0899	38.5924
+Sologiorgis	Amhara Region	town	8.8381	39.3635		ሶሎጊዮርጊስ / Sologiorgis
+Sorto	Central Ethiopia Regional State	town	6.9092	37.6158
+Soyama	Central Ethiopia Regional State	town	5.4853	37.8608
+Sululta	Oromia Region	town	9.1813	38.7594		ሱሉልታ
+Sumbo	Oromia Region	town	8.5394	38.2523
+Sup'E	Oromia Region	town	8.5204	35.6630
+Tarcha	South West Ethiopia Peoples	town	7.1468	37.1751
+Teferī Ber	Somali Region	town	9.7835	43.2240
+Tefki	Oromia Region	town	8.8479	38.4993
+Teji	Oromia Region	town	8.8390	38.3796
+Telo	South West Ethiopia Peoples	town	7.1185	36.4692
+Tenta	Amhara Region	town	11.5423	38.3241		T'Enta
+Tepi	South West Ethiopia Peoples	town	7.1971	35.4218
+Terre	Oromia Region	town	8.5322	38.6265
+Tharpham	Gambela Region	town	8.2581	34.2767
+Tibe	Oromia Region	town	9.0590	37.1802
+Ticho	Oromia Region	town	7.8078	39.5167
+Tijo	Oromia Region	town	7.6906	39.2478		Tiyo
+Tis Abay	Amhara Region	town	11.4862	37.5858		ጥስ እሳት
+Tiya	Oromia Region	town	8.4373	38.6093
+Tobba	Oromia Region	town	8.0030	36.4927
+Tocha	South West Ethiopia Peoples	town	7.0884	37.0409
+Tongo	Benishangul-Gumuz Region	town	9.3742	34.4390
+Tora	Central Ethiopia Regional State	town	7.8597	38.4231
+Ts'Abat	Tigray	town	13.6722	39.6707
+Tsege	Oromia Region	town	9.1887	36.5054
+Tulu Bolo	Oromia Region	town	8.6610	38.2140
+Tulu Milki	Oromia Region	town	9.9081	38.3470
+Ufa	South West Ethiopia Peoples	town	7.4070	36.2304
+Uke	Oromia Region	town	9.3761	36.5262
+Uoter	Oromia Region	town	9.3575	41.7708
+Urmadag	Somali Region	town	6.6715	46.2631
+Wabe	Oromia Region	town	7.0140	39.0225
+WachIle	Oromia Region	town	4.5451	39.0612
+Wachiga	Central Ethiopia Regional State	town	6.7487	37.6620
+Wachu	Oromia Region	town	8.8484	40.6234
+Wadera	Oromia Region	town	5.7773	39.3106
+Wahisa Abo	Amhara Region	town	10.8951	36.9719		ዋህሳ አቦ / Wahisa Abo
+Waliso	Oromia Region	town	8.5389	37.9762
+Wamura	Central Ethiopia Regional State	town	6.7672	37.4033
+Washa	Oromia Region	town	7.0352	39.4732
+Wayu	Oromia Region	town	9.2306	37.3608
+Wedarage	Afar Region	town	10.8151	40.1832
+Wefe	Oromia Region	town	8.6978	40.3089
+Wegeda	Amhara Region	town	11.3981	38.2391
+Wegide	Oromia Region	town	9.3838	38.0363
+Wekepeche	Central Ethiopia Regional State	town	8.0119	37.9738
+Welenchiti	Oromia Region	town	8.6633	39.4343		Walancitii
+Welkite	Central Ethiopia Regional State	town	8.2861	37.7818		ወልቂጤ / Wolkite
+Wenji	Oromia Region	town	8.4541	39.2175
+Wereta	Amhara Region	town	11.9237	37.6964
+Werka	Oromia Region	town	6.5876	39.1063
+Werkamba	Tigray	town	13.7334	39.0009		ወርቃምባ / Werkamba
+West Imi	Somali Region	town	6.4575	42.1391		Iimeey Galbeed
+Woito	Central Ethiopia Regional State	town	5.3760	36.9933
+Woldehane	South West Ethiopia Peoples	town	7.2409	37.2704
+Woldia	Amhara Region	town	11.8289	39.5963
+Wolenkomi	Oromia Region	town	9.0017	38.2467		ወለንኮሚ / Wolenkomi
+Woncho	Sidama	town	6.7557	38.5079
+Worabe	Central Ethiopia Regional State	town	7.8534	38.1873
+Workmeda	Amhara Region	town	11.3620	36.6469
+Worqicha	Central Ethiopia Regional State	town	7.0167	38.0915
+Wukro	Tigray	town	13.7863	39.6015		ውቕሮ
+Wukro Maray	Tigray	town	14.1232	38.5936		ውቕሮ ማራይ / Wik’ro
+Wulbareg	Central Ethiopia Regional State	town	7.7390	38.1219
+Wurgessa	Amhara Region	town	11.5435	39.6185
+Yabēlo	Oromia Region	town	4.8926	38.0950
+Yamaaruglay	Somali Region	town	6.8085	46.0844
+Yanfa	Oromia Region	town	8.2450	36.6030
+Yayu	Oromia Region	town	8.3415	35.8122
+Yebokile	Amhara Region	town	10.4446	37.8926
+Yebu	Oromia Region	town	7.7846	36.7266
+Yechila	Tigray	town	13.2863	38.9959		የጭላይ / Yechillay
+Yejube	Amhara Region	town	10.1500	37.7500
+Yelamgej	Amhara Region	town	10.0569	37.8375
+Yetmen	Amhara Region	town	10.3320	38.1465
+Yirga Cheffe	Central Ethiopia Regional State	town	6.1620	38.2029		Yiriga Cheffe
+Yubdo	Oromia Region	town	8.9546	35.4512
+Zaro	Central Ethiopia Regional State	town	6.8032	37.3511
+Zizencio	Central Ethiopia Regional State	town	7.9582	38.0373
+`Arb Gebeya	Amhara Region	town	11.6318	37.7495
+Āfdem	Somali Region	town	9.4626	40.9981		አፍደም / Āfdem
+Āzayē	Amhara Region	town	12.4798	37.4757
+መስዋእቲ ከተማ	Tigray	town	12.6949	39.5432
+መሸንቲ / Meshenti	Amhara Region	town	11.4739	37.2870
+ሰቆጣ / Sekota	Amhara Region	town	12.6257	39.0354
+ብዘት / Bizet	Tigray	town	14.2828	39.2911
+ከተማ ሕብረት	Tigray	town	14.0472	38.0330
+ከተማ ክሳድ ጋባ	Tigray	town	14.1210	38.0983
+ጉባ / Guba	Benishangul-Gumuz Region	town	11.2665	35.2916
+Addis Ababa	Addis Ababa	state	9.0000	38.7500		አዲስ አበባ	AA
+Afar Region	Afar Region	state	11.7108	41.0331		አፋር ክልል Afar عفر	AF
+Amhara Region	Amhara Region	state	11.5000	38.5000		አማራ ክልል	AM
+Benishangul-Gumuz Region	Benishangul-Gumuz Region	state	10.3778	35.5084		ቤንሻንጉል ጉሙዝ ክልል Benishangul-Gumuz	BE
+Central Ethiopia Regional State	Central Ethiopia Regional State	state	7.7530	37.7545		ማዕከላዊ ኢትዮጵያ ክልላዊ መንግስት Central Ethiopia Regional State ولاية مركز إثيوبيا الإقليمية
+Dire Dawa	Dire Dawa	state	9.5912	41.9797		Dirree Dhawaa / Dir Dhabe / ድሬዳዋ	DD
+Gambela Region	Gambela Region	state	7.8103	34.1822		ጋምቤላ ሕዝቦች ክልል Gambela جامبلا	GA
+Harar	Harar	state	9.2906	42.1886		Naannoo Hararii / ሐረሪ ሕዝብ ክልል	HA
+Oromia Region	Oromia Region	state	7.6722	40.0300		ኦሮሚያ ክልል Oromia أوروميا	OR
+Sidama	Sidama	state	6.6503	38.4693		ሲዳማ ክልል Sidama سيداما	SI
+Somali Region	Somali Region	state	7.2630	43.5361		ሶማሌ ክልል Somali صومالى	SO
+South Ethiopia Regional State	Central Ethiopia Regional State	state	6.8529	37.7545		ደቡብ ኢትዮጵያ ክልላዊ መንግስት South Ethiopia Regional State ولاية جنوب إثيوبيا الإقليمية
+South West Ethiopia Peoples	South West Ethiopia Peoples	state	6.7678	35.6344		የደቡብ ምዕራብ ኢትዮጵያ ህዝቦች ክልል South West Ethiopia Peoples' Region إقليم شعوب جنوب غرب إثيوبيا	SW
+Tigray	Tigray	state	13.8813	39.1275		ትግራይ تجراى	TI

@@ -1,0 +1,106 @@
+Skopje	City of Skopje	city	41.9962	21.4319	422540	Скопје
+Kumanovo	Municipality of Kumanovo	city	42.1359	21.7185	75051	Куманово
+Bitola	Municipality of Bitola	city	41.0316	21.3302	74550	Битола
+Shtip	Municipality of Shtip	city	41.7375	22.1936	65000	Штип
+Prilep	Municipality of Prilep	city	41.3445	21.5527	63308	Прилеп
+Tetovo	Municipality of Tetovo	city	42.0068	20.9729	53000	Тетово
+Veles	Municipality of Veles	city	41.7189	21.7706	43716	Велес
+Ohrid	Municipality of Ohrid	city	41.1170	20.8018	38940	Охрид
+Gostivar	Municipality of Gostivar	city	41.7920	20.9082	36000	Гостивар
+Strumica	Municipality of Strumica	city	41.4390	22.6374	36000	Струмица
+Kichevo	Municipality of Kichevo	city	41.5089	20.9585	31000	Кичево
+Kavadarci	Municipality of Kavadarci	city	41.4333	22.0123	29320	Кавадарци
+Kochani	Municipality of Kochani	city	41.9211	22.4114	29000	Кочани
+Gevgelija	Municipality of Gevgelija	city	41.1389	22.5033	20664	Гевгелија
+Struga	Municipality of Struga	town	41.1770	20.6791	33000	Струга
+Delchevo	Municipality of Delchevo	town	41.9668	22.7768	17505	Делчево
+Radovish	Municipality of Radovish	town	41.6398	22.4646	16690	Радовиш
+Debar	Municipality of Debar	town	41.5235	20.5270	14561	Дебaр
+Kriva Palanka	Municipality of Kriva Palanka	town	42.2038	22.3337	14010	Крива Паланка
+Negotino	Municipality of Negotino	town	41.4844	22.0906	13390	Неготино
+Sveti Nikole	Municipality of Sveti Nikole	town	41.8647	21.9420	13220	Свети Николе
+Vinica	Municipality of Vinica	town	41.8847	22.5044	10590	Виница
+Resen	Municipality of Resen	town	41.0900	21.0131	8750	Ресен
+Bogdanci	Municipality of Bogdanci	town	41.2016	22.5777	8707	Богданци
+Probishtip	Municipality of Probishtip	town	41.9998	22.1785	8190	Пробиштип
+Berovo	Municipality of Berovo	town	41.7067	22.8536	7002	Берово
+Kratovo	Municipality of Kratovo	town	42.0793	22.1802	6300	Кратово
+Krushevo	Municipality of Krushevo	town	41.3681	21.2481	5507	Крушево
+Makedonska Kamenica	Municipality of Makedonska Kamenica	town	42.0212	22.5887	5147	Македонска Каменица
+Demir Hisar	Municipality of Demir Hisar/Murgashevo	town	41.2240	21.2034		Демир Хисар
+Demir Kapija	Municipality of Demir Kapija	town	41.4087	22.2419		Демир Капија
+Krushevo OT	Municipality of Krushevo	town	41.3681	21.2481		Крушево ВГ
+Makedonski Brod	Municipality of Makedonski Brod	town	41.5075	21.2165		Македонски Брод
+Pehchevo	Municipality of Pehchevo	town	41.7636	22.8873		Пехчево
+Valandovo	Municipality of Valandovo	town	41.3173	22.5620		Валандово
+City of Skopje	City of Skopje	state	42.0259	21.3585	526502	Град Скопје
+Municipality of Lipkovo	Municipality of Lipkovo	state	42.1658	21.5843	28102	Општина Липково	704
+Municipality of Chucher-Sandevo	Municipality of Chucher-Sandevo	state	42.1458	21.3843	9200	Општина Чучер-Сандево	816
+Municipality of Arachinovo	Municipality of Arachinovo	state	42.0420	21.5937		Општина Арачиново	802
+Municipality of Berovo	Municipality of Berovo	state	41.6697	22.8174		Општина Берово	201
+Municipality of Bitola	Municipality of Bitola	state	41.0429	21.2714		Општина Битола	501
+Municipality of Bogdanci	Municipality of Bogdanci	state	41.1924	22.5994		Општина Богданци	401
+Municipality of Bogovinje	Municipality of Bogovinje	state	41.9467	20.8523		Општина Боговиње	601
+Municipality of Bosilovo	Municipality of Bosilovo	state	41.4815	22.7754		Општина Босилово	402
+Municipality of Brvenica	Municipality of Brvenica	state	41.8885	21.0101		Општина Брвеница	602
+Municipality of Centar Zhupa	Municipality of Centar Zhupa	state	41.4706	20.5866		Општина Центар Жупа	313
+Municipality of Chashka	Municipality of Chashka	state	41.6077	21.5778		Општина Чашка	109
+Municipality of Cheshinovo-Obleshevo	Municipality of Cheshinovo-Obleshevo	state	41.8753	22.2900		Општина Чешиново-Облешево	210
+Municipality of Debar	Municipality of Debar	state	41.4953	20.6749		Општина Дебар	303
+Municipality of Debarca	Municipality of Debarca	state	41.3019	20.8530		Општина Дебарца	304
+Municipality of Delchevo	Municipality of Delchevo	state	41.9374	22.7597		Општина Делчево	203
+Municipality of Demir Hisar/Murgashevo	Municipality of Demir Hisar/Murgashevo	state	41.2592	21.1553		Општина Демир Хисар/Мургашево	502
+Municipality of Demir Kapija	Municipality of Demir Kapija	state	41.3939	22.2488		Општина Демир Капија	103
+Municipality of Dojran	Municipality of Dojran	state	41.2253	22.7040		Општина Дојран	406
+Municipality of Dolneni	Municipality of Dolneni	state	41.4818	21.4060		Општина Долнени	503
+Municipality of Gevgelija	Municipality of Gevgelija	state	41.2530	22.3899		Општина Гевгелија	405
+Municipality of Gostivar	Municipality of Gostivar	state	41.7595	20.9150		Општина Гостивар	604
+Municipality of Gradsko	Municipality of Gradsko	state	41.6134	21.8861		Општина Градско	102
+Municipality of Ilinden	Municipality of Ilinden	state	41.9977	21.6153		Општина Илинден	807
+Municipality of Jegunovce	Municipality of Jegunovce	state	42.1006	21.1491		Општина Јегуновце	606
+Municipality of Karbinci	Municipality of Karbinci	state	41.7982	22.3031		Општина Карбинци	205
+Municipality of Kavadarci	Municipality of Kavadarci	state	41.3051	21.9959		Општина Кавадарци	104
+Municipality of Kichevo	Municipality of Kichevo	state	41.4999	20.9328		Општина Кичево	307
+Municipality of Kochani	Municipality of Kochani	state	41.9930	22.4234		Општина Кочани	206
+Municipality of Konche	Municipality of Konche	state	41.5206	22.4036		Општина Конче	407
+Municipality of Kratovo	Municipality of Kratovo	state	42.0962	22.1687		Општина Кратово	701
+Municipality of Kriva Palanka	Municipality of Kriva Palanka	state	42.2441	22.3335		Општина Крива Паланка	702
+Municipality of Krivogashtani	Municipality of Krivogashtani	state	41.3238	21.3819		Општина Кривогаштани	504
+Municipality of Krushevo	Municipality of Krushevo	state	41.3506	21.2618		Општина Крушево	505
+Municipality of Kumanovo	Municipality of Kumanovo	state	42.1143	21.7940		Општина Куманово	703
+Municipality of Lozovo	Municipality of Lozovo	state	41.7564	21.9256		Општина Лозово	105
+Municipality of Makedonska Kamenica	Municipality of Makedonska Kamenica	state	42.0555	22.5707		Општина Македонска Каменица	207
+Municipality of Makedonski Brod	Municipality of Makedonski Brod	state	41.6526	21.2236		Општина Македонски Брод	308
+Municipality of Mavrovo and Rostusha	Municipality of Mavrovo and Rostusha	state	41.6441	20.6591		Општина Маврово и Ростуша	607
+Municipality of Mogila	Municipality of Mogila	state	41.1800	21.4055		Општина Могила	506
+Municipality of Negotino	Municipality of Negotino	state	41.5089	22.1808		Општина Неготино	106
+Municipality of Novaci	Municipality of Novaci	state	41.0188	21.6585		Општина Новаци	507
+Municipality of Novo Selo	Municipality of Novo Selo	state	41.4328	22.8901		Општина Ново Село	408
+Municipality of Ohrid	Municipality of Ohrid	state	41.0813	20.7845		Општина Охрид	310
+Municipality of Pehchevo	Municipality of Pehchevo	state	41.7841	22.8747		Општина Пехчево	208
+Municipality of Petrovec	Municipality of Petrovec	state	41.9099	21.6941		Општина Петровец	810
+Municipality of Plasnica	Municipality of Plasnica	state	41.4536	21.1061		Општина Пласница	311
+Municipality of Prilep	Municipality of Prilep	state	41.2803	21.6326		Општина Прилеп	508
+Municipality of Probishtip	Municipality of Probishtip	state	41.9638	22.1643		Општина Пробиштип	209
+Municipality of Radovish	Municipality of Radovish	state	41.6505	22.4785		Општина Радовиш	409
+Municipality of Rankovce	Municipality of Rankovce	state	42.2127	22.1321		Општина Ранковце	705
+Municipality of Resen	Municipality of Resen	state	41.0328	20.9918		Општина Ресен	509
+Municipality of Rosoman	Municipality of Rosoman	state	41.5002	21.9057		Општина Росоман	107
+Municipality of Shtip	Municipality of Shtip	state	41.7171	22.1860		Општина Штип	211
+Municipality of Sopishte	Municipality of Sopishte	state	41.8485	21.2972		Општина Сопиште	812
+Municipality of Staro Nagorichane	Municipality of Staro Nagorichane	state	42.2319	21.9082		Општина Старо Нагоричане	706
+Municipality of Struga	Municipality of Struga	state	41.2552	20.7032		Општина Струга	312
+Municipality of Strumica	Municipality of Strumica	state	41.4079	22.6385		Општина Струмица	410
+Municipality of Studenichani	Municipality of Studenichani	state	41.8264	21.4121		Општина Студеничани	813
+Municipality of Sveti Nikole	Municipality of Sveti Nikole	state	41.8764	21.9689		Општина Свети Николе	108
+Municipality of Tearce	Municipality of Tearce	state	42.0963	21.0500		Општина Теарце	608
+Municipality of Tetovo	Municipality of Tetovo	state	42.0455	20.8835		Општина Тетово	609
+Municipality of Valandovo	Municipality of Valandovo	state	41.3374	22.5157		Општина Валандово	403
+Municipality of Vasilevo	Municipality of Vasilevo	state	41.5540	22.6876		Општина Василево	404
+Municipality of Veles	Municipality of Veles	state	41.7665	21.7255		Општина Велес	101
+Municipality of Vevchani	Municipality of Vevchani	state	41.2445	20.5736		Општина Вевчани	301
+Municipality of Vinica	Municipality of Vinica	state	41.8607	22.5928		Општина Виница	202
+Municipality of Vrapchishte	Municipality of Vrapchishte	state	41.8773	20.8400		Општина Врапчиште	603
+Municipality of Zelenikovo	Municipality of Zelenikovo	state	41.8322	21.5582		Општина Зелениково	806
+Municipality of Zhelino	Municipality of Zhelino	state	41.9263	21.1176		Општина Желино	605
+Municipality of Zrnovci	Municipality of Zrnovci	state	41.8374	22.4287		Општина Зрновци	204

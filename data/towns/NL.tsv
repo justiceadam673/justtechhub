@@ -1,0 +1,322 @@
+Amsterdam	North Holland	city	52.3731	4.8925	921468
+Rotterdam	South Holland	city	51.9244	4.4777	664311
+The Hague	South Holland	city	52.0800	4.3113	548320	Den Haag
+Utrecht	Utrecht	city	52.0907	5.1216	359370
+Eindhoven	North Brabant	city	51.4393	5.4786	243730
+Groningen	Groningen	city	53.2191	6.5680	238147
+Almere	Flevoland	city	52.3705	5.2186	214715
+Tilburg	North Brabant	city	51.5562	5.0886	199128
+Nijmegen	Gelderland	city	51.8475	5.8638	177359
+Arnhem	Gelderland	city	51.9843	5.9109	164096
+Haarlem	North Holland	city	52.3885	4.6388	162543
+Enschede	Overijssel	city	52.2210	6.8941	151041
+Breda	North Brabant	city	51.5888	4.7760	150008
+Amersfoort	Utrecht	city	52.1562	5.3897	145699
+Apeldoorn	Gelderland	city	52.2156	5.9639	138945
+Zwolle	Overijssel	city	52.5090	6.0944	129840
+Zoetermeer	South Holland	city	52.0623	4.4901	125267
+Leiden	South Holland	city	52.1595	4.4909	124093
+Ede	Gelderland	city	52.0458	5.6702	123550
+Dordrecht	South Holland	city	51.8144	4.6692	122070
+Maastricht	Limburg	city	50.8512	5.6910	120227
+'s-Hertogenbosch	North Brabant	city	51.6889	5.3031	108780
+Delft	South Holland	city	52.0114	4.3584	100894
+Leeuwarden	Frisia	city	53.2006	5.7919	100000	Leeuwarden;Ljouwert
+Alkmaar	North Holland	city	52.6313	4.7504	96460
+Purmerend	North Holland	city	52.5025	4.9615	95912
+Hilversum	North Holland	city	52.2241	5.1719	93345
+Helmond	North Brabant	city	51.4791	5.6558	92627
+Deventer	Overijssel	city	52.2532	6.1585	86060
+Lelystad	Flevoland	city	52.5151	5.4769	83033
+Assen	Drenthe	city	52.9952	6.5605	70392
+Heerlen	Limburg	city	50.8877	5.9773	67943
+Venlo	Limburg	city	51.3702	6.1689	64339
+Emmen	Drenthe	city	52.7889	6.8939	56113
+Middelburg	Zeeland	city	51.4997	3.6137	49956
+Roermond	Limburg	city	51.1934	5.9883	41225
+Oss	North Brabant	town	51.7696	5.5254	95239
+Amstelveen	North Holland	town	52.3028	4.8597	94435
+Hengelo	Overijssel	town	52.2659	6.7924	81049
+Schiedam	South Holland	town	51.9172	4.4019	79279
+Gouda	South Holland	town	52.0115	4.7106	77818
+Roosendaal	North Brabant	town	51.5331	4.4561	76959
+Zaandam	North Holland	town	52.4425	4.8299	76804
+Hoofddorp	North Holland	town	52.3056	4.6927	76638
+Vlaardingen	South Holland	town	51.9098	4.3403	73924
+Hoorn	North Holland	town	52.6533	5.0736	73619
+Almelo	Overijssel	town	52.3564	6.6636	73132
+Alphen aan den Rijn	South Holland	town	52.1343	4.6561	71975
+Spijkenisse	South Holland	town	51.8465	4.3288	71647
+Capelle aan den IJssel	South Holland	town	51.9312	4.5884	67319
+Veenendaal	Utrecht	town	52.0260	5.5539	66912
+Zeist	Utrecht	town	52.0893	5.2276	65987
+Nieuwegein	Utrecht	town	52.0367	5.0836	63866
+Rijswijk	South Holland	town	52.0446	4.3188	55220
+Heerhugowaard	North Holland	town	52.6631	4.8327	54950
+Bergen op Zoom	North Brabant	town	51.4945	4.2872	51834
+Houten	Utrecht	town	52.0271	5.1621	50223
+Harderwijk	Gelderland	town	52.3491	5.6189	50000
+Oosterhout	North Brabant	town	51.6447	4.8610	49483
+Barendrecht	South Holland	town	51.8567	4.5369	48643
+Soest	Utrecht	town	52.1746	5.2910	46906
+Voorburg	South Holland	town	52.0703	4.3559	45945
+Kerkrade	Limburg	town	50.8655	6.0632	45643
+Veldhoven	North Brabant	town	51.4191	5.4046	45500
+Drachten	Frisia	town	53.1091	6.0948	45186
+Zwijndrecht	South Holland	town	51.8162	4.6405	44775
+Doetinchem	Gelderland	town	51.9655	6.2891	44600
+Etten-Leur	North Brabant	town	51.5696	4.6357	43869
+Katwijk	South Holland	town	52.2005	4.4146	43012
+Den Helder	North Holland	town	52.9580	4.7603	42556
+Tiel	Gelderland	town	51.8874	5.4373	41920
+Huizen	North Holland	town	52.2958	5.2567	41090
+Zutphen	Gelderland	town	52.1397	6.1948	40624
+Weert	Limburg	town	51.2538	5.7066	40534
+Hoogeveen	Drenthe	town	52.7202	6.4759	39995
+Wageningen	Gelderland	town	51.9663	5.6663	39635
+Heemskerk	North Holland	town	52.5103	4.6723	39191
+Hellevoetsluis	South Holland	town	51.8339	4.1437	38722
+Maarssen	Utrecht	town	52.1385	5.0401	38560
+Beverwijk	North Holland	town	52.4858	4.6579	38535
+Kampen	Overijssel	town	52.5559	5.9033	38415
+Sittard	Limburg	town	50.9974	5.8667	37534
+Gorinchem	South Holland	town	51.8296	4.9739	37410
+Landgraaf	Limburg	town	50.9081	6.0265	37262
+Woerden	Utrecht	town	52.0859	4.8833	37195
+Uden	North Brabant	town	51.6591	5.6149	36315
+Hoogvliet	South Holland	town	51.8653	4.3641	34502
+Meppel	Drenthe	town	52.6938	6.1978	34386
+IJsselstein	Utrecht	town	52.0246	5.0459	33819
+Wijchen	Gelderland	town	51.8072	5.7262	33800
+Vlissingen	Zeeland	town	51.4481	3.5698	33625
+Maassluis	South Holland	town	51.9220	4.2541	33567
+Bussum	North Holland	town	52.2774	5.1631	33220
+Barneveld	Gelderland	town	52.1397	5.5870	33215
+Sneek	Frisia	town	53.0335	5.6611	32865
+Papendrecht	South Holland	town	51.8349	4.6937	32171
+Waddinxveen	South Holland	town	52.0443	4.6559	32015
+Geleen	Limburg	town	50.9700	5.8267	31970
+Oldenzaal	Overijssel	town	52.3117	6.9242	31701
+Nieuw-Vennep	North Holland	town	52.2646	4.6340	31514
+Diemen	North Holland	town	52.3421	4.9608	31334
+IJmuiden	North Holland	town	52.4574	4.6116	31307
+Hendrik-Ido-Ambacht	South Holland	town	51.8439	4.6356	31258
+Leusden	Utrecht	town	52.1303	5.4287	30544
+Best	North Brabant	town	51.5034	5.3939	30216
+Uithoorn	North Holland	town	52.2411	4.8251	30206
+Berkel en Rodenrijs	South Holland	town	51.9914	4.4739	30048
+Rosmalen	North Brabant	town	51.7187	5.3629	29978
+Heerenveen	Frisia	town	52.9568	5.9270	29799
+Krimpen aan den IJssel	South Holland	town	51.9144	4.5888	29410
+Waalwijk	North Brabant	town	51.6853	5.0705	29385
+Culemborg	Gelderland	town	51.9573	5.2253	29121
+Nijkerk	Gelderland	town	52.2219	5.4825	28870
+Rijssen	Overijssel	town	52.3080	6.5213	28848
+Geldrop	North Brabant	town	51.4227	5.5608	28767
+Venray	Limburg	town	51.5270	5.9754	28415
+Dronten	Flevoland	town	52.5237	5.7160	28086
+Zaltbommel	Gelderland	town	51.8067	5.2410	27734
+Brunssum	Limburg	town	50.9431	5.9706	27670
+Heemstede	North Holland	town	52.3528	4.6217	27545
+Goes	Zeeland	town	51.5031	3.8898	27495
+Leiderdorp	South Holland	town	52.1618	4.5341	27377
+Veghel	North Brabant	town	51.6135	5.5447	27065
+Wassenaar	South Holland	town	52.1428	4.4011	26949
+Ermelo	Gelderland	town	52.3001	5.6231	26590
+Leidschendam	South Holland	town	52.0862	4.3947	26335
+Noordwijk	South Holland	town	52.2411	4.4462	25867
+Emmeloord	Flevoland	town	52.7087	5.7466	25700
+Vleuten	Utrecht	town	52.1073	5.0135	25695
+Voorschoten	South Holland	town	52.1275	4.4466	25650
+Sliedrecht	South Holland	town	51.8251	4.7742	25597
+Vught	North Brabant	town	51.6568	5.2893	25355
+Ridderkerk	South Holland	town	51.8715	4.6000	25285
+Terneuzen	Zeeland	town	51.3255	3.8403	25280
+Zevenaar	Gelderland	town	51.9357	6.0789	25219
+Oegstgeest	South Holland	town	52.1854	4.4739	25064
+Nijverdal	Overijssel	town	52.3592	6.4654	24821
+Baarn	Utrecht	town	52.2111	5.2932	24792
+Deurne	North Brabant	town	51.4639	5.7946	24690
+Boxtel	North Brabant	town	51.5883	5.3248	24610
+Putten	Gelderland	town	52.2609	5.6102	24428
+Pijnacker	South Holland	town	52.0201	4.4342	24260
+Haaksbergen	Overijssel	town	52.1565	6.7402	24229
+Heiloo	North Holland	town	52.6050	4.7125	24144
+Oud-Beijerland	South Holland	town	51.8214	4.4165	24015
+Borne	Overijssel	town	52.3018	6.7502	23668
+Winterswijk	Gelderland	town	51.9746	6.7224	23593
+Dongen	North Brabant	town	51.6247	4.9369	23175
+Lisse	South Holland	town	52.2576	4.5630	22982
+Elst	Gelderland	town	51.9188	5.8453	22460
+Zeewolde	Flevoland	town	52.3311	5.5430	22457
+Bilthoven	Utrecht	town	52.1290	5.2046	22440
+Duiven	Gelderland	town	51.9496	6.0246	22335
+Schijndel	North Brabant	town	51.6177	5.4363	22255
+Volendam	North Holland	town	52.4964	5.0683	22215
+Hillegom	South Holland	town	52.2923	4.5835	22197
+Aalsmeer	North Holland	town	52.2669	4.7493	22168
+Hoogezand	Groningen	town	53.1638	6.7557	22080
+Nieuwerkerk aan den IJssel	South Holland	town	51.9675	4.6117	21595
+De Meern	Utrecht	town	52.0812	5.0364	21316
+Urk	Flevoland	town	52.6655	5.5988	21227
+'s-Gravenzande	South Holland	town	52.0028	4.1604	21130
+Goirle	North Brabant	town	51.5232	5.0660	20795
+Valkenswaard	North Brabant	town	51.3507	5.4594	20342
+Naaldwijk	South Holland	town	51.9930	4.2074	20295
+Rhenen	Utrecht	town	51.9609	5.5722	20203
+Nuenen	North Brabant	town	51.4743	5.5490	19930
+Veendam	Groningen	town	53.1028	6.8695	19920
+Oisterwijk	North Brabant	town	51.5779	5.1938	19870
+Castricum	North Holland	town	52.5497	4.6696	19726
+Nunspeet	Gelderland	town	52.3786	5.7809	19688
+Stadskanaal	Groningen	town	52.9926	6.9624	19404
+Hardenberg	Overijssel	town	52.5755	6.6188	19280
+Raalte	Overijssel	town	52.3857	6.2718	19178
+Nootdorp	South Holland	town	52.0426	4.3931	19160
+Huissen	Gelderland	town	51.9383	5.9394	18947
+Steenwijk	Overijssel	town	52.7895	6.1210	18930
+Weesp	North Holland	town	52.3073	5.0421	18751
+Schagen	North Holland	town	52.7882	4.8045	18725
+Driebergen-Rijsenburg	Utrecht	town	52.0523	5.2835	18653
+Enkhuizen	North Holland	town	52.7036	5.2901	18637
+Drunen	North Brabant	town	51.6863	5.1310	18278
+Leerdam	Utrecht	town	51.8937	5.0924	18255
+Bodegraven	South Holland	town	52.0834	4.7511	18187
+Winschoten	Groningen	town	53.1430	7.0381	18130
+Velp	Gelderland	town	51.9959	5.9751	18120
+Wijk bij Duurstede	Utrecht	town	51.9752	5.3374	18095
+Son en Breugel	North Brabant	town	51.5173	5.5008	17552
+Cuijk	North Brabant	town	51.7299	5.8800	17295
+Beuningen	Gelderland	town	51.8587	5.7674	17210
+Haren	Groningen	town	53.1710	6.6061	17108
+Gemert	North Brabant	town	51.5590	5.6865	16855
+Delfzijl	Groningen	town	53.3326	6.9135	16820
+Rijen	North Brabant	town	51.5880	4.9194	16770
+Groesbeek	Gelderland	town	51.7741	5.9305	16692
+Kaatsheuvel	North Brabant	town	51.6598	5.0319	16605
+Mijdrecht	Utrecht	town	52.2060	4.8648	16275
+Vianen	Utrecht	town	51.9890	5.0939	16215
+Zandvoort	North Holland	town	52.3720	4.5302	15900
+Wateringen	South Holland	town	52.0235	4.2746	15680
+Roden	Drenthe	town	53.1405	6.4275	15595
+Boskoop	South Holland	town	52.0742	4.6631	15536
+Epe	Gelderland	town	52.3485	5.9836	15272
+Bennekom	Gelderland	town	51.9980	5.6759	15080
+Westervoort	Gelderland	town	51.9627	5.9673	15014
+Wierden	Overijssel	town	52.3580	6.5922	14775
+Harlingen	Frisia	town	53.1752	5.4142	14720
+Coevorden	Drenthe	town	52.6612	6.7407	14355
+Zevenbergen	North Brabant	town	51.6450	4.6062	14235
+Vlijmen	North Brabant	town	51.6943	5.2091	14225
+Monster	South Holland	town	52.0223	4.1715	13900
+Vriezenveen	Overijssel	town	52.4087	6.6148	13895
+Asten	North Brabant	town	51.4041	5.7459	13840
+Lochem	Gelderland	town	52.1585	6.4145	13719
+Sint-Oedenrode	North Brabant	town	51.5646	5.4610	13635
+Brill	South Holland	town	51.9017	4.1626	13407	Brielle
+Heesch	North Brabant	town	51.7352	5.5266	13370
+Ommen	Overijssel	town	52.5208	6.4252	13300
+Dedemsvaart	Overijssel	town	52.5996	6.4593	13226
+Twello	Gelderland	town	52.2356	6.1043	13174
+Losser	Overijssel	town	52.2620	7.0046	13130
+Joure	Frisia	town	52.9644	5.8027	13090
+Someren	North Brabant	town	51.3859	5.7134	12995
+Julianadorp	North Holland	town	52.8907	4.7446	12916
+Horst	Limburg	town	51.4525	6.0539	12895
+Lichtenvoorde	Gelderland	town	51.9891	6.5717	12889
+Aalten	Gelderland	town	51.9286	6.5810	12870
+Wolvega	Frisia	town	52.8763	6.0018	12850
+Franeker	Frisia	town	53.1880	5.5410	12793
+Vaassen	Gelderland	town	52.2902	5.9687	12598
+Dokkum	Frisia	town	53.3243	5.9992	12576
+Oudenbosch	North Brabant	town	51.5889	4.5279	12479
+Schoonhoven	South Holland	town	51.9464	4.8516	12390
+Bergen	North Holland	town	52.6702	4.7012	12311
+Druten	Gelderland	town	51.8885	5.6049	12275
+Hattem	Gelderland	town	52.4773	6.0560	12228
+De Lier	South Holland	town	51.9752	4.2471	12220
+Boxmeer	North Brabant	town	51.6486	5.9451	12201
+Wezep	Gelderland	town	52.4579	5.9995	12175
+Goor	Overijssel	town	52.2322	6.5809	12141
+Klazienaveen	Drenthe	town	52.7254	6.9852	12111
+Appingedam	Groningen	town	53.3204	6.8578	11971
+Heerde	Gelderland	town	52.3896	6.0393	11585
+Laren	North Holland	town	52.2566	5.2252	11400
+Oosterbeek	Gelderland	town	51.9884	5.8420	11388
+Steenbergen	North Brabant	town	51.5860	4.3151	11208
+Werkendam	North Brabant	town	51.8079	4.8987	11204
+Eibergen	Gelderland	town	52.1033	6.6512	11175
+Zierikzee	Zeeland	town	51.6498	3.9208	11150
+Beilen	Drenthe	town	52.8611	6.5124	11091
+Doesburg	Gelderland	town	52.0140	6.1394	11064
+Leek	Groningen	town	53.1632	6.3771	10946
+Hulst	Zeeland	town	51.2823	4.0532	10845
+De Bilt	Utrecht	town	52.1097	5.1787	10795
+Stein	Limburg	town	50.9694	5.7670	10765
+Oirschot	North Brabant	town	51.5036	5.3102	10708
+Bladel	North Brabant	town	51.3668	5.2154	10658
+Geldermalsen	Gelderland	town	51.8799	5.2876	10535
+Staphorst	Overijssel	town	52.6473	6.2075	10510
+Mierlo	North Brabant	town	51.4438	5.6187	10493
+Dalfsen	Overijssel	town	52.5112	6.2539	10397
+Voorthuizen	Gelderland	town	52.1872	5.6072	10350
+Elburg	Gelderland	town	52.4450	5.8404	10231
+Lemmer	Frisia	town	52.8445	5.7099	10225
+Hook of Holland	South Holland	town	51.9772	4.1315	10212	Hoek van Holland
+Bolsward	Frisia	town	53.0620	5.5229	10185
+Zuidlaren	Drenthe	town	53.0941	6.6872	10180
+Burgum	Frisia	town	53.1955	5.9871	10058
+Groenlo	Gelderland	town	52.0426	6.6170	9882
+Monnickendam	North Holland	town	52.4571	5.0373	9790
+Oosterwolde	Frisia	town	52.9892	6.2908	9715
+Hoevelaken	Gelderland	town	52.1757	5.4577	9365
+Gennep	Limburg	town	51.7013	5.9691	9167
+Denekamp	Overijssel	town	52.3747	7.0053	9004
+Vroomshoop	Overijssel	town	52.4602	6.5706	8790
+Grave	North Brabant	town	51.7596	5.7411	8685
+Medemblik	North Holland	town	52.7687	5.1062	8583
+Bedum	Groningen	town	53.3003	6.5962	8580
+Hilvarenbeek	North Brabant	town	51.4852	5.1357	8575
+Reusel	North Brabant	town	51.3614	5.1615	8554
+Ter Apel	Groningen	town	52.8742	7.0618	8545
+Anna Paulowna	North Holland	town	52.8603	4.8247	8125
+Zundert	North Brabant	town	51.4704	4.6610	7970
+Oude Pekela	Groningen	town	53.1074	7.0139	7955
+Eijsden	Limburg	town	50.7783	5.7075	7895
+Tholen	Zeeland	town	51.5354	4.2233	7890
+Borculo	Gelderland	town	52.1149	6.5180	7880
+Middelharnis	South Holland	town	51.7576	4.1656	7755
+Rheden	Gelderland	town	52.0044	6.0303	7680
+Zuidhorn	Groningen	town	53.2481	6.4050	7645
+Valkenburg	Limburg	town	50.8647	5.8313	7635
+Stiens	Frisia	town	53.2607	5.7642	7545
+Winsum	Groningen	town	53.3284	6.5164	7471
+Gorredijk	Frisia	town	53.0060	6.0642	7349
+Yerseke	Zeeland	town	51.4936	4.0452	7165
+Edam	North Holland	town	52.5119	5.0563	7080
+Vaals	Limburg	town	50.7710	6.0190	7080
+Den Burg	North Holland	town	53.0552	4.7967	7010
+Eelde	Drenthe	town	53.1346	6.5634	6840
+Tubbergen	Overijssel	town	52.4081	6.7817	6374
+Ouddorp	South Holland	town	51.8093	3.9359	6245
+Buitenpost	Frisia	town	53.2540	6.1442	5762
+Kollum	Frisia	town	53.2798	6.1487	5529
+Uithuizen	Groningen	town	53.4074	6.6732	5105
+Gieten	Drenthe	town	53.0033	6.7638	5061
+Westerbork	Drenthe	town	52.8492	6.6103	4808
+Borger	Drenthe	town	52.9241	6.7906	4720
+Oostburg	Zeeland	town	51.3272	3.4896	4632
+Schoorl	North Holland	town	52.7009	4.6939	4585
+Bunschoten-Spakenburg	Utrecht	town	52.2452	5.3732
+South Holland	South Holland	state	51.9967	4.5597	3708696	Zuid-Holland	ZH
+North Holland	North Holland	state	52.7213	4.8207	2879527	Noord-Holland	NH
+North Brabant	North Brabant	state	51.6018	5.4441	2562955	Noord-Brabant	NB
+Gelderland	Gelderland	state	52.1014	5.9516	2085952		GE
+Utrecht	Utrecht	state	52.0486	5.1784	1354834		UT
+Overijssel	Overijssel	state	52.4254	6.4611	1195789		OV
+Limburg	Limburg	state	51.2015	5.9046	1117201		LI
+Frisia	Frisia	state	53.0924	5.7770	649957	Fryslân	FR
+Groningen	Groningen	state	53.3440	6.7651	585866		GR
+Drenthe	Drenthe	state	52.9068	6.6368	493682		DR
+Flevoland	Flevoland	state	52.4484	5.4235	423021		FL
+Zeeland	Zeeland	state	51.4163	3.7028	383488		ZE

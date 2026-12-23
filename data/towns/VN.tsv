@@ -1,0 +1,2201 @@
+Ho Chi Minh City	Ho Chi Minh City	city	10.7737	106.7166	14002598	Thành phố Hồ Chí Minh
+Hanoi	Hà Nội	city	21.0283	105.8540	8685607	Hà Nội
+Dong Nai	Đồng Nai	city	10.9183	106.8482	4836798	Đồng Nai
+Haiphong	Hải Phòng	city	20.8831	106.6790	4664124	Hải Phòng
+Cần Thơ	Cần Thơ	city	10.0362	105.7873	4199824
+Da Nang	Đà Nẵng	city	16.0685	108.2240	3065628	Đà Nẵng
+Huế	Huế	city	16.4639	107.5863	591645
+Nha Trang	Khánh Hòa Province	city	12.2472	109.1892	502586
+Buon Ma Thuot	Đắk Lắk Province	city	12.6797	108.0447	465392	Buôn Ma Thuột
+Nam Định	Ninh Bình Province	city	20.4322	106.1744	462464
+Kinh Bac	Bắc Ninh City	city	21.1781	106.0710	371089	Kinh Bắc
+Thái Nguyên	Thái Nguyên Province	city	21.5954	105.8388	363698
+Quy Nhon	Gia Lai Province	city	13.7772	109.2263	322644	Quy Nhơn
+Long Xuyên	An Giang Province	city	10.3904	105.4344	314857
+Pleiku	Gia Lai Province	city	13.9770	108.0016	306133
+Mỹ Tho	Đồng Tháp Province	city	10.3585	106.3643	299836
+Thái Bình	Hưng Yên Province	city	20.4510	106.3476	290722
+Rạch Giá	An Giang Province	city	10.0107	105.0833	281792
+Cà Mau	Cà Mau Province	city	9.1762	105.1508	259288
+Phan Thiết	Lâm Đồng Province	city	10.9296	108.1044	255000
+Que Vo	Bắc Ninh City	city	21.1533	106.1516	223964	Quế Võ
+Việt Trì	Phú Thọ Province	city	21.3135	105.3946	222131
+Cam Ranh	Khánh Hòa Province	city	11.9167	109.1486	220630
+Tân Châu	An Giang Province	city	10.7997	105.2401	219945
+Yen Phong	Bắc Ninh City	city	21.1943	105.9548	211048	Yên Phong
+An Nhơn	Gia Lai Province	city	13.8865	109.1134	208932
+Thuan Thanh	Bắc Ninh City	city	21.0484	106.0916	204936	Thuận Thành
+Da Lat	Lâm Đồng Province	city	11.9402	108.4376	203000	Đà Lạt
+Vĩnh Long	Vĩnh Long Province	city	10.2548	105.9715	200120
+Hạc Thành Ward	Thanh Hóa Province	city	19.7996	105.7864	197142	Phường Hạc Thành
+Cao Lãnh	Đồng Tháp Province	city	10.4529	105.6314	197033
+Tu Son	Bắc Ninh City	city	21.1159	105.9559	192554	Từ Sơn
+Nam Định Ward	Ninh Bình Province	city	20.4322	106.1744	188751	Phường Nam Định
+Long Khánh	Đồng Nai	city	10.9287	107.2424	181596
+Tuy Hoa	Đắk Lắk Province	city	13.0867	109.3072	179175	Tuy Hòa
+Bạc Liêu	Cà Mau Province	city	9.2855	105.7239	174549
+Kon Tum	Quảng Ngãi Province	city	14.3479	108.0003	172712
+Phủ Lý	Ninh Bình Province	city	20.5312	105.9191	169589
+Sóc Trăng	Cần Thơ	city	9.6027	105.9733	163735
+Phú Quốc	An Giang Province	city	10.2163	103.9588	159525
+Đặc khu Phú Quốc	An Giang Province	city	10.2163	103.9588	159525
+Ha Tinh	Hà Tĩnh Province	city	18.3428	105.8978	158129	Hà Tĩnh
+Dong Hoi	Quảng Trị Province	city	17.4668	106.6045	155513	Đồng Hới
+Đồng Hới Ward	Quảng Trị Province	city	17.4668	106.6045	155513	Phường Đồng Hới
+Cai Lậy	Đồng Tháp Province	city	10.4078	106.1188	154678
+Huong Thuy	Huế	city	16.4245	107.6561	154544	Hương Thuỷ
+Hoa Lư Ward	Ninh Bình Province	city	20.2572	105.9719	148406	Phường Hoa Lư
+Đồng Xoài	Đồng Nai	city	11.5375	106.9022	147327
+Gò Công	Đồng Tháp Province	city	10.3591	106.6749	144920
+Tam Kỳ	Đà Nẵng	city	15.5655	108.4939	143799
+Hòa Thành	Tây Ninh Province	city	11.2853	106.1296	140610
+Châu Đốc	An Giang Province	city	10.7102	105.1175	137660
+Tây Ninh	Tây Ninh Province	city	11.3137	106.0967	137189
+Sa Đéc	Đồng Tháp Province	city	10.2992	105.7667	126589
+Vĩnh Yên	Phú Thọ Province	city	21.3084	105.5935	125858
+Song Cau	Đắk Lắk Province	city	13.4546	109.2209	122839	Sông Cầu
+Mỹ Hào	Hưng Yên Province	city	20.9410	106.0592	120739
+Mỹ Hào Ward	Hưng Yên Province	city	20.9410	106.0592	120739	Phường Mỹ Hào
+Sơn Tây	Hà Nội	city	21.1392	105.5045	113353
+Hoi An	Đà Nẵng	city	15.8796	108.3319	113315	Hội An
+Phúc Yên	Phú Thọ Province	city	21.2340	105.7057	112299
+Dong Ha	Quảng Trị Province	city	16.8130	107.0980	112119	Đông Hà
+Phan Đình Phùng Ward	Thái Nguyên Province	city	21.5874	105.8405	111482	Phường Phan Đình Phùng
+Sầm Sơn	Thanh Hóa Province	city	19.7367	105.8990	109208
+Móng Cái	Quang Ninh City	city	21.5298	107.9679	108553
+Tam Diep	Ninh Bình Province	city	20.1559	105.9174	107985	Tam Điệp
+Hồng Ngự	Đồng Tháp Province	city	10.8083	105.3416	100210
+Ky Anh	Hà Tĩnh Province	city	18.0472	106.3759	100056	Kỳ Anh
+Bảo Lộc	Lâm Đồng Province	city	11.5492	107.8086	99961
+Sầm Sơn Ward	Thanh Hóa Province	city	19.7367	105.8990	99866	Phường Sầm Sơn
+Vị Thanh	Cần Thơ	city	9.7829	105.4664	92940
+Long Mỹ	Cần Thơ	city	9.6797	105.5700	92608
+Quảng Yên	Quang Ninh City	city	20.9387	106.8024	85868
+Điện Biên Phủ	Điện Biên Province	city	21.3924	103.0160	80366
+Bỉm Sơn	Thanh Hóa Province	city	20.0867	105.8595	78805
+Bỉm Sơn Ward	Thanh Hóa Province	city	20.0867	105.8595	78805	Phường Bỉm Sơn
+Quảng Phú Ward	Thanh Hóa Province	city	19.7683	105.8338	77543	Phường Quảng Phú
+Sông Công	Thái Nguyên Province	city	21.4672	105.8455	74584
+Lạng Sơn	Lạng Sơn Province	city	21.8511	106.7622	74492
+Phú Thọ	Phú Thọ Province	city	21.3984	105.2228	73359
+Ngã Bảy	Cần Thơ	city	9.8105	105.8219	72455
+Minh Xuân Ward	Tuyên Quang Province	city	21.8202	105.1923	72000	Phường Minh Xuân
+Yên Bái Ward	Lào Cai Province	city	21.7220	104.9121	70391	Phường Yên Bái
+Sơn La	Sơn La Province	city	21.3270	103.9144	70362
+Trường Thi Ward	Ninh Bình Province	city	20.3657	106.1371	69988	Phường Trường Thi
+Hàm Rồng Ward	Thanh Hóa Province	city	19.8389	105.7861	63166	Phường Hàm Rồng
+Phủ Lý Ward	Ninh Bình Province	city	20.5312	105.9191	62893	Phường Phủ Lý
+Tuyên Quang	Tuyên Quang Province	city	21.8200	105.2175	62375
+Vạn Xuân Ward	Thái Nguyên Province	city	21.4100	105.8978	61610	Phường Vạn Xuân
+Cam Pha Ward	Quang Ninh City	city	21.0096	107.2729	61506	Phường Cẩm Phả
+Gia Nghĩa	Lâm Đồng Province	city	12.0023	107.6833	61413
+Đông Quang Ward	Thanh Hóa Province	city	19.7606	105.7380	61214	Phường Đông Quang
+Uong Bi Ward	Quang Ninh City	city	21.0357	106.7648	59866	Phường Uông Bí
+Hà Tiên	An Giang Province	city	10.3801	104.4843	59499
+Đông Sơn Ward	Thanh Hóa Province	city	19.8187	105.7027	58950	Phường Đông Sơn
+Tĩnh Gia Ward	Thanh Hóa Province	city	19.4477	105.7920	58583	Phường Tĩnh Gia
+Quỳnh Mai Ward	Nghệ An Province	city	19.2298	105.7419	57988	Phường Quỳnh Mai
+Đông Tiến Ward	Thanh Hóa Province	city	19.8420	105.7119	57844	Phường Đông Tiến
+Tích Lương Ward	Thái Nguyên Province	city	21.5478	105.8478	55278	Phường Tích Lương
+Nam Hoa Lư Ward	Ninh Bình Province	city	20.2144	105.9360	53514	Phường Nam Hoa Lư
+Hải Dương Ward	Hải Phòng	city	20.9379	106.3370	51522	Phường Hải Dương
+Đông Hà Ward	Quảng Trị Province	city	16.8130	107.0980	50915	Phường Đông Hà
+Phổ Yên Ward	Thái Nguyên Province	city	21.4183	105.8716	49162	Phường Phổ Yên
+Ngọc Sơn Ward	Thanh Hóa Province	city	19.5760	105.7841	47911	Phường Ngọc Sơn
+Bình Thuận Ward	Tuyên Quang Province	city	21.7107	105.2281	47858	Phường Bình Thuận
+Linh Sơn Ward	Thái Nguyên Province	city	21.6178	105.8780	46733	Phường Linh Sơn
+Tây Hoa Lư Ward	Ninh Bình Province	city	20.2767	105.8660	46648	Phường Tây Hoa Lư
+Hoàng Mai Ward	Nghệ An Province	city	19.2611	105.7089	44474	Phường Hoàng Mai
+Gia Sàng Ward	Thái Nguyên Province	city	21.5790	105.8502	44094	Phường Gia Sàng
+An Tường Ward	Tuyên Quang Province	city	21.7844	105.2225	42952	Phường An Tường
+Phù Vân Ward	Ninh Bình Province	city	20.5554	105.9016	40927	Phường Phù Vân
+Duy Tiên Ward	Ninh Bình Province	city	20.6305	105.9851	39957	Phường Duy Tiên
+Mỹ Lộc Ward	Ninh Bình Province	city	20.4422	106.0932	38068	Phường Mỹ Lộc
+Nam Sầm Sơn Ward	Thanh Hóa Province	city	19.7217	105.8472	37572	Phường Nam Sầm Sơn
+Trung Thành Ward	Thái Nguyên Province	city	21.3656	105.8751	37075	Phường Trung Thành
+Vị Khê Ward	Ninh Bình Province	city	20.4010	106.2023	36210	Phường Vị Khê
+Hồng Quang Ward	Ninh Bình Province	city	20.3720	106.1973	35784	Phường Hồng Quang
+Đồng Văn Ward	Ninh Bình Province	city	20.6460	105.9375	34484	Phường Đồng Văn
+Lai Châu	Lai Châu Province	city	22.3862	103.4702	34474
+Đông Hoa Lư Ward	Ninh Bình Province	city	20.2243	106.0174	34414	Phường Đông Hoa Lư
+Nguyệt Viên Ward	Thanh Hóa Province	city	19.8234	105.8175	34399	Phường Nguyệt Viên
+Tân Mai Ward	Nghệ An Province	city	19.2780	105.7966	33894	Phường Tân Mai
+Hải Bình Ward	Thanh Hóa Province	city	19.4007	105.7804	33670	Phường Hải Bình
+Châu Sơn Ward	Ninh Bình Province	city	20.5078	105.8908	33348	Phường Châu Sơn
+Hà Nam Ward	Ninh Bình Province	city	20.5836	105.9394	33343	Phường Hà Nam
+Hà Giang 2 Ward	Tuyên Quang Province	city	22.8302	104.9873	33100	Phường Hà Giang 2
+Nghi Sơn Ward	Thanh Hóa Province	city	19.3265	105.8076	32939	Phường Nghi Sơn
+Lê Hồ Ward	Ninh Bình Province	city	20.6063	105.8703	32373	Phường Lê Hồ
+Đông A Ward	Ninh Bình Province	city	20.4606	106.1403	31802	Phường Đông A
+Trung Sơn Ward	Ninh Bình Province	city	20.1427	105.9230	31539	Phường Trung Sơn
+Mỹ Lâm Ward	Tuyên Quang Province	city	21.7700	105.1349	31446	Phường Mỹ Lâm
+Thiên Trường Ward	Ninh Bình Province	city	20.4518	106.2048	31031	Phường Thiên Trường
+Thành Nam Ward	Ninh Bình Province	city	20.4042	106.1329	30830	Phường Thành Nam
+Quyết Thắng Ward	Thái Nguyên Province	city	21.5876	105.7980	29933	Phường Quyết Thắng
+Phúc Thuận Ward	Thái Nguyên Province	city	21.4591	105.7649	29051	Phường Phúc Thuận
+Yên Thắng Ward	Ninh Bình Province	city	20.1651	105.9633	28405	Phường Yên Thắng
+Duy Tân Ward	Ninh Bình Province	city	20.6663	106.0029	28299	Phường Duy Tân
+Liêm Tuyền Ward	Ninh Bình Province	city	20.5378	105.9702	27781	Phường Liêm Tuyền
+Nguyễn Úy Ward	Ninh Bình Province	city	20.6241	105.8331	27676	Phường Nguyễn Úy
+Tiên Sơn Ward	Ninh Bình Province	city	20.5861	105.9728	27062	Phường Tiên Sơn
+Thái Hòa Ward	Nghệ An Province	city	19.3186	105.4307	26916	Phường Thái Hòa
+Trung Tâm Ward	Lào Cai Province	city	21.5980	104.5341	26888	Phường Trung Tâm
+Tam Điệp Ward	Ninh Bình Province	city	20.1559	105.9174	26845	Phường Tam Điệp
+Bách Quang Ward	Thái Nguyên Province	city	21.5051	105.8690	26668	Phường Bách Quang
+Đào Duy Từ Ward	Thanh Hóa Province	city	19.4326	105.7676	26206	Phường Đào Duy Từ
+Kim Thanh Ward	Ninh Bình Province	city	20.6125	105.8976	26050	Phường Kim Thanh
+Bắc Kạn Ward	Thái Nguyên Province	city	22.1390	105.8309	25387	Phường Bắc Kạn
+Cầu Thia Ward	Lào Cai Province	city	21.5901	104.5190	25234	Phường Cầu Thia
+Kinh Môn Ward	Hải Phòng	city	20.9880	106.5555	24948	Phường Kinh Môn
+Tây Hiếu Ward	Nghệ An Province	city	19.3081	105.4151	24698	Phường Tây Hiếu
+Duy Hà Ward	Ninh Bình Province	city	20.6413	105.9099	24310	Phường Duy Hà
+Trúc Lâm Ward	Thanh Hóa Province	city	19.3986	105.7466	23950	Phường Trúc Lâm
+Kim Bảng Ward	Ninh Bình Province	city	20.5802	105.8727	23232	Phường Kim Bảng
+Lý Thường Kiệt Ward	Ninh Bình Province	city	20.5230	105.8695	22958	Phường Lý Thường Kiệt
+Sa Pa Ward	Lào Cai Province	city	22.3334	103.8427	22882	Phường Sa Pa
+Đức Xuân Ward	Thái Nguyên Province	city	22.1462	105.8341	22660	Phường Đức Xuân
+Tân Dân Ward	Thanh Hóa Province	city	19.5270	105.7945	22095	Phường Tân Dân
+Hà Giang 1 Ward	Tuyên Quang Province	city	22.8156	104.9818	21652	Phường Hà Giang 1
+Yên Sơn Ward	Ninh Bình Province	city	20.1904	105.8789	21196	Phường Yên Sơn
+Sông Công Ward	Thái Nguyên Province	city	21.4672	105.8455	21039	Phường Sông Công
+Bá Xuyên Ward	Thái Nguyên Province	city	21.4904	105.8366	20065	Phường Bá Xuyên
+Nghĩa Lộ Ward	Lào Cai Province	city	21.5961	104.5136	18712	Phường Nghĩa Lộ
+Hải Lĩnh Ward	Thanh Hóa Province	city	19.5043	105.7958	18330	Phường Hải Lĩnh
+Tam Chúc Ward	Ninh Bình Province	city	20.5504	105.8147	18114	Phường Tam Chúc
+Nông Tiến Ward	Tuyên Quang Province	city	21.8141	105.2269	15393	Phường Nông Tiến
+Quảng Phú	Thanh Hóa Province	city	19.7683	105.8338	10534
+Đông Tiến	Thanh Hóa Province	city	19.8420	105.7119	7386
+Đông Quang	Thanh Hóa Province	city	19.7606	105.7380	5166
+Hàm Rồng	Thanh Hóa Province	city	19.8389	105.7861	5022
+Binh Minh	Vĩnh Long Province	city	10.0676	105.8220		Bình Minh
+Bắc Hồng Lĩnh Ward	Hà Tĩnh Province	city	18.5343	105.7049		Phường Bắc Hồng Lĩnh
+Bắc Kạn	Thái Nguyên Province	city	22.1514	105.8377
+Bắc Ninh	Bắc Ninh City	city	21.2876	106.2051
+Bến Tre	Vĩnh Long Province	city	10.2361	106.3764
+Cao Bằng	Cao Bằng Province	city	22.6658	106.2588
+Chí Linh	Hải Phòng	city	21.1074	106.3874
+Cửa Lò Ward	Nghệ An Province	city	18.7960	105.7273		Phường Cửa Lò
+Dong Trieu	Quang Ninh City	city	21.0837	106.5138		Đông Triều
+Hoa Lư	Ninh Bình Province	city	20.2572	105.9719
+Hoành Sơn Ward	Hà Tĩnh Province	city	18.0066	106.4376		Phường Hoành Sơn
+Hà Giang	Tuyên Quang Province	city	22.8264	104.9836
+Hà Huy Tập Ward	Hà Tĩnh Province	city	18.3087	105.8849		Phường Hà Huy Tập
+Hạc Thành	Thanh Hóa Province	city	19.7996	105.7864
+Hải Bình	Thanh Hóa Province	city	19.4007	105.7804
+Hải Dương	Hải Phòng	city	20.9398	106.3309
+Hải Lĩnh	Thanh Hóa Province	city	19.5043	105.7958
+Hải Ninh Ward	Hà Tĩnh Province	city	18.1243	106.3288		Phường Hải Ninh
+Hồng Châu	Hưng Yên Province	city	20.6319	106.0536
+Hồng Châu Ward	Hưng Yên Province	city	20.6319	106.0536		Phường Hồng Châu
+Kiến Tường	Tây Ninh Province	city	10.7780	105.9354
+La Gi	Lâm Đồng Province	city	10.6598	107.7738
+Lao Cai	Lào Cai Province	city	22.5004	103.9656		Lào Cai
+Moc Chau	Sơn La Province	city	20.8450	104.6410		Mộc Châu
+Nam Hồng Lĩnh Ward	Hà Tĩnh Province	city	18.5193	105.7024		Phường Nam Hồng Lĩnh
+Nam Sầm Sơn	Thanh Hóa Province	city	19.7217	105.8472
+Nghi Sơn	Thanh Hóa Province	city	19.3265	105.8076
+Nguyệt Viên	Thanh Hóa Province	city	19.8234	105.8175
+Ngọc Sơn	Thanh Hóa Province	city	19.5760	105.7841
+Phan Rang – Tháp Chàm	Khánh Hòa Province	city	11.5770	108.9865
+Phường Kiến Tường	Tây Ninh Province	city	10.7780	105.9354
+Phố Hiến	Hưng Yên Province	city	20.6626	106.0585
+Phố Hiến Ward	Hưng Yên Province	city	20.6626	106.0585		Phường Phố Hiến
+Quang Ninh	Quang Ninh City	city	20.9563	107.0763		Quảng Ninh
+Quang Trung Ward	Thanh Hóa Province	city	20.0874	105.8458		Phường Quang Trung
+Quảng Ngãi	Quảng Ngãi Province	city	15.1232	108.8038
+Sông Trí Ward	Hà Tĩnh Province	city	18.0630	106.2985		Phường Sông Trí
+Sơn Nam	Hưng Yên Province	city	20.6842	106.0383
+Sơn Nam Ward	Hưng Yên Province	city	20.6842	106.0383		Phường Sơn Nam
+Thành Sen Ward	Hà Tĩnh Province	city	18.3393	105.9028		Phường Thành Sen
+Thành Vinh Ward	Nghệ An Province	city	18.6723	105.6741		Phường Thành Vinh
+Thượng Hồng	Hưng Yên Province	city	20.9356	106.1275
+Thượng Hồng Ward	Hưng Yên Province	city	20.9356	106.1275		Phường Thượng Hồng
+Trà Vinh	Vĩnh Long Province	city	9.9357	106.3416
+Trúc Lâm	Thanh Hóa Province	city	19.3986	105.7466
+Trường Vinh Ward	Nghệ An Province	city	18.6596	105.6970		Phường Trường Vinh
+Trảng Bàng	Tây Ninh Province	city	11.0302	106.3585
+Trần Phú Ward	Hà Tĩnh Province	city	18.3854	105.8917		Phường Trần Phú
+Tân An	Tây Ninh Province	city	10.5373	106.4086
+Tân Dân	Thanh Hóa Province	city	19.5270	105.7945
+Tĩnh Gia	Thanh Hóa Province	city	19.4477	105.7920
+Viet Yen	Bắc Ninh City	city	21.2730	106.1005		Việt Yên
+Vinh Hưng Ward	Nghệ An Province	city	18.6945	105.6688		Phường Vinh Hưng
+Vinh Lộc Ward	Nghệ An Province	city	18.7416	105.7289		Phường Vinh Lộc
+Vinh Phú Ward	Nghệ An Province	city	18.7034	105.6832		Phường Vinh Phú
+Vũng Áng Ward	Hà Tĩnh Province	city	18.0370	106.3765		Phường Vũng Áng
+Đào Duy Từ	Thanh Hóa Province	city	19.4326	105.7676
+Đông Sơn	Thanh Hóa Province	city	19.8187	105.7027
+Đường Hào	Hưng Yên Province	city	20.9024	106.1119
+Đường Hào Ward	Hưng Yên Province	city	20.9024	106.1119		Phường Đường Hào
+Dien Ban	Đà Nẵng	town	15.8892	108.2492	235013	Điện Bàn
+Điện Bàn Ward	Đà Nẵng	town	15.8892	108.2492	235013	Phường Điện Bàn
+Gia Rai	Cà Mau Province	town	9.2377	105.4562	171520	Giá Rai
+Đông Hòa	Đắk Lắk Province	town	12.9931	109.3313	143057
+Chư Sê	Gia Lai Province	town	13.6965	108.0771	132962
+Ba Don	Quảng Trị Province	town	17.7565	106.4299	125775	Ba Đồn
+Hiep Hoa Ward	Bắc Ninh City	town	21.3558	105.9777	90443	Phường Hiệp Hòa
+Xã Định Quán	Đồng Nai	town	11.2005	107.3565	85303
+Định Quán	Đồng Nai	town	11.2005	107.3565	85303
+Lai Vung	Đồng Tháp Province	town	10.2566	105.5933	80649
+Xuan Cam Commune	Bắc Ninh City	town	21.2976	105.9599	73763	Xã Xuân Cẩm
+Cát Hải Special Administration Region	Hải Phòng	town	20.7318	107.0464	71211	Đặc khu Cát Hải
+Vân Đồn Special Administrative Region	Quang Ninh City	town	21.0711	107.4210	53904	Đặc khu Vân Đồn
+B'Lao	Lâm Đồng Province	town	11.5328	107.8067	51538
+Hồng Lĩnh	Hà Tĩnh Province	town	18.5300	105.7060	51038
+Kiến Hải Commune	Hải Phòng	town	20.7151	106.7277	44862	Xã Kiến Hải
+Quang Ha Commune	Quang Ninh City	town	21.4511	107.7584	40988	Xã Quảng Hà
+Nghia Tru	Hưng Yên Province	town	20.9403	105.9799	40472	Nghĩa Trụ
+Nghĩa Trụ Commune	Hưng Yên Province	town	20.9403	105.9799	40472	Xã Nghĩa Trụ
+Việt Khê Commune	Hải Phòng	town	20.9794	106.6014	37936	Xã Việt Khê
+Quang Tri	Quảng Trị Province	town	16.7538	107.1859	29705	Quảng Trị
+Quảng Trị Ward	Quảng Trị Province	town	16.7538	107.1859	29705	Phường Quảng Trị
+Kiến Hưng Commune	Hải Phòng	town	20.7215	106.6682	28044	Xã Kiến Hưng
+Nam An Phụ Commune	Hải Phòng	town	21.0049	106.4501	27841	Xã Nam An Phụ
+Kiến Minh Commune	Hải Phòng	town	20.7528	106.6894	26181	Xã Kiến Minh
+Dam Ha Commune	Quang Ninh City	town	21.3534	107.5886	25947	Xã Đầm Hà
+Hòa Bình	Cà Mau Province	town	9.2844	105.6279	25794
+Năm Căn	Cà Mau Province	town	8.7598	104.9941	23382
+Tien Yen Commune	Quang Ninh City	town	21.3314	107.4049	22164	Xã Tiên Yên
+Hoà Lạc	Hà Nội	town	21.0149	105.5030	20815
+Cái Nước	Cà Mau Province	town	8.9395	105.0161	19048
+Bình Phú	Đồng Tháp Province	town	10.4147	106.0812	18502
+Cái Đôi Vàm	Cà Mau Province	town	8.8588	104.8063	18291
+Đông Thọ	Tuyên Quang Province	town	21.6519	105.2777	18085
+Đông Thọ Commune	Tuyên Quang Province	town	21.6519	105.2777	18085	Xã Đông Thọ
+Dong Ngu Commune	Quang Ninh City	town	21.3363	107.4842	18063	Xã Đông Ngũ
+Quang Tan Commune	Quang Ninh City	town	21.3614	107.5825	18049	Xã Quảng Tân
+Huong Canh	Phú Thọ Province	town	21.2772	105.6470	17713	Hương Canh
+Thổ Tang	Phú Thọ Province	town	21.2557	105.4905	17682
+Gành Hào	Cà Mau Province	town	9.0269	105.4197	17587
+Ba Che Commune	Quang Ninh City	town	21.2729	107.2813	17504	Xã Ba Chẽ
+Bá Hiến	Phú Thọ Province	town	21.3153	105.6900	17415
+Châu Hưng	Cà Mau Province	town	9.3442	105.7167	17236
+Duong Hoa Commune	Quang Ninh City	town	21.4545	107.7074	17201	Xã Đường Hoa
+Tam Hồng	Phú Thọ Province	town	21.2231	105.5678	16765
+Yên Lạc	Phú Thọ Province	town	21.2363	105.5770	16409
+Binh Lieu Commune	Quang Ninh City	town	21.5262	107.4006	16220	Xã Bình Liêu
+Thanh Lãng	Phú Thọ Province	town	21.2417	105.6164	15456
+Đạo Đức	Phú Thọ Province	town	21.2434	105.6661	14312
+Đồng Mỏ	Lạng Sơn Province	town	21.6576	106.5774	14275
+Tram Tau	Lào Cai Province	town	21.4691	104.3781	13763	Trạm Tấu
+Tri Tôn	An Giang Province	town	10.4205	105.0010	13723
+Hoa Thuong	Thái Nguyên Province	town	21.6405	105.8393	13693	Hóa Thượng
+Kim Long	Phú Thọ Province	town	21.3775	105.5967	12750
+Hữu Lũng	Lạng Sơn Province	town	21.5021	106.3454	12335
+Hợp Hòa	Phú Thọ Province	town	21.3761	105.5417	12168
+Quang Duc Commune	Quang Ninh City	town	21.4822	107.7503	11682	Xã Quảng Đức
+Đại Đình	Phú Thọ Province	town	21.4478	105.5727	11532
+Đầm Dơi	Cà Mau Province	town	8.9949	105.1979	11133
+Gia Khánh	Phú Thọ Province	town	21.3475	105.6383	10924
+Lam Sơn	Thanh Hóa Province	town	19.9056	105.4056	10890
+Lam Sơn Commune	Thanh Hóa Province	town	19.9056	105.4056	10890	Xã Lam Sơn
+Đồng Đăng	Lạng Sơn Province	town	21.9501	106.6982	10584
+Hai Ninh Commune	Quang Ninh City	town	21.5281	107.8139	10427	Xã Hải Ninh
+Tràm Chim	Đồng Tháp Province	town	10.6716	105.5680	10167
+Luc Hon Commune	Quang Ninh City	town	21.5580	107.4356	9974	Xã Lục Hồn
+Hợp Châu	Phú Thọ Province	town	21.3948	105.6149	9832
+Hai Lang Commune	Quang Ninh City	town	21.3195	107.3568	9827	Xã Hải Lạng
+Quang La Commune	Quang Ninh City	town	21.0898	106.8840	9183	Xã Quảng La
+Lập Thạch	Phú Thọ Province	town	21.4130	105.4644	9095
+Hoanh Mo Commune	Quang Ninh City	town	21.5956	107.4887	9014	Xã Hoành Mô
+Huong Son	Thái Nguyên Province	town	21.4611	105.9786	9000	Hương Sơn
+Bình Gia	Lạng Sơn Province	town	21.9539	106.3758	8521
+Tứ Trưng	Phú Thọ Province	town	21.2041	105.5254	8020
+Vinh Tuong	Phú Thọ Province	town	21.2219	105.5082	7125	Vĩnh Tường
+Mường Lát	Thanh Hóa Province	town	20.5276	104.6020	7084
+Mường Lát Commune	Thanh Hóa Province	town	20.5276	104.6020	7084	Xã Mường Lát
+Dien Xa Commune	Quang Ninh City	town	21.3722	107.3045	6956	Xã Điền Xá
+Hoa Sơn	Phú Thọ Province	town	21.4406	105.5029	6572
+Bắc Sơn	Lạng Sơn Province	town	21.9001	106.3189	6402
+Mường Lay	Điện Biên Province	town	22.0390	103.1541	6068
+Ky Thuong Commune	Quang Ninh City	town	21.1953	107.1194	5918	Xã Kỳ Thượng
+Xã Hải Hòa	Quang Ninh City	town	21.1457	107.3523	5731
+Đình Lập	Lạng Sơn Province	town	21.5482	107.0969	5728
+Luong Minh Commune	Quang Ninh City	town	21.2543	107.0194	5608	Xã Lương Minh
+Thái Bình	Lạng Sơn Province	town	21.4796	107.0203	5530	Nông trường Thái Bình
+Vinh Thuc Commune	Quang Ninh City	town	21.3728	107.9513	5407	Xã Vĩnh Thực
+Cô Tô Special Administrative Region	Quang Ninh City	town	20.9703	107.7638	5151	Đặc khu Cô Tô
+Hai Son Commune	Quang Ninh City	town	21.6419	107.7642	4567	Xã Hải Sơn
+Tam Sơn	Phú Thọ Province	town	21.4175	105.4017	3988
+Bắc Hà	Lào Cai Province	town	22.5378	104.2915	3000
+Mường Chanh	Thanh Hóa Province	town	20.4016	104.4495	2546
+Mường Chanh Commune	Thanh Hóa Province	town	20.4016	104.4495	2546	Xã Mường Chanh
+Tam Đảo	Phú Thọ Province	town	21.4560	105.6445	778
+Cai Chien Commune	Quang Ninh City	town	21.3239	107.7694	752	Xã Cái Chiên
+Bạch Long Vĩ Special Administration Region	Hải Phòng	town	20.1344	107.7301	686	Đặc khu Bạch Long Vĩ
+Cồn Cỏ Special Administrative Region	Quảng Trị Province	town	17.1541	107.3410	139	Cồn Cỏ
+A Dơi Commune	Quảng Trị Province	town	16.4815	106.7444		Xã A Dơi
+A Sào	Hưng Yên Province	town	20.6967	106.3906
+A Sào Commune	Hưng Yên Province	town	20.6967	106.3906		Xã A Sào
+A Tiêng	Đà Nẵng	town	15.8875	107.4911
+An Bien	An Giang Province	town	9.8140	105.0616		An Biên
+An Bài	Hưng Yên Province	town	20.6531	106.4274
+An Châu	An Giang Province	town	10.4437	105.3897
+An Châu Commune	Nghệ An Province	town	18.9207	105.6024		Xã An Châu
+An Hoà	Gia Lai Province	town	14.5580	108.9012
+An Hưng Commune	Hải Phòng	town	20.7435	106.6055		Xã An Hưng
+An Hữu	Đồng Tháp Province	town	10.3114	105.8921
+An Khánh	Thái Nguyên Province	town	21.6356	105.7240
+An Khánh Commune	Hải Phòng	town	20.7635	106.6004		Xã An Khánh
+An Khánh Commune	Thái Nguyên Province	town	21.6356	105.7240		Xã An Khánh
+An Khê	Gia Lai Province	town	13.9524	108.6571
+An Lao	Gia Lai Province	town	14.6149	108.8909		An Lão
+An Long	Đồng Tháp Province	town	10.7013	105.3802
+An Lão	Ninh Bình Province	town	20.4161	106.0083
+An Lão Commune	Hải Phòng	town	20.8219	106.5560		Xã An Lão
+An Lạc Thôn	Cần Thơ	town	9.9279	105.8946
+An Minh	An Giang Province	town	9.6119	104.9445
+An Ngãi Trung	Vĩnh Long Province	town	10.0720	106.5420
+An Nông	Thanh Hóa Province	town	19.7891	105.6301
+An Nông Commune	Thanh Hóa Province	town	19.7891	105.6301		Xã An Nông
+An Phú	An Giang Province	town	10.8157	105.0906
+An Phú Commune	Hải Phòng	town	20.9972	106.3497		Xã An Phú
+An Quang Commune	Hải Phòng	town	20.8039	106.5287		Xã An Quang
+An Thành Commune	Hải Phòng	town	20.9405	106.4948		Xã An Thành
+An Trường Commune	Hải Phòng	town	20.8447	106.5614		Xã An Trường
+Anh Sơn Commune	Nghệ An Province	town	18.9733	105.0751		Xã Anh Sơn
+Ayun Pa	Gia Lai Province	town	13.4052	108.4428
+Ba Bể	Thái Nguyên Province	town	22.4439	105.6645
+Ba Bể Commune	Thái Nguyên Province	town	22.4439	105.6645		Xã Ba Bể
+Ba Chúc	An Giang Province	town	10.4943	104.9090
+Ba Hang Doi	Phú Thọ Province	town	20.5918	105.6859		Ba Hàng Đồi
+Ba Lòng Commune	Quảng Trị Province	town	16.6591	106.9509		Xã Ba Lòng
+Ba Tri	Vĩnh Long Province	town	10.0421	106.5935
+Ba Tơ	Quảng Ngãi Province	town	14.7629	108.7312
+Ba Đình	Thanh Hóa Province	town	20.0284	105.9548
+Ba Đình Commune	Thanh Hóa Province	town	20.0284	105.9548		Xã Ba Đình
+Ben Cau	Tây Ninh Province	town	11.1161	106.1780		Bến Cầu
+Ben Sung	Thanh Hóa Province	town	19.6314	105.5781		Bến Sung
+Binh Duong	Gia Lai Province	town	14.2972	109.0797		Bình Dương
+Biển Động	Bắc Ninh City	town	21.3886	106.7524
+Biện Thượng	Thanh Hóa Province	town	20.0082	105.7311
+Biện Thượng Commune	Thanh Hóa Province	town	20.0082	105.7311		Xã Biện Thượng
+Bo	Phú Thọ Province	town	20.6724	105.5347
+Buon Ho	Đắk Lắk Province	town	12.9162	108.2656		Buôn Hồ
+Buôn Trấp	Đắk Lắk Province	town	12.4846	108.0330
+Bàn Giản	Phú Thọ Province	town	21.3884	105.5030
+Bá Thước	Thanh Hóa Province	town	20.3510	105.2202
+Bá Thước Commune	Thanh Hóa Province	town	20.3510	105.2202		Xã Bá Thước
+Bát Mọt	Thanh Hóa Province	town	19.9949	104.9875
+Bát Mọt Commune	Thanh Hóa Province	town	19.9949	104.9875		Xã Bát Mọt
+Bát Xát	Lào Cai Province	town	22.5420	103.8907
+Bình An	Tuyên Quang Province	town	22.3681	105.1870
+Bình An Commune	Ninh Bình Province	town	20.4903	106.0635		Xã Bình An
+Bình An Commune	Tuyên Quang Province	town	22.3681	105.1870		Xã Bình An
+Bình Ca	Tuyên Quang Province	town	21.7369	105.2832
+Bình Ca Commune	Tuyên Quang Province	town	21.7369	105.2832		Xã Bình Ca
+Bình Chuẩn Commune	Nghệ An Province	town	19.2341	104.9205		Xã Bình Chuẩn
+Bình Giang Commune	Ninh Bình Province	town	20.4948	106.0947		Xã Bình Giang
+Bình Giang Commune	Hải Phòng	town	20.8999	106.2268		Xã Bình Giang
+Bình Long	Đồng Nai	town	11.6516	106.6082
+Bình Lục Commune	Ninh Bình Province	town	20.5473	106.0088		Xã Bình Lục
+Bình Minh	Ninh Bình Province	town	19.9908	106.0654
+Bình Minh Commune	Nghệ An Province	town	19.1057	105.4905		Xã Bình Minh
+Bình Minh Commune	Ninh Bình Province	town	19.9911	106.0625		Xã Bình Minh
+Bình Mỹ	Ninh Bình Province	town	20.4916	106.0054
+Bình Mỹ Commune	Ninh Bình Province	town	20.4914	106.0081		Xã Bình Mỹ
+Bình Nguyên	Hưng Yên Province	town	20.4579	106.4234
+Bình Nguyên Commune	Hưng Yên Province	town	20.4579	106.4234		Xã Bình Nguyên
+Bình Phong Thạnh	Tây Ninh Province	town	10.7287	106.0591
+Bình Sơn Commune	Ninh Bình Province	town	20.4406	106.0075		Xã Bình Sơn
+Bình Thanh	Hưng Yên Province	town	20.3209	106.4357
+Bình Thanh Commune	Hưng Yên Province	town	20.3209	106.4357		Xã Bình Thanh
+Bình Thành	Thái Nguyên Province	town	21.7788	105.5800
+Bình Thành Commune	Thái Nguyên Province	town	21.7788	105.5800		Xã Bình Thành
+Bình Xa	Tuyên Quang Province	town	22.0544	105.1191
+Bình Xa Commune	Tuyên Quang Province	town	22.0544	105.1191		Xã Bình Xa
+Bình Yên	Thái Nguyên Province	town	21.8483	105.5885
+Bình Yên Commune	Thái Nguyên Province	town	21.8483	105.5885		Xã Bình Yên
+Bình Đại	Vĩnh Long Province	town	10.1868	106.6936
+Bình Định	Hưng Yên Province	town	20.3187	106.4585
+Bình Định Commune	Hưng Yên Province	town	20.3187	106.4585		Xã Bình Định
+Bích Hào Commune	Nghệ An Province	town	18.6733	105.4158		Xã Bích Hào
+Búng Tàu	Cần Thơ	town	9.7119	105.7776
+Bút Sơn	Thanh Hóa Province	town	19.8576	105.8546
+Bạch Hà Commune	Nghệ An Province	town	18.8472	105.4292		Xã Bạch Hà
+Bạch Ngọc	Tuyên Quang Province	town	22.5878	105.0493
+Bạch Ngọc Commune	Nghệ An Province	town	18.9384	105.2638		Xã Bạch Ngọc
+Bạch Ngọc Commune	Tuyên Quang Province	town	22.5878	105.0493		Xã Bạch Ngọc
+Bạch Thông	Thái Nguyên Province	town	22.1205	105.7602
+Bạch Thông Commune	Thái Nguyên Province	town	22.1205	105.7602		Xã Bạch Thông
+Bạch Xa	Tuyên Quang Province	town	22.2254	104.9701
+Bạch Xa Commune	Tuyên Quang Province	town	22.2254	104.9701		Xã Bạch Xa
+Bạch Đích	Tuyên Quang Province	town	23.1715	105.0539
+Bạch Đích Commune	Tuyên Quang Province	town	23.1715	105.0539		Xã Bạch Đích
+Bạch Đằng	Cao Bằng Province	town	22.5967	106.1639
+Bản Máy	Tuyên Quang Province	town	22.7829	104.5828
+Bản Máy Commune	Tuyên Quang Province	town	22.7829	104.5828		Xã Bản Máy
+Bảo Lâm	Cao Bằng Province	town	22.8345	105.4933
+Bảo Lạc	Cao Bằng Province	town	22.9508	105.6811
+Bảy Ngàn	Cần Thơ	town	9.8866	105.5869
+Bắc Lý Commune	Nghệ An Province	town	19.5949	104.2672		Xã Bắc Lý
+Bắc Lý Commune	Ninh Bình Province	town	20.5881	106.0904		Xã Bắc Lý
+Bắc Mê	Tuyên Quang Province	town	22.7383	105.3107
+Bắc Mê Commune	Tuyên Quang Province	town	22.7383	105.3107		Xã Bắc Mê
+Bắc Quang	Tuyên Quang Province	town	22.4148	104.8064
+Bắc Quang Commune	Tuyên Quang Province	town	22.4148	104.8064		Xã Bắc Quang
+Bắc Thanh Miện Commune	Hải Phòng	town	20.8099	106.1937		Xã Bắc Thanh Miện
+Bắc Thái Ninh	Hưng Yên Province	town	20.5201	106.4959
+Bắc Thái Ninh Commune	Hưng Yên Province	town	20.5201	106.4959		Xã Bắc Thái Ninh
+Bắc Thụy Anh	Hưng Yên Province	town	20.5973	106.5438
+Bắc Thụy Anh Commune	Hưng Yên Province	town	20.5973	106.5438		Xã Bắc Thụy Anh
+Bắc Tiên Hưng	Hưng Yên Province	town	20.5811	106.3180
+Bắc Tiên Hưng Commune	Hưng Yên Province	town	20.5811	106.3180		Xã Bắc Tiên Hưng
+Bắc Yên	Sơn La Province	town	21.2477	104.4419
+Bắc Đông Hưng	Hưng Yên Province	town	20.5781	106.4075
+Bắc Đông Hưng Commune	Hưng Yên Province	town	20.5781	106.4075		Xã Bắc Đông Hưng
+Bắc Đông Quan	Hưng Yên Province	town	20.5392	106.3942
+Bắc Đông Quan Commune	Hưng Yên Province	town	20.5392	106.3942		Xã Bắc Đông Quan
+Bằng Hành	Tuyên Quang Province	town	22.4328	104.9898
+Bằng Hành Commune	Tuyên Quang Province	town	22.4328	104.9898		Xã Bằng Hành
+Bằng Lang	Tuyên Quang Province	town	22.3639	104.6360
+Bằng Lang Commune	Tuyên Quang Province	town	22.3639	104.6360		Xã Bằng Lang
+Bằng Lũng	Thái Nguyên Province	town	22.1569	105.5962
+Bằng Thành	Thái Nguyên Province	town	22.6124	105.6607
+Bằng Thành Commune	Thái Nguyên Province	town	22.6124	105.6607		Xã Bằng Thành
+Bằng Vân	Thái Nguyên Province	town	22.4744	106.0504
+Bằng Vân Commune	Thái Nguyên Province	town	22.4744	106.0504		Xã Bằng Vân
+Bế Văn Đàn	Cao Bằng Province	town	22.6069	106.5492
+Bến Lức	Tây Ninh Province	town	10.6416	106.4848
+Bố Hạ	Bắc Ninh City	town	21.4636	106.1998		Phường Bố Hạ
+Bờ Y	Quảng Ngãi Province	town	14.7056	107.6859
+Ca Thành	Cao Bằng Province	town	22.7261	105.8339
+Cam Lam	Khánh Hòa Province	town	12.0540	109.1606		Cam Lâm
+Cam Phục Commune	Nghệ An Province	town	19.1202	104.8633		Xã Cam Phục
+Can Lộc Commune	Hà Tĩnh Province	town	18.4844	105.7685		Xã Can Lộc
+Canh Tân	Cao Bằng Province	town	22.5153	106.2708
+Cao Bồ	Tuyên Quang Province	town	22.7558	104.8690
+Cao Bồ Commune	Tuyên Quang Province	town	22.7558	104.8690		Xã Cao Bồ
+Cao Minh	Thái Nguyên Province	town	22.5163	105.6455
+Cao Minh Commune	Thái Nguyên Province	town	22.5163	105.6455		Xã Cao Minh
+Cao Phong	Phú Thọ Province	town	20.7053	105.3208
+Chau Phu	An Giang Province	town	10.5709	105.2416		Châu Phú
+Chau Thanh	An Giang Province	town	9.9048	105.1591		Châu Thành
+Chi Lăng	Lạng Sơn Province	town	21.5736	106.5026
+Chi Nê	Phú Thọ Province	town	20.4915	105.7775
+Chiêm Hóa	Tuyên Quang Province	town	22.1439	105.2715
+Chiêm Hóa Commune	Tuyên Quang Province	town	22.1439	105.2715		Xã Chiêm Hóa
+Chiêu Lưu Commune	Nghệ An Province	town	19.3745	104.3479		Xã Chiêu Lưu
+Chiềng Chăn	Lai Châu Province	town	22.1873	103.1735
+Châu Bình Commune	Nghệ An Province	town	19.5059	105.2141		Xã Châu Bình
+Châu Hồng Commune	Nghệ An Province	town	19.3931	105.0510		Xã Châu Hồng
+Châu Khê Commune	Nghệ An Province	town	19.1093	104.7842		Xã Châu Khê
+Châu Lộc Commune	Nghệ An Province	town	19.3869	105.1864		Xã Châu Lộc
+Châu Ninh	Hưng Yên Province	town	20.8068	105.9279
+Châu Ninh Commune	Hưng Yên Province	town	20.8068	105.9279		Xã Châu Ninh
+Châu Thành	Cần Thơ	town	9.7040	105.8996
+Châu Thành	Vĩnh Long Province	town	9.8705	106.3486
+Châu Thành	Tây Ninh Province	town	11.3126	106.0252
+Châu Tiến Commune	Nghệ An Province	town	19.6490	105.0797		Xã Châu Tiến
+Châu Ổ	Quảng Ngãi Province	town	15.2979	108.7618
+Chí Minh	Hưng Yên Province	town	20.7780	105.9876
+Chí Minh Commune	Hưng Yên Province	town	20.7780	105.9876		Xã Chí Minh
+Chí Minh Commune	Hải Phòng	town	20.7963	106.4338		Xã Chí Minh
+Chí Thạnh	Đắk Lắk Province	town	13.3064	109.2154
+Chơn Thành	Đồng Nai	town	11.4164	106.6155
+Chư Prông	Gia Lai Province	town	13.7572	107.8883
+Chư Ty	Gia Lai Province	town	13.8008	107.6947
+Chấn Hưng Commune	Hải Phòng	town	20.6636	106.6359		Xã Chấn Hưng
+Chất Bình Commune	Ninh Bình Province	town	20.1320	106.1320		Xã Chất Bình
+Chợ Chu	Thái Nguyên Province	town	21.9114	105.6433
+Chợ Gạo	Đồng Tháp Province	town	10.3524	106.4628
+Chợ Lách	Vĩnh Long Province	town	10.2606	106.1210
+Chợ Lầu	Lâm Đồng Province	town	11.2222	108.5061
+Chợ Mới	An Giang Province	town	10.5501	105.3995
+Chợ Mới	Thái Nguyên Province	town	21.9015	105.7938
+Chợ Mới Commune	Thái Nguyên Province	town	21.9015	105.7938		Xã Chợ Mới
+Chợ Rã	Thái Nguyên Province	town	22.4513	105.7230
+Chợ Rã Commune	Thái Nguyên Province	town	22.4513	105.7230		Xã Chợ Rã
+Chợ Sông	Ninh Bình Province	town	20.5553	106.0013
+Chợ Vàm	An Giang Province	town	10.7137	105.3453
+Chợ Đồn	Thái Nguyên Province	town	22.1576	105.5946
+Chợ Đồn Commune	Thái Nguyên Province	town	22.1576	105.5946		Xã Chợ Đồn
+Chủ Chí	Cà Mau Province	town	9.3033	105.3175
+Con Cuông Commune	Nghệ An Province	town	19.0501	104.8819		Xã Con Cuông
+Càng Long	Vĩnh Long Province	town	9.9974	106.2047
+Cành Nàng	Thanh Hóa Province	town	20.3556	105.2172
+Các Sơn	Thanh Hóa Province	town	19.5147	105.7207
+Các Sơn Commune	Thanh Hóa Province	town	19.5147	105.7207		Xã Các Sơn
+Cái Bè	Đồng Tháp Province	town	10.3348	106.0336
+Cái Nhum	Vĩnh Long Province	town	10.1751	106.1103
+Cái Tàu Hạ	Đồng Tháp Province	town	10.2601	105.8736
+Cái Tắc	Cần Thơ	town	9.9266	105.7256
+Cán Tỷ	Tuyên Quang Province	town	23.1270	105.0157
+Cán Tỷ Commune	Tuyên Quang Province	town	23.1270	105.0157		Xã Cán Tỷ
+Cát Khánh	Gia Lai Province	town	14.1023	109.1880
+Cát Ngạn Commune	Nghệ An Province	town	18.8558	105.2418		Xã Cát Ngạn
+Cát Thành	Ninh Bình Province	town	20.2605	106.2724
+Cát Thành Commune	Ninh Bình Province	town	20.2579	106.2781		Xã Cát Thành
+Cát Tiên	Lâm Đồng Province	town	11.5846	107.3603
+Cát Tiến	Gia Lai Province	town	13.9446	109.2327
+Cây Dương	Cần Thơ	town	9.7791	105.7347
+Cô Ba	Cao Bằng Province	town	23.0000	105.7151
+Cô Tô	An Giang Province	town	10.3639	105.0160
+Côn Lôn	Tuyên Quang Province	town	22.5280	105.4411
+Côn Lôn Commune	Tuyên Quang Province	town	22.5280	105.4411		Xã Côn Lôn
+Côn Minh	Thái Nguyên Province	town	22.1269	106.0219
+Côn Minh Commune	Thái Nguyên Province	town	22.1269	106.0219		Xã Côn Minh
+Công Chính	Thanh Hóa Province	town	19.5644	105.6594
+Công Chính Commune	Thanh Hóa Province	town	19.5644	105.6594		Xã Công Chính
+Cù Lao Dung	Cần Thơ	town	9.6715	106.1530
+Cúc Phương Commune	Ninh Bình Province	town	20.2401	105.7224		Xã Cúc Phương
+Cường Lợi	Thái Nguyên Province	town	22.2934	106.1772
+Cường Lợi Commune	Thái Nguyên Province	town	22.2934	106.1772		Xã Cường Lợi
+Cần Giuộc	Tây Ninh Province	town	10.6080	106.6711
+Cần Yên	Cao Bằng Province	town	22.8843	105.9233
+Cần Đước	Tây Ninh Province	town	10.5033	106.6039
+Cầu Kè	Vĩnh Long Province	town	9.8711	106.0605
+Cầu Ngang	Vĩnh Long Province	town	9.7947	106.4515
+Cẩm Bình Commune	Hà Tĩnh Province	town	18.3042	105.9622		Xã Cẩm Bình
+Cẩm Duệ Commune	Hà Tĩnh Province	town	18.2480	105.9369		Xã Cẩm Duệ
+Cẩm Giang Commune	Hải Phòng	town	20.9689	106.1707		Xã Cẩm Giang
+Cẩm Giàng	Thái Nguyên Province	town	22.2052	105.8779
+Cẩm Giàng Commune	Hải Phòng	town	20.9761	106.1470		Xã Cẩm Giàng
+Cẩm Giàng Commune	Thái Nguyên Province	town	22.2052	105.8779		Xã Cẩm Giàng
+Cẩm Hưng Commune	Hà Tĩnh Province	town	18.2104	106.0207		Xã Cẩm Hưng
+Cẩm Khê	Phú Thọ Province	town	21.4263	105.1350
+Cẩm Lạc Commune	Hà Tĩnh Province	town	18.1982	106.0998		Xã Cẩm Lạc
+Cẩm Thạch	Thanh Hóa Province	town	20.2325	105.3862
+Cẩm Thạch Commune	Thanh Hóa Province	town	20.2325	105.3862		Xã Cẩm Thạch
+Cẩm Thủy	Thanh Hóa Province	town	20.2073	105.4754
+Cẩm Thủy Commune	Thanh Hóa Province	town	20.2073	105.4754		Xã Cẩm Thủy
+Cẩm Trung Commune	Hà Tĩnh Province	town	18.2420	106.1135		Xã Cẩm Trung
+Cẩm Tân	Thanh Hóa Province	town	20.1648	105.5784
+Cẩm Tân Commune	Thanh Hóa Province	town	20.1648	105.5784		Xã Cẩm Tân
+Cẩm Tú	Thanh Hóa Province	town	20.2458	105.4979
+Cẩm Tú Commune	Thanh Hóa Province	town	20.2458	105.4979		Xã Cẩm Tú
+Cẩm Vân	Thanh Hóa Province	town	20.1521	105.4506
+Cẩm Vân Commune	Thanh Hóa Province	town	20.1521	105.4506		Xã Cẩm Vân
+Cẩm Xuyên Commune	Hà Tĩnh Province	town	18.2517	106.0003		Xã Cẩm Xuyên
+Cốc Pàng	Cao Bằng Province	town	23.0427	105.5815
+Cồn	Ninh Bình Province	town	20.1237	106.2777
+Cổ Lũng	Thanh Hóa Province	town	20.4634	105.1984
+Cổ Lũng Commune	Thanh Hóa Province	town	20.4634	105.1984		Xã Cổ Lũng
+Cổ Lễ	Ninh Bình Province	town	20.3225	106.2655
+Cổ Lễ Commune	Ninh Bình Province	town	20.3140	106.2706		Xã Cổ Lễ
+Cổ Phúc	Lào Cai Province	town	21.7604	104.8320
+Cổ Đạm Commune	Hà Tĩnh Province	town	18.5744	105.8341		Xã Cổ Đạm
+Cờ Đỏ	Cần Thơ	town	10.0965	105.4293
+Củ Chi	Ho Chi Minh City	town	10.9744	106.4949
+Củng Sơn	Đắk Lắk Province	town	13.0496	108.9756
+D'Ran	Lâm Đồng Province	town	11.8432	108.5979
+Dat Do	Ho Chi Minh City	town	10.4899	107.2696		Đất Đỏ
+Di Linh	Lâm Đồng Province	town	11.5817	108.0763
+Dinh Bà	Đồng Tháp Province	town	10.9635	105.4261
+Diêm Điền	Hưng Yên Province	town	20.5652	106.5673
+Diên Hà	Hưng Yên Province	town	20.6415	106.2547
+Diên Hà Commune	Hưng Yên Province	town	20.6415	106.2547		Xã Diên Hà
+Diên Khánh	Khánh Hòa Province	town	12.2598	109.1000		Xã Diên Khánh
+Diêu Trì	Gia Lai Province	town	13.8063	109.1473
+Diễn Châu Commune	Nghệ An Province	town	18.9773	105.6015		Xã Diễn Châu
+Dong Phu	Đà Nẵng	town	15.6741	108.2189		Đông Phú
+Du Già	Tuyên Quang Province	town	22.9312	105.2229
+Du Già Commune	Tuyên Quang Province	town	22.9312	105.2229		Xã Du Già
+Duc Pho	Quảng Ngãi Province	town	14.8087	108.9572		Đức Phổ
+Duy Tiên	Ninh Bình Province	town	20.6436	105.9872
+Duyên Hải	Vĩnh Long Province	town	9.6374	106.4963
+Dân Tiến	Thái Nguyên Province	town	21.6572	106.1789
+Dân Tiến Commune	Thái Nguyên Province	town	21.6572	106.1789		Xã Dân Tiến
+Dương Minh Châu	Tây Ninh Province	town	11.3827	106.2280
+Dầu Giây	Đồng Nai	town	10.9431	107.1399
+Dầu Tiếng	Ho Chi Minh City	town	11.2801	106.3634
+Ea Drăng	Đắk Lắk Province	town	13.2058	108.2095
+Ea Kar	Đắk Lắk Province	town	12.8098	108.4489
+Ea Knốp	Đắk Lắk Province	town	12.8068	108.5408
+Ea Pôk	Đắk Lắk Province	town	12.7774	108.0713
+Ea Súp	Đắk Lắk Province	town	13.0708	107.8839
+Ea T'Ling	Lâm Đồng Province	town	12.5873	107.8939
+East Anh Sơn Commune	Nghệ An Province	town	18.9550	105.2187		Xã Anh Sơn Đông
+Gia Binh	Bắc Ninh City	town	21.0535	106.1789		Gia Bình
+Gia Hanh Commune	Hà Tĩnh Province	town	18.4426	105.6950		Xã Gia Hanh
+Gia Hưng Commune	Ninh Bình Province	town	20.3756	105.8266		Xã Gia Hưng
+Gia Lâm Commune	Ninh Bình Province	town	20.4092	105.7861		Xã Gia Lâm
+Gia Lộc Commune	Hải Phòng	town	20.8664	106.2922		Xã Gia Lộc
+Gia Phong Commune	Ninh Bình Province	town	20.3004	105.8244		Xã Gia Phong
+Gia Phúc Commune	Hải Phòng	town	20.8524	106.2862		Xã Gia Phúc
+Gia Trấn Commune	Ninh Bình Province	town	20.3566	105.9192		Xã Gia Trấn
+Gia Tường Commune	Ninh Bình Province	town	20.3515	105.7870		Xã Gia Tường
+Gia Viễn Commune	Ninh Bình Province	town	20.3704	105.8551		Xã Gia Viễn
+Gia Vân Commune	Ninh Bình Province	town	20.3473	105.8790		Xã Gia Vân
+Giai Lạc Commune	Nghệ An Province	town	19.0919	105.4421		Xã Giai Lạc
+Giai Xuân Commune	Nghệ An Province	town	19.1502	105.2397		Xã Giai Xuân
+Giang Thành	An Giang Province	town	10.5153	104.6332
+Giang Tiên	Thái Nguyên Province	town	21.6726	105.7393
+Giao An	Thanh Hóa Province	town	20.0312	105.2490
+Giao An Commune	Thanh Hóa Province	town	20.0312	105.2490		Xã Giao An
+Giao Bình Commune	Ninh Bình Province	town	20.2418	106.3970		Xã Giao Bình
+Giao Hòa Commune	Ninh Bình Province	town	20.2507	106.4960		Xã Giao Hòa
+Giao Hưng Commune	Ninh Bình Province	town	20.2262	106.4462		Xã Giao Hưng
+Giao Minh	Ninh Bình Province	town	20.2819	106.5385
+Giao Minh Commune	Ninh Bình Province	town	20.2819	106.5385		Xã Giao Minh
+Giao Ninh Commune	Ninh Bình Province	town	20.2126	106.3777		Xã Giao Ninh
+Giao Phúc Commune	Ninh Bình Province	town	20.2314	106.4664		Xã Giao Phúc
+Giao Thạnh	Vĩnh Long Province	town	9.8802	106.6115
+Giao Thủy	Ninh Bình Province	town	20.2825	106.4424
+Giao Thủy Commune	Ninh Bình Province	town	20.2849	106.4421		Xã Giao Thủy
+Giáp Trung	Tuyên Quang Province	town	22.7692	105.3072
+Giáp Trung Commune	Tuyên Quang Province	town	22.7692	105.3072		Xã Giáp Trung
+Giồng Riềng	An Giang Province	town	9.9091	105.3117
+Giồng Trôm	Vĩnh Long Province	town	10.1589	106.5035
+Gò Dầu	Tây Ninh Province	town	11.0846	106.2669
+Gò Quao	An Giang Province	town	9.7281	105.2766
+Gôi	Ninh Bình Province	town	20.3327	106.0742
+Hai Hoa Commune	Quang Ninh City	town	21.1457	107.3523		Hải Hòa
+Hai Riêng	Đắk Lắk Province	town	12.9808	108.8990
+Hiền Kiệt	Thanh Hóa Province	town	20.4342	104.8109
+Hiền Kiệt Commune	Thanh Hóa Province	town	20.4342	104.8109		Xã Hiền Kiệt
+Hiển Khánh Commune	Ninh Bình Province	town	20.4069	106.0835		Xã Hiển Khánh
+Hiệp Cường	Hưng Yên Province	town	20.7259	106.0402
+Hiệp Cường Commune	Hưng Yên Province	town	20.7259	106.0402		Xã Hiệp Cường
+Hiệp Hòa	Tây Ninh Province	town	10.9149	106.3171
+Hiệp Lực	Thái Nguyên Province	town	22.3110	105.9536
+Hiệp Lực Commune	Thái Nguyên Province	town	22.3110	105.9536		Xã Hiệp Lực
+Hoa Lộc	Thanh Hóa Province	town	19.9199	105.9204
+Hoa Lộc Commune	Thanh Hóa Province	town	19.9199	105.9204		Xã Hoa Lộc
+Hoa Quân Commune	Nghệ An Province	town	18.7659	105.2979		Xã Hoa Quân
+Hoai Nhon	Gia Lai Province	town	14.5542	109.0478		Hoài Nhơn
+Hoàn Long	Hưng Yên Province	town	20.9030	105.9845
+Hoàn Long Commune	Hưng Yên Province	town	20.9030	105.9845		Xã Hoàn Long
+Hoàng Hoa Thám	Hưng Yên Province	town	20.6978	106.1095
+Hoàng Hoa Thám Commune	Hưng Yên Province	town	20.6978	106.1095		Xã Hoàng Hoa Thám
+Hoàng Su Phì	Tuyên Quang Province	town	22.7425	104.6792
+Hoàng Su Phì Commune	Tuyên Quang Province	town	22.7425	104.6792		Xã Hoàng Su Phì
+Hoạt Giang	Thanh Hóa Province	town	20.0441	105.8457
+Hoạt Giang Commune	Thanh Hóa Province	town	20.0441	105.8457		Xã Hoạt Giang
+Hoằng Châu	Thanh Hóa Province	town	19.8273	105.8768
+Hoằng Châu Commune	Thanh Hóa Province	town	19.8273	105.8768		Xã Hoằng Châu
+Hoằng Giang	Thanh Hóa Province	town	19.8877	105.7713
+Hoằng Giang Commune	Thanh Hóa Province	town	19.8877	105.7713		Xã Hoằng Giang
+Hoằng Hóa	Thanh Hóa Province	town	19.8658	105.8582
+Hoằng Hóa Commune	Thanh Hóa Province	town	19.8658	105.8582		Xã Hoằng Hóa
+Hoằng Lộc	Thanh Hóa Province	town	19.8143	105.8445
+Hoằng Lộc Commune	Thanh Hóa Province	town	19.8143	105.8445		Xã Hoằng Lộc
+Hoằng Phú	Thanh Hóa Province	town	19.9070	105.8054
+Hoằng Phú Commune	Thanh Hóa Province	town	19.9070	105.8054		Xã Hoằng Phú
+Hoằng Sơn	Thanh Hóa Province	town	19.9063	105.8408
+Hoằng Sơn Commune	Thanh Hóa Province	town	19.9063	105.8408		Xã Hoằng Sơn
+Hoằng Thanh	Thanh Hóa Province	town	19.8131	105.9137
+Hoằng Thanh Commune	Thanh Hóa Province	town	19.8131	105.9137		Xã Hoằng Thanh
+Hoằng Tiến	Thanh Hóa Province	town	19.8652	105.9296
+Hoằng Tiến Commune	Thanh Hóa Province	town	19.8652	105.9296		Xã Hoằng Tiến
+Huy Giáp	Cao Bằng Province	town	22.7961	105.7795
+Huồi Tụ Commune	Nghệ An Province	town	19.5222	104.2562		Xã Huồi Tụ
+Huỳnh Hữu Nghĩa	Cần Thơ	town	9.6366	105.8104
+Hà Bắc Commune	Hải Phòng	town	20.9308	106.4306		Xã Hà Bắc
+Hà Lam	Đà Nẵng	town	15.7398	108.3529
+Hà Linh Commune	Hà Tĩnh Province	town	18.2923	105.6681		Xã Hà Linh
+Hà Long	Thanh Hóa Province	town	20.0916	105.7989
+Hà Long Commune	Thanh Hóa Province	town	20.0916	105.7989		Xã Hà Long
+Hà Lĩnh	Thanh Hóa Province	town	19.9983	105.7692
+Hà Nam Commune	Hải Phòng	town	20.9217	106.4450		Xã Hà Nam
+Hà Quảng	Cao Bằng Province	town	22.8560	106.1690
+Hà Trung	Thanh Hóa Province	town	19.9922	105.8438
+Hà Trung Commune	Thanh Hóa Province	town	19.9922	105.8438		Xã Hà Trung
+Hà Tây Commune	Hải Phòng	town	20.8918	106.3927		Xã Hà Tây
+Hà Đông Commune	Hải Phòng	town	20.8691	106.4629		Xã Hà Đông
+Hàm Yên	Tuyên Quang Province	town	22.0394	105.0347
+Hàm Yên Commune	Tuyên Quang Province	town	22.0394	105.0347		Xã Hàm Yên
+Hàng Trạm	Phú Thọ Province	town	20.3991	105.6228
+Hòa An	Tuyên Quang Province	town	22.0939	105.2431
+Hòa An	Cao Bằng Province	town	22.7464	106.1869
+Hòa An Commune	Tuyên Quang Province	town	22.0939	105.2431		Xã Hòa An
+Hòn Tre	An Giang Province	town	9.9720	104.8487
+Hòn Đất	An Giang Province	town	10.1868	104.9250
+Hóa Quỳ	Thanh Hóa Province	town	19.6121	105.4579
+Hóa Quỳ Commune	Thanh Hóa Province	town	19.6121	105.4579		Xã Hóa Quỳ
+Hóc Môn	Ho Chi Minh City	town	10.8860	106.5927
+Hùng An	Tuyên Quang Province	town	22.3406	104.8736
+Hùng An Commune	Tuyên Quang Province	town	22.3406	104.8736		Xã Hùng An
+Hùng Chân Commune	Nghệ An Province	town	19.4109	104.9671		Xã Hùng Chân
+Hùng Châu Commune	Nghệ An Province	town	19.1125	105.5852		Xã Hùng Châu
+Hùng Lợi	Tuyên Quang Province	town	21.8946	105.4680
+Hùng Lợi Commune	Tuyên Quang Province	town	21.8946	105.4680		Xã Hùng Lợi
+Hùng Sơn	Phú Thọ Province	town	21.3584	105.2935
+Hùng Sơn	Thái Nguyên Province	town	21.6332	105.6373
+Hùng Thắng Commune	Hải Phòng	town	20.6763	106.6562		Xã Hùng Thắng
+Hùng Đức	Tuyên Quang Province	town	21.9137	105.1001
+Hùng Đức Commune	Tuyên Quang Province	town	21.9137	105.1001		Xã Hùng Đức
+Hưng Hà	Hưng Yên Province	town	20.5872	106.2247
+Hưng Hà Commune	Hưng Yên Province	town	20.5872	106.2247		Xã Hưng Hà
+Hưng Hóa	Phú Thọ Province	town	21.2553	105.2912
+Hưng Lợi	Cần Thơ	town	9.4193	105.6930
+Hưng Nguyên Commune	Nghệ An Province	town	18.6726	105.6298		Xã Hưng Nguyên
+Hưng Nguyên Nam Commune	Nghệ An Province	town	18.6148	105.6070		Xã Hưng Nguyên Nam
+Hưng Nhân	Hưng Yên Province	town	20.6137	106.1492
+Hưng Phú	Hưng Yên Province	town	20.2986	106.5681
+Hưng Phú Commune	Hưng Yên Province	town	20.2986	106.5681		Xã Hưng Phú
+Hưng Đạo	Cao Bằng Province	town	22.8388	105.6763
+Hương An	Đà Nẵng	town	15.7801	108.3296
+Hương Bình Commune	Hà Tĩnh Province	town	18.2485	105.6544		Xã Hương Bình
+Hương Khê Commune	Hà Tĩnh Province	town	18.1748	105.6977		Xã Hương Khê
+Hương Mỹ	Vĩnh Long Province	town	10.0163	106.3999
+Hương Phố Commune	Hà Tĩnh Province	town	18.2190	105.7251		Xã Hương Phố
+Hương Sơn Commune	Hà Tĩnh Province	town	18.5117	105.4252		Xã Hương Sơn
+Hương Xuân Commune	Hà Tĩnh Province	town	18.0818	105.7132		Xã Hương Xuân
+Hương Đô Commune	Hà Tĩnh Province	town	18.1409	105.7253		Xã Hương Đô
+Hạ Hòa	Phú Thọ Province	town	21.5633	105.0072
+Hạ Lang	Cao Bằng Province	town	22.6501	106.7126
+Hạnh Lâm Commune	Nghệ An Province	town	18.8153	105.1730		Xã Hạnh Lâm
+Hạnh Phúc	Cao Bằng Province	town	22.6249	106.4199
+Hải An Commune	Ninh Bình Province	town	20.1429	106.1924		Xã Hải An
+Hải Anh Commune	Ninh Bình Province	town	20.1932	106.2585		Xã Hải Anh
+Hải Châu Commune	Nghệ An Province	town	19.0507	105.6261		Xã Hải Châu
+Hải Hưng Commune	Ninh Bình Province	town	20.1951	106.3092		Xã Hải Hưng
+Hải Hưng Commune	Hải Phòng	town	20.8008	106.1600		Xã Hải Hưng
+Hải Hậu Commune	Ninh Bình Province	town	20.2038	106.2816		Xã Hải Hậu
+Hải Lộc Commune	Nghệ An Province	town	18.8668	105.6896		Xã Hải Lộc
+Hải Quang Commune	Ninh Bình Province	town	20.1700	106.3006		Xã Hải Quang
+Hải Thịnh Commune	Ninh Bình Province	town	20.0368	106.2233		Xã Hải Thịnh
+Hải Tiến Commune	Ninh Bình Province	town	20.1183	106.2943		Xã Hải Tiến
+Hải Xuân Commune	Ninh Bình Province	town	20.0859	106.2675		Xã Hải Xuân
+Hậu Hiền	Thanh Hóa Province	town	19.8887	105.6384
+Hậu Lộc	Thanh Hóa Province	town	19.9142	105.8862
+Hậu Lộc Commune	Thanh Hóa Province	town	19.9142	105.8862		Xã Hậu Lộc
+Hậu Nghĩa	Tây Ninh Province	town	10.8948	106.3931
+Hồ Thầu	Tuyên Quang Province	town	22.5621	104.6869
+Hồ Thầu Commune	Tuyên Quang Province	town	22.5621	104.6869		Xã Hồ Thầu
+Hồ Vương	Thanh Hóa Province	town	20.0191	106.0067
+Hồ Vương Commune	Thanh Hóa Province	town	20.0191	106.0067		Xã Hồ Vương
+Hồi Xuân	Thanh Hóa Province	town	20.3813	105.1050
+Hồi Xuân Commune	Thanh Hóa Province	town	20.3813	105.1050		Xã Hồi Xuân
+Hồng Châu Commune	Hải Phòng	town	20.7245	106.2713		Xã Hồng Châu
+Hồng Lộc Commune	Hà Tĩnh Province	town	18.4855	105.8503		Xã Hồng Lộc
+Hồng Minh	Hưng Yên Province	town	20.5356	106.2141
+Hồng Minh Commune	Hưng Yên Province	town	20.5356	106.2141		Xã Hồng Minh
+Hồng Phong Commune	Ninh Bình Province	town	20.0848	106.1757		Xã Hồng Phong
+Hồng Quang	Hưng Yên Province	town	20.7535	106.1187
+Hồng Quang Commune	Hưng Yên Province	town	20.7535	106.1187		Xã Hồng Quang
+Hồng Sơn	Hà Tĩnh Province	town	18.0134	106.4273
+Hồng Sơn	Tuyên Quang Province	town	21.5932	105.2911
+Hồng Sơn Commune	Tuyên Quang Province	town	21.5932	105.2911		Xã Hồng Sơn
+Hồng Thái	Tuyên Quang Province	town	22.4199	105.5052
+Hồng Thái Commune	Tuyên Quang Province	town	22.4199	105.5052		Xã Hồng Thái
+Hồng Vũ	Hưng Yên Province	town	20.3651	106.3843
+Hồng Vũ Commune	Hưng Yên Province	town	20.3651	106.3843		Xã Hồng Vũ
+Hội An	An Giang Province	town	10.4319	105.5505
+Hợp Lý	Phú Thọ Province	town	21.4969	105.4899
+Hợp Minh Commune	Nghệ An Province	town	18.9298	105.4897		Xã Hợp Minh
+Hợp Thành	Thái Nguyên Province	town	21.7753	105.6566
+Hợp Thành Commune	Thái Nguyên Province	town	21.7753	105.6566		Xã Hợp Thành
+Hợp Thịnh	Phú Thọ Province	town	21.2914	105.5458
+Hợp Tiến	Thanh Hóa Province	town	19.8002	105.5482
+Hợp Tiến Commune	Thanh Hóa Province	town	19.8002	105.5482		Xã Hợp Tiến
+Hợp Tiến Commune	Hải Phòng	town	21.0593	106.3374		Xã Hợp Tiến
+Hữu Khuông Commune	Nghệ An Province	town	19.4797	104.6638		Xã Hữu Khuông
+Hữu Kiệm Commune	Nghệ An Province	town	19.3784	104.2057		Xã Hữu Kiệm
+Ia Kha	Gia Lai Province	town	13.9630	107.8456
+Ia Ly	Gia Lai Province	town	14.2099	107.8364
+Ia Pa	Gia Lai Province	town	13.5263	108.4612
+Kbang	Gia Lai Province	town	14.1412	108.6019
+Keng Đu Commune	Nghệ An Province	town	19.6251	104.1057		Xã Keng Đu
+Kha Sơn	Thái Nguyên Province	town	21.4231	106.0032
+Kha Sơn Commune	Thái Nguyên Province	town	21.4231	106.0032		Xã Kha Sơn
+Khoái Châu	Hưng Yên Province	town	20.8404	105.9784
+Khoái Châu Commune	Hưng Yên Province	town	20.8404	105.9784		Xã Khoái Châu
+Khu tái định cư Kỳ Phương	Hà Tĩnh Province	town	18.0090	106.4388
+Khuôn Lùng	Tuyên Quang Province	town	22.5177	104.5060
+Khuôn Lùng Commune	Tuyên Quang Province	town	22.5177	104.5060		Xã Khuôn Lùng
+Khánh Bình Tây	Cà Mau Province	town	9.1791	104.8478
+Khánh Hội	Cà Mau Province	town	9.3426	104.8284
+Khánh Hội Commune	Ninh Bình Province	town	20.1902	106.1049		Xã Khánh Hội
+Khánh Nhạc Commune	Ninh Bình Province	town	20.1654	106.0789		Xã Khánh Nhạc
+Khánh Thiện Commune	Ninh Bình Province	town	20.2120	106.1061		Xã Khánh Thiện
+Khánh Trung Commune	Ninh Bình Province	town	20.1608	106.1481		Xã Khánh Trung
+Khánh Vĩnh	Khánh Hòa Province	town	12.2773	108.9039
+Khánh Xuân	Cao Bằng Province	town	22.9328	105.7571
+Khánh Yên	Lào Cai Province	town	22.0894	104.2515
+Khâm Đức	Đà Nẵng	town	15.4400	107.7899
+Khâm Đức Commune	Đà Nẵng	town	15.4400	107.7899		Xã Khâm Đức
+Khâu Vai	Tuyên Quang Province	town	23.1138	105.4806
+Khâu Vai Commune	Tuyên Quang Province	town	23.1138	105.4806		Xã Khâu Vai
+Khúc Thừa Dụ Commune	Hải Phòng	town	20.7189	106.3416		Xã Khúc Thừa Dụ
+Kim Bài	Hà Nội	town	20.8334	105.7627
+Kim Bình	Tuyên Quang Province	town	22.0936	105.3114
+Kim Bình Commune	Tuyên Quang Province	town	22.0936	105.3114		Xã Kim Bình
+Kim Bảng	Ninh Bình Province	town	20.5796	105.8710
+Kim Bảng Commune	Nghệ An Province	town	18.6989	105.3859		Xã Kim Bảng
+Kim Hoa Commune	Hà Tĩnh Province	town	18.4973	105.4725		Xã Kim Hoa
+Kim Liên Commune	Nghệ An Province	town	18.6756	105.5634		Xã Kim Liên
+Kim Long	Ho Chi Minh City	town	10.6992	107.2455
+Kim Phượng	Thái Nguyên Province	town	21.9386	105.6572
+Kim Phượng Commune	Thái Nguyên Province	town	21.9386	105.6572		Xã Kim Phượng
+Kim Sơn Commune	Ninh Bình Province	town	20.1048	106.1185		Xã Kim Sơn
+Kim Thành Commune	Hải Phòng	town	20.9026	106.5097		Xã Kim Thành
+Kim Tân	Thanh Hóa Province	town	20.1313	105.6736
+Kim Tân Commune	Thanh Hóa Province	town	20.1313	105.6736		Xã Kim Tân
+Kim Đông Commune	Ninh Bình Province	town	19.9419	106.0774		Xã Kim Đông
+Kim Đồng	Cao Bằng Province	town	22.5407	106.3437
+Kinh Cùng	Cần Thơ	town	9.8116	105.6481
+Kiên Luong	An Giang Province	town	10.2850	104.6454		Kiên Lương
+Kiên Thọ	Thanh Hóa Province	town	19.9665	105.3981
+Kiên Thọ Commune	Thanh Hóa Province	town	19.9665	105.3981		Xã Kiên Thọ
+Kiên Đài	Tuyên Quang Province	town	22.1756	105.3462
+Kiên Đài Commune	Tuyên Quang Province	town	22.1756	105.3462		Xã Kiên Đài
+Kiến Thiết	Tuyên Quang Province	town	22.0024	105.3204
+Kiến Thiết Commune	Tuyên Quang Province	town	22.0024	105.3204		Xã Kiến Thiết
+Kiến Thụy Commune	Hải Phòng	town	20.7508	106.6687		Xã Kiến Thụy
+Kiến Xương	Hưng Yên Province	town	20.3891	106.4391
+Kiến Xương Commune	Hưng Yên Province	town	20.3891	106.4391		Xã Kiến Xương
+Kiến Đức	Lâm Đồng Province	town	11.9950	107.5112
+Kiện Khê	Ninh Bình Province	town	20.4993	105.8945
+Kon Dơng	Gia Lai Province	town	14.0451	108.2520
+Krông Kmar	Đắk Lắk Province	town	12.5046	108.3324
+Krông Năng	Đắk Lắk Province	town	12.9518	108.3434
+Kép	Bắc Ninh City	town	21.4149	106.2996		Phường Kép
+Kông Chro	Gia Lai Province	town	13.7761	108.5230
+Kẻ Sặt Commune	Hải Phòng	town	20.9087	106.1472		Xã Kẻ Sặt
+Kế Sách	Cần Thơ	town	9.7683	105.9850
+Kỳ Anh Commune	Hà Tĩnh Province	town	18.1761	106.2384		Xã Kỳ Anh
+Kỳ Hoa Commune	Hà Tĩnh Province	town	18.0721	106.2717		Xã Kỳ Hoa
+Kỳ Khang Commune	Hà Tĩnh Province	town	18.1230	106.2610		Xã Kỳ Khang
+Kỳ Liên	Hà Tĩnh Province	town	18.0173	106.4127
+Kỳ Long	Hà Tĩnh Province	town	18.0294	106.3944
+Kỳ Lạc Commune	Hà Tĩnh Province	town	18.0124	106.1879		Xã Kỳ Lạc
+Kỳ Phương	Hà Tĩnh Province	town	18.0081	106.4504
+Kỳ Thượng Commune	Hà Tĩnh Province	town	17.9999	106.1579		Xã Kỳ Thượng
+Kỳ Văn Commune	Hà Tĩnh Province	town	18.0868	106.1633		Xã Kỳ Văn
+Kỳ Xuân Commune	Hà Tĩnh Province	town	18.2029	106.1680		Xã Kỳ Xuân
+La Bằng	Thái Nguyên Province	town	21.6422	105.6261
+La Bằng Commune	Thái Nguyên Province	town	21.6422	105.6261		Xã La Bằng
+La Hai	Đắk Lắk Province	town	13.3909	109.1059
+La Hiên	Thái Nguyên Province	town	21.7527	105.9534
+La Hiên Commune	Thái Nguyên Province	town	21.7527	105.9534		Xã La Hiên
+Lai Khê Commune	Hải Phòng	town	20.9793	106.4112		Xã Lai Khê
+Lai Thành Commune	Ninh Bình Province	town	20.0760	106.0496		Xã Lai Thành
+Lai Uyên	Ho Chi Minh City	town	11.2726	106.6348
+Lam Thành Commune	Nghệ An Province	town	18.6040	105.6654		Xã Lam Thành
+Lam Vỹ	Thái Nguyên Province	town	22.0088	105.6771
+Lam Vỹ Commune	Thái Nguyên Province	town	22.0088	105.6771		Xã Lam Vỹ
+Lang Chánh	Thanh Hóa Province	town	20.1547	105.2395
+Lang Giang Ward	Bắc Ninh City	town	21.3485	106.2626		Phường Lạng Giang
+Lao Chải	Tuyên Quang Province	town	22.8373	104.7683
+Lao Chải Commune	Tuyên Quang Province	town	22.8373	104.7683		Xã Lao Chải
+Linh Hồ	Tuyên Quang Province	town	22.7003	105.0589
+Linh Hồ Commune	Tuyên Quang Province	town	22.7003	105.0589		Xã Linh Hồ
+Linh Sơn	Thanh Hóa Province	town	20.1294	105.2059
+Linh Sơn Commune	Thanh Hóa Province	town	20.1294	105.2059		Xã Linh Sơn
+Liêm Hà Commune	Ninh Bình Province	town	20.5046	105.9649		Xã Liêm Hà
+Liên Hiệp	Tuyên Quang Province	town	22.3922	105.0344
+Liên Hiệp Commune	Tuyên Quang Province	town	22.3922	105.0344		Xã Liên Hiệp
+Liên Hương	Lâm Đồng Province	town	11.2254	108.7331
+Liên Minh Commune	Ninh Bình Province	town	20.3186	106.1366		Xã Liên Minh
+Liên Nghĩa	Lâm Đồng Province	town	11.7360	108.3740
+Liên Sơn	Đắk Lắk Province	town	12.4094	108.1738
+Liễu Đề	Ninh Bình Province	town	20.2198	106.1833
+Long Binh	An Giang Province	town	10.9481	105.0836		Long Bình
+Long Dien	Ho Chi Minh City	town	10.4851	107.2119		Long Điền
+Long Giao	Đồng Nai	town	10.8322	107.2354
+Long Hai	Ho Chi Minh City	town	10.4039	107.2308		Long Hải
+Long Hưng	Hưng Yên Province	town	20.6166	106.1479
+Long Hưng Commune	Hưng Yên Province	town	20.6166	106.1479		Xã Long Hưng
+Long Hồ	Vĩnh Long Province	town	10.1930	106.0112
+Long Phú	Cần Thơ	town	9.6086	106.1256
+Long Thành	Vĩnh Long Province	town	9.6091	106.4466
+Long Thành	Đồng Nai	town	10.7805	106.9523
+Luc Nam Ward	Bắc Ninh City	town	21.3112	106.3958		Phường Lục Nam
+Lung Cu	Tuyên Quang Province	town	23.3611	105.3184		Lũng Cú
+Luong Son	Phú Thọ Province	town	20.8717	105.5288		Lương Sơn
+Luong Tai	Bắc Ninh City	town	21.0177	106.2016		Lương Tài
+Luận Thành	Thanh Hóa Province	town	19.8186	105.3828
+Luận Thành Commune	Thanh Hóa Province	town	19.8186	105.3828		Xã Luận Thành
+Lâm	Ninh Bình Province	town	20.3238	106.0182
+Lâm Bình	Tuyên Quang Province	town	22.5056	105.1642
+Lâm Bình Commune	Tuyên Quang Province	town	22.5056	105.1642		Xã Lâm Bình
+Lâm Thao	Phú Thọ Province	town	21.3194	105.2862
+Lê Lợi	Hưng Yên Province	town	20.4308	106.4567
+Lê Lợi Commune	Hưng Yên Province	town	20.4308	106.4567		Xã Lê Lợi
+Lê Quý Đôn	Hưng Yên Province	town	20.5605	106.1752
+Lê Quý Đôn Commune	Hưng Yên Province	town	20.5605	106.1752		Xã Lê Quý Đôn
+Lùng Tám	Tuyên Quang Province	town	23.0493	105.0438
+Lùng Tám Commune	Tuyên Quang Province	town	23.0493	105.0438		Xã Lùng Tám
+Lý Bôn	Cao Bằng Province	town	22.9384	105.5502
+Lý Nhân Commune	Ninh Bình Province	town	20.6082	105.9991		Xã Lý Nhân
+Lý Quốc	Cao Bằng Province	town	22.7937	106.7581
+Lĩnh Toại	Thanh Hóa Province	town	20.0057	105.8897
+Lĩnh Toại Commune	Thanh Hóa Province	town	20.0057	105.8897		Xã Lĩnh Toại
+Lũng Cú Commune	Tuyên Quang Province	town	23.3611	105.3184		Xã Lũng Cú
+Lũng Nặm	Cao Bằng Province	town	22.9354	106.0956
+Lũng Phìn	Tuyên Quang Province	town	23.1354	105.2792
+Lũng Phìn Commune	Tuyên Quang Province	town	23.1354	105.2792		Xã Lũng Phìn
+Lũng Tòng	Lạng Sơn Province	town	22.3788	106.5172
+Lưu Vệ	Thanh Hóa Province	town	19.7305	105.7917
+Lưu Vệ Commune	Thanh Hóa Province	town	19.7305	105.7917		Xã Lưu Vệ
+Lương Bằng	Hưng Yên Province	town	20.7481	106.0805
+Lương Bằng Commune	Hưng Yên Province	town	20.7481	106.0805		Xã Lương Bằng
+Lương Nghĩa	Cần Thơ	town	9.6027	105.4159
+Lương Sơn	Lâm Đồng Province	town	11.1938	108.3668
+Lương Sơn	Thanh Hóa Province	town	19.9602	105.2775
+Lương Sơn Commune	Nghệ An Province	town	18.9291	105.3088		Xã Lương Sơn
+Lương Sơn Commune	Thanh Hóa Province	town	19.9602	105.2775		Xã Lương Sơn
+Lượng Minh Commune	Nghệ An Province	town	19.3982	104.4827		Xã Lượng Minh
+Lạc Dương	Lâm Đồng Province	town	12.0087	108.4191
+Lạc Phượng Commune	Hải Phòng	town	20.7762	106.4206		Xã Lạc Phượng
+Lạc Tánh	Lâm Đồng Province	town	11.0834	107.6817
+Lạc Đạo	Hưng Yên Province	town	20.9783	106.0335
+Lạc Đạo Commune	Hưng Yên Province	town	20.9783	106.0335		Xã Lạc Đạo
+Lấp Vò	Đồng Tháp Province	town	10.3624	105.5228
+Lịch Hội Thượng	Cần Thơ	town	9.4886	106.1467
+Lộc Bình	Lạng Sơn Province	town	21.7599	106.9232
+Lộc Hà Commune	Hà Tĩnh Province	town	18.4621	105.9116		Xã Lộc Hà
+Lộc Ninh	Đồng Nai	town	11.8463	106.5910
+Lộc Thuận	Vĩnh Long Province	town	10.2197	106.5856
+Lộc Thắng	Lâm Đồng Province	town	11.6284	107.8381
+Lực Hành	Tuyên Quang Province	town	22.0104	105.2096
+Lực Hành Commune	Tuyên Quang Province	town	22.0104	105.2096		Xã Lực Hành
+M'Drắk	Đắk Lắk Province	town	12.7511	108.7398
+Ma Lâm	Lâm Đồng Province	town	11.0751	108.1307
+Ma Đa Guôi	Lâm Đồng Province	town	11.3853	107.5347
+Mai Chau	Phú Thọ Province	town	20.6648	105.0833		Mai Châu
+Mai Hoa Commune	Hà Tĩnh Province	town	18.4632	105.5384		Xã Mai Hoa
+Mai Phụ Commune	Hà Tĩnh Province	town	18.4333	105.8917		Xã Mai Phụ
+Mai Sơn	Sơn La Province	town	21.1966	104.1061
+Mao Điền Commune	Hải Phòng	town	20.9396	106.2128		Xã Mao Điền
+Mau Due	Tuyên Quang Province	town	23.0656	105.2377		Mậu Duệ
+Minh Châu Commune	Nghệ An Province	town	18.9602	105.5530		Xã Minh Châu
+Minh Hợp Commune	Nghệ An Province	town	19.2374	105.2879		Xã Minh Hợp
+Minh Khai	Cao Bằng Province	town	22.4726	106.1739
+Minh Long	Quảng Ngãi Province	town	14.9345	108.7040
+Minh Ngọc	Tuyên Quang Province	town	22.7732	105.1684
+Minh Ngọc Commune	Tuyên Quang Province	town	22.7732	105.1684		Xã Minh Ngọc
+Minh Quang	Tuyên Quang Province	town	22.3245	105.1876
+Minh Quang Commune	Tuyên Quang Province	town	22.3245	105.1876		Xã Minh Quang
+Minh Sơn	Thanh Hóa Province	town	20.0141	105.4244
+Minh Sơn	Tuyên Quang Province	town	22.8237	105.2005
+Minh Sơn Commune	Thanh Hóa Province	town	20.0141	105.4244		Xã Minh Sơn
+Minh Sơn Commune	Tuyên Quang Province	town	22.8237	105.2005		Xã Minh Sơn
+Minh Thanh	Tuyên Quang Province	town	21.7534	105.4260
+Minh Thanh Commune	Tuyên Quang Province	town	21.7534	105.4260		Xã Minh Thanh
+Minh Thái Commune	Ninh Bình Province	town	20.1980	106.2323		Xã Minh Thái
+Minh Thọ	Hưng Yên Province	town	20.6864	106.3373
+Minh Thọ Commune	Hưng Yên Province	town	20.6864	106.3373		Xã Minh Thọ
+Minh Tâm	Cao Bằng Province	town	22.6992	106.0854
+Minh Tân	Tuyên Quang Province	town	22.9600	104.9480
+Minh Tân Commune	Ninh Bình Province	town	20.4090	106.0404		Xã Minh Tân
+Minh Tân Commune	Tuyên Quang Province	town	22.9600	104.9480		Xã Minh Tân
+Mo Cay	Vĩnh Long Province	town	10.1301	106.3344		Mỏ Cày
+Muong Nhe	Điện Biên Province	town	22.1927	102.4590		Mường Nhé
+Mái Dầm	Cần Thơ	town	9.9460	105.8712
+Mãn Đức	Phú Thọ Province	town	20.6166	105.2710
+Mèo Vạc	Tuyên Quang Province	town	23.1633	105.4104
+Mèo Vạc Commune	Tuyên Quang Province	town	23.1633	105.4104		Xã Mèo Vạc
+Môn Sơn Commune	Nghệ An Province	town	18.9412	104.9465		Xã Môn Sơn
+Mù Cang Chải	Lào Cai Province	town	21.8516	104.0896
+Măng Đen	Quảng Ngãi Province	town	14.6015	108.2916
+Mường Chọng Commune	Nghệ An Province	town	19.2226	105.0833		Xã Mường Chọng
+Mường Ham Commune	Nghệ An Province	town	19.2955	105.1444		Xã Mường Ham
+Mường Khương	Lào Cai Province	town	22.7595	104.1163
+Mường La	Sơn La Province	town	21.5176	104.0277
+Mường Lý	Thanh Hóa Province	town	20.5460	104.7840
+Mường Lý Commune	Thanh Hóa Province	town	20.5460	104.7840		Xã Mường Lý
+Mường Lống Commune	Nghệ An Province	town	19.5314	104.3354		Xã Mường Lống
+Mường Mìn	Thanh Hóa Province	town	20.2782	104.7532
+Mường Mìn Commune	Thanh Hóa Province	town	20.2782	104.7532		Xã Mường Mìn
+Mường Quàng Commune	Nghệ An Province	town	19.5183	104.8508		Xã Mường Quàng
+Mường So	Lai Châu Province	town	22.5295	103.3552
+Mường Tè	Lai Châu Province	town	22.3829	102.8140
+Mường Típ Commune	Nghệ An Province	town	19.2845	104.0128		Xã Mường Típ
+Mường Xén Commune	Nghệ An Province	town	19.3951	104.1567		Xã Mường Xén
+Mường Ảng	Điện Biên Province	town	21.5195	103.2224
+Mậu A	Lào Cai Province	town	21.8789	104.6888
+Mậu Duệ Commune	Tuyên Quang Province	town	23.0656	105.2377		Xã Mậu Duệ
+Mậu Lâm	Thanh Hóa Province	town	19.6773	105.6045
+Mậu Lâm Commune	Thanh Hóa Province	town	19.6773	105.6045		Xã Mậu Lâm
+Mậu Thạch Commune	Nghệ An Province	town	19.0686	104.9675		Xã Mậu Thạch
+Mộ Đức	Quảng Ngãi Province	town	14.9531	108.8875
+Một Ngàn	Cần Thơ	town	9.9221	105.6287
+Mỵ	Lào Cai Province	town	21.4952	104.7692
+Mỹ An	Đồng Tháp Province	town	10.5216	105.8435
+Mỹ Chánh	Vĩnh Long Province	town	10.1166	106.5824
+Mỹ Chánh	Gia Lai Province	town	14.1580	109.1232
+Mỹ Hiệp	Đồng Tháp Province	town	10.3401	105.7938
+Mỹ Long	Vĩnh Long Province	town	9.8085	106.5095
+Mỹ Luông	An Giang Province	town	10.5077	105.4905
+Mỹ Lý Commune	Nghệ An Province	town	19.5904	104.3387		Xã Mỹ Lý
+Mỹ Phước	Đồng Tháp Province	town	10.4727	106.1959
+Mỹ Thạnh	Vĩnh Long Province	town	10.2215	106.4342
+Mỹ Thọ	Đồng Tháp Province	town	10.4451	105.6987
+Mỹ Xuyên	Cần Thơ	town	9.5603	105.9894
+Na Dương	Lạng Sơn Province	town	21.7031	106.9556
+Na Hang	Tuyên Quang Province	town	22.3513	105.3842		Nà Hang
+Na Loi Commune	Nghệ An Province	town	19.5688	104.1745		Xã Na Loi
+Na Mèo	Thanh Hóa Province	town	20.2990	104.6277
+Na Mèo Commune	Thanh Hóa Province	town	20.2990	104.6277		Xã Na Mèo
+Na Ngoi Commune	Nghệ An Province	town	19.2440	104.2121		Xã Na Ngoi
+Na Rì	Thái Nguyên Province	town	22.2460	106.1844
+Na Rì Commune	Thái Nguyên Province	town	22.2460	106.1844		Xã Na Rì
+Na Sang	Điện Biên Province	town	21.7587	103.0905
+Na Son	Điện Biên Province	town	21.2967	103.2201
+Na Sầm	Lạng Sơn Province	town	22.0568	106.6156
+Nam Ban	Lâm Đồng Province	town	11.8247	108.3373
+Nam Cường	Hưng Yên Province	town	20.3604	106.5546
+Nam Cường	Thái Nguyên Province	town	22.3089	105.5736
+Nam Cường Commune	Hưng Yên Province	town	20.3604	106.5546		Xã Nam Cường
+Nam Cường Commune	Thái Nguyên Province	town	22.3089	105.5736		Xã Nam Cường
+Nam Dong	Lâm Đồng Province	town	12.6581	107.8682
+Nam Giang	Ninh Bình Province	town	20.3362	106.1781
+Nam Hòa	Thái Nguyên Province	town	21.6117	105.9173
+Nam Hòa Commune	Thái Nguyên Province	town	21.6117	105.9173		Xã Nam Hòa
+Nam Hồng Commune	Ninh Bình Province	town	20.3447	106.2439		Xã Nam Hồng
+Nam Lý Commune	Ninh Bình Province	town	20.5091	106.1611		Xã Nam Lý
+Nam Minh Commune	Ninh Bình Province	town	20.2974	106.2048		Xã Nam Minh
+Nam Ninh Commune	Ninh Bình Province	town	20.3002	106.2440		Xã Nam Ninh
+Nam Phước	Đà Nẵng	town	15.8277	108.2577
+Nam Phước Commune	Đà Nẵng	town	15.8277	108.2577		Xã Nam Phước
+Nam Quang	Cao Bằng Province	town	22.9196	105.4293
+Nam Sách Commune	Hải Phòng	town	20.9863	106.3320		Xã Nam Sách
+Nam Thanh Miện Commune	Hải Phòng	town	20.7262	106.2312		Xã Nam Thanh Miện
+Nam Thái Ninh	Hưng Yên Province	town	20.4769	106.5162
+Nam Thái Ninh Commune	Hưng Yên Province	town	20.4769	106.5162		Xã Nam Thái Ninh
+Nam Thụy Anh	Hưng Yên Province	town	20.5504	106.4687
+Nam Thụy Anh Commune	Hưng Yên Province	town	20.5504	106.4687		Xã Nam Thụy Anh
+Nam Tiên Hưng	Hưng Yên Province	town	20.5173	106.3027
+Nam Tiên Hưng Commune	Hưng Yên Province	town	20.5173	106.3027		Xã Nam Tiên Hưng
+Nam Tiền Hải	Hưng Yên Province	town	20.3289	106.5096
+Nam Tiền Hải Commune	Hưng Yên Province	town	20.3289	106.5096		Xã Nam Tiền Hải
+Nam Trực Commune	Ninh Bình Province	town	20.3414	106.1963		Xã Nam Trực
+Nam Tuấn	Cao Bằng Province	town	22.7843	106.1117
+Nam Xang Commune	Ninh Bình Province	town	20.6011	106.0489		Xã Nam Xang
+Nam Xuân	Thanh Hóa Province	town	20.4054	104.9846
+Nam Xuân Commune	Thanh Hóa Province	town	20.4054	104.9846		Xã Nam Xuân
+Nam Đàn Commune	Nghệ An Province	town	18.7293	105.5025		Xã Nam Đàn
+Nam Đông Hưng	Hưng Yên Province	town	20.5100	106.3703
+Nam Đông Hưng Commune	Hưng Yên Province	town	20.5100	106.3703		Xã Nam Đông Hưng
+Nam Đồng Commune	Ninh Bình Province	town	20.2946	106.1680		Xã Nam Đồng
+Nga An	Thanh Hóa Province	town	20.0406	106.0239
+Nga An Commune	Thanh Hóa Province	town	20.0406	106.0239		Xã Nga An
+Nga My Commune	Nghệ An Province	town	19.2765	104.7859		Xã Nga My
+Nga Sơn	Thanh Hóa Province	town	20.0063	105.9701
+Nga Sơn Commune	Thanh Hóa Province	town	20.0063	105.9701		Xã Nga Sơn
+Nga Thắng	Thanh Hóa Province	town	19.9856	105.9377
+Nga Thắng Commune	Thanh Hóa Province	town	19.9856	105.9377		Xã Nga Thắng
+Ngai Giao	Ho Chi Minh City	town	10.6471	107.2458		Ngãi Giao
+Ngan Dừa	Cà Mau Province	town	9.5664	105.4481
+Nghi Dương Commune	Hải Phòng	town	20.7354	106.6425		Xã Nghi Dương
+Nghi Lộc Commune	Nghệ An Province	town	18.7794	105.6225		Xã Nghi Lộc
+Nghi Sơn	Thanh Hóa Province	town	19.4508	105.7808
+Nghi Xuân Commune	Hà Tĩnh Province	town	18.6421	105.7182		Xã Nghi Xuân
+Nghia Hanh	Quảng Ngãi Province	town	15.0491	108.7771		Nghĩa Hành
+Nghinh Tường	Thái Nguyên Province	town	21.8628	106.0647
+Nghinh Tường Commune	Thái Nguyên Province	town	21.8628	106.0647		Xã Nghinh Tường
+Nghiên Loan	Thái Nguyên Province	town	22.4979	105.7415
+Nghiên Loan Commune	Thái Nguyên Province	town	22.4979	105.7415		Xã Nghiên Loan
+Nghĩa Dân	Hưng Yên Province	town	20.7776	106.0339
+Nghĩa Dân Commune	Hưng Yên Province	town	20.7776	106.0339		Xã Nghĩa Dân
+Nghĩa Hành Commune	Nghệ An Province	town	19.0310	105.1084		Xã Nghĩa Hành
+Nghĩa Hưng Commune	Nghệ An Province	town	19.3317	105.3515		Xã Nghĩa Hưng
+Nghĩa Hưng Commune	Ninh Bình Province	town	20.2205	106.1781		Xã Nghĩa Hưng
+Nghĩa Khánh Commune	Nghệ An Province	town	19.2561	105.3925		Xã Nghĩa Khánh
+Nghĩa Lâm Commune	Nghệ An Province	town	19.4145	105.4436		Xã Nghĩa Lâm
+Nghĩa Lâm Commune	Ninh Bình Province	town	20.0125	106.1257		Xã Nghĩa Lâm
+Nghĩa Lộc Commune	Nghệ An Province	town	19.2199	105.4573		Xã Nghĩa Lộc
+Nghĩa Mai Commune	Nghệ An Province	town	19.3731	105.3906		Xã Nghĩa Mai
+Nghĩa Sơn Commune	Ninh Bình Province	town	20.1893	106.1729		Xã Nghĩa Sơn
+Nghĩa Thuận	Tuyên Quang Province	town	23.1283	104.9492
+Nghĩa Thuận Commune	Tuyên Quang Province	town	23.1283	104.9492		Xã Nghĩa Thuận
+Nghĩa Thọ Commune	Nghệ An Province	town	19.3159	105.5402		Xã Nghĩa Thọ
+Nghĩa Tá	Thái Nguyên Province	town	22.0203	105.5530
+Nghĩa Tá Commune	Thái Nguyên Province	town	22.0203	105.5530		Xã Nghĩa Tá
+Nghĩa Đàn Commune	Nghệ An Province	town	19.3633	105.4705		Xã Nghĩa Đàn
+Nghĩa Đồng Commune	Nghệ An Province	town	19.1697	105.3470		Xã Nghĩa Đồng
+Nguyên Bình	Cao Bằng Province	town	22.6502	105.9599
+Nguyên Giáp Commune	Hải Phòng	town	20.7553	106.4737		Xã Nguyên Giáp
+Nguyễn Bỉnh Khiêm Commune	Hải Phòng	town	20.6405	106.5683		Xã Nguyễn Bỉnh Khiêm
+Nguyễn Du	Hưng Yên Province	town	20.6465	106.3022
+Nguyễn Du Commune	Hưng Yên Province	town	20.6465	106.3022		Xã Nguyễn Du
+Nguyễn Huân	Cà Mau Province	town	8.8291	105.2518
+Nguyễn Huệ	Cao Bằng Province	town	22.7000	106.2991
+Nguyễn Lương Bằng Commune	Hải Phòng	town	20.8248	106.2244		Xã Nguyễn Lương Bằng
+Nguyễn Trãi	Hưng Yên Province	town	20.7983	106.1079
+Nguyễn Trãi Commune	Hưng Yên Province	town	20.7983	106.1079		Xã Nguyễn Trãi
+Nguyễn Văn Linh	Hưng Yên Province	town	20.9147	106.0537
+Nguyễn Văn Linh Commune	Hưng Yên Province	town	20.9147	106.0537		Xã Nguyễn Văn Linh
+Nguyệt Đức	Phú Thọ Province	town	21.2079	105.6136
+Nguyệt Ấn	Thanh Hóa Province	town	19.9974	105.3459
+Nguyệt Ấn Commune	Thanh Hóa Province	town	19.9974	105.3459		Xã Nguyệt Ấn
+Ngân Sơn	Thái Nguyên Province	town	22.4316	105.9982
+Ngân Sơn Commune	Thái Nguyên Province	town	22.4316	105.9982		Xã Ngân Sơn
+Ngã Năm	Cần Thơ	town	9.5656	105.5975
+Ngã Sáu	Cần Thơ	town	9.9233	105.8071
+Ngô Mây	Gia Lai Province	town	13.9982	109.0594
+Ngọc Liên	Thanh Hóa Province	town	20.1002	105.4209
+Ngọc Liên Commune	Thanh Hóa Province	town	20.1002	105.4209		Xã Ngọc Liên
+Ngọc Long	Tuyên Quang Province	town	22.9818	105.3126
+Ngọc Long Commune	Tuyên Quang Province	town	22.9818	105.3126		Xã Ngọc Long
+Ngọc Lâm	Hưng Yên Province	town	20.6789	106.2774
+Ngọc Lâm Commune	Hưng Yên Province	town	20.6789	106.2774		Xã Ngọc Lâm
+Ngọc Lặc	Thanh Hóa Province	town	20.0810	105.3784
+Ngọc Lặc Commune	Thanh Hóa Province	town	20.0810	105.3784		Xã Ngọc Lặc
+Ngọc Trạo	Thanh Hóa Province	town	20.0926	105.7526
+Ngọc Trạo Commune	Thanh Hóa Province	town	20.0926	105.7526		Xã Ngọc Trạo
+Ngọc Đường	Tuyên Quang Province	town	22.8437	105.0165
+Ngọc Đường Commune	Tuyên Quang Province	town	22.8437	105.0165		Xã Ngọc Đường
+Ngự Thiên	Hưng Yên Province	town	20.6349	106.1824
+Ngự Thiên Commune	Hưng Yên Province	town	20.6349	106.1824		Xã Ngự Thiên
+Nhan Thang	Bắc Ninh City	town	21.0632	106.2301		Nhân Thắng
+Nhi Sơn	Thanh Hóa Province	town	20.4783	104.6437
+Nhi Sơn Commune	Thanh Hóa Province	town	20.4783	104.6437		Xã Nhi Sơn
+Nhiều Sáng	Lai Châu Province	town	22.2129	103.2578
+Nho Quan	Ninh Bình Province	town	20.3226	105.7497
+Nho Quan Commune	Ninh Bình Province	town	20.3216	105.7508		Xã Nho Quan
+Nhuận Phú Tân	Vĩnh Long Province	town	10.1240	106.2439
+Nhà Bè	Ho Chi Minh City	town	10.6957	106.7396
+Nhân Hà Commune	Ninh Bình Province	town	20.5476	106.1466		Xã Nhân Hà
+Nhân Hòa Commune	Nghệ An Province	town	19.0004	105.0091		Xã Nhân Hòa
+Nhân Mỹ	Ninh Bình Province	town	20.5363	106.1312
+Nhã Nam	Bắc Ninh City	town	21.4442	106.0976		Xã Nhã Nam
+Nhôn Mai Commune	Nghệ An Province	town	19.5444	104.4955		Xã Nhôn Mai
+Nhơn Hòa	Gia Lai Province	town	13.5441	108.0947
+Như Quỳnh	Hưng Yên Province	town	20.9832	105.9804
+Như Quỳnh Commune	Hưng Yên Province	town	20.9832	105.9804		Xã Như Quỳnh
+Như Thanh	Thanh Hóa Province	town	19.6456	105.5769
+Như Thanh Commune	Thanh Hóa Province	town	19.6456	105.5769		Xã Như Thanh
+Như Xuân	Thanh Hóa Province	town	19.6676	105.4344
+Như Xuân Commune	Thanh Hóa Province	town	19.6676	105.4344		Xã Như Xuân
+Nhữ Khê	Tuyên Quang Province	town	21.6995	105.1759
+Nhữ Khê Commune	Tuyên Quang Province	town	21.6995	105.1759		Xã Nhữ Khê
+Ninh Cường	Ninh Bình Province	town	20.2035	106.1994
+Ninh Cường Commune	Ninh Bình Province	town	20.1994	106.2058		Xã Ninh Cường
+Ninh Giang Commune	Ninh Bình Province	town	20.3085	106.3043		Xã Ninh Giang
+Ninh Giang Commune	Hải Phòng	town	20.7307	106.4026		Xã Ninh Giang
+Ninh Hòa	Khánh Hòa Province	town	12.4934	109.1271
+Ninh Phuoc	Khánh Hòa Province	town	11.5219	108.9241		Ninh Phước
+Ninh Quới	Cà Mau Province	town	9.4854	105.5134
+Niêm Sơn	Tuyên Quang Province	town	23.0366	105.4210
+Niêm Sơn Commune	Tuyên Quang Province	town	23.0366	105.4210		Xã Niêm Sơn
+Nà Hang Commune	Tuyên Quang Province	town	22.3513	105.3842		Xã Nà Hang
+Nà Phùng	Lạng Sơn Province	town	22.3171	106.6261
+Nà Phặc	Thái Nguyên Province	town	22.3803	105.8972
+Nà Phặc Commune	Thái Nguyên Province	town	22.3803	105.8972		Xã Nà Phặc
+Nàng Mau	Cần Thơ	town	9.7514	105.5324
+Nông Cống	Thanh Hóa Province	town	19.6262	105.6500
+Nông Cống Commune	Thanh Hóa Province	town	19.6262	105.6500		Xã Nông Cống
+Núi Thành	Đà Nẵng	town	15.4342	108.6559
+Núi Thành Commune	Đà Nẵng	town	15.4342	108.6559		Xã Núi Thành
+Nưa	Thanh Hóa Province	town	19.7471	105.6392
+Nấm Dẩn	Tuyên Quang Province	town	22.6128	104.4851
+Nấm Dẩn Commune	Tuyên Quang Province	town	22.6128	104.4851		Xã Nấm Dẩn
+Nậm Cắn Commune	Nghệ An Province	town	19.4684	104.0907		Xã Nậm Cắn
+Nậm Củm	Lai Châu Province	town	22.4845	102.6188
+Nậm Dịch	Tuyên Quang Province	town	22.6579	104.7047
+Nậm Dịch Commune	Tuyên Quang Province	town	22.6579	104.7047		Xã Nậm Dịch
+Nậm Hạ	Lai Châu Province	town	22.2927	102.8349
+Nậm Nhùn	Lai Châu Province	town	22.1505	103.0097
+Nậm Tăm	Lai Châu Province	town	22.2804	103.3986
+P'Rao	Đà Nẵng	town	15.9242	107.6483
+Phan Rí Cửa	Lâm Đồng Province	town	11.1727	108.5670
+Phan Thanh	Cao Bằng Province	town	22.6163	105.8388
+Phong Châu	Phú Thọ Province	town	21.4037	105.3144
+Phong Doanh Commune	Ninh Bình Province	town	20.3596	105.9547		Xã Phong Doanh
+Phong Hải	Lào Cai Province	town	22.4717	104.1308
+Phong Phú	Phú Thọ Province	town	20.6264	105.2248
+Phong Quang	Thái Nguyên Province	town	22.1560	105.8240
+Phong Quang Commune	Thái Nguyên Province	town	22.1560	105.8240		Xã Phong Quang
+Phong Sơn	Thanh Hóa Province	town	20.2135	105.4739
+Phong Tho	Lai Châu Province	town	22.5454	103.2896		Phong Thổ
+Phong Điền	Cần Thơ	town	9.9975	105.6678
+Phu My	Gia Lai Province	town	14.1718	109.0490		Phù Mỹ
+Phu Phong	Gia Lai Province	town	13.9082	108.9180		Phú Phong
+Phu Yen	Sơn La Province	town	21.2584	104.6435		Phù Yên
+Phát Diệm	Ninh Bình Province	town	20.0903	106.0854
+Phát Diệm Commune	Ninh Bình Province	town	20.0896	106.0809		Xã Phát Diệm
+Phì Điền	Bắc Ninh City	town	21.3829	106.6717
+Phó Sinh	Cà Mau Province	town	9.3737	105.3923
+Phù Cưu	Hải Phòng	town	20.7054	106.2676
+Phù Lưu	Tuyên Quang Province	town	22.1657	105.0161
+Phù Lưu Commune	Tuyên Quang Province	town	22.1657	105.0161		Xã Phù Lưu
+Phùng	Hà Nội	town	21.0862	105.6648
+Phú Bình	Thái Nguyên Province	town	21.4741	105.9552
+Phú Bình Commune	Thái Nguyên Province	town	21.4741	105.9552		Xã Phú Bình
+Phú Hòa	An Giang Province	town	10.3587	105.3757
+Phú Hòa	Đắk Lắk Province	town	13.0198	109.2124
+Phú Hòa	Gia Lai Province	town	14.0984	107.9712
+Phú Linh	Tuyên Quang Province	town	22.7519	105.0204
+Phú Linh Commune	Tuyên Quang Province	town	22.7519	105.0204		Xã Phú Linh
+Phú Long	Lâm Đồng Province	town	10.9745	108.1449
+Phú Long Commune	Ninh Bình Province	town	20.2000	105.7895		Xã Phú Long
+Phú Lương	Tuyên Quang Province	town	21.5415	105.4322
+Phú Lương	Thái Nguyên Province	town	21.7242	105.7065
+Phú Lương Commune	Tuyên Quang Province	town	21.5415	105.4322		Xã Phú Lương
+Phú Lương Commune	Thái Nguyên Province	town	21.7242	105.7065		Xã Phú Lương
+Phú Lạc	Thái Nguyên Province	town	21.6678	105.6624
+Phú Lạc Commune	Thái Nguyên Province	town	21.6678	105.6624		Xã Phú Lạc
+Phú Lệ	Thanh Hóa Province	town	20.5535	105.0229
+Phú Lệ Commune	Thanh Hóa Province	town	20.5535	105.0229		Xã Phú Lệ
+Phú Lộc	Cần Thơ	town	9.4313	105.7459
+Phú Sơn Commune	Ninh Bình Province	town	20.3630	105.7347		Xã Phú Sơn
+Phú Thiện	Gia Lai Province	town	13.5271	108.3163
+Phú Thái Commune	Hải Phòng	town	20.9701	106.5054		Xã Phú Thái
+Phú Thịnh	Đà Nẵng	town	15.5518	108.4144
+Phú Thịnh	Thái Nguyên Province	town	21.7072	105.5661
+Phú Thịnh Commune	Thái Nguyên Province	town	21.7072	105.5661		Xã Phú Thịnh
+Phú Thứ	Đắk Lắk Province	town	12.9994	109.2395
+Phú Tâm	Cần Thơ	town	9.6881	105.9605
+Phú Tân	Cà Mau Province	town	8.9156	104.8680
+Phú Tân	An Giang Province	town	10.5854	105.3565
+Phú Túc	Vĩnh Long Province	town	10.3014	106.3579
+Phú Túc	Gia Lai Province	town	13.1977	108.6855
+Phú Xuyên	Thái Nguyên Province	town	21.6888	105.5159
+Phú Xuyên Commune	Thái Nguyên Province	town	21.6888	105.5159		Xã Phú Xuyên
+Phú Xuân	Thanh Hóa Province	town	20.4624	105.0253
+Phú Xuân Commune	Thanh Hóa Province	town	20.4624	105.0253		Xã Phú Xuân
+Phú Đình	Thái Nguyên Province	town	21.8288	105.5523
+Phú Đình Commune	Thái Nguyên Province	town	21.8288	105.5523		Xã Phú Đình
+Phúc Lộc	Thái Nguyên Province	town	22.4646	105.8363
+Phúc Lộc Commune	Nghệ An Province	town	18.8068	105.5384		Xã Phúc Lộc
+Phúc Lộc Commune	Thái Nguyên Province	town	22.4646	105.8363		Xã Phúc Lộc
+Phúc Thọ	Hà Nội	town	21.1096	105.5395
+Phúc Trạch Commune	Hà Tĩnh Province	town	18.0699	105.8216		Xã Phúc Trạch
+Phước An	Đắk Lắk Province	town	12.7100	108.3071
+Phước Bửu	Ho Chi Minh City	town	10.5331	107.4049
+Phước Cát	Lâm Đồng Province	town	11.5659	107.3123
+Phước Hoà	Gia Lai Province	town	13.8995	109.2042
+Phước Hải	Ho Chi Minh City	town	10.4258	107.2921
+Phước Long	Cà Mau Province	town	9.4365	105.4638
+Phước Long	Đồng Nai	town	11.8402	106.9941
+Phước Lộc	Gia Lai Province	town	13.8524	109.1447
+Phước Mỹ Trung	Vĩnh Long Province	town	10.1904	106.2718
+Phước Sơn	Gia Lai Province	town	13.8573	109.1875
+Phước Vĩnh	Ho Chi Minh City	town	11.2900	106.7951
+Phường Ayun Pa	Gia Lai Province	town	13.4052	108.4428
+Phường Chơn Thành	Đồng Nai	town	11.4164	106.6155
+Phượng Tiến	Thái Nguyên Province	town	21.9400	105.6962
+Phượng Tiến Commune	Thái Nguyên Province	town	21.9400	105.6962		Xã Phượng Tiến
+Phạm Ngũ Lão	Hưng Yên Province	town	20.8690	106.1104
+Phạm Ngũ Lão Commune	Hưng Yên Province	town	20.8690	106.1104		Xã Phạm Ngũ Lão
+Phố Bảng	Tuyên Quang Province	town	23.2531	105.1851
+Phố Bảng Commune	Tuyên Quang Province	town	23.2531	105.1851		Xã Phố Bảng
+Phố Cà	Ninh Bình Province	town	20.4168	105.9185
+Phố Lu	Lào Cai Province	town	22.3207	104.1865
+Phố Ràng	Lào Cai Province	town	22.2354	104.4770
+Phụ Dực	Hưng Yên Province	town	20.6466	106.4252
+Phụ Dực Commune	Hưng Yên Province	town	20.6466	106.4252		Xã Phụ Dực
+Phục Hòa	Cao Bằng Province	town	22.5298	106.5381
+Phụng Công	Hưng Yên Province	town	20.9608	105.9166
+Phụng Công Commune	Hưng Yên Province	town	20.9608	105.9166		Xã Phụng Công
+Phủ Thông	Thái Nguyên Province	town	22.2731	105.8794
+Phủ Thông Commune	Thái Nguyên Province	town	22.2731	105.8794		Xã Phủ Thông
+Prao	Đà Nẵng	town	15.9244	107.6486
+Pà Vầy Sủ	Tuyên Quang Province	town	22.6627	104.4269
+Pà Vầy Sủ Commune	Tuyên Quang Province	town	22.6627	104.4269		Xã Pà Vầy Sủ
+Pù Luông	Thanh Hóa Province	town	20.4207	105.1714
+Pù Luông Commune	Thanh Hóa Province	town	20.4207	105.1714		Xã Pù Luông
+Pù Nhi	Thanh Hóa Province	town	20.4753	104.5672
+Pù Nhi Commune	Thanh Hóa Province	town	20.4753	104.5672		Xã Pù Nhi
+Pơng Drang	Đắk Lắk Province	town	12.9628	108.2465
+Pờ Ly Ngài	Tuyên Quang Province	town	22.7047	104.6252
+Pờ Ly Ngài Commune	Tuyên Quang Province	town	22.7047	104.6252		Xã Pờ Ly Ngài
+Quan Sơn	Thanh Hóa Province	town	20.2537	104.9465
+Quan Sơn Commune	Thanh Hóa Province	town	20.2537	104.9465		Xã Quan Sơn
+Quan Thành Commune	Nghệ An Province	town	18.9829	105.4395		Xã Quan Thành
+Quang Bình	Tuyên Quang Province	town	22.4106	104.5810
+Quang Bình Commune	Tuyên Quang Province	town	22.4106	104.5810		Xã Quang Bình
+Quang Chiểu	Thanh Hóa Province	town	20.4629	104.4562
+Quang Chiểu Commune	Thanh Hóa Province	town	20.4629	104.4562		Xã Quang Chiểu
+Quang Hán	Cao Bằng Province	town	22.8295	106.2635
+Quang Hưng	Hưng Yên Province	town	20.7413	106.1831
+Quang Hưng Commune	Ninh Bình Province	town	20.2352	106.1984		Xã Quang Hưng
+Quang Hưng Commune	Hưng Yên Province	town	20.7413	106.1831		Xã Quang Hưng
+Quang Long	Cao Bằng Province	town	22.7353	106.6929
+Quang Lịch	Hưng Yên Province	town	20.4224	106.4151
+Quang Lịch Commune	Hưng Yên Province	town	20.4224	106.4151		Xã Quang Lịch
+Quang Nguyen	Tuyên Quang Province	town	22.5704	104.5770		Quảng Nguyên
+Quang Sơn	Thái Nguyên Province	town	21.6987	105.8719
+Quang Sơn Commune	Thái Nguyên Province	town	21.6987	105.8719		Xã Quang Sơn
+Quang Thiện Commune	Ninh Bình Province	town	20.1024	106.1041		Xã Quang Thiện
+Quang Trung	Cao Bằng Province	town	22.8387	106.3907
+Quang Đồng Commune	Nghệ An Province	town	19.0441	105.3864		Xã Quang Đồng
+Quyết Thắng Commune	Hải Phòng	town	20.7715	106.5194		Xã Quyết Thắng
+Quán Lào	Thanh Hóa Province	town	19.9712	105.6509
+Quân Chu	Thái Nguyên Province	town	21.4836	105.7146
+Quân Chu Commune	Thái Nguyên Province	town	21.4836	105.7146		Xã Quân Chu
+Quý Lương	Thanh Hóa Province	town	20.3309	105.3321
+Quý Lương Commune	Thanh Hóa Province	town	20.3309	105.3321		Xã Quý Lương
+Quý Lộc	Thanh Hóa Province	town	20.0670	105.5591
+Quý Lộc Commune	Thanh Hóa Province	town	20.0670	105.5591		Xã Quý Lộc
+Quản Bạ	Tuyên Quang Province	town	23.0208	104.9642
+Quản Bạ Commune	Tuyên Quang Province	town	23.0208	104.9642		Xã Quản Bạ
+Quảng Bình	Thanh Hóa Province	town	19.6651	105.8223
+Quảng Bình Commune	Thanh Hóa Province	town	19.6651	105.8223		Xã Quảng Bình
+Quảng Bạch	Thái Nguyên Province	town	22.2779	105.5817
+Quảng Bạch Commune	Thái Nguyên Province	town	22.2779	105.5817		Xã Quảng Bạch
+Quảng Châu Commune	Nghệ An Province	town	19.0117	105.5524		Xã Quảng Châu
+Quảng Chính	Thanh Hóa Province	town	19.6204	105.7942
+Quảng Chính Commune	Thanh Hóa Province	town	19.6204	105.7942		Xã Quảng Chính
+Quảng Khê	Lâm Đồng Province	town	11.9092	107.7961
+Quảng Lâm	Cao Bằng Province	town	22.8557	105.3813
+Quảng Nguyên Commune	Tuyên Quang Province	town	22.5704	104.5770		Xã Quảng Nguyên
+Quảng Ngọc	Thanh Hóa Province	town	19.6700	105.7601
+Quảng Ngọc Commune	Thanh Hóa Province	town	19.6700	105.7601		Xã Quảng Ngọc
+Quảng Ninh	Thanh Hóa Province	town	19.7006	105.8086
+Quảng Ninh Commune	Thanh Hóa Province	town	19.7006	105.8086		Xã Quảng Ninh
+Quảng Phú	Đắk Lắk Province	town	12.8170	108.0802
+Quảng Uyên	Cao Bằng Province	town	22.6933	106.4429
+Quảng Yên	Thanh Hóa Province	town	19.7141	105.7539
+Quảng Yên Commune	Thanh Hóa Province	town	19.7141	105.7539		Xã Quảng Yên
+Quất Lâm	Ninh Bình Province	town	20.2029	106.3711
+Quất Lưu	Phú Thọ Province	town	21.2844	105.6352
+Quế Phong Commune	Nghệ An Province	town	19.6040	104.9193		Xã Quế Phong
+Quốc Oai	Hà Nội	town	20.9924	105.6401
+Quới Sơn	Vĩnh Long Province	town	10.3114	106.4061
+Quỳ Châu Commune	Nghệ An Province	town	19.5613	105.1471		Xã Quỳ Châu
+Quỳ Hợp Commune	Nghệ An Province	town	19.3284	105.1835		Xã Quỳ Hợp
+Quỳnh An	Hưng Yên Province	town	20.6128	106.3525
+Quỳnh An Commune	Hưng Yên Province	town	20.6128	106.3525		Xã Quỳnh An
+Quỳnh Anh Commune	Nghệ An Province	town	19.1676	105.6839		Xã Quỳnh Anh
+Quỳnh Côi	Hưng Yên Province	town	20.6646	106.3278
+Quỳnh Lưu Commune	Nghệ An Province	town	19.1432	105.6353		Xã Quỳnh Lưu
+Quỳnh Lưu Commune	Ninh Bình Province	town	20.2369	105.8109		Xã Quỳnh Lưu
+Quỳnh Nhai	Sơn La Province	town	21.6561	103.6241
+Quỳnh Phú Commune	Nghệ An Province	town	19.1039	105.6762		Xã Quỳnh Phú
+Quỳnh Phụ	Hưng Yên Province	town	20.6496	106.3391
+Quỳnh Phụ Commune	Hưng Yên Province	town	20.6496	106.3391		Xã Quỳnh Phụ
+Quỳnh Sơn Commune	Nghệ An Province	town	19.1731	105.6015		Xã Quỳnh Sơn
+Quỳnh Tam Commune	Nghệ An Province	town	19.2028	105.5175		Xã Quỳnh Tam
+Quỳnh Thắng Commune	Nghệ An Province	town	19.2778	105.5870		Xã Quỳnh Thắng
+Quỳnh Văn Commune	Nghệ An Province	town	19.2077	105.6533		Xã Quỳnh Văn
+Quỹ Nhất	Ninh Bình Province	town	20.0569	106.1518
+Quỹ Nhất Commune	Ninh Bình Province	town	20.0562	106.1508		Xã Quỹ Nhất
+Rạch Gòi	Cần Thơ	town	9.8977	105.6655
+Rạch Gốc	Cà Mau Province	town	8.6268	105.0183
+Rạch Kiến	Tây Ninh Province	town	10.5816	106.5898
+Rạng Đông	Ninh Bình Province	town	19.9908	106.1486
+Rạng Đông Commune	Ninh Bình Province	town	19.9752	106.1364		Xã Rạng Đông
+Sa Rài	Đồng Tháp Province	town	10.8741	105.4621
+Sa Thầy	Quảng Ngãi Province	town	14.4095	107.7951
+Sao Vàng	Thanh Hóa Province	town	19.8879	105.4617
+Sao Vàng Commune	Thanh Hóa Province	town	19.8879	105.4617		Xã Sao Vàng
+Si Ma Cai	Lào Cai Province	town	22.6918	104.2741
+Son Dong Commune	Bắc Ninh City	town	21.3335	106.8489		Xã Sơn Động
+Son Ha	Quảng Ngãi Province	town	15.0427	108.4707		Sơn Hà
+Suối Tân	Khánh Hòa Province	town	12.1501	109.0839
+Sà Phìn	Tuyên Quang Province	town	23.2521	105.2653
+Sà Phìn Commune	Tuyên Quang Province	town	23.2521	105.2653		Xã Sà Phìn
+Sìn Hồ	Lai Châu Province	town	22.3595	103.2507
+Sóc Sơn	An Giang Province	town	10.1230	105.0157
+Sóc Sơn	Hà Nội	town	21.2597	105.8508
+Sông Cầu	Thái Nguyên Province	town	21.6771	105.8555
+Sông Mã	Sơn La Province	town	21.0522	103.7486
+Sông Đốc	Cà Mau Province	town	9.0380	104.8223
+Sơn Dương	Tuyên Quang Province	town	21.6983	105.3917
+Sơn Dương Commune	Tuyên Quang Province	town	21.6983	105.3917		Xã Sơn Dương
+Sơn Giang Commune	Hà Tĩnh Province	town	18.5542	105.3590		Xã Sơn Giang
+Sơn Hồng Commune	Hà Tĩnh Province	town	18.5593	105.2949		Xã Sơn Hồng
+Sơn Kim 1 Commune	Hà Tĩnh Province	town	18.4516	105.2598		Xã Sơn Kim 1
+Sơn Kim 2 Commune	Hà Tĩnh Province	town	18.4280	105.3182		Xã Sơn Kim 2
+Sơn Lâm Commune	Nghệ An Province	town	18.7483	105.2085		Xã Sơn Lâm
+Sơn Lư	Thanh Hóa Province	town	20.2543	104.9472
+Sơn Lộ	Cao Bằng Province	town	22.7412	105.6573
+Sơn Thủy	Thanh Hóa Province	town	20.3142	104.7456
+Sơn Thủy	Tuyên Quang Province	town	21.5702	105.4671
+Sơn Thủy Commune	Thanh Hóa Province	town	20.3142	104.7456		Xã Sơn Thủy
+Sơn Thủy Commune	Tuyên Quang Province	town	21.5702	105.4671		Xã Sơn Thủy
+Sơn Tiến Commune	Hà Tĩnh Province	town	18.5535	105.5032		Xã Sơn Tiến
+Sơn Tây Commune	Hà Tĩnh Province	town	18.4753	105.3284		Xã Sơn Tây
+Sơn Tịnh	Quảng Ngãi Province	town	15.1581	108.7417
+Sơn Vĩ	Tuyên Quang Province	town	23.2466	105.4695
+Sơn Vĩ Commune	Tuyên Quang Province	town	23.2466	105.4695		Xã Sơn Vĩ
+Sơn Điện	Thanh Hóa Province	town	20.2751	104.7861
+Sơn Điện Commune	Thanh Hóa Province	town	20.2751	104.7861		Xã Sơn Điện
+Sơn Đông	Phú Thọ Province	town	21.3181	105.4547
+Sảng Mộc	Thái Nguyên Province	town	21.9064	106.0052
+Sảng Mộc Commune	Thái Nguyên Province	town	21.9064	106.0052		Xã Sảng Mộc
+Sốp Cộp	Sơn La Province	town	20.9388	103.5971
+Sủng Máng	Tuyên Quang Province	town	23.1645	105.3186
+Sủng Máng Commune	Tuyên Quang Province	town	23.1645	105.3186		Xã Sủng Máng
+Tak Po	Đà Nẵng	town	15.1477	108.1213		Tăk Pỏ
+Tam Bình	Vĩnh Long Province	town	10.0487	105.9994
+Tam Chung	Thanh Hóa Province	town	20.5726	104.6401
+Tam Chung Commune	Thanh Hóa Province	town	20.5726	104.6401		Xã Tam Chung
+Tam Hợp Commune	Nghệ An Province	town	19.3558	105.2861		Xã Tam Hợp
+Tam Kim	Cao Bằng Province	town	22.6064	106.0180
+Tam Lư	Thanh Hóa Province	town	20.2321	104.9394
+Tam Lư Commune	Thanh Hóa Province	town	20.2321	104.9394		Xã Tam Lư
+Tam Quang Commune	Nghệ An Province	town	19.1582	104.6770		Xã Tam Quang
+Tam Thanh	Thanh Hóa Province	town	20.1895	104.8749
+Tam Thanh Commune	Thanh Hóa Province	town	20.1895	104.8749		Xã Tam Thanh
+Tam Thái Commune	Nghệ An Province	town	19.2263	104.5327		Xã Tam Thái
+Tam Đường	Lai Châu Province	town	22.3221	103.6227
+Tam Đồng Commune	Nghệ An Province	town	18.8196	105.2436		Xã Tam Đồng
+Tan Hung	Tây Ninh Province	town	10.8350	105.6618		Tân Hưng
+Tan Tuc	Ho Chi Minh City	town	10.6901	106.5827		Tân Túc
+Tan Yen Commune	Bắc Ninh City	town	21.3871	106.1328		Tân Yên
+Tang Bat Ho	Gia Lai Province	town	14.3640	108.9675		Tăng Bạt Hổ
+Than Uyên	Lai Châu Province	town	21.9556	103.8829
+Thanh Ba	Phú Thọ Province	town	21.4992	105.1407
+Thanh Bình	Đồng Tháp Province	town	10.5584	105.4863
+Thanh Bình	Đồng Nai	town	11.9518	106.7949
+Thanh Bình Commune	Ninh Bình Province	town	20.4568	105.9693		Xã Thanh Bình
+Thanh Hà Commune	Hải Phòng	town	20.8975	106.4274		Xã Thanh Hà
+Thanh Kỳ	Thanh Hóa Province	town	19.4565	105.6299
+Thanh Kỳ Commune	Thanh Hóa Province	town	19.4565	105.6299		Xã Thanh Kỳ
+Thanh Liêm Commune	Ninh Bình Province	town	20.4209	105.9391		Xã Thanh Liêm
+Thanh Long	Cao Bằng Province	town	22.7616	105.9431
+Thanh Lâm Commune	Ninh Bình Province	town	20.4199	105.9044		Xã Thanh Lâm
+Thanh Mai	Thái Nguyên Province	town	22.0384	105.7723
+Thanh Mai Commune	Thái Nguyên Province	town	22.0384	105.7723		Xã Thanh Mai
+Thanh Miện Commune	Hải Phòng	town	20.7869	106.2397		Xã Thanh Miện
+Thanh Phong	Thanh Hóa Province	town	19.6410	105.3211
+Thanh Phong Commune	Thanh Hóa Province	town	19.6410	105.3211		Xã Thanh Phong
+Thanh Quân	Thanh Hóa Province	town	19.7026	105.2528
+Thanh Quân Commune	Thanh Hóa Province	town	19.7026	105.2528		Xã Thanh Quân
+Thanh Sơn	Phú Thọ Province	town	21.2194	105.1793
+Thanh Sơn Commune	Ninh Bình Province	town	20.2801	105.7850		Xã Thanh Sơn
+Thanh Thịnh	Thái Nguyên Province	town	21.9254	105.7990
+Thanh Thịnh Commune	Thái Nguyên Province	town	21.9254	105.7990		Xã Thanh Thịnh
+Thanh Thủy	Phú Thọ Province	town	21.1755	105.2839
+Thanh Thủy	Tuyên Quang Province	town	22.8737	104.9041
+Thanh Thủy Commune	Tuyên Quang Province	town	22.8737	104.9041		Xã Thanh Thủy
+Thanh Tùng	Cà Mau Province	town	8.8705	105.1726
+Thiên Cầm Commune	Hà Tĩnh Province	town	18.2681	106.1027		Xã Thiên Cầm
+Thiên Nhẫn Commune	Nghệ An Province	town	18.6069	105.5788		Xã Thiên Nhẫn
+Thiên Phủ	Thanh Hóa Province	town	20.3613	104.8930
+Thiên Phủ Commune	Thanh Hóa Province	town	20.3613	104.8930		Xã Thiên Phủ
+Thiết Ống	Thanh Hóa Province	town	20.2928	105.1853
+Thiết Ống Commune	Thanh Hóa Province	town	20.2928	105.1853		Xã Thiết Ống
+Thiệu Hóa	Thanh Hóa Province	town	19.8863	105.6800
+Thiệu Hóa Commune	Thanh Hóa Province	town	19.8863	105.6800		Xã Thiệu Hóa
+Thiệu Quang	Thanh Hóa Province	town	19.9184	105.7323
+Thiệu Quang Commune	Thanh Hóa Province	town	19.9184	105.7323		Xã Thiệu Quang
+Thiệu Tiến	Thanh Hóa Province	town	19.9260	105.6460
+Thiệu Tiến Commune	Thanh Hóa Province	town	19.9260	105.6460		Xã Thiệu Tiến
+Thiệu Toán	Thanh Hóa Province	town	19.8965	105.6100
+Thiệu Toán Commune	Thanh Hóa Province	town	19.8965	105.6100		Xã Thiệu Toán
+Thiệu Trung	Thanh Hóa Province	town	19.8523	105.6803
+Thiệu Trung Commune	Thanh Hóa Province	town	19.8523	105.6803		Xã Thiệu Trung
+Thoại Sơn	An Giang Province	town	10.2644	105.2668
+Thu Cúc	Phú Thọ Province	town	21.2774	104.9071
+Thu Lũm	Lai Châu Province	town	22.7034	102.4592
+Thu Thua	Tây Ninh Province	town	10.6019	106.4026		Thủ Thừa
+Thuần Trung Commune	Nghệ An Province	town	18.8567	105.3291		Xã Thuần Trung
+Thuận Châu	Sơn La Province	town	21.4348	103.6932
+Thuận Hòa	Tuyên Quang Province	town	22.9065	105.0060
+Thuận Hòa Commune	Tuyên Quang Province	town	22.9065	105.0060		Xã Thuận Hòa
+Thuận Nam	Lâm Đồng Province	town	10.8497	107.8797
+Thàng Tín	Tuyên Quang Province	town	22.7651	104.6815
+Thàng Tín Commune	Tuyên Quang Province	town	22.7651	104.6815		Xã Thàng Tín
+Thành Bình Thọ Commune	Nghệ An Province	town	19.0882	105.0395		Xã Thành Bình Thọ
+Thành Công	Thái Nguyên Province	town	21.3971	105.8298
+Thành Công	Cao Bằng Province	town	22.5400	105.8711
+Thành Công Commune	Thái Nguyên Province	town	21.3971	105.8298		Xã Thành Công
+Thành Vinh	Thanh Hóa Province	town	20.2416	105.5869
+Thành Vinh Commune	Thanh Hóa Province	town	20.2416	105.5869		Xã Thành Vinh
+Thác Bà	Lào Cai Province	town	21.7490	105.0286
+Thái Bình	Tuyên Quang Province	town	21.7973	105.2600
+Thái Bình Commune	Tuyên Quang Province	town	21.7973	105.2600		Xã Thái Bình
+Thái Hòa	Tuyên Quang Province	town	21.9689	105.0965
+Thái Hòa Commune	Tuyên Quang Province	town	21.9689	105.0965		Xã Thái Hòa
+Thái Ninh	Hưng Yên Province	town	20.5372	106.5685
+Thái Ninh Commune	Hưng Yên Province	town	20.5372	106.5685		Xã Thái Ninh
+Thái Sơn	Tuyên Quang Province	town	21.9918	105.0685
+Thái Sơn Commune	Tuyên Quang Province	town	21.9918	105.0685		Xã Thái Sơn
+Thái Thụy	Hưng Yên Province	town	20.5657	106.5648
+Thái Thụy Commune	Hưng Yên Province	town	20.5657	106.5648		Xã Thái Thụy
+Thái Tân Commune	Hải Phòng	town	20.9916	106.2910		Xã Thái Tân
+Thông Nguyên	Tuyên Quang Province	town	22.5209	104.7383
+Thông Nguyên Commune	Tuyên Quang Province	town	22.5209	104.7383		Xã Thông Nguyên
+Thông Nông	Cao Bằng Province	town	22.7818	105.9824
+Thông Thụ Commune	Nghệ An Province	town	19.7965	104.9844		Xã Thông Thụ
+Thăng Bình	Thanh Hóa Province	town	19.5877	105.6611
+Thăng Bình Commune	Thanh Hóa Province	town	19.5877	105.6611		Xã Thăng Bình
+Thư Trì	Hưng Yên Province	town	20.4889	106.2653
+Thư Trì Commune	Hưng Yên Province	town	20.4889	106.2653		Xã Thư Trì
+Thư Vũ	Hưng Yên Province	town	20.3863	106.3497
+Thư Vũ Commune	Hưng Yên Province	town	20.3863	106.3497		Xã Thư Vũ
+Thường Phước	Đồng Tháp Province	town	10.9041	105.2003
+Thường Tín	Hà Nội	town	20.8726	105.8674
+Thường Xuân	Đồng Tháp Province	town	10.6565	105.7839
+Thường Xuân	Thanh Hóa Province	town	19.9036	105.3465
+Thường Xuân Commune	Thanh Hóa Province	town	19.9036	105.3465		Xã Thường Xuân
+Thượng Hồng Commune	Hải Phòng	town	20.8386	106.1939		Xã Thượng Hồng
+Thượng Lâm	Tuyên Quang Province	town	22.4775	105.2990
+Thượng Lâm Commune	Tuyên Quang Province	town	22.4775	105.2990		Xã Thượng Lâm
+Thượng Minh	Thái Nguyên Province	town	22.3524	105.8219
+Thượng Minh Commune	Thái Nguyên Province	town	22.3524	105.8219		Xã Thượng Minh
+Thượng Ninh	Thanh Hóa Province	town	19.7060	105.4492
+Thượng Ninh Commune	Thanh Hóa Province	town	19.7060	105.4492		Xã Thượng Ninh
+Thượng Nông	Tuyên Quang Province	town	22.6101	105.5037
+Thượng Nông Commune	Tuyên Quang Province	town	22.6101	105.5037		Xã Thượng Nông
+Thượng Quan	Thái Nguyên Province	town	22.3702	106.0079
+Thượng Quan Commune	Thái Nguyên Province	town	22.3702	106.0079		Xã Thượng Quan
+Thượng Sơn	Tuyên Quang Province	town	22.6554	104.8573
+Thượng Sơn Commune	Tuyên Quang Province	town	22.6554	104.8573		Xã Thượng Sơn
+Thượng Trưng	Phú Thọ Province	town	21.2386	105.4784
+Thượng Đức Commune	Hà Tĩnh Province	town	18.4079	105.5639		Xã Thượng Đức
+Thạch An	Cao Bằng Province	town	22.5066	106.4210
+Thạch Bình	Thanh Hóa Province	town	20.1644	105.6278
+Thạch Bình Commune	Thanh Hóa Province	town	20.1644	105.6278		Xã Thạch Bình
+Thạch Hà Commune	Hà Tĩnh Province	town	18.3794	105.8535		Xã Thạch Hà
+Thạch Khê Commune	Hà Tĩnh Province	town	18.3852	105.9503		Xã Thạch Khê
+Thạch Lạc Commune	Hà Tĩnh Province	town	18.3669	105.9610		Xã Thạch Lạc
+Thạch Lập	Thanh Hóa Province	town	20.1502	105.3629
+Thạch Lập Commune	Thanh Hóa Province	town	20.1502	105.3629		Xã Thạch Lập
+Thạch Quảng	Thanh Hóa Province	town	20.2819	105.5226
+Thạch Quảng Commune	Thanh Hóa Province	town	20.2819	105.5226		Xã Thạch Quảng
+Thạch Xuân Commune	Hà Tĩnh Province	town	18.3040	105.8616		Xã Thạch Xuân
+Thạnh An	Cần Thơ	town	10.1557	105.3243
+Thạnh Hóa	Tây Ninh Province	town	10.6564	106.1806
+Thạnh Mỹ	Lâm Đồng Province	town	11.7601	108.4902
+Thạnh Mỹ	Đà Nẵng	town	15.7502	107.8362
+Thạnh Mỹ Commune	Đà Nẵng	town	15.7502	107.8362		Xã Thạnh Mỹ
+Thạnh Phú	Cà Mau Province	town	9.1110	105.1002
+Thạnh Phú	Cần Thơ	town	9.5023	105.8509
+Thạnh Phú	Vĩnh Long Province	town	9.9488	106.5174
+Thất Khê	Lạng Sơn Province	town	22.2562	106.4760
+Thần Khê	Hưng Yên Province	town	20.5963	106.2880
+Thần Khê Commune	Hưng Yên Province	town	20.5963	106.2880		Xã Thần Khê
+Thần Lĩnh Commune	Nghệ An Province	town	18.8135	105.5914		Xã Thần Lĩnh
+Thần Sa	Thái Nguyên Province	town	21.7982	105.9026
+Thần Sa Commune	Thái Nguyên Province	town	21.7982	105.9026		Xã Thần Sa
+Thắng Lộc	Thanh Hóa Province	town	19.7688	105.3182
+Thắng Lộc Commune	Thanh Hóa Province	town	19.7688	105.3182		Xã Thắng Lộc
+Thắng Lợi	Thanh Hóa Province	town	19.6824	105.6760
+Thắng Lợi Commune	Thanh Hóa Province	town	19.6824	105.6760		Xã Thắng Lợi
+Thắng Mố	Tuyên Quang Province	town	23.1940	105.1014
+Thắng Mố Commune	Tuyên Quang Province	town	23.1940	105.1014		Xã Thắng Mố
+Thịnh Long	Ninh Bình Province	town	20.0416	106.2223
+Thịnh Vượng	Ninh Bình Province	town	20.3464	105.8356
+Thọ Bình	Thanh Hóa Province	town	19.8535	105.4850
+Thọ Bình Commune	Thanh Hóa Province	town	19.8535	105.4850		Xã Thọ Bình
+Thọ Long	Thanh Hóa Province	town	19.9082	105.5497
+Thọ Long Commune	Thanh Hóa Province	town	19.9082	105.5497		Xã Thọ Long
+Thọ Lập	Thanh Hóa Province	town	19.9657	105.4820
+Thọ Lập Commune	Thanh Hóa Province	town	19.9657	105.4820		Xã Thọ Lập
+Thọ Ngọc	Thanh Hóa Province	town	19.8652	105.5257
+Thọ Ngọc Commune	Thanh Hóa Province	town	19.8652	105.5257		Xã Thọ Ngọc
+Thọ Phú	Thanh Hóa Province	town	19.8736	105.5585
+Thọ Phú Commune	Thanh Hóa Province	town	19.8736	105.5585		Xã Thọ Phú
+Thọ Xuân	Thanh Hóa Province	town	19.9315	105.5201
+Thọ Xuân Commune	Thanh Hóa Province	town	19.9315	105.5201		Xã Thọ Xuân
+Thống Nhất	Thanh Hóa Province	town	20.0395	105.4972
+Thới Lai	Cần Thơ	town	10.0661	105.5602
+Thụy Anh	Hưng Yên Province	town	20.5713	106.5030
+Thụy Anh Commune	Hưng Yên Province	town	20.5713	106.5030		Xã Thụy Anh
+Thứ Bảy	An Giang Province	town	9.7551	105.0034
+Tien Du	Bắc Ninh City	town	21.1437	106.0191		Tiên Du
+Tiên Hoa	Hưng Yên Province	town	20.6810	106.1691
+Tiên Hoa Commune	Hưng Yên Province	town	20.6810	106.1691		Xã Tiên Hoa
+Tiên Hưng	Hưng Yên Province	town	20.5403	106.2637
+Tiên Hưng Commune	Hưng Yên Province	town	20.5403	106.2637		Xã Tiên Hưng
+Tiên Kỳ	Đà Nẵng	town	15.4897	108.3082
+Tiên La	Hưng Yên Province	town	20.6065	106.2109
+Tiên La Commune	Hưng Yên Province	town	20.6065	106.2109		Xã Tiên La
+Tiên Lãng Commune	Hải Phòng	town	20.7288	106.5606		Xã Tiên Lãng
+Tiên Lữ	Hưng Yên Province	town	20.6673	106.1363
+Tiên Lữ Commune	Hưng Yên Province	town	20.6673	106.1363		Xã Tiên Lữ
+Tiên Minh Commune	Hải Phòng	town	20.7070	106.5868		Xã Tiên Minh
+Tiên Nguyên	Tuyên Quang Province	town	22.5073	104.6838
+Tiên Nguyên Commune	Tuyên Quang Province	town	22.5073	104.6838		Xã Tiên Nguyên
+Tiên Thủy	Vĩnh Long Province	town	10.2627	106.2395
+Tiên Tiến	Hưng Yên Province	town	20.6968	106.1966
+Tiên Tiến Commune	Hưng Yên Province	town	20.6968	106.1966		Xã Tiên Tiến
+Tiên Trang	Thanh Hóa Province	town	19.6190	105.8210
+Tiên Trang Commune	Thanh Hóa Province	town	19.6190	105.8210		Xã Tiên Trang
+Tiên Yên	Tuyên Quang Province	town	22.2803	104.7079
+Tiên Yên Commune	Tuyên Quang Province	town	22.2803	104.7079		Xã Tiên Yên
+Tiên Điền Commune	Hà Tĩnh Province	town	18.6591	105.7952		Xã Tiên Điền
+Tiên Đồng Commune	Nghệ An Province	town	19.1182	105.1129		Xã Tiên Đồng
+Tiêu Động	Ninh Bình Province	town	20.4434	106.0062
+Tiền Hải	Hưng Yên Province	town	20.4057	106.5032
+Tiền Hải Commune	Hưng Yên Province	town	20.4057	106.5032		Xã Tiền Hải
+Tiền Phong Commune	Nghệ An Province	town	19.6409	104.9630		Xã Tiền Phong
+Tiểu Cần	Vĩnh Long Province	town	9.8177	106.1923
+Toàn Lưu Commune	Hà Tĩnh Province	town	18.3246	105.8239		Xã Toàn Lưu
+Tra On	Vĩnh Long Province	town	9.9655	105.9223		Trà Ôn
+Tri Lễ Commune	Nghệ An Province	town	19.5782	104.7201		Xã Tri Lễ
+Tri Phú	Tuyên Quang Province	town	22.0207	105.4096
+Tri Phú Commune	Tuyên Quang Province	town	22.0207	105.4096		Xã Tri Phú
+Triệu Lộc	Thanh Hóa Province	town	19.9422	105.8195
+Triệu Lộc Commune	Thanh Hóa Province	town	19.9422	105.8195		Xã Triệu Lộc
+Triệu Sơn	Thanh Hóa Province	town	19.8217	105.5918
+Triệu Sơn Commune	Thanh Hóa Province	town	19.8217	105.5918		Xã Triệu Sơn
+Triệu Việt Vương	Hưng Yên Province	town	20.8580	105.9734
+Triệu Việt Vương Commune	Hưng Yên Province	town	20.8580	105.9734		Xã Triệu Việt Vương
+Trung Chính	Thanh Hóa Province	town	19.7273	105.6559
+Trung Chính Commune	Thanh Hóa Province	town	19.7273	105.6559		Xã Trung Chính
+Trung Hà	Tuyên Quang Province	town	22.2989	105.1071
+Trung Hà Commune	Tuyên Quang Province	town	22.2989	105.1071		Xã Trung Hà
+Trung Hạ	Thanh Hóa Province	town	20.3000	105.0113
+Trung Hạ Commune	Thanh Hóa Province	town	20.3000	105.0113		Xã Trung Hạ
+Trung Hội	Thái Nguyên Province	town	21.7993	105.6210
+Trung Hội Commune	Thái Nguyên Province	town	21.7993	105.6210		Xã Trung Hội
+Trung Lý	Thanh Hóa Province	town	20.4600	104.6976
+Trung Lý Commune	Thanh Hóa Province	town	20.4600	104.6976		Xã Trung Lý
+Trung Lộc Commune	Nghệ An Province	town	18.8298	105.6507		Xã Trung Lộc
+Trung Nguyên	Phú Thọ Province	town	21.2506	105.5650
+Trung Phước	Đà Nẵng	town	15.7179	108.0589
+Trung Sơn	Thanh Hóa Province	town	20.6159	104.8374
+Trung Sơn	Tuyên Quang Province	town	21.8765	105.4303
+Trung Sơn Commune	Thanh Hóa Province	town	20.6159	104.8374		Xã Trung Sơn
+Trung Sơn Commune	Tuyên Quang Province	town	21.8765	105.4303		Xã Trung Sơn
+Trung Thuần Commune	Quảng Trị Province	town	17.8093	106.3764		Xã Trung Thuần
+Trung Thành	Vĩnh Long Province	town	10.0965	106.1855
+Trung Thành	Thanh Hóa Province	town	20.5687	104.9278
+Trung Thành Commune	Thanh Hóa Province	town	20.5687	104.9278		Xã Trung Thành
+Trung Thịnh	Tuyên Quang Province	town	22.7018	104.5578
+Trung Thịnh Commune	Tuyên Quang Province	town	22.7018	104.5578		Xã Trung Thịnh
+Trà Cú	Vĩnh Long Province	town	9.6865	106.2597
+Trà Giang	Hưng Yên Province	town	20.4742	106.4490
+Trà Giang Commune	Hưng Yên Province	town	20.4742	106.4490		Xã Trà Giang
+Trà Lĩnh	Cao Bằng Province	town	22.8291	106.3237
+Trà My	Đà Nẵng	town	15.3393	108.2202
+Trà My Commune	Đà Nẵng	town	15.3393	108.2202		Xã Trà My
+Trà Xuân	Quảng Ngãi Province	town	15.2580	108.5235
+Tràng Xá	Thái Nguyên Province	town	21.6844	106.0942
+Tràng Xá Commune	Thái Nguyên Province	town	21.6844	106.0942		Xã Tràng Xá
+Trí Phải	Cà Mau Province	town	9.4055	105.1501
+Trùng Khánh	Cao Bằng Province	town	22.8365	106.5261
+Trường Hà	Cao Bằng Province	town	22.9036	106.0282
+Trường Khánh	Cần Thơ	town	9.6768	106.0092
+Trường Lâm	Thanh Hóa Province	town	19.3281	105.7225
+Trường Lâm Commune	Thanh Hóa Province	town	19.3281	105.7225		Xã Trường Lâm
+Trường Lưu Commune	Hà Tĩnh Province	town	18.4431	105.6716		Xã Trường Lưu
+Trường Sinh	Tuyên Quang Province	town	21.5503	105.3158
+Trường Sinh Commune	Tuyên Quang Province	town	21.5503	105.3158		Xã Trường Sinh
+Trường Tân Commune	Hải Phòng	town	20.8004	106.2493		Xã Trường Tân
+Trường Văn	Thanh Hóa Province	town	19.6139	105.7448
+Trường Văn Commune	Thanh Hóa Province	town	19.6139	105.7448		Xã Trường Văn
+Trại Cau	Thái Nguyên Province	town	21.5952	105.9489
+Trại Cau Commune	Thái Nguyên Province	town	21.5952	105.9489		Xã Trại Cau
+Trần Cao	Hưng Yên Province	town	20.7328	106.1775
+Trần Phú	Lào Cai Province	town	21.4823	104.7288		Nông trường Trần Phú
+Trần Phú	Thái Nguyên Province	town	22.1695	106.1418
+Trần Phú Commune	Hải Phòng	town	21.0122	106.3303		Xã Trần Phú
+Trần Phú Commune	Thái Nguyên Province	town	22.1695	106.1418		Xã Trần Phú
+Trần Thương Commune	Ninh Bình Province	town	20.5468	106.0998		Xã Trần Thương
+Trần Văn Thời	Cà Mau Province	town	9.0732	104.9668
+Trần Đề	Cần Thơ	town	9.5227	106.1972
+Trực Ninh Commune	Ninh Bình Province	town	20.2525	106.2225		Xã Trực Ninh
+Tu Nghia	Quảng Ngãi Province	town	15.0847	108.8273		Tư Nghĩa
+Tuy Phuoc	Gia Lai Province	town	13.8277	109.1658		Tuy Phước
+Tuần Giáo	Điện Biên Province	town	21.5887	103.4210
+Tuệ Tĩnh Commune	Hải Phòng	town	20.9732	106.2492		Xã Tuệ Tĩnh
+Tát Ngà	Tuyên Quang Province	town	23.0869	105.3662
+Tát Ngà Commune	Tuyên Quang Province	town	23.0869	105.3662		Xã Tát Ngà
+Tân An	Vĩnh Long Province	town	9.9103	106.1533
+Tân An	Tuyên Quang Province	town	22.1928	105.2088
+Tân An Commune	Nghệ An Province	town	19.0741	105.1953		Xã Tân An
+Tân An Commune	Hải Phòng	town	20.7795	106.3114		Xã Tân An
+Tân An Commune	Tuyên Quang Province	town	22.1928	105.2088		Xã Tân An
+Tân Biên	Tây Ninh Province	town	11.5438	106.0028
+Tân Bình	Ho Chi Minh City	town	11.1849	106.7233
+Tân Bình	Đà Nẵng	town	15.5820	108.1168
+Tân Châu	Tây Ninh Province	town	11.5517	106.1739
+Tân Châu Commune	Nghệ An Province	town	18.9049	105.5597		Xã Tân Châu
+Tân Cương	Thái Nguyên Province	town	21.5391	105.7752
+Tân Cương Commune	Thái Nguyên Province	town	21.5391	105.7752		Xã Tân Cương
+Tân Hiệp	An Giang Province	town	10.1155	105.2850
+Tân Hiệp	Đồng Tháp Province	town	10.4496	106.3432
+Tân Hòa	Vĩnh Long Province	town	9.7707	106.1209
+Tân Hòa	Đồng Tháp Province	town	10.3188	106.7156
+Tân Hưng	Cà Mau Province	town	9.0360	105.0782
+Tân Hưng	Hưng Yên Province	town	20.6305	106.0978
+Tân Hưng Commune	Hưng Yên Province	town	20.6305	106.0978		Xã Tân Hưng
+Tân Khai	Đồng Nai	town	11.5632	106.6170
+Tân Khánh	Thái Nguyên Province	town	21.5321	105.9594
+Tân Khánh Commune	Thái Nguyên Province	town	21.5321	105.9594		Xã Tân Khánh
+Tân Kỳ	Thái Nguyên Province	town	22.0248	105.8325
+Tân Kỳ Commune	Nghệ An Province	town	19.0548	105.2690		Xã Tân Kỳ
+Tân Kỳ Commune	Hải Phòng	town	20.8262	106.3199		Xã Tân Kỳ
+Tân Kỳ Commune	Thái Nguyên Province	town	22.0248	105.8325		Xã Tân Kỳ
+Tân Long	Cần Thơ	town	9.8703	105.7739
+Tân Long	Tuyên Quang Province	town	21.8734	105.2267
+Tân Long Commune	Tuyên Quang Province	town	21.8734	105.2267		Xã Tân Long
+Tân Lập	Đắk Lắk Province	town	12.9795	108.7681
+Tân Minh	Lâm Đồng Province	town	10.8424	107.6333
+Tân Minh Commune	Ninh Bình Province	town	20.3849	106.0149		Xã Tân Minh
+Tân Minh Commune	Hải Phòng	town	20.7030	106.5386		Xã Tân Minh
+Tân Mỹ	Tuyên Quang Province	town	22.2566	105.1988
+Tân Mỹ Commune	Tuyên Quang Province	town	22.2566	105.1988		Xã Tân Mỹ
+Tân Nghĩa	Lâm Đồng Province	town	10.8168	107.7255
+Tân Ninh	Thanh Hóa Province	town	19.7505	105.6355
+Tân Ninh Commune	Thanh Hóa Province	town	19.7505	105.6355		Xã Tân Ninh
+Tân Phong	Thanh Hóa Province	town	19.7296	105.7837
+Tân Phú	Đồng Nai	town	11.4490	106.8714
+Tân Phú	Phú Thọ Province	town	21.2173	105.0145
+Tân Phú Commune	Nghệ An Province	town	19.1374	105.2756		Xã Tân Phú
+Tân Quang	Tuyên Quang Province	town	22.4968	104.8742
+Tân Quang Commune	Tuyên Quang Province	town	22.4968	104.8742		Xã Tân Quang
+Tân Quới	Vĩnh Long Province	town	10.1032	105.7571
+Tân Sơn	Khánh Hòa Province	town	11.7758	108.7860
+Tân Thanh	Ninh Bình Province	town	20.4752	105.9563
+Tân Thanh	Tuyên Quang Province	town	21.6263	105.4103
+Tân Thanh Commune	Ninh Bình Province	town	20.4742	105.9211		Xã Tân Thanh
+Tân Thanh Commune	Tuyên Quang Province	town	21.6263	105.4103		Xã Tân Thanh
+Tân Thuận	Cà Mau Province	town	9.0290	105.4143
+Tân Thuận	Hưng Yên Province	town	20.4244	106.2437
+Tân Thuận Commune	Hưng Yên Province	town	20.4244	106.2437		Xã Tân Thuận
+Tân Thành	Ho Chi Minh City	town	11.1501	106.8440
+Tân Thành	Thanh Hóa Province	town	19.7852	105.3726
+Tân Thành	Thái Nguyên Province	town	21.5094	106.0050
+Tân Thành Commune	Thanh Hóa Province	town	19.7852	105.3726		Xã Tân Thành
+Tân Thành Commune	Thái Nguyên Province	town	21.5094	106.0050		Xã Tân Thành
+Tân Thạch	Vĩnh Long Province	town	10.3307	106.3662
+Tân Thạnh	Tây Ninh Province	town	10.6070	106.0474
+Tân Thủy	Vĩnh Long Province	town	9.9818	106.6062
+Tân Tiến	Thanh Hóa Province	town	20.0176	106.0399
+Tân Tiến	Hưng Yên Province	town	20.5943	106.4355
+Tân Tiến	Phú Thọ Province	town	21.2754	105.4920
+Tân Tiến	Tuyên Quang Province	town	22.7444	104.7647
+Tân Tiến Commune	Thanh Hóa Province	town	20.0176	106.0399		Xã Tân Tiến
+Tân Tiến Commune	Hưng Yên Province	town	20.5943	106.4355		Xã Tân Tiến
+Tân Tiến Commune	Tuyên Quang Province	town	22.7444	104.7647		Xã Tân Tiến
+Tân Trào	Tuyên Quang Province	town	21.7745	105.4442
+Tân Trào Commune	Tuyên Quang Province	town	21.7745	105.4442		Xã Tân Trào
+Tân Trịnh	Tuyên Quang Province	town	22.4115	104.7150
+Tân Trịnh Commune	Tuyên Quang Province	town	22.4115	104.7150		Xã Tân Trịnh
+Tân Trụ	Tây Ninh Province	town	10.5154	106.5104
+Tân Uyên	Lai Châu Province	town	22.1741	103.7547
+Tân Xuân	Vĩnh Long Province	town	10.1231	106.6290
+Tây Giang	Gia Lai Province	town	13.9601	108.8267
+Tây Thái Ninh	Hưng Yên Province	town	20.5094	106.4531
+Tây Thái Ninh Commune	Hưng Yên Province	town	20.5094	106.4531		Xã Tây Thái Ninh
+Tây Thụy Anh	Hưng Yên Province	town	20.5872	106.4686
+Tây Thụy Anh Commune	Hưng Yên Province	town	20.5872	106.4686		Xã Tây Thụy Anh
+Tây Tiền Hải	Hưng Yên Province	town	20.3577	106.4833
+Tây Tiền Hải Commune	Hưng Yên Province	town	20.3577	106.4833		Xã Tây Tiền Hải
+Tây Yên Tử	Bắc Ninh City	town	21.2149	106.7647		Xã Tây Yên Tử
+Tây Đô	Thanh Hóa Province	town	20.0780	105.6046
+Tây Đô Commune	Thanh Hóa Province	town	20.0780	105.6046		Xã Tây Đô
+Tây Đằng	Hà Nội	town	21.1987	105.4218
+Tô Hạp	Khánh Hòa Province	town	12.0065	108.9446
+Tùng Bá	Tuyên Quang Province	town	22.8764	105.0801
+Tùng Bá Commune	Tuyên Quang Province	town	22.8764	105.0801		Xã Tùng Bá
+Tùng Lộc Commune	Hà Tĩnh Province	town	18.4701	105.7958		Xã Tùng Lộc
+Tùng Vài	Tuyên Quang Province	town	23.0665	104.9169
+Tùng Vài Commune	Tuyên Quang Province	town	23.0665	104.9169		Xã Tùng Vài
+Tĩnh Túc	Cao Bằng Province	town	22.6495	105.8893
+Tương Dương Commune	Nghệ An Province	town	19.2598	104.4691		Xã Tương Dương
+Tượng Lĩnh	Thanh Hóa Province	town	19.5671	105.7072
+Tượng Lĩnh Commune	Thanh Hóa Province	town	19.5671	105.7072		Xã Tượng Lĩnh
+Tầm Vu	Tây Ninh Province	town	10.4458	106.4683
+Tằng Loỏng	Lào Cai Province	town	22.3084	104.1221
+Tề Lỗ	Phú Thọ Province	town	21.2571	105.5455
+Tịnh Biên	An Giang Province	town	10.6073	104.9486
+Tống Sơn	Thanh Hóa Province	town	19.9968	105.7727
+Tống Sơn Commune	Thanh Hóa Province	town	19.9968	105.7727		Xã Tống Sơn
+Tống Trân	Hưng Yên Province	town	20.6730	106.2293
+Tống Trân Commune	Hưng Yên Province	town	20.6730	106.2293		Xã Tống Trân
+Tổng Cọt	Cao Bằng Province	town	22.9443	106.1847
+Tủa Chùa	Điện Biên Province	town	21.8558	103.3435
+Tứ Kỳ Commune	Hải Phòng	town	20.8242	106.4008		Xã Tứ Kỳ
+Tứ Mỹ Commune	Hà Tĩnh Province	town	18.5106	105.5276		Xã Tứ Mỹ
+U Minh	Cà Mau Province	town	9.4096	104.9688
+Van Chan	Lào Cai Province	town	21.5656	104.5789		Văn Chấn
+Ve Giang	Quảng Ngãi Province	town	15.0423	108.8514		Vệ Giang
+Vinh Chau	Cần Thơ	town	9.3238	105.9806		Vĩnh Châu
+Vinh Quang	Tuyên Quang Province	town	22.7428	104.6800
+Vinh Quý	Cao Bằng Province	town	22.6809	106.6207
+Việt Lâm	Tuyên Quang Province	town	22.6239	104.9417
+Việt Lâm Commune	Tuyên Quang Province	town	22.6239	104.9417		Xã Việt Lâm
+Việt Tiến	Hưng Yên Province	town	20.8244	106.0188
+Việt Tiến Commune	Hưng Yên Province	town	20.8244	106.0188		Xã Việt Tiến
+Việt Xuyên Commune	Hà Tĩnh Province	town	18.3659	105.8167		Xã Việt Xuyên
+Việt Yên	Hưng Yên Province	town	20.8803	105.9899
+Việt Yên Commune	Hưng Yên Province	town	20.8803	105.9899		Xã Việt Yên
+Vàm Láng	Đồng Tháp Province	town	10.4129	106.7725
+Vân Canh	Gia Lai Province	town	13.6214	108.9975
+Vân Du	Thanh Hóa Province	town	20.1512	105.7304
+Vân Du Commune	Nghệ An Province	town	18.9554	105.3803		Xã Vân Du
+Vân Du Commune	Thanh Hóa Province	town	20.1512	105.7304		Xã Vân Du
+Vân Tùng	Thái Nguyên Province	town	22.4312	105.9964
+Vân Tụ Commune	Nghệ An Province	town	18.9325	105.4310		Xã Vân Tụ
+Vân Đình	Hà Nội	town	20.7324	105.7701
+Vô Tranh	Thái Nguyên Province	town	21.6467	105.7569
+Vô Tranh Commune	Thái Nguyên Province	town	21.6467	105.7569		Xã Vô Tranh
+Võ Nhai	Thái Nguyên Province	town	21.7552	106.0707
+Võ Nhai Commune	Thái Nguyên Province	town	21.7552	106.0707		Xã Võ Nhai
+Võ Xu	Lâm Đồng Province	town	11.1877	107.5667
+Văn Giang	Hưng Yên Province	town	20.9293	105.9327
+Văn Giang Commune	Hưng Yên Province	town	20.9293	105.9327		Xã Văn Giang
+Văn Hiến Commune	Nghệ An Province	town	18.8874	105.4018		Xã Văn Hiến
+Văn Hán	Thái Nguyên Province	town	21.6689	105.9360
+Văn Hán Commune	Thái Nguyên Province	town	21.6689	105.9360		Xã Văn Hán
+Văn Kiều Commune	Nghệ An Province	town	18.8125	105.4859		Xã Văn Kiều
+Văn Lang	Thái Nguyên Province	town	22.2825	106.0609
+Văn Lang Commune	Thái Nguyên Province	town	22.2825	106.0609		Xã Văn Lang
+Văn Lăng	Thái Nguyên Province	town	21.7737	105.8287
+Văn Lăng Commune	Thái Nguyên Province	town	21.7737	105.8287		Xã Văn Lăng
+Văn Nho	Thanh Hóa Province	town	20.2649	105.1298
+Văn Nho Commune	Thanh Hóa Province	town	20.2649	105.1298		Xã Văn Nho
+Văn Phú	Thanh Hóa Province	town	20.2238	105.0994
+Văn Phú Commune	Thanh Hóa Province	town	20.2238	105.0994		Xã Văn Phú
+Văn Quan	Lạng Sơn Province	town	21.8653	106.5403
+Văn Quán	Phú Thọ Province	town	21.3647	105.4587
+Văn Điển	Hà Nội	town	20.9426	105.8458
+Vĩnh Am Commune	Hải Phòng	town	20.6358	106.5427		Xã Vĩnh Am
+Vĩnh Bình	Đồng Tháp Province	town	10.3426	106.5797
+Vĩnh Bình	An Giang Province	town	10.4413	105.1718
+Vĩnh Bảo Commune	Hải Phòng	town	20.6871	106.4807		Xã Vĩnh Bảo
+Vĩnh Hoàng Commune	Quảng Trị Province	town	17.0695	107.0327		Xã Vĩnh Hoàng
+Vĩnh Hòa Commune	Hải Phòng	town	20.6936	106.4237		Xã Vĩnh Hòa
+Vĩnh Hưng	Cà Mau Province	town	9.3894	105.5992
+Vĩnh Hưng	Tây Ninh Province	town	10.8899	105.7854
+Vĩnh Hải Commune	Hải Phòng	town	20.6449	106.4918		Xã Vĩnh Hải
+Vĩnh Kim	Đồng Tháp Province	town	10.3556	106.2465
+Vĩnh Lại Commune	Hải Phòng	town	20.7822	106.3649		Xã Vĩnh Lại
+Vĩnh Lộc	Thanh Hóa Province	town	20.0531	105.6196
+Vĩnh Lộc	Tuyên Quang Province	town	22.1438	105.2718
+Vĩnh Lộc Commune	Thanh Hóa Province	town	20.0531	105.6196		Xã Vĩnh Lộc
+Vĩnh Phong	An Giang Province	town	9.5084	105.2573
+Vĩnh Thuận Commune	Hải Phòng	town	20.7190	106.4975		Xã Vĩnh Thuận
+Vĩnh Thành	Vĩnh Long Province	town	10.2060	106.2160
+Vĩnh Thông	Thái Nguyên Province	town	22.1855	105.9945
+Vĩnh Thông Commune	Thái Nguyên Province	town	22.1855	105.9945		Xã Vĩnh Thông
+Vĩnh Thạnh	Cần Thơ	town	10.2310	105.3985
+Vĩnh Thạnh	Gia Lai Province	town	14.1089	108.7840
+Vĩnh Thạnh Trung	An Giang Province	town	10.5861	105.2300
+Vĩnh Thịnh	Cà Mau Province	town	9.1616	105.5755
+Vĩnh Thịnh Commune	Hải Phòng	town	20.7090	106.4628		Xã Vĩnh Thịnh
+Vĩnh Trụ	Ninh Bình Province	town	20.5595	106.0309
+Vĩnh Trụ Commune	Ninh Bình Province	town	20.5529	106.0383		Xã Vĩnh Trụ
+Vĩnh Tuy	Tuyên Quang Province	town	22.2758	104.8918
+Vĩnh Tuy Commune	Tuyên Quang Province	town	22.2758	104.8918		Xã Vĩnh Tuy
+Vĩnh Tường Commune	Nghệ An Province	town	18.9656	105.0297		Xã Vĩnh Tường
+Vĩnh Viễn	Cần Thơ	town	9.6651	105.4642
+Vũ Dương Commune	Ninh Bình Province	town	20.3350	106.0320		Xã Vũ Dương
+Vũ Quang Commune	Hà Tĩnh Province	town	18.3830	105.5050		Xã Vũ Quang
+Vũ Quý	Hưng Yên Province	town	20.4024	106.3822
+Vũ Quý Commune	Hưng Yên Province	town	20.4024	106.3822		Xã Vũ Quý
+Vũ Thư	Hưng Yên Province	town	20.4339	106.2896
+Vũ Thư Commune	Hưng Yên Province	town	20.4339	106.2896		Xã Vũ Thư
+Vũ Tiên	Hưng Yên Province	town	20.3585	106.2923
+Vũ Tiên Commune	Hưng Yên Province	town	20.3585	106.2923		Xã Vũ Tiên
+Vương	Hưng Yên Province	town	20.7003	106.1216
+Vạn An Commune	Nghệ An Province	town	18.7003	105.4966		Xã Vạn An
+Vạn Giã	Khánh Hòa Province	town	12.6997	109.2245
+Vạn Lộc	Thanh Hóa Province	town	19.9330	105.9547
+Vạn Lộc Commune	Thanh Hóa Province	town	19.9330	105.9547		Xã Vạn Lộc
+Vạn Phú	Thái Nguyên Province	town	21.5510	105.6468
+Vạn Phú Commune	Thái Nguyên Province	town	21.5510	105.6468		Xã Vạn Phú
+Vạn Thắng Commune	Ninh Bình Province	town	20.2968	106.0577		Xã Vạn Thắng
+Vạn Xuân	Thanh Hóa Province	town	19.8248	105.2472
+Vạn Xuân	Hưng Yên Province	town	20.4868	106.2133
+Vạn Xuân Commune	Thanh Hóa Province	town	19.8248	105.2472		Xã Vạn Xuân
+Vạn Xuân Commune	Hưng Yên Province	town	20.4868	106.2133		Xã Vạn Xuân
+Vị Xuyên	Tuyên Quang Province	town	22.6700	104.9815
+Vị Xuyên Commune	Tuyên Quang Province	town	22.6700	104.9815		Xã Vị Xuyên
+Vụ Bản	Phú Thọ Province	town	20.4640	105.4436
+Vụ Bản Commune	Ninh Bình Province	town	20.3424	106.0803		Xã Vụ Bản
+Xuân Bình	Thanh Hóa Province	town	19.5326	105.3948
+Xuân Bình Commune	Thanh Hóa Province	town	19.5326	105.3948		Xã Xuân Bình
+Xuân Chinh	Thanh Hóa Province	town	19.7941	105.2069
+Xuân Chinh Commune	Thanh Hóa Province	town	19.7941	105.2069		Xã Xuân Chinh
+Xuân Du	Thanh Hóa Province	town	19.7661	105.5106
+Xuân Du Commune	Thanh Hóa Province	town	19.7661	105.5106		Xã Xuân Du
+Xuân Dương	Thái Nguyên Province	town	22.0288	106.0752
+Xuân Dương Commune	Thái Nguyên Province	town	22.0288	106.0752		Xã Xuân Dương
+Xuân Giang	Tuyên Quang Province	town	22.3211	104.6686
+Xuân Giang Commune	Ninh Bình Province	town	20.3257	106.3622		Xã Xuân Giang
+Xuân Giang Commune	Tuyên Quang Province	town	22.3211	104.6686		Xã Xuân Giang
+Xuân Hòa	Thanh Hóa Province	town	19.9422	105.4799
+Xuân Hòa Commune	Thanh Hóa Province	town	19.9422	105.4799		Xã Xuân Hòa
+Xuân Hưng Commune	Ninh Bình Province	town	20.2924	106.3658		Xã Xuân Hưng
+Xuân Hồng Commune	Ninh Bình Province	town	20.3260	106.3281		Xã Xuân Hồng
+Xuân Lâm Commune	Nghệ An Province	town	18.7040	105.4205		Xã Xuân Lâm
+Xuân Lôi	Phú Thọ Province	town	21.3797	105.4597
+Xuân Lập	Thanh Hóa Province	town	19.9485	105.5819
+Xuân Lập Commune	Thanh Hóa Province	town	19.9485	105.5819		Xã Xuân Lập
+Xuân Lộc Commune	Hà Tĩnh Province	town	18.3852	105.7775		Xã Xuân Lộc
+Xuân Thái	Thanh Hóa Province	town	19.5420	105.5208
+Xuân Thái Commune	Thanh Hóa Province	town	19.5420	105.5208		Xã Xuân Thái
+Xuân Trúc	Hưng Yên Province	town	20.8263	106.0592
+Xuân Trúc Commune	Hưng Yên Province	town	20.8263	106.0592		Xã Xuân Trúc
+Xuân Trường	Ninh Bình Province	town	20.2915	106.3340
+Xuân Trường	Cao Bằng Province	town	22.9099	105.8043
+Xuân Trường Commune	Ninh Bình Province	town	20.2697	106.3377		Xã Xuân Trường
+Xuân Tín	Thanh Hóa Province	town	19.9967	105.4908
+Xuân Tín Commune	Thanh Hóa Province	town	19.9967	105.4908		Xã Xuân Tín
+Xuân Vân	Tuyên Quang Province	town	21.9452	105.2271
+Xuân Vân Commune	Tuyên Quang Province	town	21.9452	105.2271		Xã Xuân Vân
+Xà Phiên	Cần Thơ	town	9.6163	105.5281
+Xã Biển Động	Bắc Ninh City	town	21.3886	106.7524
+Xã Bạch Đằng	Cao Bằng Province	town	22.5967	106.1639
+Xã Bảo Lâm	Cao Bằng Province	town	22.8345	105.4933
+Xã Bảo Lạc	Cao Bằng Province	town	22.9508	105.6811
+Xã Bế Văn Đàn	Cao Bằng Province	town	22.6069	106.5492
+Xã Ca Thành	Cao Bằng Province	town	22.7261	105.8339
+Xã Canh Tân	Cao Bằng Province	town	22.5153	106.2708
+Xã Cô Ba	Cao Bằng Province	town	23.0000	105.7151
+Xã Cần Yên	Cao Bằng Province	town	22.8843	105.9233
+Xã Cốc Pàng	Cao Bằng Province	town	23.0427	105.5815
+Xã Huy Giáp	Cao Bằng Province	town	22.7961	105.7795
+Xã Hà Quảng	Cao Bằng Province	town	22.8560	106.1690
+Xã Hòa An	Cao Bằng Province	town	22.7464	106.1869
+Xã Hưng Đạo	Cao Bằng Province	town	22.8388	105.6763
+Xã Hạ Lang	Cao Bằng Province	town	22.6501	106.7126
+Xã Hạnh Phúc	Cao Bằng Province	town	22.6249	106.4199
+Xã Khánh Xuân	Cao Bằng Province	town	22.9328	105.7571
+Xã Kim Đồng	Cao Bằng Province	town	22.5407	106.3437
+Xã Lý Bôn	Cao Bằng Province	town	22.9384	105.5502
+Xã Lý Quốc	Cao Bằng Province	town	22.7937	106.7581
+Xã Lũng Nặm	Cao Bằng Province	town	22.9354	106.0956
+Xã Minh Khai	Cao Bằng Province	town	22.4726	106.1739
+Xã Minh Tâm	Cao Bằng Province	town	22.6992	106.0854
+Xã Nam Quang	Cao Bằng Province	town	22.9196	105.4293
+Xã Nam Tuấn	Cao Bằng Province	town	22.7843	106.1117
+Xã Nguyên Bình	Cao Bằng Province	town	22.6502	105.9599
+Xã Nguyễn Huệ	Cao Bằng Province	town	22.7000	106.2991
+Xã Phan Thanh	Cao Bằng Province	town	22.6163	105.8388
+Xã Phục Hòa	Cao Bằng Province	town	22.5298	106.5381
+Xã Quang Hán	Cao Bằng Province	town	22.8295	106.2635
+Xã Quang Long	Cao Bằng Province	town	22.7353	106.6929
+Xã Quang Trung	Cao Bằng Province	town	22.8387	106.3907
+Xã Quảng Lâm	Cao Bằng Province	town	22.8557	105.3813
+Xã Quảng Uyên	Cao Bằng Province	town	22.6933	106.4429
+Xã Sơn Lộ	Cao Bằng Province	town	22.7412	105.6573
+Xã Tam Kim	Cao Bằng Province	town	22.6064	106.0180
+Xã Thanh Long	Cao Bằng Province	town	22.7616	105.9431
+Xã Thành Công	Cao Bằng Province	town	22.5400	105.8711
+Xã Thông Nông	Cao Bằng Province	town	22.7818	105.9824
+Xã Thạch An	Cao Bằng Province	town	22.5066	106.4210
+Xã Trà Lĩnh	Cao Bằng Province	town	22.8291	106.3237
+Xã Trùng Khánh	Cao Bằng Province	town	22.8365	106.5261
+Xã Trường Hà	Cao Bằng Province	town	22.9036	106.0282
+Xã Tân Biên	Tây Ninh Province	town	11.5438	106.0028
+Xã Tĩnh Túc	Cao Bằng Province	town	22.6495	105.8893
+Xã Tổng Cọt	Cao Bằng Province	town	22.9443	106.1847
+Xã Vinh Quý	Cao Bằng Province	town	22.6809	106.6207
+Xã Xuân Trường	Cao Bằng Province	town	22.9099	105.8043
+Xã Yên Thổ	Cao Bằng Province	town	22.7327	105.5452
+Xã Đoài Dương	Cao Bằng Province	town	22.7615	106.5120
+Xã Đàm Thủy	Cao Bằng Province	town	22.8344	106.6507
+Xã Đình Phong	Cao Bằng Province	town	22.8967	106.5680
+Xã Đông Khê	Cao Bằng Province	town	22.4295	106.4317
+Xã Đông Thành	Tây Ninh Province	town	10.8957	106.3085
+Xã Đất Đỏ	Ho Chi Minh City	town	10.4899	107.2696
+Xã Độc Lập	Cao Bằng Province	town	22.7106	106.4981
+Xã Đức Long	Cao Bằng Province	town	22.4437	106.5047
+Xín Mần	Tuyên Quang Province	town	22.7377	104.4968
+Xín Mần Commune	Tuyên Quang Province	town	22.7377	104.4968		Xã Xín Mần
+Xóm Ngâm	Hà Tĩnh Province	town	18.0021	106.4571
+Yen The Commune	Bắc Ninh City	town	21.4789	106.1268		Xã Yên Thế
+Yên Bình	Lào Cai Province	town	21.7280	104.9586
+Yên Bình	Thái Nguyên Province	town	21.9357	105.9558
+Yên Bình	Tuyên Quang Province	town	22.4112	104.5732
+Yên Bình Commune	Thái Nguyên Province	town	21.9357	105.9558		Xã Yên Bình
+Yên Châu	Sơn La Province	town	21.0464	104.2975
+Yên Cát	Thanh Hóa Province	town	19.6678	105.4404
+Yên Cường	Tuyên Quang Province	town	22.6849	105.3782
+Yên Cường Commune	Ninh Bình Province	town	20.2769	106.1078		Xã Yên Cường
+Yên Cường Commune	Tuyên Quang Province	town	22.6849	105.3782		Xã Yên Cường
+Yên Hoa	Tuyên Quang Province	town	22.5112	105.4800
+Yên Hoa Commune	Tuyên Quang Province	town	22.5112	105.4800		Xã Yên Hoa
+Yên Hòa Commune	Hà Tĩnh Province	town	18.3158	106.0193		Xã Yên Hòa
+Yên Hòa Commune	Nghệ An Province	town	19.2889	104.6640		Xã Yên Hòa
+Yên Khánh Commune	Ninh Bình Province	town	20.1866	106.0510		Xã Yên Khánh
+Yên Khương	Thanh Hóa Province	town	20.1568	105.0509
+Yên Khương Commune	Thanh Hóa Province	town	20.1568	105.0509		Xã Yên Khương
+Yên Lâm	Thanh Hóa Province	town	20.0725	105.5297
+Yên Lập	Phú Thọ Province	town	21.3497	105.0579
+Yên Lập	Tuyên Quang Province	town	22.2181	105.3466
+Yên Lập Commune	Tuyên Quang Province	town	22.2181	105.3466		Xã Yên Lập
+Yên Minh	Tuyên Quang Province	town	23.1172	105.1491
+Yên Minh Commune	Tuyên Quang Province	town	23.1172	105.1491		Xã Yên Minh
+Yên Mô Commune	Ninh Bình Province	town	20.1632	106.0050		Xã Yên Mô
+Yên Mạc Commune	Ninh Bình Province	town	20.1038	106.0165		Xã Yên Mạc
+Yên Mỹ	Hưng Yên Province	town	20.8783	106.0575
+Yên Mỹ Commune	Hưng Yên Province	town	20.8783	106.0575		Xã Yên Mỹ
+Yên Na Commune	Nghệ An Province	town	19.3078	104.5905		Xã Yên Na
+Yên Nguyên	Tuyên Quang Province	town	22.0680	105.1743
+Yên Nguyên Commune	Tuyên Quang Province	town	22.0680	105.1743		Xã Yên Nguyên
+Yên Nhân	Thanh Hóa Province	town	20.0239	105.1361
+Yên Nhân Commune	Thanh Hóa Province	town	20.0239	105.1361		Xã Yên Nhân
+Yên Ninh	Thanh Hóa Province	town	19.9836	105.5992
+Yên Ninh	Ninh Bình Province	town	20.1823	106.0595
+Yên Ninh Commune	Thanh Hóa Province	town	19.9836	105.5992		Xã Yên Ninh
+Yên Phong	Thái Nguyên Province	town	22.0401	105.6045
+Yên Phong Commune	Thái Nguyên Province	town	22.0401	105.6045		Xã Yên Phong
+Yên Phú	Thanh Hóa Province	town	20.0212	105.5199
+Yên Phú	Tuyên Quang Province	town	22.1247	104.9884
+Yên Phú	Tuyên Quang Province	town	22.7384	105.3110
+Yên Phú Commune	Thanh Hóa Province	town	20.0212	105.5199		Xã Yên Phú
+Yên Phú Commune	Tuyên Quang Province	town	22.1247	104.9884		Xã Yên Phú
+Yên Sơn	Tuyên Quang Province	town	21.8798	105.1378
+Yên Sơn Commune	Tuyên Quang Province	town	21.8798	105.1378		Xã Yên Sơn
+Yên Thành	Tuyên Quang Province	town	22.4126	104.5490
+Yên Thành Commune	Nghệ An Province	town	19.0003	105.4726		Xã Yên Thành
+Yên Thành Commune	Tuyên Quang Province	town	22.4126	104.5490		Xã Yên Thành
+Yên Thắng	Thanh Hóa Province	town	20.1477	105.1038
+Yên Thắng Commune	Thanh Hóa Province	town	20.1477	105.1038		Xã Yên Thắng
+Yên Thế	Lào Cai Province	town	22.1134	104.7764
+Yên Thịnh	Ninh Bình Province	town	20.1623	106.0070
+Yên Thịnh	Thái Nguyên Province	town	22.2375	105.5022
+Yên Thịnh Commune	Thái Nguyên Province	town	22.2375	105.5022		Xã Yên Thịnh
+Yên Thọ	Thanh Hóa Province	town	19.5908	105.5828
+Yên Thọ Commune	Thanh Hóa Province	town	19.5908	105.5828		Xã Yên Thọ
+Yên Thổ	Cao Bằng Province	town	22.7327	105.5452
+Yên Trung Commune	Nghệ An Province	town	18.7619	105.5852		Xã Yên Trung
+Yên Trường	Thanh Hóa Province	town	20.0192	105.5938
+Yên Trường Commune	Thanh Hóa Province	town	20.0192	105.5938		Xã Yên Trường
+Yên Trạch	Thái Nguyên Province	town	21.7862	105.7090
+Yên Trạch Commune	Thái Nguyên Province	town	21.7862	105.7090		Xã Yên Trạch
+Yên Từ Commune	Ninh Bình Province	town	20.1297	106.0457		Xã Yên Từ
+Yên Xuân Commune	Nghệ An Province	town	18.9045	105.1804		Xã Yên Xuân
+Yên Định	Thanh Hóa Province	town	19.9737	105.6503
+Yên Định	Ninh Bình Province	town	20.2000	106.2920
+Yên Định Commune	Thanh Hóa Province	town	19.9737	105.6503		Xã Yên Định
+Yên Đồng Commune	Ninh Bình Province	town	20.2561	106.0653		Xã Yên Đồng
+Yến Lạc	Thái Nguyên Province	town	22.2378	106.1845
+Yết Kiêu Commune	Hải Phòng	town	20.8716	106.2600		Xã Yết Kiêu
+Ái Nghĩa	Đà Nẵng	town	15.8839	108.1111
+Ái Quốc	Hưng Yên Province	town	20.3745	106.5284
+Ái Quốc Commune	Hưng Yên Province	town	20.3745	106.5284		Xã Ái Quốc
+Ân Thi	Hưng Yên Province	town	20.8163	106.0886
+Ân Thi Commune	Hưng Yên Province	town	20.8163	106.0886		Xã Ân Thi
+Óc Eo	An Giang Province	town	10.2558	105.1535
+Ý Yên Commune	Ninh Bình Province	town	20.3001	105.9935		Xã Ý Yên
+Đa Phước	An Giang Province	town	10.7419	105.1311
+Đak Pơ	Gia Lai Province	town	13.9756	108.5540
+Đak Đoa	Gia Lai Province	town	13.9928	108.1142
+Đakrông Commune	Quảng Trị Province	town	16.6614	106.8228		Xã Đakrông
+Đan Hải Commune	Hà Tĩnh Province	town	18.7218	105.7786		Xã Đan Hải
+Đinh Văn	Lâm Đồng Province	town	11.7869	108.2501
+Điềm Thụy	Thái Nguyên Province	town	21.4732	105.9173
+Điềm Thụy Commune	Thái Nguyên Province	town	21.4732	105.9173		Xã Điềm Thụy
+Điền Lư	Thanh Hóa Province	town	20.2982	105.3010
+Điền Lư Commune	Thanh Hóa Province	town	20.2982	105.3010		Xã Điền Lư
+Điền Quang	Thanh Hóa Province	town	20.2537	105.2606
+Điền Quang Commune	Thanh Hóa Province	town	20.2537	105.2606		Xã Điền Quang
+Đoan Hùng	Phú Thọ Province	town	21.6438	105.1802
+Đoài Dương	Cao Bằng Province	town	22.7615	106.5120
+Đoàn Kết	Điện Biên Province	town	22.2964	102.3983
+Đoàn Đào	Hưng Yên Province	town	20.7295	106.1414
+Đoàn Đào Commune	Hưng Yên Province	town	20.7295	106.1414		Xã Đoàn Đào
+Đu	Thái Nguyên Province	town	21.7269	105.7070
+Đà Bắc	Phú Thọ Province	town	20.8802	105.2410
+Đàm Thủy	Cao Bằng Province	town	22.8344	106.6507
+Đình Cả	Thái Nguyên Province	town	21.7516	106.0742
+Đình Phong	Cao Bằng Province	town	22.8967	106.5680
+Đô Lương Commune	Nghệ An Province	town	18.8975	105.3080		Xã Đô Lương
+Đông Anh	Hà Nội	town	21.1713	105.8482
+Đông Giang Commune	Đà Nẵng	town	15.9242	107.6483		Xã Đông Giang
+Đông Hiếu Commune	Nghệ An Province	town	19.2797	105.4770		Xã Đông Hiếu
+Đông Hưng	Hưng Yên Province	town	20.5563	106.3562
+Đông Hưng Commune	Hưng Yên Province	town	20.5563	106.3562		Xã Đông Hưng
+Đông Khê	Cao Bằng Province	town	22.4295	106.4317
+Đông Kinh Commune	Hà Tĩnh Province	town	18.4511	105.8384		Xã Đông Kinh
+Đông Lộc Commune	Nghệ An Province	town	18.7788	105.6954		Xã Đông Lộc
+Đông Phú	Cần Thơ	town	9.9650	105.8198
+Đông Quan	Hưng Yên Province	town	20.5125	106.4171
+Đông Quan Commune	Hưng Yên Province	town	20.5125	106.4171		Xã Đông Quan
+Đông Thành	Tây Ninh Province	town	10.8957	106.3085
+Đông Thành	Thanh Hóa Province	town	19.9615	105.8666
+Đông Thành Commune	Nghệ An Province	town	19.0552	105.5407		Xã Đông Thành
+Đông Thành Commune	Thanh Hóa Province	town	19.9615	105.8666		Xã Đông Thành
+Đông Thái Ninh	Hưng Yên Province	town	20.4892	106.5665
+Đông Thái Ninh Commune	Hưng Yên Province	town	20.4892	106.5665		Xã Đông Thái Ninh
+Đông Thụy Anh	Hưng Yên Province	town	20.5957	106.6087
+Đông Thụy Anh Commune	Hưng Yên Province	town	20.5957	106.6087		Xã Đông Thụy Anh
+Đông Tiên Hưng	Hưng Yên Province	town	20.5489	106.3186
+Đông Tiên Hưng Commune	Hưng Yên Province	town	20.5489	106.3186		Xã Đông Tiên Hưng
+Đông Tiền Hải	Hưng Yên Province	town	20.4452	106.5707
+Đông Tiền Hải Commune	Hưng Yên Province	town	20.4452	106.5707		Xã Đông Tiền Hải
+Đăk Hà	Quảng Ngãi Province	town	14.5133	107.9215
+Đăk Pék	Quảng Ngãi Province	town	15.0789	107.7404
+Đăk Rve	Quảng Ngãi Province	town	14.5074	108.2475
+Đăk Tô	Quảng Ngãi Province	town	14.6612	107.8400
+Đường An Commune	Hải Phòng	town	20.8756	106.1691		Xã Đường An
+Đường Hồng	Tuyên Quang Province	town	22.6439	105.4239
+Đường Hồng Commune	Tuyên Quang Province	town	22.6439	105.4239		Xã Đường Hồng
+Đường Thượng	Tuyên Quang Province	town	22.9855	105.2390
+Đường Thượng Commune	Tuyên Quang Province	town	22.9855	105.2390		Xã Đường Thượng
+Đạ M'Ri	Lâm Đồng Province	town	11.4107	107.6591
+Đạ Tẻh	Lâm Đồng Province	town	11.5067	107.4863
+Đại An	Vĩnh Long Province	town	9.6171	106.2871
+Đại Hoàng Commune	Ninh Bình Province	town	20.3136	105.8768		Xã Đại Hoàng
+Đại Huệ Commune	Nghệ An Province	town	18.7236	105.5356		Xã Đại Huệ
+Đại Lãnh	Khánh Hòa Province	town	12.8383	109.3617
+Đại Ngãi	Cần Thơ	town	9.7316	106.0716
+Đại Phúc	Thái Nguyên Province	town	21.6311	105.6398
+Đại Phúc Commune	Thái Nguyên Province	town	21.6311	105.6398		Xã Đại Phúc
+Đại Sơn Commune	Hải Phòng	town	20.8567	106.3684		Xã Đại Sơn
+Đại Từ	Thái Nguyên Province	town	21.5815	105.5955
+Đại Từ Commune	Thái Nguyên Province	town	21.5815	105.5955		Xã Đại Từ
+Đại Đồng	Hưng Yên Province	town	20.9912	106.0656
+Đại Đồng	Phú Thọ Province	town	21.2725	105.5066
+Đại Đồng Commune	Nghệ An Province	town	18.7813	105.3367		Xã Đại Đồng
+Đất Mũi	Cà Mau Province	town	8.6003	104.7564
+Đắk Buk So	Lâm Đồng Province	town	12.2113	107.4647
+Đắk Mil	Lâm Đồng Province	town	12.4488	107.6206
+Đắk Mâm	Lâm Đồng Province	town	12.4667	107.8622
+Định Hòa	Thanh Hóa Province	town	19.9592	105.6913
+Định Hòa Commune	Thanh Hóa Province	town	19.9592	105.6913		Xã Định Hòa
+Định Hóa	Thái Nguyên Province	town	21.9067	105.6407
+Định Hóa Commune	Ninh Bình Province	town	20.0542	106.0829		Xã Định Hóa
+Định Hóa Commune	Thái Nguyên Province	town	21.9067	105.6407		Xã Định Hóa
+Định Tân	Thanh Hóa Province	town	19.9975	105.6884
+Định Tân Commune	Thanh Hóa Province	town	19.9975	105.6884		Xã Định Tân
+Đồng Bằng	Hưng Yên Province	town	20.6523	106.3838
+Đồng Bằng Commune	Hưng Yên Province	town	20.6523	106.3838		Xã Đồng Bằng
+Đồng Châu	Hưng Yên Province	town	20.3930	106.5784
+Đồng Châu Commune	Hưng Yên Province	town	20.3930	106.5784		Xã Đồng Châu
+Đồng Hỷ	Thái Nguyên Province	town	21.6600	105.8300
+Đồng Hỷ Commune	Thái Nguyên Province	town	21.6600	105.8300		Xã Đồng Hỷ
+Đồng Lương	Thanh Hóa Province	town	20.1814	105.2185
+Đồng Lương Commune	Thanh Hóa Province	town	20.1814	105.2185		Xã Đồng Lương
+Đồng Lộc Commune	Hà Tĩnh Province	town	18.4054	105.7272		Xã Đồng Lộc
+Đồng Phúc	Thái Nguyên Province	town	22.3202	105.7231
+Đồng Phúc Commune	Thái Nguyên Province	town	22.3202	105.7231		Xã Đồng Phúc
+Đồng Thái Commune	Ninh Bình Province	town	20.0967	105.9809		Xã Đồng Thái
+Đồng Thịnh Commune	Ninh Bình Province	town	20.2677	106.1419		Xã Đồng Thịnh
+Đồng Tiến	Thanh Hóa Province	town	19.7674	105.6785
+Đồng Tiến Commune	Hà Tĩnh Province	town	18.3486	106.0067		Xã Đồng Tiến
+Đồng Tiến Commune	Thanh Hóa Province	town	19.7674	105.6785		Xã Đồng Tiến
+Đồng Tâm	Thái Nguyên Province	town	21.8840	105.7805
+Đồng Tâm	Tuyên Quang Province	town	22.4955	104.9463
+Đồng Tâm Commune	Tuyên Quang Province	town	22.4955	104.9463		Xã Đồng Tâm
+Đồng Văn	Phú Thọ Province	town	21.2712	105.5373
+Đồng Văn	Tuyên Quang Province	town	23.2783	105.3615
+Đồng Văn Commune	Tuyên Quang Province	town	23.2783	105.3615		Xã Đồng Văn
+Đồng Yên	Tuyên Quang Province	town	22.1976	104.7754
+Đồng Yên Commune	Tuyên Quang Province	town	22.1976	104.7754		Xã Đồng Yên
+Độc Lập	Cao Bằng Province	town	22.7106	106.4981
+Đức An	Lâm Đồng Province	town	12.2523	107.6124
+Đức Châu Commune	Nghệ An Province	town	19.0395	105.5843		Xã Đức Châu
+Đức Hòa	Tây Ninh Province	town	10.8226	106.4568
+Đức Hợp	Hưng Yên Province	town	20.7295	105.9860
+Đức Hợp Commune	Hưng Yên Province	town	20.7295	105.9860		Xã Đức Hợp
+Đức Long	Cao Bằng Province	town	22.4437	106.5047
+Đức Lương	Thái Nguyên Province	town	21.7425	105.5690
+Đức Lương Commune	Thái Nguyên Province	town	21.7425	105.5690		Xã Đức Lương
+Đức Minh Commune	Hà Tĩnh Province	town	18.5502	105.5790		Xã Đức Minh
+Đức Phong	Đồng Nai	town	11.8130	107.2444
+Đức Quang Commune	Hà Tĩnh Province	town	18.5512	105.6429		Xã Đức Quang
+Đức Thịnh Commune	Hà Tĩnh Province	town	18.4782	105.6439		Xã Đức Thịnh
+Đức Thọ Commune	Hà Tĩnh Province	town	18.4965	105.5878		Xã Đức Thọ
+Đức Tài	Lâm Đồng Province	town	11.1497	107.5070
+Đức Đồng Commune	Hà Tĩnh Province	town	18.4572	105.5674		Xã Đức Đồng
+Ho Chi Minh City	Ho Chi Minh City	state	9.7836	107.5392	9456700	Thành phố Hồ Chí Minh	SG
+Hà Nội	Hà Nội	state	20.9750	105.6734	8718000	Thành phố Hà Nội	HN
+Hải Phòng	Hải Phòng	state	20.8831	106.6790	4664124	Thành phố Hải Phòng	HP
+Bắc Ninh City	Bắc Ninh City	state	21.2978	106.4649	3619433	Thành phố Bắc Ninh	56
+Thanh Hóa Province	Thanh Hóa Province	state	19.9782	105.4816	3412600	Tỉnh Thanh Hóa	21
+Đà Nẵng	Đà Nẵng	state	16.0685	108.2240	3065628	Thành phố Đà Nẵng	DN
+Nghệ An Province	Nghệ An Province	state	19.1976	105.0607	2942900	Tỉnh Nghệ An	22
+An Giang Province	An Giang Province	state	9.9787	104.6487	2151000	Tỉnh An Giang	44
+Quảng Trị Province	Quảng Trị Province	state	17.2167	106.9548	1870845	Tỉnh Quảng Trị	25
+Đắk Lắk Province	Đắk Lắk Province	state	12.8742	108.7979	1771800	Tỉnh Đắk Lắk	33
+Đồng Tháp Province	Đồng Tháp Province	state	10.4252	105.9271	1673200	Tỉnh Đồng Tháp	45
+Quang Ninh City	Quang Ninh City	state	20.9563	107.0763	1429841	Thành phố Quảng Ninh	13
+Phú Thọ Province	Phú Thọ Province	state	21.3008	105.1349	1326000	Tỉnh Phú Thọ	68
+Gia Lai Province	Gia Lai Province	state	14.0201	108.6355	1322000	Tỉnh Gia Lai	30
+Cần Thơ	Cần Thơ	state	9.5132	105.9486	1258900	Thành phố Cần Thơ	CT
+Hà Tĩnh Province	Hà Tĩnh Province	state	18.3505	105.7623	1229300	Tỉnh Hà Tĩnh	23
+Quảng Ngãi Province	Quảng Ngãi Province	state	14.9954	108.6917	1221600	Tỉnh Quảng Ngãi	29
+Cà Mau Province	Cà Mau Province	state	9.0180	105.0870	1214900	Tỉnh Cà Mau	59
+Khánh Hòa Province	Khánh Hòa Province	state	12.2981	108.9950	1174100	Tỉnh Khánh Hòa	34
+Huế	Huế	state	16.4639	107.5863	1166500	Thành phố Huế	26
+Hưng Yên Province	Hưng Yên Province	state	20.6066	106.2843	1150400	Tỉnh Hưng Yên	66
+Thái Nguyên Province	Thái Nguyên Province	state	21.9611	105.8441	1139400	Tỉnh Thái Nguyên	69
+Sơn La Province	Sơn La Province	state	21.2277	104.1576	1119400	Tỉnh Sơn La	05
+Tây Ninh Province	Tây Ninh Province	state	11.0801	106.2610	1080700	Tỉnh Tây Ninh	37
+Vĩnh Long Province	Vĩnh Long Province	state	10.0468	106.2947	1028600	Tỉnh Vĩnh Long	49
+Ninh Bình Province	Ninh Bình Province	state	20.2867	106.1000	906900	Tỉnh Ninh Bình	18
+Lạng Sơn Province	Lạng Sơn Province	state	21.8488	106.6141	813978	Tỉnh Lạng Sơn	09
+Tuyên Quang Province	Tuyên Quang Province	state	22.3382	105.0716	730800	Tỉnh Tuyên Quang	07
+Lào Cai Province	Lào Cai Province	state	22.3069	104.1829	637500	Tỉnh Lào Cai	02
+Điện Biên Province	Điện Biên Province	state	21.6547	103.2169	512300	Tỉnh Điện Biên	71
+Lai Châu Province	Lai Châu Province	state	22.2922	103.1799	391200	Tỉnh Lai Châu	01
+Cao Bằng Province	Cao Bằng Province	state	22.7427	106.1061		Tỉnh Cao Bằng	04
+Lâm Đồng Province	Lâm Đồng Province	state	11.6615	108.1335		Tỉnh Lâm Đồng	35
+Đồng Nai	Đồng Nai	state	11.4388	107.1118		Thành phố Đồng Nai	39
