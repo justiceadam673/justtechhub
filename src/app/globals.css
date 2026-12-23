@@ -1,26 +1,113 @@
 @import "tailwindcss";
+@import "../styles/site.css";
+@import "../styles/admin.css";
 
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+  --blue: #2a1bf0;
+  --ink: #0d0b2b;
+  --orange: #ff5a1f;
+  --sky: #dde2ff;
+  --soft: #5b5a78;
+  --line: #d9dbea;
+  --head: #ffffff;
+  --head-on: #0d0b2b;
+  --head-dot: var(--orange);
+  color-scheme: light;
 }
 
-@theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
-}
-
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+html {
+  scroll-behavior: smooth;
 }
 
 body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  margin: 0;
+  background: #fff;
+  color: var(--ink);
+  font-family: var(--font-body), system-ui, sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+
+h1,
+h2,
+h3 {
+  font-family: var(--font-display), system-ui, sans-serif;
+  font-variation-settings: "wdth" 104;
+  font-weight: 780;
+  letter-spacing: -0.025em;
+  text-wrap: balance;
+}
+
+:focus-visible {
+  outline: 3px solid var(--orange);
+  outline-offset: 3px;
+}
+
+.logo {
+  display: block;
+  height: 34px;
+  width: auto;
+  color: inherit;
+}
+
+.logo-mark {
+  fill: var(--mark, currentColor);
+}
+
+.logo-dot {
+  fill: var(--dot, var(--orange));
+  transform-box: fill-box;
+  transform-origin: center bottom;
+}
+
+.button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 52px;
+  padding: 0 26px;
+  border: 0;
+  border-radius: 14px;
+  background: var(--button, var(--blue));
+  color: var(--button-text, #fff);
+  font-weight: 650;
+  cursor: pointer;
+  transition:
+    transform 0.25s cubic-bezier(0.2, 1.6, 0.4, 1),
+    border-radius 0.25s ease;
+}
+
+.button:hover {
+  transform: translateY(-3px);
+  border-radius: 26px;
+}
+
+.button:active {
+  transform: none;
+}
+
+.button:disabled {
+  opacity: 0.6;
+  cursor: wait;
+}
+
+.form-error {
+  color: #b3210a;
+}
+
+.form-ok {
+  color: #11683b;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-delay: 0s !important;
+    transition-duration: 0.01ms !important;
+  }
 }
