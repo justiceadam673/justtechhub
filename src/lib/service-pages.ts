@@ -57,7 +57,7 @@ You add products, change prices and mark things sold out yourself. You don’t n
 - How you deliver, and what it costs in each area
 - What happens when a customer wants to return something
 - Who packs the orders, and who answers when one is late`,
-    prices: ["P5", "F21", "F20", "F22", "I1"],
+    prices: ["P5", "F21", "F20", "F22"],
     questions: [
       ["How do customers pay?", "By card, bank transfer or whatever else the payment company you choose supports. The money goes to your own account with that company, and it never passes through us."],
       ["How many products can I sell?", "The store package includes up to 50 products added for you. You can add more yourself, or pay us to add them in groups of 50."],
