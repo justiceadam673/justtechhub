@@ -66,7 +66,10 @@ export default async function SettingsPage() {
         ) : (
           <p>Live. Clients can pay online, and each payment is marked as paid by itself.</p>
         )}
-        <p>In Paystack, save this as the webhook URL, so a payment is recorded even if the client closes the page too early.</p>
+        <p>
+          If a client closes the page too early, their payment is still found within about an hour, or as soon as you open the project. To have it recorded at
+          once, save this as the webhook URL in Paystack. If another site’s address is already there, leave it, because that site needs it.
+        </p>
         <input readOnly value={WEBHOOK_URL} aria-label="Webhook URL" />
       </section>
 

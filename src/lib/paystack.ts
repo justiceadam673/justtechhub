@@ -7,6 +7,7 @@ import { today } from "./dates";
 import { db, hasDatabase } from "./db";
 import { formatMoney } from "./money";
 import { type Charge, isCheckout, isFromPaystack, judge, keyMode, onlineMethod, type PayMode } from "./paystack-rules";
+import { withinLimit } from "./ratelimit";
 import { SITE_URL } from "./site-url";
 import type { Installment, Project } from "./types";
 
@@ -190,6 +191,32 @@ export async function settle(reference: string): Promise<OnlinePayment | undefin
   });
   if (done.title) after(() => announce(done.row, done.title));
   return done.row;
+}
+
+/**
+ * Asks Paystack about recent tries that aren't recorded as paid, for one project or for all of them. Finds money that
+ * arrived after the client closed the page, so nothing depends on Paystack's messages reaching this site.
+ * Returns whether anything changed. Never throws, because it also runs while pages open.
+ */
+export async function settleUnfinished(projectId?: number): Promise<boolean> {
+  const mode = payMode();
+  if (mode === "off") return false;
+  const sql = await db();
+  const tries = await sql<OnlinePayment[]>`SELECT * FROM online_payments
+    WHERE status IN ('pending', 'failed') AND test = ${mode === "test"} AND created_at > now() - interval '3 days'
+      ${projectId ? sql`AND project_id = ${projectId}` : sql``} ORDER BY id DESC LIMIT 50`;
+  if (!tries.length || !(await withinLimit(`paysweep:${projectId ?? "all"}`, 1, 60))) return false;
+  let changed = false;
+  for (let i = 0; i < tries.length; i += 5) {
+    const results = await Promise.allSettled(tries.slice(i, i + 5).map((t) => settle(t.reference)));
+    for (const [n, r] of results.entries()) {
+      if (r.status === "rejected") console.error("Payment not checked:", r.reason);
+      else if (r.value && r.value.status !== tries[i + n].status) changed = true;
+    }
+    // When Paystack can't be reached, the rest would only wait in vain.
+    if (results.every((r) => r.status === "rejected")) break;
+  }
+  return changed;
 }
 
 /** Tells the company once, when a payment is first recorded. */
