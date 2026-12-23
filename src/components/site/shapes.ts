@@ -141,3 +141,135 @@ export function paymentShape(parts: readonly number[]): Block[] {
   });
   return out;
 }
+
+/** Pictures for the inner pages, one letter per cube: w white, b blue, o orange, s sky, k ink. */
+const PICTURES = {
+  shop: `
+    .oowwoowwoowwoo.
+    .oowwoowwoowwoo.
+    oowwoowwoowwooww
+    oowwoowwoowwooww
+    .wwwwwwwwwwwwww.
+    .wsssssswwbbbww.
+    .wsssssswwbbbww.
+    .wsssssswwbbbww.
+    .wsssssswwbobww.
+    .wwwwwwwwwbbbww.
+    .wwwwwwwwwbbbww.
+    kkkkkkkkkkkkkkkk`,
+  code: `
+    ....ww.......oo..ww....
+    ...www.......oo..www...
+    ..www.......oo....www..
+    .www........oo.....www.
+    www........oo.......www
+    ww.........oo........ww
+    ww........oo.........ww
+    www.......oo........www
+    .www.....oo........www.
+    ..www....oo.......www..
+    ...www..oo.......www...
+    ....ww..oo.......ww....`,
+  path: `
+    ...........oooo.
+    ..........oooooo
+    ..........oooooo
+    ...........oooo.
+    ............ww..
+    .......wwwwwww..
+    .......ww.......
+    ......ssss......
+    ......ssss......
+    .......ww.......
+    ..wwwwwww.......
+    ..ww............
+    .ssss...........
+    .ssss...........`,
+  person: `
+    .....wwwwww.....
+    ....wwwwwwww....
+    ....wwwwwwww....
+    ....wwwwwwww....
+    ....wwwwwwww....
+    .....wwwwww.....
+    ................
+    ....ssswwsss....
+    ..sssssoosssss..
+    .ssssssoossssss.
+    sssssssoosssssss
+    sssssssoosssssss
+    sssssssoosssssss
+    ssssssssssssssss`,
+  page: `
+    wwwwwwwwwww...
+    wwwwwwwwwwww..
+    wwkkkkkkwwwww.
+    wwkkkkkkwwwwww
+    wwwwwwwwwwwwww
+    wwsssssssssoww
+    wwwwwwwwwwwoww
+    wwssssssssssww
+    wwwwwwwwwwwwww
+    wwssssssssssww
+    wwwwwwwwwwwwww
+    wwssssssswwwww
+    wwwwwwwwwwwwww
+    wwwwwwwwwwwwww`,
+  question: `
+    ...wwwwwww...
+    ..wwwwwwwww..
+    .wwww...wwww.
+    .www.....www.
+    .........www.
+    ........wwww.
+    ......wwwww..
+    .....wwwww...
+    .....www.....
+    .....www.....
+    .............
+    .....ooo.....
+    .....ooo.....
+    .....ooo.....`,
+  letter: `
+    wwwwwwwwwwwwwwwwww
+    wswwwwwwwwwwwwwwsw
+    wwswwwwwwwwwwwwsww
+    wwwswwwwwwwwwwswww
+    wwwwswwwwwwwwswwww
+    wwwwwswwwwwwswwwww
+    wwwwwwsoooosswwwww
+    wwwwwwwoooowwwwwww
+    wwwwwwwoooowwwwwww
+    wwwwwwwwwwwwwwwwww
+    wwwwwwwwwwwwwwwwww
+    wwwwwwwwwwwwwwwwww`,
+} as const;
+
+export type Picture = keyof typeof PICTURES;
+
+/** Raises each picture into blocks: colours stand in front of the white, and everything is two cubes deep. */
+export function pictureShape(name: Picture): Block[] {
+  const rows = PICTURES[name].trim().split("\n").map((r) => r.trim());
+  const cols = Math.max(...rows.map((r) => r.length));
+  const colors: Record<string, string> = { w: WHITE, b: BLUE, o: ORANGE, s: SKY, k: INK };
+  // Each letter becomes 2 by 2 cubes, small enough to fly like the shapes on the home page.
+  const cell = Math.min(8.6 / cols, 7.6 / rows.length) / 2;
+  const out: Block[] = [];
+  rows.forEach((row, r) =>
+    [...row].forEach((letter, c) => {
+      const color = colors[letter];
+      if (!color) return;
+      const front = letter === "w" ? 0 : letter === "o" ? 2 : 1;
+      for (let i = 0; i < 4; i++)
+        for (const level of [front - 1, front])
+          out.push({
+            x: (c * 2 + (i % 2) - cols + 0.5) * cell,
+            y: (rows.length - r * 2 - (i >> 1) - 0.5) * cell,
+            z: level * cell,
+            size: cell,
+            color,
+          });
+    }),
+  );
+  return out;
+}

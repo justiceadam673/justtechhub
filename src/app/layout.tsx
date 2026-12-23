@@ -1,16 +1,13 @@
 import type { Metadata, Viewport } from "next";
 import { Anybody, Instrument_Sans } from "next/font/google";
+import { SITE_URL } from "@/lib/site-url";
 import "./globals.css";
 
 const display = Anybody({ variable: "--font-display", subsets: ["latin"], axes: ["wdth"] });
 const body = Instrument_Sans({ variable: "--font-body", subsets: ["latin"] });
 
-const site =
-  process.env.NEXT_PUBLIC_SITE_URL ||
-  (process.env.VERCEL_PROJECT_PRODUCTION_URL ? `https://${process.env.VERCEL_PROJECT_PRODUCTION_URL}` : "http://localhost:3000");
-
 export const metadata: Metadata = {
-  metadataBase: new URL(site),
+  metadataBase: new URL(SITE_URL),
   title: { default: "Justtechhub: bring the problem, leave with the product", template: "%s | Justtechhub" },
   description:
     "Justtechhub is a software engineering company. We find the problem that is costing you, then design and build the website, app or system that ends it.",

@@ -18,13 +18,6 @@
   pointer-events: auto;
 }
 
-.site-head nav {
-  display: flex;
-  align-items: center;
-  gap: clamp(16px, 2.4vw, 36px);
-  font-weight: 600;
-}
-
 .site-head .head-cta {
   padding: 11px 18px;
   border-radius: 12px;
@@ -214,10 +207,6 @@
 }
 
 @media (max-width: 899px) {
-  .site-head nav a:not(.head-cta) {
-    display: none;
-  }
-
   .site-head .logo {
     height: 27px;
   }
@@ -279,12 +268,12 @@
   line-height: 1;
 }
 
-.packages > ul {
+.package-list {
   margin-top: clamp(40px, 6vw, 90px);
   border-top: 2px solid var(--ink);
 }
 
-.packages > ul > li {
+.package-list > li {
   position: relative;
   display: grid;
   grid-template-columns: 1.25fr 1.2fr 0.8fr;
@@ -295,7 +284,7 @@
   transition: color 0.35s ease;
 }
 
-.packages > ul > li::before {
+.package-list > li::before {
   content: "";
   position: absolute;
   inset: -2px calc(-1 * clamp(20px, 4vw, 64px));
@@ -364,23 +353,23 @@
 }
 
 @media (hover: hover) and (min-width: 900px) {
-  .packages > ul > li:hover {
+  .package-list > li:hover {
     color: #fff;
     --button: #fff;
     --button-text: var(--ink);
   }
 
-  .packages > ul > li:hover::before {
+  .package-list > li:hover::before {
     transform: none;
   }
 
-  .packages > ul > li:hover h3 {
+  .package-list > li:hover h3 {
     font-variation-settings: "wdth" 112;
   }
 }
 
 @media (max-width: 899px) {
-  .packages > ul > li {
+  .package-list > li {
     grid-template-columns: 1fr;
   }
 
@@ -579,7 +568,15 @@
   margin-top: 20px;
 }
 
+.founder-links p {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px 28px;
+  margin: 0;
+}
+
 .founder-links a {
+  color: #fff;
   font-weight: 600;
   text-decoration: underline;
   text-decoration-color: var(--orange);
@@ -808,7 +805,7 @@
   color: #fff;
 }
 
-.site-foot p {
+.site-foot > p {
   margin: 26px 0 0 clamp(8px, 2vw, 32px);
   color: #b6b8d8;
 }
@@ -820,6 +817,6 @@
   font-size: 20.5vw;
   line-height: 1.05;
   letter-spacing: -0.02em;
-  font-variation-settings: "wdth" 80, "wght" 760;
+  font-variation-settings: "wdth" 66, "wght" 760;
   cursor: default;
 }

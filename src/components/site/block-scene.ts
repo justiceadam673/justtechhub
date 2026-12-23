@@ -31,7 +31,7 @@ function seeded(seed: number) {
 
 /**
  * One set of blocks that builds everything on the page. `setScene(1.5)` is halfway between the second
- * and third shapes.
+ * and third shapes. Given `opening`, it builds that shape instead and then turns it into the logo.
  */
 export class BlockScene {
   private renderer: THREE.WebGLRenderer;
@@ -63,6 +63,7 @@ export class BlockScene {
   constructor(
     private canvas: HTMLCanvasElement,
     private still: boolean,
+    opening?: Block[],
   ) {
     this.renderer = new THREE.WebGLRenderer({ canvas, alpha: true, antialias: true, powerPreference: "high-performance" });
     this.renderer.toneMapping = THREE.NoToneMapping;
@@ -77,8 +78,11 @@ export class BlockScene {
     rim.position.set(7, -3, -4);
     this.scene.add(key, rim, this.group);
 
-    const shapes = [markShape(), websiteShape(), phoneShape(), chartShape(), paymentShape([70, 30])];
-    const alt = paymentShape([50, 30, 20]);
+    const shapes = opening
+      ? [opening, markShape()]
+      : [markShape(), websiteShape(), phoneShape(), chartShape(), paymentShape([70, 30])];
+    const end = shapes.length - 1;
+    const alt = opening ? shapes[end] : paymentShape([50, 30, 20]);
     this.count = Math.max(...shapes.map((s) => s.length), alt.length) + 40;
     const n = this.count;
     const random = seeded(7);
@@ -97,7 +101,7 @@ export class BlockScene {
     this.targets = shapes.map((s) => this.toTarget(s, random));
     // Both plans keep the same block order, so switching slides blocks across instead of shuffling them.
     const order = seeded(99);
-    this.targets[4] = this.toTarget(shapes[4], order);
+    this.targets[end] = this.toTarget(shapes[end], order);
     this.altPayment = this.toTarget(alt, seeded(99));
 
     const geometry = new RoundedBoxGeometry(1, 1, 1, 2, 0.12);
