@@ -51,6 +51,19 @@ Everyone gets their own day, tasks, projects, hours, time off, expenses, the sta
 - Removing someone's access signs them out at once. Their history stays and their open work becomes unassigned.
 - Every page and action must start with `requireUser()`, with the areas it needs. Without areas, any employee gets in.
 
+## How email alerts work
+
+Each new enquiry, application and website message is emailed to the address under **Settings, Email alerts**, or to `ADMIN_EMAIL` until one is saved there. Replying to the email writes to the client.
+
+1. Open a free account at [resend.com](https://resend.com/signup) with the email address that should get the alerts.
+2. In Resend, open **API Keys** and create one with **Sending access**.
+3. In Vercel, add it as `RESEND_API_KEY` for Production, then redeploy.
+4. Under **Settings, Email alerts**, press **Save and send a test**.
+
+- Until the company has its own domain, Resend only delivers to the address its account was opened with. Once a domain is verified there, set `ALERT_FROM` to an address on it and alerts can go anywhere.
+- The free plan sends up to 100 emails a day.
+- An alert that fails is tried once more. The enquiry is saved either way, and the reason shows under **Settings**.
+
 ## How applying and signing work
 
 1. A client applies at `/apply`. The application arrives under **Leads**.

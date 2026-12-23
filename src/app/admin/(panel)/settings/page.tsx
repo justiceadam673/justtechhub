@@ -1,16 +1,17 @@
 import type { Metadata } from "next";
 import { ActionForm } from "@/components/ActionForm";
 import { Field, PageTitle } from "@/components/admin/ui";
+import { canSendAlerts, getAlertAddress, getAlertProblem } from "@/lib/alerts";
 import { requireUser } from "@/lib/auth";
 import { getSettings } from "@/lib/data";
 import { CURRENCIES } from "@/lib/money";
-import { saveSettings } from "../../actions";
+import { saveAlerts, saveSettings } from "../../actions";
 
 export const metadata: Metadata = { title: "Settings" };
 
 export default async function SettingsPage() {
   await requireUser("company");
-  const s = await getSettings();
+  const [s, address, problem] = await Promise.all([getSettings(), getAlertAddress(), getAlertProblem()]);
   return (
     <>
       <PageTitle title="Settings" sub="Details of the company." />
@@ -42,6 +43,24 @@ export default async function SettingsPage() {
             <textarea name="bank_details" rows={3} defaultValue={s.bank_details} maxLength={600} />
           </Field>
         </div>
+      </ActionForm>
+
+      <h2>Email alerts</h2>
+      {!canSendAlerts() ? (
+        <p className="notice">
+          Alerts are off. To turn them on, open a free account at{" "}
+          <a href="https://resend.com/signup" target="_blank" rel="noreferrer">
+            resend.com
+          </a>
+          , create a key, add it in Vercel as RESEND_API_KEY and redeploy.
+        </p>
+      ) : (
+        problem && <p className="notice">The last alert didn’t go out. {problem}</p>
+      )}
+      <ActionForm action={saveAlerts} submit="Save and send a test" pendingLabel="Sending…" className="card">
+        <Field label="Send alerts to" hint="You get an email here for each new enquiry, application and message from the website.">
+          <input name="alert_email" type="email" defaultValue={address} required maxLength={200} />
+        </Field>
       </ActionForm>
     </>
   );
