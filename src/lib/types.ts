@@ -1,0 +1,104 @@
+import type { PlanId } from "./plans";
+
+export const STAGES = ["new", "contacted", "proposal", "won", "lost"] as const;
+export type Stage = (typeof STAGES)[number];
+export const STAGE_LABEL: Record<Stage, string> = {
+  new: "New",
+  contacted: "In conversation",
+  proposal: "Proposal sent",
+  won: "Won",
+  lost: "Lost",
+};
+
+export const SOURCES = ["Website", "Referral", "WhatsApp", "Social media", "Outreach", "Event", "Other"] as const;
+export const METHODS = ["Bank transfer", "Card", "Cash", "Other"] as const;
+
+export const PROJECT_STATUSES = ["awaiting_payment", "in_progress", "completed", "cancelled"] as const;
+export type ProjectStatus = (typeof PROJECT_STATUSES)[number];
+export const PROJECT_STATUS_LABEL: Record<ProjectStatus, string> = {
+  awaiting_payment: "Waiting for first payment",
+  in_progress: "In progress",
+  completed: "Completed",
+  cancelled: "Cancelled",
+};
+
+export interface Package {
+  id: number;
+  name: string;
+  tagline: string;
+  price_minor: number | null;
+  price_from: boolean;
+  features: string;
+  delivery: string;
+  published: boolean;
+  is_placeholder: boolean;
+  sort: number;
+}
+
+export interface Lead {
+  id: number;
+  name: string;
+  business: string;
+  email: string;
+  phone: string;
+  source: string;
+  package_id: number | null;
+  problem: string;
+  budget: string;
+  value_minor: number | null;
+  stage: Stage;
+  next_follow_up: string | null;
+  client_id: number | null;
+  created_at: Date;
+}
+
+export interface Client {
+  id: number;
+  name: string;
+  business: string;
+  email: string;
+  phone: string;
+  notes: string;
+  created_at: Date;
+}
+
+export interface Project {
+  id: number;
+  client_id: number;
+  package_id: number | null;
+  title: string;
+  summary: string;
+  price_minor: number;
+  plan: PlanId;
+  status: ProjectStatus;
+  deadline: string | null;
+  created_at: Date;
+}
+
+export interface Installment {
+  id: number;
+  project_id: number;
+  seq: number;
+  label: string;
+  percent: number;
+  amount_minor: number;
+  due_date: string | null;
+  paid_minor: number;
+}
+
+export interface Payment {
+  id: number;
+  installment_id: number;
+  amount_minor: number;
+  paid_on: string;
+  method: string;
+  reference: string;
+}
+
+export interface Settings {
+  company_name: string;
+  email: string;
+  phone: string;
+  whatsapp: string;
+  currency: string;
+}

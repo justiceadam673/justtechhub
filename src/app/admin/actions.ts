@@ -1,0 +1,400 @@
+"use server";
+
+import { revalidatePath } from "next/cache";
+import { redirect } from "next/navigation";
+import { z } from "zod";
+import type { ActionResult } from "@/components/ActionForm";
+import { endSession, ensureOwner, hashPassword, requireUser, startSession, verifyPassword } from "@/lib/auth";
+import { formatDate, today } from "@/lib/dates";
+import { db, hasDatabase } from "@/lib/db";
+import { CURRENCIES, formatMoney, parseMoney } from "@/lib/money";
+import { PLANS, PLAN_IDS, type PlanId, splitPrice } from "@/lib/plans";
+import { clientIp, withinLimit } from "@/lib/ratelimit";
+import { getSettings } from "@/lib/data";
+import { METHODS, PROJECT_STATUSES, SOURCES, STAGES, STAGE_LABEL, type Project } from "@/lib/types";
+
+/* ------------------------------------------------------------- field types */
+
+const text = (max: number) => z.string().trim().max(max, `Keep this under ${max} characters.`).default("");
+const required = (label: string, max = 200) => z.string().trim().min(1, `${label} is needed.`).max(max);
+const email = z.union([z.literal(""), z.email("That email address doesn’t look right.").max(200)]).default("");
+const day = z.iso.date("Enter a valid date.");
+const optionalDay = z.union([z.literal("").transform(() => null), day]).default(null);
+const optionalId = z
+  .union([z.literal("").transform(() => null), z.coerce.number().int().positive()])
+  .default(null);
+const money = z.string().transform((v, ctx) => {
+  const amount = parseMoney(v);
+  if (amount === null || amount === 0) {
+    ctx.addIssue({ code: "custom", message: "Enter an amount such as 1,500,000." });
+    return z.NEVER;
+  }
+  return amount;
+});
+const optionalMoney = z.union([z.literal("").transform(() => null), money]).default(null);
+const checkbox = z.literal("on").optional().transform(Boolean);
+
+function read<T extends z.ZodType>(schema: T, data: FormData): { value: z.output<T>; error?: never } | { error: string; value?: never } {
+  const parsed = schema.safeParse(Object.fromEntries(data));
+  return parsed.success ? { value: parsed.data } : { error: parsed.error.issues[0].message };
+}
+
+const refresh = () => revalidatePath("/", "layout");
+
+/* ---------------------------------------------------------------- sign in */
+
+export async function signIn(_: ActionResult, data: FormData): Promise<ActionResult> {
+  if (!hasDatabase()) return { error: "No database is connected yet, so nobody can sign in." };
+  if (!(await withinLimit(`signin:${await clientIp()}`, 8, 900)))
+    return { error: "Too many attempts. Please wait 15 minutes." };
+
+  await ensureOwner();
+  const sql = await db();
+  const address = String(data.get("email") ?? "").trim().toLowerCase();
+  const [user] = await sql`SELECT id, password_hash FROM users WHERE email = ${address}`;
+  // Checking a password either way keeps the response time the same for unknown addresses.
+  const stored = user?.password_hash ?? (await hashPassword("no such account"));
+  const valid = await verifyPassword(String(data.get("password") ?? ""), stored);
+  if (!user || !valid) return { error: "That email and password don’t match." };
+
+  await startSession(user.id);
+  redirect("/admin");
+}
+
+export async function signOut() {
+  await endSession();
+  redirect("/admin/login");
+}
+
+export async function changePassword(_: ActionResult, data: FormData): Promise<ActionResult> {
+  const user = await requireUser();
+  if (!(await withinLimit(`password:${user.id}`, 8, 900))) return { error: "Too many attempts. Please wait 15 minutes." };
+  const next = String(data.get("next") ?? "");
+  if (next.length < 10) return { error: "Use at least 10 characters for the new password." };
+  const sql = await db();
+  const [row] = await sql`SELECT password_hash FROM users WHERE id = ${user.id}`;
+  if (!(await verifyPassword(String(data.get("current") ?? ""), row.password_hash)))
+    return { error: "The current password isn’t right." };
+  await sql`UPDATE users SET password_hash = ${await hashPassword(next)} WHERE id = ${user.id}`;
+  await sql`DELETE FROM sessions WHERE user_id = ${user.id}`;
+  await startSession(user.id);
+  return { ok: "Password changed. Other devices have been signed out." };
+}
+
+/* ------------------------------------------------------------------ leads */
+
+const leadFields = z
+  .object({
+    name: required("A name"),
+    business: text(200),
+    email,
+    phone: text(40),
+    source: z.enum(SOURCES),
+    package_id: optionalId,
+    problem: text(4000),
+    budget: text(120),
+    value_minor: optionalMoney,
+    next_follow_up: optionalDay,
+  })
+  .strip();
+
+export async function createLead(_: ActionResult, data: FormData): Promise<ActionResult> {
+  await requireUser();
+  const { value, error } = read(leadFields, data);
+  if (error !== undefined) return { error };
+  const sql = await db();
+  const [lead] = await sql`INSERT INTO leads ${sql(value)} RETURNING id`;
+  refresh();
+  redirect(`/admin/leads/${lead.id}`);
+}
+
+export async function updateLead(id: number, _: ActionResult, data: FormData): Promise<ActionResult> {
+  await requireUser();
+  const { value, error } = read(leadFields, data);
+  if (error !== undefined) return { error };
+  const sql = await db();
+  await sql`UPDATE leads SET ${sql(value)} WHERE id = ${id}`;
+  refresh();
+  return { ok: "Saved." };
+}
+
+export async function setStage(id: number, data: FormData) {
+  await requireUser();
+  const stage = z.enum(STAGES).parse(data.get("stage"));
+  const sql = await db();
+  const [before] = await sql`SELECT stage FROM leads WHERE id = ${id}`;
+  if (!before || before.stage === stage) return;
+  await sql.begin(async (tx) => {
+    await tx`UPDATE leads SET stage = ${stage},
+      next_follow_up = CASE WHEN ${stage} IN ('won', 'lost') THEN NULL ELSE next_follow_up END WHERE id = ${id}`;
+    await tx`INSERT INTO lead_notes (lead_id, body) VALUES (${id}, ${`Moved to ${STAGE_LABEL[stage]}.`})`;
+  });
+  refresh();
+}
+
+export async function addNote(id: number, _: ActionResult, data: FormData): Promise<ActionResult> {
+  await requireUser();
+  const { value, error } = read(z.object({ body: required("A note", 4000), next_follow_up: optionalDay }), data);
+  if (error !== undefined) return { error };
+  const sql = await db();
+  await sql`INSERT INTO lead_notes (lead_id, body) VALUES (${id}, ${value.body})`;
+  if (value.next_follow_up) await sql`UPDATE leads SET next_follow_up = ${value.next_follow_up} WHERE id = ${id}`;
+  refresh();
+  return { ok: "Note added." };
+}
+
+/** Marks a lead as won, creates its client if it has none, and moves on to setting up the project. */
+export async function winLead(id: number) {
+  await requireUser();
+  const sql = await db();
+  const clientId = await sql.begin(async (tx) => {
+    const [lead] = await tx`SELECT * FROM leads WHERE id = ${id} FOR UPDATE`;
+    if (!lead) return null;
+    let client: number | null = lead.client_id;
+    if (!client) {
+      const [known] = lead.email ? await tx`SELECT id FROM clients WHERE lower(email) = lower(${lead.email}) LIMIT 1` : [];
+      const [row] = known
+        ? [known]
+        : await tx`INSERT INTO clients (name, business, email, phone)
+            VALUES (${lead.name}, ${lead.business}, ${lead.email}, ${lead.phone}) RETURNING id`;
+      client = row.id as number;
+      await tx`INSERT INTO lead_notes (lead_id, body) VALUES (${id}, 'Won. Added to clients.')`;
+    }
+    await tx`UPDATE leads SET stage = 'won', client_id = ${client}, next_follow_up = NULL WHERE id = ${id}`;
+    return client;
+  });
+  refresh();
+  redirect(clientId ? `/admin/projects/new?client=${clientId}&lead=${id}` : "/admin/leads");
+}
+
+export async function deleteLead(id: number): Promise<ActionResult> {
+  await requireUser();
+  const sql = await db();
+  await sql`DELETE FROM leads WHERE id = ${id}`;
+  refresh();
+  redirect("/admin/leads");
+}
+
+/* ---------------------------------------------------------------- clients */
+
+const clientFields = z
+  .object({ name: required("A name"), business: text(200), email, phone: text(40), notes: text(4000) })
+  .strip();
+
+export async function createClient(_: ActionResult, data: FormData): Promise<ActionResult> {
+  await requireUser();
+  const { value, error } = read(clientFields, data);
+  if (error !== undefined) return { error };
+  const sql = await db();
+  const [client] = await sql`INSERT INTO clients ${sql(value)} RETURNING id`;
+  refresh();
+  redirect(`/admin/clients/${client.id}`);
+}
+
+export async function updateClient(id: number, _: ActionResult, data: FormData): Promise<ActionResult> {
+  await requireUser();
+  const { value, error } = read(clientFields, data);
+  if (error !== undefined) return { error };
+  const sql = await db();
+  await sql`UPDATE clients SET ${sql(value)} WHERE id = ${id}`;
+  refresh();
+  return { ok: "Saved." };
+}
+
+/* --------------------------------------------------------------- projects */
+
+const projectFields = z
+  .object({
+    title: required("A project name"),
+    package_id: optionalId,
+    price_minor: money,
+    plan: z.enum(PLAN_IDS as [PlanId, ...PlanId[]]),
+    deadline: optionalDay,
+    summary: text(8000),
+  })
+  .strip();
+
+export async function createProject(_: ActionResult, data: FormData): Promise<ActionResult> {
+  await requireUser();
+  const { value, error } = read(
+    projectFields.extend({ client_id: z.coerce.number("Choose a client.").int().positive("Choose a client."), first_due: day }),
+    data,
+  );
+  if (error !== undefined) return { error };
+  const { first_due, ...project } = value;
+  const sql = await db();
+  const id = await sql.begin(async (tx) => {
+    const [row] = await tx`INSERT INTO projects ${tx(project)} RETURNING id`;
+    const amounts = splitPrice(project.price_minor, project.plan);
+    for (const [i, part] of PLANS[project.plan].parts.entries()) {
+      await tx`INSERT INTO installments (project_id, seq, label, percent, amount_minor, due_date)
+        VALUES (${row.id}, ${i + 1}, ${part.label}, ${part.percent}, ${amounts[i]}, ${i === 0 ? first_due : null})`;
+    }
+    return row.id as number;
+  });
+  refresh();
+  redirect(`/admin/projects/${id}`);
+}
+
+/** Changing the price re-splits it. An instalment can never drop below what has been paid on it. */
+export async function updateProject(id: number, _: ActionResult, data: FormData): Promise<ActionResult> {
+  await requireUser();
+  const { value, error } = read(projectFields, data);
+  if (error !== undefined) return { error };
+  const { currency } = await getSettings();
+  const sql = await db();
+  const problem = await sql.begin(async (tx) => {
+    const [before] = await tx<Project[]>`SELECT * FROM projects WHERE id = ${id} FOR UPDATE`;
+    if (!before) return "This project no longer exists.";
+    const parts = await tx<{ id: number; label: string; due_date: string | null; paid: number }[]>`
+      SELECT i.id, i.label, i.due_date, coalesce((SELECT sum(amount_minor) FROM payments WHERE installment_id = i.id), 0)::bigint AS paid
+      FROM installments i WHERE project_id = ${id} ORDER BY seq`;
+    const amounts = splitPrice(value.price_minor, value.plan);
+
+    if (value.plan !== before.plan) {
+      if (parts.some((p) => p.paid > 0)) return "The payment plan can’t change once a payment has been recorded.";
+      await tx`DELETE FROM installments WHERE project_id = ${id}`;
+      for (const [i, part] of PLANS[value.plan].parts.entries()) {
+        await tx`INSERT INTO installments (project_id, seq, label, percent, amount_minor, due_date)
+          VALUES (${id}, ${i + 1}, ${part.label}, ${part.percent}, ${amounts[i]}, ${i === 0 ? parts[0].due_date : null})`;
+      }
+    } else {
+      for (const [i, part] of parts.entries()) {
+        if (part.paid > amounts[i])
+          return `“${part.label}” would be ${formatMoney(amounts[i], currency)}, but ${formatMoney(part.paid, currency)} has already been paid on it.`;
+        await tx`UPDATE installments SET amount_minor = ${amounts[i]} WHERE id = ${part.id}`;
+      }
+    }
+    await tx`UPDATE projects SET ${tx(value)} WHERE id = ${id}`;
+    return null;
+  });
+  if (problem) return { error: problem };
+  refresh();
+  return { ok: "Saved." };
+}
+
+/** Work can only start once the first payment has arrived in full. Finishing makes the last payment due. */
+export async function setProjectStatus(id: number, status: string): Promise<ActionResult> {
+  await requireUser();
+  const next = z.enum(PROJECT_STATUSES).parse(status);
+  const sql = await db();
+  const problem = await sql.begin(async (tx) => {
+    const [project] = await tx<Project[]>`SELECT * FROM projects WHERE id = ${id} FOR UPDATE`;
+    if (!project) return "This project no longer exists.";
+    if (next === "in_progress" || next === "completed") {
+      const [first] = await tx`SELECT amount_minor <= coalesce((SELECT sum(amount_minor) FROM payments WHERE installment_id = i.id), 0) AS paid
+        FROM installments i WHERE project_id = ${id} AND seq = 1`;
+      if (!first.paid) return "Work can’t start until the first payment is in.";
+    }
+    await tx`UPDATE projects SET status = ${next} WHERE id = ${id}`;
+    if (next === "completed")
+      await tx`UPDATE installments SET due_date = ${today()} WHERE project_id = ${id} AND due_date IS NULL`;
+    return null;
+  });
+  if (problem) return { error: problem };
+  refresh();
+  return { ok: "Updated." };
+}
+
+/* --------------------------------------------------------------- payments */
+
+export async function setDueDate(installmentId: number, _: ActionResult, data: FormData): Promise<ActionResult> {
+  await requireUser();
+  const { value, error } = read(z.object({ due_date: optionalDay }), data);
+  if (error !== undefined) return { error };
+  const sql = await db();
+  await sql`UPDATE installments SET due_date = ${value.due_date} WHERE id = ${installmentId}`;
+  refresh();
+  return { ok: value.due_date ? `Due ${formatDate(value.due_date)}.` : "Due date removed." };
+}
+
+export async function recordPayment(installmentId: number, _: ActionResult, data: FormData): Promise<ActionResult> {
+  await requireUser();
+  const { value, error } = read(
+    z.object({ amount_minor: money, paid_on: day, method: z.enum(METHODS), reference: text(200) }),
+    data,
+  );
+  if (error !== undefined) return { error };
+  if (value.paid_on > today()) return { error: "The payment date can’t be in the future." };
+  const { currency } = await getSettings();
+  const sql = await db();
+  const problem = await sql.begin(async (tx) => {
+    // Locking the project stops two payments recorded together from passing the amount owed.
+    const [row] = await tx`SELECT i.amount_minor, p.status FROM installments i JOIN projects p ON p.id = i.project_id
+      WHERE i.id = ${installmentId} FOR UPDATE OF p`;
+    if (!row) return "This instalment no longer exists.";
+    if (row.status === "cancelled") return "This project is cancelled. Reopen it before recording a payment.";
+    const [{ paid }] = await tx`SELECT coalesce(sum(amount_minor), 0)::bigint AS paid FROM payments WHERE installment_id = ${installmentId}`;
+    const left = row.amount_minor - paid;
+    if (value.amount_minor > left)
+      return left > 0 ? `Only ${formatMoney(left, currency)} is left on this payment.` : "This payment is already complete.";
+    await tx`INSERT INTO payments ${tx({ installment_id: installmentId, ...value })}`;
+    return null;
+  });
+  if (problem) return { error: problem };
+  refresh();
+  return { ok: "Payment recorded." };
+}
+
+export async function removePayment(id: number): Promise<ActionResult> {
+  await requireUser();
+  const sql = await db();
+  await sql`DELETE FROM payments WHERE id = ${id}`;
+  refresh();
+  return { ok: "Payment removed." };
+}
+
+/* --------------------------------------------------- packages and settings */
+
+const packageFields = z
+  .object({
+    name: required("A package name", 60),
+    tagline: text(240),
+    price_minor: optionalMoney,
+    price_from: checkbox,
+    features: text(2000),
+    delivery: text(80),
+    published: checkbox,
+    is_placeholder: checkbox,
+    sort: z.coerce.number("Position must be a number.").int().min(0).max(999),
+  })
+  .strip();
+
+export async function savePackage(id: number | null, _: ActionResult, data: FormData): Promise<ActionResult> {
+  await requireUser();
+  const { value, error } = read(packageFields, data);
+  if (error !== undefined) return { error };
+  const sql = await db();
+  if (id) await sql`UPDATE packages SET ${sql(value)} WHERE id = ${id}`;
+  else await sql`INSERT INTO packages ${sql(value)}`;
+  refresh();
+  return { ok: id ? "Saved. The website is up to date." : "Package added." };
+}
+
+export async function deletePackage(id: number): Promise<ActionResult> {
+  await requireUser();
+  const sql = await db();
+  await sql`DELETE FROM packages WHERE id = ${id}`;
+  refresh();
+  return { ok: "Package deleted." };
+}
+
+export async function saveSettings(_: ActionResult, data: FormData): Promise<ActionResult> {
+  await requireUser();
+  const { value, error } = read(
+    z.object({ company_name: required("A company name", 120), email, phone: text(40), whatsapp: text(40), currency: z.enum(CURRENCIES) }),
+    data,
+  );
+  if (error !== undefined) return { error };
+  const sql = await db();
+  const { currency } = await getSettings();
+  if (value.currency !== currency) {
+    const [{ n }] = await sql`SELECT count(*) AS n FROM projects`;
+    if (n > 0) return { error: "The currency can’t change once there are projects, because their prices would be wrong." };
+  }
+  for (const [key, setting] of Object.entries(value)) {
+    await sql`INSERT INTO settings (key, value) VALUES (${key}, ${setting}) ON CONFLICT (key) DO UPDATE SET value = excluded.value`;
+  }
+  refresh();
+  return { ok: "Saved." };
+}

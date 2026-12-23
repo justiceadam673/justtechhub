@@ -1,36 +1,48 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Justtechhub
 
-## Getting Started
+The company website and the private office behind it, in one Next.js app.
 
-First, run the development server:
+- **Website** (`/`): 3D scroll story, packages, payment plans and an enquiry form.
+- **Admin** (`/admin`): leads, clients, projects, payments, packages and settings.
+
+## Put it online
+
+1. In the Vercel project, open **Storage**, create a **Neon** Postgres database and connect it. This sets `DATABASE_URL`.
+2. Under **Settings, Environment Variables**, add `ADMIN_EMAIL` and `ADMIN_PASSWORD` (at least 10 characters).
+3. Redeploy, then sign in at `/admin`. Tables and placeholder packages are created on the first visit.
+4. Enter the real packages under **Packages** and the contact details under **Settings**.
+
+Until a database is connected, the website shows the placeholder packages and the enquiry form says it isn't switched on.
+
+Preview deployments use whichever database their environment variables point to. Give previews their own Neon branch if test data should stay out of the live one.
+
+## Run it locally
+
+Needs Node 22.18 or newer and a Postgres database.
 
 ```bash
+npm install
+cp .env.example .env   # fill in the values
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+`npm test` checks the payment sums, `npm run typecheck` the types and `npm run lint` the style.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## How payments work
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+A project uses the 70/30 or the 50/30/20 plan. Its price is split into instalments that always add up exactly.
 
-## Learn More
+- Work can't start until the first instalment is fully paid.
+- Marking a project as done makes every instalment without a due date due that day.
+- The price can change later, but no instalment can fall below what has already been paid on it.
+- The plan can't change once a payment is recorded, and the currency can't change once there are projects.
 
-To learn more about Next.js, take a look at the following resources:
+## Where things are
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+| Path | What it holds |
+| --- | --- |
+| `src/components/site/block-scene.ts` | The 3D scene |
+| `src/components/site/shapes.ts` | The shapes the blocks build |
+| `src/lib/brand.ts`, `public/brand/` | The logo |
+| `src/lib/db.ts` | Database tables |
+| `src/app/admin/actions.ts` | Everything the admin can change |

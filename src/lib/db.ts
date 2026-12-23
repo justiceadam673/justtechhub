@@ -1,0 +1,158 @@
+import "server-only";
+import postgres from "postgres";
+import { PLACEHOLDER_PACKAGES } from "./defaults";
+
+const SCHEMA_VERSION = "1";
+const SCHEMA = `
+CREATE TABLE IF NOT EXISTS settings (key TEXT PRIMARY KEY, value TEXT NOT NULL);
+CREATE TABLE IF NOT EXISTS users (
+  id INTEGER GENERATED ALWAYS AS IDENTITY PRIMARY KEY,
+  email TEXT NOT NULL UNIQUE,
+  password_hash TEXT NOT NULL,
+  created_at TIMESTAMPTZ NOT NULL DEFAULT now()
+);
+CREATE TABLE IF NOT EXISTS sessions (
+  token_hash TEXT PRIMARY KEY,
+  user_id INTEGER NOT NULL REFERENCES users(id) ON DELETE CASCADE,
+  expires_at TIMESTAMPTZ NOT NULL
+);
+CREATE TABLE IF NOT EXISTS rate_limits (key TEXT PRIMARY KEY, count INTEGER NOT NULL, reset_at TIMESTAMPTZ NOT NULL);
+CREATE TABLE IF NOT EXISTS packages (
+  id INTEGER GENERATED ALWAYS AS IDENTITY PRIMARY KEY,
+  name TEXT NOT NULL,
+  tagline TEXT NOT NULL DEFAULT '',
+  price_minor BIGINT CHECK (price_minor >= 0),
+  price_from BOOLEAN NOT NULL DEFAULT false,
+  features TEXT NOT NULL DEFAULT '',
+  delivery TEXT NOT NULL DEFAULT '',
+  published BOOLEAN NOT NULL DEFAULT true,
+  is_placeholder BOOLEAN NOT NULL DEFAULT false,
+  sort INTEGER NOT NULL DEFAULT 0
+);
+CREATE TABLE IF NOT EXISTS clients (
+  id INTEGER GENERATED ALWAYS AS IDENTITY PRIMARY KEY,
+  name TEXT NOT NULL,
+  business TEXT NOT NULL DEFAULT '',
+  email TEXT NOT NULL DEFAULT '',
+  phone TEXT NOT NULL DEFAULT '',
+  notes TEXT NOT NULL DEFAULT '',
+  created_at TIMESTAMPTZ NOT NULL DEFAULT now()
+);
+CREATE TABLE IF NOT EXISTS leads (
+  id INTEGER GENERATED ALWAYS AS IDENTITY PRIMARY KEY,
+  name TEXT NOT NULL,
+  business TEXT NOT NULL DEFAULT '',
+  email TEXT NOT NULL DEFAULT '',
+  phone TEXT NOT NULL DEFAULT '',
+  source TEXT NOT NULL DEFAULT 'Other',
+  package_id INTEGER REFERENCES packages(id) ON DELETE SET NULL,
+  problem TEXT NOT NULL DEFAULT '',
+  budget TEXT NOT NULL DEFAULT '',
+  value_minor BIGINT CHECK (value_minor >= 0),
+  stage TEXT NOT NULL DEFAULT 'new' CHECK (stage IN ('new','contacted','proposal','won','lost')),
+  next_follow_up DATE,
+  client_id INTEGER REFERENCES clients(id) ON DELETE SET NULL,
+  created_at TIMESTAMPTZ NOT NULL DEFAULT now()
+);
+CREATE INDEX IF NOT EXISTS leads_stage ON leads(stage);
+CREATE TABLE IF NOT EXISTS lead_notes (
+  id INTEGER GENERATED ALWAYS AS IDENTITY PRIMARY KEY,
+  lead_id INTEGER NOT NULL REFERENCES leads(id) ON DELETE CASCADE,
+  body TEXT NOT NULL,
+  created_at TIMESTAMPTZ NOT NULL DEFAULT now()
+);
+CREATE INDEX IF NOT EXISTS lead_notes_lead ON lead_notes(lead_id);
+CREATE TABLE IF NOT EXISTS projects (
+  id INTEGER GENERATED ALWAYS AS IDENTITY PRIMARY KEY,
+  client_id INTEGER NOT NULL REFERENCES clients(id),
+  package_id INTEGER REFERENCES packages(id) ON DELETE SET NULL,
+  title TEXT NOT NULL,
+  summary TEXT NOT NULL DEFAULT '',
+  price_minor BIGINT NOT NULL CHECK (price_minor > 0),
+  plan TEXT NOT NULL CHECK (plan IN ('70_30','50_30_20')),
+  status TEXT NOT NULL DEFAULT 'awaiting_payment' CHECK (status IN ('awaiting_payment','in_progress','completed','cancelled')),
+  deadline DATE,
+  created_at TIMESTAMPTZ NOT NULL DEFAULT now()
+);
+CREATE INDEX IF NOT EXISTS projects_client ON projects(client_id);
+CREATE TABLE IF NOT EXISTS installments (
+  id INTEGER GENERATED ALWAYS AS IDENTITY PRIMARY KEY,
+  project_id INTEGER NOT NULL REFERENCES projects(id) ON DELETE CASCADE,
+  seq INTEGER NOT NULL,
+  label TEXT NOT NULL,
+  percent INTEGER NOT NULL,
+  amount_minor BIGINT NOT NULL,
+  due_date DATE,
+  UNIQUE (project_id, seq)
+);
+CREATE TABLE IF NOT EXISTS payments (
+  id INTEGER GENERATED ALWAYS AS IDENTITY PRIMARY KEY,
+  installment_id INTEGER NOT NULL REFERENCES installments(id),
+  amount_minor BIGINT NOT NULL CHECK (amount_minor > 0),
+  paid_on DATE NOT NULL,
+  method TEXT NOT NULL DEFAULT 'Bank transfer',
+  reference TEXT NOT NULL DEFAULT '',
+  created_at TIMESTAMPTZ NOT NULL DEFAULT now()
+);
+CREATE INDEX IF NOT EXISTS payments_installment ON payments(installment_id);
+`;
+
+function connect(url: string) {
+  const local = /@(localhost|127\.0\.0\.1)[:/]/.test(url) || /sslmode=disable/.test(url);
+  return postgres(url, {
+    max: process.env.VERCEL ? 3 : 10,
+    idle_timeout: 20,
+    connect_timeout: 15,
+    prepare: false, // works with connection poolers such as Neon's
+    ssl: local ? false : "require",
+    onnotice: () => {},
+    types: {
+      bigint: { to: 20, from: [20], serialize: (x: number) => String(x), parse: (x: string) => Number(x) },
+      day: { to: 1082, from: [1082], serialize: (x: string) => x, parse: (x: string) => x },
+    },
+  });
+}
+
+export type Sql = ReturnType<typeof connect>;
+
+declare global {
+  var __jthDb: { sql: Sql; ready: Promise<void> | null } | undefined;
+}
+
+export const hasDatabase = () => Boolean(process.env.DATABASE_URL);
+
+/** Creates the tables and starter packages once. The lock keeps servers that start together from clashing. */
+async function migrate(sql: Sql) {
+  const [table] = await sql`SELECT to_regclass('settings') AS name`;
+  if (table.name) {
+    const [row] = await sql`SELECT value FROM settings WHERE key = '_schema'`;
+    if (row?.value === SCHEMA_VERSION) return;
+  }
+  await sql.begin(async (tx) => {
+    await tx`SELECT pg_advisory_xact_lock(74726801)`;
+    await tx.unsafe(SCHEMA);
+    const seeded = await tx`INSERT INTO settings (key, value) VALUES ('_seeded', '1') ON CONFLICT DO NOTHING RETURNING key`;
+    if (seeded.length) {
+      for (const p of PLACEHOLDER_PACKAGES) {
+        await tx`INSERT INTO packages (name, tagline, price_minor, price_from, features, delivery, is_placeholder, sort)
+          VALUES (${p.name}, ${p.tagline}, ${p.price_minor}, ${p.price_from}, ${p.features}, ${p.delivery}, true, ${p.sort})`;
+      }
+    }
+    await tx`INSERT INTO settings (key, value) VALUES ('_schema', ${SCHEMA_VERSION})
+      ON CONFLICT (key) DO UPDATE SET value = excluded.value`;
+  });
+}
+
+export async function db(): Promise<Sql> {
+  const url = process.env.DATABASE_URL;
+  if (!url) throw new Error("DATABASE_URL is not set. See README.md for how to connect a Postgres database.");
+  const state = (globalThis.__jthDb ??= { sql: connect(url), ready: null });
+  state.ready ??= migrate(state.sql);
+  try {
+    await state.ready;
+  } catch (error) {
+    state.ready = null; // try again on the next request
+    throw error;
+  }
+  return state.sql;
+}
