@@ -37,6 +37,14 @@ A project uses the 70/30 or the 50/30/20 plan. Its price is split into instalmen
 - The price can change later, but no instalment can fall below what has already been paid on it.
 - The plan can't change once a payment is recorded, and the currency can't change once there are projects.
 
+## How Find clients works
+
+It searches OpenStreetMap for businesses of one kind around a town and puts those with no website and a way to reach them first. Each search is kept for 7 days, so repeating it doesn't call the map service again.
+
+Two map services are tried in turn, because each goes down now and then: [Private.coffee](https://overpass.private.coffee) and [VK Maps](https://maps.vk.com/osm/tools/overpass/). Both are free for any project. The better-known overpass-api.de doesn't allow commercial use. They receive only the town and the kind of business. To use one server of your own choice instead, set `OVERPASS_URL`.
+
+Map entries are written by volunteers, so check that a business really has no website before you say so.
+
 ## Where things are
 
 | Path | What it holds |
@@ -44,5 +52,6 @@ A project uses the 70/30 or the 50/30/20 plan. Its price is split into instalmen
 | `src/components/site/block-scene.ts` | The 3D scene |
 | `src/components/site/shapes.ts` | The shapes the blocks build |
 | `src/lib/brand.ts`, `public/brand/` | The logo |
+| `src/lib/prospects.ts` | The map search |
 | `src/lib/db.ts` | Database tables |
 | `src/app/admin/actions.ts` | Everything the admin can change |

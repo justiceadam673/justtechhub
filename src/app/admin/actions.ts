@@ -11,6 +11,7 @@ import { CURRENCIES, formatMoney, parseMoney } from "@/lib/money";
 import { PLANS, PLAN_IDS, type PlanId, splitPrice } from "@/lib/plans";
 import { clientIp, withinLimit } from "@/lib/ratelimit";
 import { getSettings } from "@/lib/data";
+import { readSearch } from "@/lib/prospects";
 import { METHODS, PROJECT_STATUSES, SOURCES, STAGES, STAGE_LABEL, type Project } from "@/lib/types";
 
 /* ------------------------------------------------------------- field types */
@@ -173,6 +174,23 @@ export async function deleteLead(id: number): Promise<ActionResult> {
   await sql`DELETE FROM leads WHERE id = ${id}`;
   refresh();
   redirect("/admin/leads");
+}
+
+/** Saves a business from a map search as a lead. Details come from the stored search, not from the browser. */
+export async function saveProspect(searchKey: string, ref: string): Promise<ActionResult> {
+  await requireUser();
+  const found = (await readSearch(searchKey))?.businesses.find((b) => b.ref === ref);
+  if (!found) return { error: "Search again, then save it." };
+  const problem = [
+    found.website ? `Has a website: ${found.website}` : "No website listed on OpenStreetMap.",
+    [found.kind, found.address].filter(Boolean).join(", "),
+  ].join("\n");
+  const sql = await db();
+  await sql`INSERT INTO leads (name, business, email, phone, source, problem, map_ref)
+    VALUES (${found.name.slice(0, 200)}, ${found.name.slice(0, 200)}, ${found.email}, ${found.phone}, 'Outreach', ${problem}, ${ref})
+    ON CONFLICT (map_ref) DO NOTHING`;
+  refresh();
+  return { ok: "Saved to leads." };
 }
 
 /* ---------------------------------------------------------------- clients */

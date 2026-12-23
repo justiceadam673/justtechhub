@@ -7,6 +7,7 @@ import { Field, LeadFields, PageTitle } from "@/components/admin/ui";
 import { requireUser } from "@/lib/auth";
 import { getLead, getLeadNotes, getPackages, getSettings } from "@/lib/data";
 import { formatDateTime } from "@/lib/dates";
+import { firstMessage, whatsappNumber } from "@/lib/outreach";
 import { addNote, deleteLead, setStage, updateLead, winLead } from "../../../actions";
 
 export const metadata: Metadata = { title: "Lead" };
@@ -15,8 +16,10 @@ export default async function LeadPage({ params }: PageProps<"/admin/leads/[id]"
   await requireUser();
   const id = Number((await params).id);
   if (!Number.isInteger(id)) notFound();
-  const [lead, notes, packages, { currency }] = await Promise.all([getLead(id), getLeadNotes(id), getPackages(), getSettings()]);
+  const [lead, notes, packages, { currency, company_name }] = await Promise.all([getLead(id), getLeadNotes(id), getPackages(), getSettings()]);
   if (!lead) notFound();
+  const whatsapp = whatsappNumber(lead.phone);
+  const message = firstMessage(lead, company_name);
   const digits = lead.phone.replace(/\D/g, "");
 
   return (
@@ -49,6 +52,33 @@ export default async function LeadPage({ params }: PageProps<"/admin/leads/[id]"
           <LeadFields lead={lead} packages={packages} currency={currency} />
         </ActionForm>
         <section>
+          {lead.stage === "new" && (whatsapp || lead.email) && (
+            <div className="card first-message">
+              <h2>First message</h2>
+              <p>{message}</p>
+              <div>
+                {whatsapp && (
+                  <a
+                    className="button"
+                    href={`https://wa.me/${whatsapp}?text=${encodeURIComponent(message)}`}
+                    target="_blank"
+                    rel="noreferrer"
+                  >
+                    Open in WhatsApp
+                  </a>
+                )}
+                {lead.email && (
+                  <a
+                    className="button quiet"
+                    href={`mailto:${lead.email}?subject=${encodeURIComponent(`A question for ${lead.business || lead.name}`)}&body=${encodeURIComponent(message)}`}
+                  >
+                    Open in email
+                  </a>
+                )}
+              </div>
+              <small>You can change the words before you send it.</small>
+            </div>
+          )}
           <h2>History</h2>
           <ActionForm action={addNote.bind(null, id)} submit="Add note" resetOnSuccess className="card">
             <Field label="What happened?">

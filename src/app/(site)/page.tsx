@@ -1,6 +1,7 @@
 import { connection } from "next/server";
 import { ActionForm } from "@/components/ActionForm";
 import { Logo } from "@/components/Logo";
+import { Founder } from "@/components/site/Founder";
 import { Story } from "@/components/site/Story";
 import { StretchWord } from "@/components/site/StretchWord";
 import { getPackages, getSettings } from "@/lib/data";
@@ -29,6 +30,7 @@ export default async function Home({ searchParams }: PageProps<"/">) {
         <nav aria-label="Main">
           <a href="#packages">Packages</a>
           <a href="#payment">Payment</a>
+          <a href="#portfolio">Portfolio</a>
           <a className="head-cta" href="#start">
             Start a project
           </a>
@@ -83,6 +85,8 @@ export default async function Home({ searchParams }: PageProps<"/">) {
             ))}
           </ol>
         </section>
+
+        <Founder />
 
         <section id="start" className="start">
           <div>
@@ -150,7 +154,7 @@ export default async function Home({ searchParams }: PageProps<"/">) {
       <footer className="site-foot">
         <StretchWord word="justtechhub" />
         <p>
-          © {new Date().getFullYear()} {settings.company_name}
+          © {new Date().getFullYear()} {settings.company_name} · <a href="#portfolio">Founder’s portfolio</a>
         </p>
       </footer>
     </>
