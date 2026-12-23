@@ -84,6 +84,8 @@ export interface Project {
   repo_url: string;
   preview_url: string;
   live_url: string;
+  /** The key to the client's private payment page. */
+  pay_token: string;
   created_at: Date;
 }
 

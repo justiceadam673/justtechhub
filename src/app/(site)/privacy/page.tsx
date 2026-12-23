@@ -9,6 +9,7 @@ Only what you type into a form on this site:
 - When you start a project: your name, the problem, your email or phone number, and your business if you give it
 - When you plan a project: your answers about your business and what you want built, with your name and your email or phone number
 - When you sign an agreement: your full name, your address, your signature, the time, your internet address and the kind of device and browser you used
+- When you pay online: your email address, the amount, and how and when you paid
 - When you send a message: your name, your message, and your email or phone number
 - When you ask for new guides: your email address
 
@@ -20,6 +21,9 @@ This site sets no cookies for visitors and has no advertising or analytics track
 
 ## Your half-finished form
 While you plan a project, your answers are saved in your own browser so you can come back to them. Your name, email and phone number aren’t saved there. The saved answers are removed once you send the form.
+
+## Paying online
+You pay on a page run by Paystack. We give Paystack your email address, the amount and what it is for. Your card and bank details go to Paystack only, and we never see them.
 
 ## Stopping abuse
 When you send a form, we store your internet address with a count of how many forms came from it. This stops one person from flooding the site. The count stops applying after an hour and is cleared later.

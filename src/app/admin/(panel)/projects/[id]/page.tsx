@@ -6,14 +6,17 @@ import { Field, PageTitle, PaidBar, PersonSelect, ProjectFields, StateTag } from
 import { TaskBoard } from "@/components/admin/staff-ui";
 import { requireUser } from "@/lib/auth";
 import { getClient, getInstallments, getPackages, getProject, getProjectPayments, getSettings } from "@/lib/data";
-import { formatDate, formatHours, today } from "@/lib/dates";
+import { addDays, formatDate, formatDateTime, formatHours, today } from "@/lib/dates";
 import { formatMoney, moneyInput } from "@/lib/money";
+import { whatsappNumber } from "@/lib/outreach";
+import { getOnlinePayments, payMode, payPath } from "@/lib/paystack";
 import { installmentState } from "@/lib/plans";
+import { SITE_URL } from "@/lib/site-url";
 import { canSeeProject, getMembers, getPeople, getTasks, getTickets } from "@/lib/staff-data";
 import { TICKET_STATUSES } from "@/lib/staff-types";
 import { can } from "@/lib/teams";
 import { METHODS, PROJECT_STATUS_LABEL, type ProjectStatus } from "@/lib/types";
-import { recordPayment, removePayment, setDueDate, setProjectStatus, updateProject } from "../../../actions";
+import { checkOnlinePayment, recordPayment, removePayment, setDueDate, setProjectStatus, sortExtraPayment, updateProject } from "../../../actions";
 import { addMember, removeMember } from "../../../work-actions";
 
 export const metadata: Metadata = { title: "Project" };
@@ -38,7 +41,7 @@ export default async function ProjectPage({ params }: PageProps<"/admin/projects
   if (!Number.isInteger(id)) notFound();
   const project = (await canSeeProject(user, id)) && (await getProject(id));
   if (!project) notFound();
-  const [client, installments, payments, packages, { currency }, members, tasks, tickets, people] = await Promise.all([
+  const [client, installments, payments, packages, { currency }, members, tasks, tickets, people, online] = await Promise.all([
     getClient(project.client_id),
     getInstallments(id),
     getProjectPayments(id),
@@ -48,6 +51,7 @@ export default async function ProjectPage({ params }: PageProps<"/admin/projects
     getTasks(user, { project: id }),
     getTickets(user, { project: id, open: true }),
     getPeople(),
+    can(user, "prices") ? getOnlinePayments(id) : [],
   ]);
   const prices = can(user, "prices");
   const money = can(user, "money");
@@ -59,6 +63,12 @@ export default async function ProjectPage({ params }: PageProps<"/admin/projects
   ].filter(([, url]) => url);
   const others = people.filter((p) => !members.some((m) => m.id === p.id));
   const now = today();
+  const payLink = SITE_URL + payPath(project.pay_token);
+  const payMessage = `Hello ${client!.name.split(" ")[0]}, here is your payment page for ${project.title}: ${payLink}`;
+  const whatsapp = whatsappNumber(client!.phone);
+  const extras = online.filter((o) => o.status === "extra" && !o.test);
+  // Unfinished tries matter for a few days, in case one was paid and the news never arrived.
+  const recent = online.filter((o) => o.test || ((o.status === "pending" || o.status === "failed") && today(o.created_at) >= addDays(now, -7))).slice(0, 5);
   const paid = installments.reduce((a, i) => a + i.paid_minor, 0);
   const first = installments[0];
   const blocked = project.status === "awaiting_payment" && first.paid_minor < first.amount_minor;
@@ -162,6 +172,15 @@ export default async function ProjectPage({ params }: PageProps<"/admin/projects
       {prices && (
         <>
           <h2>Payments</h2>
+          {extras.map((o) => (
+            <div className="notice" key={o.id}>
+              <p>
+                {formatMoney(o.amount_minor, o.currency)} arrived online from {o.email} on {formatDateTime(o.created_at)}, but it doesn’t match a payment that is
+                still owed. Refund it in Paystack, or record it below if it belongs here. Reference {o.reference}.
+              </p>
+              {money && <ActionForm action={sortExtraPayment.bind(null, o.id)} submit="I’ve dealt with it" buttonClass="button quiet" />}
+            </div>
+          ))}
           <section className="card">
             <PaidBar paid={paid} total={project.price_minor} currency={currency} />
             <ol className="installments">
@@ -240,6 +259,45 @@ export default async function ProjectPage({ params }: PageProps<"/admin/projects
               })}
             </ol>
           </section>
+          {project.status !== "cancelled" && (
+            <section className="card agreement-next pay-link">
+              <h3>The client’s payment page</h3>
+              <p>
+                {payMode() === "live"
+                  ? "They see each payment here and can pay online or by transfer."
+                  : payMode() === "test"
+                    ? "They see each payment and your bank details. Paying online is in test mode, so only staff who handle money can try it there."
+                    : "They see each payment and your bank details. Paying online is off."}
+              </p>
+              <input readOnly value={payLink} aria-label="Payment page for the client" />
+              <div>
+                <a className="button" href={payLink} target="_blank" rel="noreferrer">
+                  Open the page
+                </a>
+                {whatsapp && (
+                  <a className="button quiet" href={`https://wa.me/${whatsapp}?text=${encodeURIComponent(payMessage)}`} target="_blank" rel="noreferrer">
+                    Send on WhatsApp
+                  </a>
+                )}
+              </div>
+              {recent.length > 0 && (
+                <ul className="pay-tries">
+                  {recent.map((o) => (
+                    <li key={o.id}>
+                      <span>
+                        {o.test && "Test: "}
+                        {formatMoney(o.amount_minor, o.currency)} on {formatDateTime(o.created_at)},{" "}
+                        {o.status === "pending" ? "not finished" : o.status === "failed" ? "failed" : o.test ? "worked, not counted" : "received"}
+                      </span>
+                      {money && (o.status === "pending" || o.status === "failed") && (
+                        <ActionForm action={checkOnlinePayment.bind(null, o.id)} submit="Check with Paystack" pendingLabel="Checking…" buttonClass="button quiet" />
+                      )}
+                    </li>
+                  ))}
+                </ul>
+              )}
+            </section>
+          )}
 
           <h2>Details</h2>
           <ActionForm action={updateProject.bind(null, id)} submit="Save" className="card">
