@@ -34,7 +34,7 @@ export function Founder() {
   };
 
   return (
-    <section className="founder" aria-labelledby="founder-title">
+    <section id="portfolio" className="founder" aria-labelledby="founder-title">
       <div className="founder-intro">
         <div className="portrait" ref={portrait}>
           <Image src="/work/adam-justice.webp" alt={FOUNDER.name} width={800} height={960} sizes="(max-width: 899px) 45vw, 260px" />
