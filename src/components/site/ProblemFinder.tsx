@@ -1,18 +1,18 @@
 "use client";
 
-import Image from "next/image";
 import Link from "next/link";
 import { useState } from "react";
 import { INDUSTRIES, PROBLEM_IDS, PROBLEMS, type ProblemId, SERVICES } from "@/lib/offer";
-import { workById } from "@/lib/work";
+import type { Work } from "@/lib/work";
+import { WorkPicture } from "./WorkPicture";
 
 /** One sentence with two choices. The answer changes as you change it, and carries over to the enquiry form. */
-export function ProblemFinder() {
+export function ProblemFinder({ works }: { works: Work[] }) {
   const [who, setWho] = useState(INDUSTRIES[0].id);
   const [what, setWhat] = useState<ProblemId>("orders");
   const business = INDUSTRIES.find((i) => i.id === who)!;
   const service = SERVICES.find((s) => s.id === PROBLEMS[what].service)!;
-  const example = workById(business.example);
+  const example = works.find((w) => w.slug === business.example);
 
   return (
     <section className="finder">
@@ -44,12 +44,14 @@ export function ProblemFinder() {
             <Link href={`/services#${service.id}`}>More on {service.name.toLowerCase()}</Link>
           </p>
         </div>
-        <a key={example.id} className="finder-example" href={example.url} target="_blank" rel="noreferrer">
-          <Image src={example.image} alt="" width={1120} height={700} sizes="(max-width: 899px) 90vw, 420px" />
-          <span>
-            <strong>{example.name}</strong> is one we built. Open it.
-          </span>
-        </a>
+        {example && (
+          <Link key={example.id} className="finder-example" href={`/work/${example.slug}`}>
+            <WorkPicture work={example} sizes="(max-width: 899px) 90vw, 420px" />
+            <span>
+              <strong>{example.name}</strong> is one we built. Open it.
+            </span>
+          </Link>
+        )}
       </div>
     </section>
   );

@@ -1,7 +1,34 @@
 export const FOUNDER = { name: "Adam Justice", github: "https://github.com/justiceadam673" };
 
-/** Finished products, in the order they are shown. Pictures are in public/work, 1120 by 700. */
-export const WORK = [
+export interface Picture {
+  id: string;
+  src: string;
+  width: number;
+  height: number;
+}
+
+/** A project in the portfolio. The first picture is the main one. */
+export interface Work {
+  id: number;
+  /** Its address under /work. It stays the same when the name changes. */
+  slug: string;
+  name: string;
+  what: string;
+  /** Empty when there is nothing to open. */
+  url: string;
+  /** What it does, one thing on each line. */
+  does: string;
+  story: string;
+  /** Also in the row under the founder, on the home and About pages. */
+  home: boolean;
+  published: boolean;
+  /** The client project it came from. */
+  project_id: number | null;
+  pictures: Picture[];
+}
+
+/** The first projects. They are added to the database once, and stand in for it when there is none. Pictures are in public/work, 1120 by 700. */
+const STARTERS = [
   {
     id: "elhai",
     name: "Elhai Enterprise",
@@ -68,5 +95,35 @@ export const WORK = [
   },
 ] as const;
 
-export type WorkId = (typeof WORK)[number]["id"];
-export const workById = (id: WorkId) => WORK.find((w) => w.id === id)!;
+export type WorkId = (typeof STARTERS)[number]["id"];
+
+export const STARTER_WORK: Work[] = STARTERS.map(({ id, image, does, ...w }, i) => ({
+  ...w,
+  id: i + 1,
+  slug: id,
+  does: does.join("\n"),
+  story: "",
+  home: true,
+  published: true,
+  project_id: null,
+  pictures: [{ id, src: image, width: 1120, height: 700 }],
+}));
+
+export const lines = (text: string) =>
+  text
+    .split("\n")
+    .map((l) => l.trim())
+    .filter(Boolean);
+
+/** Pictures are made smaller in the browser before they are sent, so anything above this is not from our form. */
+export const MAX_PICTURE_BYTES = 900_000;
+export const MAX_PICTURES = 12;
+
+/** What a file really is, whatever its name says. Only kinds a browser can never run as code. */
+export function pictureType(b: Uint8Array): string | null {
+  const ascii = (from: number, to: number) => String.fromCharCode(...b.subarray(from, to));
+  if (b[0] === 0xff && b[1] === 0xd8 && b[2] === 0xff) return "image/jpeg";
+  if (b[0] === 0x89 && ascii(1, 8) === "PNG\r\n\x1a\n") return "image/png";
+  if (ascii(0, 4) === "RIFF" && ascii(8, 12) === "WEBP") return "image/webp";
+  return null;
+}

@@ -1,33 +1,46 @@
 import type { Metadata } from "next";
-import Image from "next/image";
+import Link from "next/link";
 import { PageHero } from "@/components/site/PageHero";
 import { Invite, Reviews } from "@/components/site/sections";
+import { WorkPicture } from "@/components/site/WorkPicture";
 import { getContent } from "@/lib/site-content";
-import { WORK } from "@/lib/work";
+import { lines } from "@/lib/work";
+import { getWork } from "@/lib/work-data";
 
 export const metadata: Metadata = {
   title: "Portfolio",
-  description: "Shops, communities, video calls, property and business tools, all online now. Open them and try them.",
+  description: "Shops, communities, video calls, property and business tools we have built. Open them and try them.",
 };
 
 export default async function WorkPage() {
-  const reviews = await getContent("review");
+  const [reviews, works] = await Promise.all([getContent("review"), getWork()]);
+  const online = works.filter((w) => w.url).length;
+  const built = `${works.length} ${works.length === 1 ? "project" : "projects"}`;
   return (
     <>
-      <PageHero colour="ink" title="Don’t take our word for it. Open them." lede={`${WORK.length} products, all online now.`} />
+      <PageHero
+        colour="ink"
+        title="Don’t take our word for it. Open them."
+        lede={!works.length ? undefined : online === works.length ? `${built}, all online now.` : online ? `${built}, ${online} online now.` : `${built}.`}
+      />
       <ul className="work-grid">
-        {WORK.map((w) => (
+        {works.map((w) => (
           <li key={w.id}>
-            <a href={w.url} target="_blank" rel="noreferrer">
-              <Image src={w.image} alt="" width={1120} height={700} sizes="(max-width: 899px) 92vw, 48vw" />
+            <Link href={`/work/${w.slug}`}>
+              <WorkPicture work={w} sizes="(max-width: 899px) 92vw, 48vw" />
               <h2>{w.name}</h2>
-            </a>
-            <p>{w.what}</p>
+            </Link>
+            {w.what && <p>{w.what}</p>}
             <ul className="dots">
-              {w.does.map((d) => (
+              {lines(w.does).map((d) => (
                 <li key={d}>{d}</li>
               ))}
             </ul>
+            {w.url && (
+              <a className="more" href={w.url} target="_blank" rel="noreferrer">
+                Try it live
+              </a>
+            )}
           </li>
         ))}
       </ul>

@@ -7,12 +7,14 @@ import { Steps } from "@/components/site/Steps";
 import { Story } from "@/components/site/Story";
 import { getPackages, getSettings } from "@/lib/data";
 import { getContent } from "@/lib/site-content";
+import { getWork } from "@/lib/work-data";
 
 export default async function Home() {
-  const [packages, settings, content] = await Promise.all([
+  const [packages, settings, content, works] = await Promise.all([
     getPackages(true),
     getSettings(),
     getContent("client", "review", "guide", "faq"),
+    getWork(),
   ]);
   const only = (kind: string) => content.filter((c) => c.kind === kind);
   const clients = only("client");
@@ -35,7 +37,7 @@ export default async function Home() {
         </section>
       )}
 
-      <ProblemFinder />
+      <ProblemFinder works={works} />
 
       <section id="packages" className="packages">
         <h2>Pick a starting point</h2>
@@ -44,7 +46,7 @@ export default async function Home() {
 
       <Steps />
       <Reviews reviews={only("review").slice(0, 3)} />
-      <Founder />
+      <Founder works={works.filter((w) => w.home)} />
 
       {guides.length > 0 && (
         <section className="reading">

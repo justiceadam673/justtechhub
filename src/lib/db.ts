@@ -7,6 +7,7 @@ import { MARKET_PRICES, STARTER_PACKAGES, STARTER_PRICES } from "./price-list";
 import { hasPage, STARTER_ANSWERS, STARTER_CONTENT } from "./site-defaults";
 import { SITE_SCHEMA } from "./site-schema";
 import { STAFF_SCHEMA } from "./staff-schema";
+import { STARTER_WORK } from "./work";
 
 const BASE_SCHEMA = `
 CREATE TABLE IF NOT EXISTS settings (key TEXT PRIMARY KEY, value TEXT NOT NULL);
@@ -164,6 +165,15 @@ async function migrate(sql: Sql) {
       // Questions the guide answers, unless the owner already has.
       for (const [title, body] of STARTER_ANSWERS)
         await tx`UPDATE content SET body = ${body}, published = true WHERE kind = 'faq' AND title = ${title} AND body = ''`;
+    }
+    const shown = await tx`INSERT INTO settings (key, value) VALUES ('_seeded_work', '1') ON CONFLICT DO NOTHING RETURNING key`;
+    if (shown.length) {
+      for (const [sort, w] of STARTER_WORK.entries()) {
+        const [row] = await tx`INSERT INTO portfolio (slug, name, what, url, does, home, published, sort)
+          VALUES (${w.slug}, ${w.name}, ${w.what}, ${w.url}, ${w.does}, ${w.home}, ${w.published}, ${sort}) RETURNING id`;
+        for (const p of w.pictures)
+          await tx`INSERT INTO portfolio_pictures (work_id, src, width, height) VALUES (${row.id}, ${p.src}, ${p.width}, ${p.height})`;
+      }
     }
     const compared = await tx`INSERT INTO settings (key, value) VALUES ('_market_prices', '1') ON CONFLICT DO NOTHING RETURNING key`;
     if (compared.length) {

@@ -56,7 +56,7 @@ export const TEAMS = {
   marketing: {
     name: "Marketing",
     does: "Makes people know and trust the company.",
-    opens: "The marketing plan and the website’s content",
+    opens: "The marketing plan, the portfolio and the website’s content",
     areas: ["marketing"],
   },
   finance: {

@@ -1,12 +1,12 @@
 import type { Metadata } from "next";
-import Image from "next/image";
 import Link from "next/link";
 import { PageHero } from "@/components/site/PageHero";
 import { Invite } from "@/components/site/sections";
+import { WorkPicture } from "@/components/site/WorkPicture";
 import { getPackages, getPrices, getSettings } from "@/lib/data";
 import { formatMoney } from "@/lib/money";
 import { SERVICES } from "@/lib/offer";
-import { workById } from "@/lib/work";
+import { getWork } from "@/lib/work-data";
 
 export const metadata: Metadata = {
   title: "Services",
@@ -14,7 +14,7 @@ export const metadata: Metadata = {
 };
 
 export default async function ServicesPage() {
-  const [packages, prices, { currency }] = await Promise.all([getPackages(true), getPrices(), getSettings()]);
+  const [packages, prices, { currency }, works] = await Promise.all([getPackages(true), getPrices(), getSettings(), getWork()]);
   return (
     <>
       <PageHero
@@ -25,7 +25,7 @@ export default async function ServicesPage() {
       />
       <div className="deck">
         {SERVICES.map((s) => {
-          const example = workById(s.example);
+          const example = works.find((w) => w.slug === s.example);
           const price = [...packages, ...prices].find((p) => p.code === s.price)?.price_minor;
           return (
             <section key={s.id} id={s.id}>
@@ -42,12 +42,14 @@ export default async function ServicesPage() {
                   Start a project
                 </Link>
               </div>
-              <a href={example.url} target="_blank" rel="noreferrer">
-                <Image src={example.image} alt="" width={1120} height={700} sizes="(max-width: 899px) 90vw, 46vw" />
-                <span>
-                  <strong>{example.name}</strong> {example.what}
-                </span>
-              </a>
+              {example && (
+                <Link href={`/work/${example.slug}`}>
+                  <WorkPicture work={example} sizes="(max-width: 899px) 90vw, 46vw" />
+                  <span>
+                    <strong>{example.name}</strong> {example.what}
+                  </span>
+                </Link>
+              )}
             </section>
           );
         })}
