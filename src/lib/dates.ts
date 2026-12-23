@@ -1,7 +1,7 @@
 const ZONE = "Africa/Lagos";
 
 /** Dates without a time are plain YYYY-MM-DD strings, in the company's own time zone. */
-export const today = () => new Intl.DateTimeFormat("en-CA", { timeZone: ZONE }).format(new Date());
+export const today = (now = new Date()) => new Intl.DateTimeFormat("en-CA", { timeZone: ZONE }).format(now);
 
 export function addDays(date: string, days: number): string {
   const d = new Date(`${date}T00:00:00Z`);

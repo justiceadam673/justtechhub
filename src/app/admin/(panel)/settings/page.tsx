@@ -26,6 +26,9 @@ export default async function SettingsPage() {
               ))}
             </select>
           </Field>
+          <Field label="Naira for one dollar" hint="Shows dollar prices beside naira ones. Leave empty to hide them.">
+            <input name="usd_rate" inputMode="decimal" defaultValue={s.usd_rate} maxLength={9} />
+          </Field>
           <Field label="Email" hint="Contact details here appear on the website.">
             <input name="email" type="email" defaultValue={s.email} />
           </Field>
@@ -35,7 +38,7 @@ export default async function SettingsPage() {
           <Field label="WhatsApp number" hint="Include the country code, for example +234…">
             <input name="whatsapp" type="tel" defaultValue={s.whatsapp} />
           </Field>
-          <Field label="Bank details" hint="Printed on invoices only. They never show on the website." wide>
+          <Field label="Bank details" hint="Shown on invoices, and to a client once you accept their agreement." wide>
             <textarea name="bank_details" rows={3} defaultValue={s.bank_details} maxLength={600} />
           </Field>
         </div>

@@ -2,7 +2,7 @@
 
 import { useState } from "react";
 import { formatMoney, parseMoney } from "@/lib/money";
-import { PLAN_IDS, PLANS, type PlanId, splitPrice } from "@/lib/plans";
+import { SPLIT_IDS, PLANS, type PlanId, splitPrice } from "@/lib/plans";
 
 /** 100 blocks, one for each percent of a price. They change colour as the plan changes. */
 export function PaymentCalculator({ currency }: { currency: string }) {
@@ -27,7 +27,7 @@ export function PaymentCalculator({ currency }: { currency: string }) {
             <input inputMode="decimal" value={typed} onChange={(e) => setTyped(e.target.value)} maxLength={18} />
           </label>
           <div className="plan-switch" role="group" aria-label="Payment plan">
-            {PLAN_IDS.map((id) => (
+            {SPLIT_IDS.map((id) => (
               <button key={id} type="button" aria-pressed={plan === id} onClick={() => setPlan(id)}>
                 {PLANS[id].name}
               </button>

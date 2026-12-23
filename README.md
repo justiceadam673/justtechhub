@@ -9,11 +9,11 @@ The company website and the private office behind it, in one Next.js app.
 
 1. In the Vercel project, open **Storage**, create a **Neon** Postgres database and connect it. This sets `DATABASE_URL`.
 2. Under **Settings, Environment Variables**, add `ADMIN_EMAIL` and `ADMIN_PASSWORD` (at least 10 characters).
-3. Redeploy, then sign in at `/admin`. Tables and placeholder packages are created on the first visit.
-4. Enter the real packages under **Packages** and the contact details under **Settings**.
+3. Redeploy, then sign in at `/admin`. Tables, packages and prices are created on the first visit.
+4. Check the prices under **Packages** and the contact details under **Settings**. Read and save the terms under **Agreements**.
 5. Under **Website**, answer the waiting questions and add reviews, team members and client names. Sections with nothing in them stay hidden.
 
-Until a database is connected, the website shows the placeholder packages and the enquiry form says it isn't switched on.
+Until a database is connected, the website shows the starter packages and the enquiry form says it isn't switched on.
 
 Preview deployments use whichever database their environment variables point to. Give previews their own Neon branch if test data should stay out of the live one.
 
@@ -27,7 +27,7 @@ cp .env.example .env   # fill in the values
 npm run dev
 ```
 
-`npm test` checks the payment sums, map results, site search and who can open what, `npm run typecheck` the types and `npm run lint` the style.
+`npm test` checks the payment sums, agreements, map results, site search and who can open what, `npm run typecheck` the types and `npm run lint` the style.
 
 ## How the workspace works
 
@@ -51,9 +51,19 @@ Everyone gets their own day, tasks, projects, hours, time off, expenses, the sta
 - Removing someone's access signs them out at once. Their history stays and their open work becomes unassigned.
 - Every page and action must start with `requireUser()`, with the areas it needs. Without areas, any employee gets in.
 
+## How applying and signing work
+
+1. A client applies at `/apply`. The application arrives under **Leads**.
+2. They get a private page with their estimate and a Business Model Canvas filled in from their answers. Someone prepares the agreement from the lead with the agreed price and any discount, then sends its private link.
+3. The client reads and signs at `/agreement/…`. The time, internet address and browser are kept with the signature.
+4. Someone with access to prices accepts it under **Agreements**. That adds the client and sets up the project with its payments.
+
+- No agreement can go out until Leadership has saved the terms under **Agreements**. The draft there is a starting point, not legal advice.
+- An agreement keeps its own copy of the price, the work and the terms, so later changes to a package never reach it. It can be withdrawn, not edited.
+
 ## How payments work
 
-A project uses the 70/30 or the 50/30/20 plan. Its price is split into instalments that always add up exactly.
+A project uses the 70/30 plan, the 50/30/20 plan or one payment at the start. Its price is split into instalments that always add up exactly.
 
 - Work can't start until the first instalment is fully paid.
 - Marking a project as done makes every instalment without a due date due that day.

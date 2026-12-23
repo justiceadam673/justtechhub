@@ -2,41 +2,86 @@ import type { Metadata } from "next";
 import { PageHero } from "@/components/site/PageHero";
 import { PaymentCalculator } from "@/components/site/PaymentCalculator";
 import { Invite, Packages } from "@/components/site/sections";
-import { getPackages, getSettings } from "@/lib/data";
+import { getPackages, getPrices, getSettings } from "@/lib/data";
+import { formatMoney } from "@/lib/money";
+import { PRICE_GROUPS, type PriceGroup, RUNNING_COSTS } from "@/lib/price-list";
 
 export const metadata: Metadata = {
   title: "Pricing",
-  description: "Justtechhub’s packages, two ways to pay in parts, and a calculator that shows each payment.",
+  description: "The price of every Justtechhub package and extra, monthly care after launch, and a calculator that shows each payment.",
 };
 
-const MOVES = [
-  ["How many kinds of people use it", "A site for visitors costs less than an app with customers, staff and an owner, who each see something different."],
-  ["What it connects to", "Online payment, delivery, email and other systems each add work."],
-  ["What you already have", "Ready words, photos and a clear list of what you sell make a project smaller."],
-  ["How much moves in", "Bringing over years of records takes longer than starting fresh."],
-];
+const EXTRAS = (Object.keys(PRICE_GROUPS) as PriceGroup[]).filter((g) => g !== "care");
 
 export default async function PricingPage() {
-  const [packages, { currency }] = await Promise.all([getPackages(true), getSettings()]);
+  const [packages, prices, settings] = await Promise.all([getPackages(true), getPrices(), getSettings()]);
+  const { currency } = settings;
+  const money = (minor: number) => formatMoney(minor, currency);
   return (
     <>
-      <PageHero colour="sky" title="Know the price before the work." lede="Start from a package. We agree the exact price with you before you pay anything." />
+      <PageHero colour="sky" title="Know the price before the work." lede="Every price is here. We agree the exact total with you before you pay anything." />
       <section className="packages flush" aria-label="Packages">
-        <Packages packages={packages} currency={currency} />
+        <Packages packages={packages} settings={settings} />
+      </section>
+      <section className="price-extras">
+        <div>
+          <h2>Add only what you need</h2>
+          <p className="lede">Each extra has one price. The project form adds them up for you.</p>
+        </div>
+        <div>
+          {EXTRAS.map((group) => (
+            <details key={group} name="extras">
+              <summary>{PRICE_GROUPS[group]}</summary>
+              <ul>
+                {prices
+                  .filter((p) => p.grp === group)
+                  .map((p) => (
+                    <li key={p.code}>
+                      <strong>{p.name}</strong>
+                      <b>
+                        {p.price_from && "From "}
+                        {money(p.price_minor)}
+                      </b>
+                      <p>{p.detail}</p>
+                    </li>
+                  ))}
+              </ul>
+            </details>
+          ))}
+        </div>
       </section>
       <PaymentCalculator currency={currency} />
-      <section className="needs">
-        <h2>What makes a price go up or down</h2>
-        <ul>
-          {MOVES.map(([title, text]) => (
-            <li key={title}>
-              <h3>{title}</h3>
-              <p>{text}</p>
-            </li>
-          ))}
+      <section className="price-after">
+        <h2>After launch</h2>
+        <p className="lede">Faults are fixed free for 30 days. After that, we can keep looking after it.</p>
+        <ul className="care-cards">
+          {prices
+            .filter((p) => p.grp === "care")
+            .map((p) => (
+              <li key={p.code}>
+                <h3>{p.name}</h3>
+                <strong>{money(p.price_minor)}</strong> a month
+                <p>{p.detail}</p>
+              </li>
+            ))}
         </ul>
+        <h3>What you pay other companies</h3>
+        <p>We don’t add anything to these. They are estimates, and each company sets its own price.</p>
+        <table>
+          <tbody>
+            {RUNNING_COSTS.map((c) => (
+              <tr key={c.name}>
+                <td>{c.name}</td>
+                <td>
+                  {formatMoney(c.low, "NGN")} to {formatMoney(c.high, "NGN")} {c.per}
+                </td>
+              </tr>
+            ))}
+          </tbody>
+        </table>
+        <p className="fine">Prices on this page don’t include VAT.</p>
       </section>
-      <Invite title="Want a price for your own project?" action="Ask for one" />
+      <Invite title="Want the price of your own project?" action="Add it up" href="/apply" />
     </>
   );
 }

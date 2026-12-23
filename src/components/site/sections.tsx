@@ -3,10 +3,11 @@ import { ActionForm } from "@/components/ActionForm";
 import { sendEnquiry, sendMessage } from "@/app/(site)/actions";
 import { type Content, type Topic, TOPIC_IDS, TOPICS } from "@/lib/content-kinds";
 import { formatDate } from "@/lib/dates";
-import { formatMoney } from "@/lib/money";
-import type { Package } from "@/lib/types";
+import { formatMoney, inDollars } from "@/lib/money";
+import type { Package, Settings } from "@/lib/types";
 
-export function Packages({ packages, currency }: { packages: Package[]; currency: string }) {
+export function Packages({ packages, settings }: { packages: Package[]; settings: Pick<Settings, "currency" | "usd_rate"> }) {
+  const { currency } = settings;
   return (
     <ul className="package-list">
       {packages.map((p) => (
@@ -28,9 +29,10 @@ export function Packages({ packages, currency }: { packages: Package[]; currency
             <strong>
               {p.price_minor == null ? "Price on request" : `${p.price_from ? "From " : ""}${formatMoney(p.price_minor, currency)}`}
             </strong>
+            {p.price_minor != null && inDollars(p.price_minor, settings) && <span>About {inDollars(p.price_minor, settings)}</span>}
             {p.delivery && <span>{p.delivery}</span>}
-            <Link className="button" href={`/contact?package=${p.id}`}>
-              Choose {p.name}
+            <Link className="button" href={`/apply?package=${p.id}`}>
+              Plan this project
             </Link>
           </div>
         </li>
@@ -103,7 +105,7 @@ export function Invite({ title, action = "Tell us your problem", href = "/contac
   );
 }
 
-function Trap() {
+export function Trap() {
   return (
     <label className="trap" aria-hidden="true">
       Website
@@ -112,7 +114,7 @@ function Trap() {
   );
 }
 
-function Reach() {
+export function Reach() {
   return (
     <>
       <label>

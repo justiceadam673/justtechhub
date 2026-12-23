@@ -2,28 +2,38 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { ActionForm } from "@/components/ActionForm";
+import { AgreementTag } from "@/components/admin/AgreementTag";
+import { ApplicationCard } from "@/components/admin/ApplicationCard";
 import { AutoSelect } from "@/components/admin/AutoSelect";
 import { Notes } from "@/components/admin/staff-ui";
 import { Field, LeadFields, PageTitle } from "@/components/admin/ui";
+import { getAgreements } from "@/lib/agreement-data";
+import { getApplication } from "@/lib/application-data";
 import { requireUser } from "@/lib/auth";
 import { getLead, getLeadNotes, getPackages, getSettings } from "@/lib/data";
+import { formatDate } from "@/lib/dates";
+import { formatMoney } from "@/lib/money";
 import { firstMessage, whatsappNumber } from "@/lib/outreach";
+import { PLANS } from "@/lib/plans";
 import { getPeople } from "@/lib/staff-data";
+import { can } from "@/lib/teams";
 import { STAGE_LABEL } from "@/lib/types";
 import { addNote, deleteLead, setStage, updateLead, winLead } from "../../../actions";
 
 export const metadata: Metadata = { title: "Lead" };
 
 export default async function LeadPage({ params }: PageProps<"/admin/leads/[id]">) {
-  await requireUser("leads");
+  const user = await requireUser("leads");
   const id = Number((await params).id);
   if (!Number.isInteger(id)) notFound();
-  const [lead, notes, packages, { currency, company_name }, people] = await Promise.all([
+  const [lead, notes, packages, { currency, company_name }, people, agreements, application] = await Promise.all([
     getLead(id),
     getLeadNotes(id),
     getPackages(),
     getSettings(),
     getPeople(),
+    can(user, "prices") ? getAgreements(id) : [],
+    can(user, "prices") ? getApplication(id) : undefined,
   ]);
   if (!lead) notFound();
   const whatsapp = whatsappNumber(lead.phone);
@@ -60,6 +70,31 @@ export default async function LeadPage({ params }: PageProps<"/admin/leads/[id]"
           <LeadFields lead={lead} packages={packages} currency={currency} people={people} />
         </ActionForm>
         <section>
+          {application && <ApplicationCard application={application} />}
+          {(lead.plan || can(user, "prices")) && (
+            <div className="card agreement-next">
+              <h2>Agreement</h2>
+              {lead.plan && (
+                <p>
+                  Applied on the website. Wants to pay {PLANS[lead.plan].name}
+                  {lead.wanted_by && ` and needs it by ${formatDate(lead.wanted_by)}`}.
+                </p>
+              )}
+              {agreements.map((a) => (
+                <p key={a.id}>
+                  <Link href={`/admin/agreements/${a.id}`}>
+                    {a.title}, {formatMoney(a.price_minor, a.currency)}
+                  </Link>{" "}
+                  <AgreementTag status={a.status} />
+                </p>
+              ))}
+              {can(user, "prices") && !agreements.some((a) => a.status !== "withdrawn") && (
+                <Link className="button" href={`/admin/agreements/new?lead=${id}`}>
+                  Prepare an agreement
+                </Link>
+              )}
+            </div>
+          )}
           {lead.stage === "new" && (whatsapp || lead.email) && (
             <div className="card first-message">
               <h2>First message</h2>

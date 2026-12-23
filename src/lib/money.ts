@@ -12,6 +12,12 @@ export function formatMoney(minor: number, currency: string): string {
   }).format(minor / 100);
 }
 
+/** A naira amount in whole dollars, or nothing when there is no rate or the company works in another currency. */
+export function inDollars(minor: number, { currency, usd_rate }: { currency: string; usd_rate: string }): string {
+  const rate = Number(usd_rate);
+  return currency === "NGN" && rate > 0 ? formatMoney(Math.round(minor / 100 / rate) * 100, "USD") : "";
+}
+
 /** Reads "1,500,000.50" as minor units. Returns null for anything that isn't a plain positive amount. */
 export function parseMoney(input: string): number | null {
   const clean = input.replace(/[,\s]/g, "");
