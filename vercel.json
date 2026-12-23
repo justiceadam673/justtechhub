@@ -1,0 +1,9 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "schedules": {
+    "check-payments": {
+      "schedule": "0 * * * *",
+      "path": "/api/paystack/check"
+    }
+  }
+}

@@ -5,13 +5,14 @@ import { requireUser } from "@/lib/auth";
 import { getOwed, getReceived, getSettings } from "@/lib/data";
 import { formatDate, today } from "@/lib/dates";
 import { formatMoney } from "@/lib/money";
-import { getOnlinePayments } from "@/lib/paystack";
+import { getOnlinePayments, settleUnfinished } from "@/lib/paystack";
 import { installmentState } from "@/lib/plans";
 
 export const metadata: Metadata = { title: "Payments" };
 
 export default async function PaymentsPage() {
   await requireUser("money");
+  await settleUnfinished();
   const [owed, received, { currency }, extras] = await Promise.all([getOwed(), getReceived(), getSettings(), getOnlinePayments()]);
   const now = today();
   const total = (list: number[]) => formatMoney(list.reduce((a, b) => a + b, 0), currency);

@@ -8,7 +8,7 @@ import { currentUser } from "@/lib/auth";
 import { getInstallments, getSettings } from "@/lib/data";
 import { formatDate } from "@/lib/dates";
 import { formatMoney } from "@/lib/money";
-import { getOnlinePayment, nextPart, type OnlinePayment, payMode, payPath, readPayPage } from "@/lib/paystack";
+import { getOnlinePayment, nextPart, type OnlinePayment, payMode, payPath, readPayPage, settleUnfinished } from "@/lib/paystack";
 import { PAYSTACK_CURRENCIES } from "@/lib/paystack-rules";
 import { can } from "@/lib/teams";
 import { payOnline } from "./actions";
@@ -31,6 +31,7 @@ export default async function PayPage({ params, searchParams }: PageProps<"/pay/
   const project = await readPayPage(token);
   if (!project) notFound();
   const { ref } = await searchParams;
+  await settleUnfinished(project.id); // so nobody is asked for money that has already arrived
   const [parts, settings, last] = await Promise.all([
     getInstallments(project.id),
     getSettings(),

@@ -9,7 +9,7 @@ import { getClient, getInstallments, getPackages, getProject, getProjectPayments
 import { addDays, formatDate, formatDateTime, formatHours, today } from "@/lib/dates";
 import { formatMoney, moneyInput } from "@/lib/money";
 import { whatsappNumber } from "@/lib/outreach";
-import { getOnlinePayments, payMode, payPath } from "@/lib/paystack";
+import { getOnlinePayments, payMode, payPath, settleUnfinished } from "@/lib/paystack";
 import { installmentState } from "@/lib/plans";
 import { SITE_URL } from "@/lib/site-url";
 import { canSeeProject, getMembers, getPeople, getTasks, getTickets } from "@/lib/staff-data";
@@ -41,6 +41,7 @@ export default async function ProjectPage({ params }: PageProps<"/admin/projects
   if (!Number.isInteger(id)) notFound();
   const project = (await canSeeProject(user, id)) && (await getProject(id));
   if (!project) notFound();
+  await settleUnfinished(id);
   const [client, installments, payments, packages, { currency }, members, tasks, tickets, people, online] = await Promise.all([
     getClient(project.client_id),
     getInstallments(id),
