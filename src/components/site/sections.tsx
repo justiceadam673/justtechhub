@@ -29,8 +29,8 @@ export function Packages({ packages, currency }: { packages: Package[]; currency
               {p.price_minor == null ? "Price on request" : `${p.price_from ? "From " : ""}${formatMoney(p.price_minor, currency)}`}
             </strong>
             {p.delivery && <span>{p.delivery}</span>}
-            <Link className="button" href={`/contact?package=${p.id}`}>
-              Choose {p.name}
+            <Link className="button" href={`/apply?package=${p.id}`}>
+              Apply for {p.name}
             </Link>
           </div>
         </li>
@@ -103,7 +103,7 @@ export function Invite({ title, action = "Tell us your problem", href = "/contac
   );
 }
 
-function Trap() {
+export function Trap() {
   return (
     <label className="trap" aria-hidden="true">
       Website
@@ -112,7 +112,7 @@ function Trap() {
   );
 }
 
-function Reach() {
+export function Reach() {
   return (
     <>
       <label>

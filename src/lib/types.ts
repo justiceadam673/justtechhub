@@ -53,6 +53,9 @@ export interface Lead {
   map_ref: string | null;
   /** The colleague who looks after this lead. */
   owner_id: number | null;
+  /** Chosen on the application form. Leads from anywhere else have neither. */
+  plan: PlanId | null;
+  wanted_by: string | null;
   created_at: Date;
 }
 
@@ -108,6 +111,8 @@ export interface Settings {
   phone: string;
   whatsapp: string;
   currency: string;
-  /** Printed on invoices. Never shown on the website. */
+  /** Shown on invoices, and to a client whose agreement has been accepted. Never on a public page. */
   bank_details: string;
+  /** Empty until the owner has read and saved the terms. No agreement can go out before that. */
+  agreement_terms: string;
 }

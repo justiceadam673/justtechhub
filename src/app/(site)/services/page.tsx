@@ -33,7 +33,7 @@ export default function ServicesPage() {
                     <li key={g}>{g}</li>
                   ))}
                 </ul>
-                <Link className="button" href="/contact">
+                <Link className="button" href="/apply">
                   Start a project
                 </Link>
               </div>

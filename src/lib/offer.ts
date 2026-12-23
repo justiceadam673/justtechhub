@@ -149,6 +149,7 @@ export const PAGES = [
   { href: "/industries", name: "Industries", about: "What we would build for a business like yours.", group: "What we do" },
   { href: "/how-we-work", name: "How we work", about: "The steps, the rules and when we’re not the right fit.", group: "What we do" },
   { href: "/pricing", name: "Pricing", about: "Packages, and a calculator that shows each payment.", group: "What we do" },
+  { href: "/apply", name: "Apply", about: "Choose a package and a payment plan, and tell us about the project.", group: "What we do" },
   { href: "/work", name: "Portfolio", about: "Products that are online now. Open them and try them.", group: "Company" },
   { href: "/about", name: "About", about: "Why Justtechhub exists and who leads it.", group: "Company" },
   { href: "/careers", name: "Careers", about: "Introduce yourself if you’d like to build with us.", group: "Company" },

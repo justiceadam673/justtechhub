@@ -10,7 +10,7 @@ The company website and the private office behind it, in one Next.js app.
 1. In the Vercel project, open **Storage**, create a **Neon** Postgres database and connect it. This sets `DATABASE_URL`.
 2. Under **Settings, Environment Variables**, add `ADMIN_EMAIL` and `ADMIN_PASSWORD` (at least 10 characters).
 3. Redeploy, then sign in at `/admin`. Tables and placeholder packages are created on the first visit.
-4. Enter the real packages under **Packages** and the contact details under **Settings**.
+4. Enter the real packages under **Packages** and the contact details under **Settings**. Read and save the terms under **Agreements**.
 5. Under **Website**, answer the waiting questions and add reviews, team members and client names. Sections with nothing in them stay hidden.
 
 Until a database is connected, the website shows the placeholder packages and the enquiry form says it isn't switched on.
@@ -27,7 +27,7 @@ cp .env.example .env   # fill in the values
 npm run dev
 ```
 
-`npm test` checks the payment sums, map results, site search and who can open what, `npm run typecheck` the types and `npm run lint` the style.
+`npm test` checks the payment sums, agreements, map results, site search and who can open what, `npm run typecheck` the types and `npm run lint` the style.
 
 ## How the workspace works
 
@@ -50,6 +50,16 @@ Everyone gets their own day, tasks, projects, hours, time off, expenses, the sta
 - Nobody approves their own expense or time off, except Leadership.
 - Removing someone's access signs them out at once. Their history stays and their open work becomes unassigned.
 - Every page and action must start with `requireUser()`, with the areas it needs. Without areas, any employee gets in.
+
+## How applying and signing work
+
+1. A client applies at `/apply`. The application arrives under **Leads**.
+2. If the package has one exact price, they go straight to their agreement. Otherwise someone prepares it from the lead with the agreed price, then sends the private link.
+3. The client reads and signs at `/agreement/…`. The time, internet address and browser are kept with the signature.
+4. Someone with access to prices accepts it under **Agreements**. That adds the client and sets up the project with its payments.
+
+- No agreement can go out until Leadership has saved the terms under **Agreements**. The draft there is a starting point, not legal advice.
+- An agreement keeps its own copy of the price, the work and the terms, so later changes to a package never reach it. It can be withdrawn, not edited.
 
 ## How payments work
 

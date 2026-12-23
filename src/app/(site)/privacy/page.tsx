@@ -7,11 +7,13 @@ const TEXT = `## What we collect
 Only what you type into a form on this site:
 
 - When you start a project: your name, the problem, your email or phone number, and your business if you give it
+- When you apply: the same details, with the package, payment plan and date you chose
+- When you sign an agreement: your full name, your address, your signature, the time, your internet address and the kind of device and browser you used
 - When you send a message: your name, your message, and your email or phone number
 - When you ask for new guides: your email address
 
 ## What we use it for
-To reply to you, to do the work you hire us for, and to send new guides if you asked for them. We don’t sell your details.
+To reply to you, to do the work you hire us for, to show who signed an agreement and when, and to send new guides if you asked for them. We don’t sell your details.
 
 ## Cookies and tracking
 This site sets no cookies for visitors and has no advertising or analytics trackers. Staff get one cookie when they sign in to the private office.

@@ -13,7 +13,7 @@ Our guides are general advice. Your own situation may need something different, 
 Packages show where a project can start. They are not a final offer. The price of your project is the one we agree with you in writing.
 
 ## Projects
-Each project has its own written agreement. It says what will be built, the full price and when each payment falls due. If that agreement and this page differ, the agreement counts.
+Each project has its own written agreement, which you can sign on this site. It counts once you have signed it and we have accepted it. It says what will be built, the full price and when each payment falls due. If that agreement and this page differ, the agreement counts.
 
 ## Payment
 You choose one of two plans: 70% before work begins and 30% when it is done, or 50% before work begins, then 30%, then 20%. Work starts when the first payment has arrived in full.

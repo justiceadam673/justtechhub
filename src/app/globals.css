@@ -3,6 +3,7 @@
 @import "../styles/pages.css";
 @import "../styles/admin.css";
 @import "../styles/staff.css";
+@import "../styles/agreement.css";
 
 :root {
   --blue: #2a1bf0;

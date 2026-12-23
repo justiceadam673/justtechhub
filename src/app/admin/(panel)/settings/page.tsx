@@ -35,7 +35,7 @@ export default async function SettingsPage() {
           <Field label="WhatsApp number" hint="Include the country code, for example +234…">
             <input name="whatsapp" type="tel" defaultValue={s.whatsapp} />
           </Field>
-          <Field label="Bank details" hint="Printed on invoices only. They never show on the website." wide>
+          <Field label="Bank details" hint="Shown on invoices, and to a client once you accept their agreement." wide>
             <textarea name="bank_details" rows={3} defaultValue={s.bank_details} maxLength={600} />
           </Field>
         </div>

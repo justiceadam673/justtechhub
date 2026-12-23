@@ -96,7 +96,7 @@ export function SiteHeader() {
             <path d="M15.5 15.5L21 21" />
           </svg>
         </Link>
-        <Link className="head-cta" href="/contact" onClick={close}>
+        <Link className="head-cta" href="/apply" onClick={close}>
           Start a project
         </Link>
         <button type="button" className="head-menu" aria-expanded={open === "all"} onClick={() => toggle("all")}>

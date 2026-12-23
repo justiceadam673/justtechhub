@@ -1,0 +1,426 @@
+/* Applying for a package, and the agreement on the client's page, in the private office and on paper. */
+
+.apply > div {
+  align-self: start;
+}
+
+.apply > div .fine {
+  margin-top: 30px;
+}
+
+.apply fieldset {
+  min-width: 0;
+  margin: 0;
+  padding: 0;
+  border: 0;
+}
+
+.apply fieldset + fieldset {
+  margin-top: 30px;
+}
+
+.apply legend {
+  margin-bottom: 18px;
+  padding: 0;
+  font-family: var(--font-display);
+  font-size: clamp(1.45rem, 2.2vw, 2rem);
+  font-weight: 760;
+  letter-spacing: -0.02em;
+}
+
+.apply .pair {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 22px;
+}
+
+.apply .pair legend {
+  float: left; /* a floated legend becomes an ordinary grid item */
+  grid-column: 1 / -1;
+  margin-bottom: 0;
+}
+
+.choices {
+  display: grid;
+  gap: 12px;
+}
+
+.choices.plans {
+  grid-template-columns: 1fr 1fr;
+}
+
+.start .choices label {
+  position: relative;
+  grid-template-columns: 1fr;
+  gap: 6px;
+  padding: 20px 22px;
+  border: 2px solid var(--line);
+  border-radius: 18px;
+  font-weight: 400;
+  cursor: pointer;
+  transition:
+    border-color 0.2s ease,
+    background-color 0.25s ease,
+    color 0.25s ease,
+    transform 0.35s cubic-bezier(0.2, 1.6, 0.4, 1);
+}
+
+.start .choices label:hover {
+  border-color: var(--blue);
+}
+
+.start .choices label:has(:checked) {
+  border-color: var(--blue);
+  background: var(--blue);
+  color: #fff;
+  transform: translateX(8px);
+}
+
+.start .choices.plans label:has(:checked) {
+  transform: translateY(-4px);
+}
+
+.start .choices label:has(:focus-visible) {
+  outline: 3px solid var(--orange);
+  outline-offset: 3px;
+}
+
+.start .choices input {
+  position: absolute;
+  width: 1px;
+  min-height: 0;
+  height: 1px;
+  padding: 0;
+  opacity: 0;
+}
+
+.choices strong {
+  font-size: 1.3rem;
+}
+
+.choices b {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px;
+  font-weight: 650;
+}
+
+.choices i {
+  font-style: normal;
+}
+
+.split-bar {
+  display: flex;
+  gap: 4px;
+  height: 26px;
+  margin-bottom: 10px;
+}
+
+.split-bar i {
+  flex-basis: 0;
+  border-radius: 7px;
+  background: var(--blue);
+}
+
+.split-bar i[data-part="1"] {
+  background: var(--orange);
+}
+
+.split-bar i[data-part="2"] {
+  background: #8fa2ff;
+}
+
+:checked ~ .split-bar i[data-part="0"] {
+  background: #fff;
+}
+
+.plan-part strong {
+  display: block;
+  font-variant-numeric: tabular-nums;
+}
+
+@media (min-width: 900px) and (min-height: 760px) {
+  .apply > div {
+    position: sticky;
+    top: 110px;
+  }
+}
+
+@media (max-width: 560px) {
+  .apply .pair,
+  .choices.plans {
+    grid-template-columns: 1fr;
+  }
+
+  .start .choices label:has(:checked) {
+    transform: none;
+  }
+}
+
+/* ---- The agreement itself ---- */
+
+.agreement {
+  overflow-wrap: anywhere;
+  font-size: 1.05rem;
+  line-height: 1.6;
+}
+
+.agreement > * + * {
+  margin-top: 1em;
+}
+
+.agreement header {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px 24px;
+  color: var(--ink);
+  --mark: var(--blue);
+}
+
+.agreement h1 {
+  margin-top: 1.1em;
+  font-size: clamp(2rem, 4vw, 3.2rem);
+  line-height: 1.02;
+}
+
+.agreement h2 {
+  margin: 1.9em 0 0;
+  font-size: 1.35rem;
+  line-height: 1.2;
+}
+
+.agreement p {
+  white-space: pre-line;
+}
+
+.agreement table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.agreement td {
+  padding: 14px 0;
+  border-bottom: 1px solid var(--line);
+}
+
+.agreement td:last-child {
+  padding-left: 20px;
+  text-align: right;
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}
+
+.agreement td small {
+  color: var(--soft);
+}
+
+.agreement tfoot td {
+  border: 0;
+  font-size: 1.3rem;
+  font-weight: 700;
+}
+
+.agreement-signatures {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 30px 50px;
+  margin-top: 3em;
+  padding-top: 1.6em;
+  border-top: 2px solid var(--ink);
+}
+
+.agreement-signatures h2 {
+  margin: 0 0 12px;
+}
+
+.agreement-signatures svg,
+.signature-pad svg {
+  width: 100%;
+  fill: none;
+  stroke: var(--ink);
+  stroke-width: 3.5;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+.agreement-signatures svg {
+  max-width: 280px;
+}
+
+.agreement-sheet {
+  padding: clamp(40px, 6vw, 90px) clamp(12px, 4vw, 64px);
+  background: var(--sky);
+}
+
+.agreement-sheet .agreement {
+  max-width: 860px;
+  margin: 0 auto;
+  padding: clamp(24px, 6vw, 76px);
+  border-radius: 6px;
+  background: #fff;
+  box-shadow: 0 30px 80px -40px rgb(13 11 43 / 0.5);
+}
+
+.agreement-tools {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 14px 24px;
+  max-width: 860px;
+  margin-top: 26px;
+}
+
+.agreement-sheet .agreement-tools {
+  margin-inline: auto;
+}
+
+.agreement-tools p {
+  flex: 1 1 260px;
+}
+
+.agreement-pay {
+  padding: clamp(50px, 6vw, 90px) clamp(20px, 4vw, 64px);
+  background: var(--orange);
+  color: var(--ink);
+}
+
+.agreement-pay h2 {
+  font-size: clamp(2rem, 4.4vw, 4rem);
+  line-height: 1;
+}
+
+.agreement-pay p {
+  margin-top: 18px;
+  font-size: 1.2rem;
+  font-weight: 560;
+  white-space: pre-line;
+}
+
+.agreement-questions .contact {
+  align-self: center;
+  margin-top: 0;
+}
+
+.signature-pad p {
+  display: flex;
+  justify-content: space-between;
+  gap: 20px;
+  margin-bottom: 8px;
+  font-weight: 620;
+}
+
+.signature-pad button {
+  padding: 0 4px;
+  font-weight: 620;
+  text-decoration: underline;
+  cursor: pointer;
+}
+
+.signature-pad svg {
+  display: block;
+  border: 2px solid var(--line);
+  border-radius: 12px;
+  background: #fff;
+  cursor: crosshair;
+  touch-action: none; /* so a finger draws and doesn't scroll */
+}
+
+.signature-pad line {
+  stroke: var(--line);
+  stroke-width: 2;
+}
+
+.start .tick {
+  grid-template-columns: auto 1fr;
+  gap: 14px;
+  font-weight: 500;
+}
+
+.start .tick input {
+  width: 26px;
+  min-height: 26px;
+  height: 26px;
+  accent-color: var(--blue);
+}
+
+/* ---- In the private office ---- */
+
+.agreement-next {
+  display: grid;
+  justify-items: start;
+  gap: 14px;
+  max-width: 860px;
+  margin-bottom: 24px;
+}
+
+.admin .agreement-next h2 {
+  margin: 0;
+}
+
+.agreement-next > input {
+  width: 100%;
+}
+
+.agreement-next > div {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.agreement-next p a {
+  text-decoration: underline;
+}
+
+.agreement-card {
+  max-width: 860px;
+  padding: clamp(20px, 5vw, 60px);
+}
+
+.agreement-record {
+  max-width: 860px;
+  margin-top: 14px;
+  color: var(--soft);
+  overflow-wrap: anywhere;
+}
+
+@media (max-width: 560px) {
+  .agreement-signatures {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media print {
+  body:has(.agreement) :is(.skip, .site-head, .site-foot, .page-hero, .start, .page-title, .notice),
+  .agreement-pay,
+  .agreement-tools,
+  .agreement-next {
+    display: none;
+  }
+
+  .agreement-sheet,
+  .agreement-sheet .agreement,
+  .agreement-card {
+    max-width: none;
+    margin: 0;
+    padding: 0;
+    border: 0;
+    background: none;
+    box-shadow: none;
+  }
+
+  .agreement .dots li::before {
+    print-color-adjust: exact;
+  }
+
+  .agreement h2 {
+    break-after: avoid;
+  }
+
+  .agreement-signatures,
+  .agreement tr {
+    break-inside: avoid;
+  }
+}

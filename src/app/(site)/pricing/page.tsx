@@ -36,7 +36,7 @@ export default async function PricingPage() {
           ))}
         </ul>
       </section>
-      <Invite title="Want a price for your own project?" action="Ask for one" />
+      <Invite title="Want a price for your own project?" action="Apply" href="/apply" />
     </>
   );
 }

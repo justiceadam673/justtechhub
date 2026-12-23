@@ -7,6 +7,7 @@ import { endSession, ensureOwner, hashPassword, requireUser, startSession, verif
 import { logActivity } from "@/lib/activity";
 import { formatDate, today } from "@/lib/dates";
 import { db, hasDatabase } from "@/lib/db";
+import { addProject, findOrAddClient } from "@/lib/deals";
 import { checkbox, day, email, link, money, optionalDay, optionalId, optionalMoney, read, refresh, required, text } from "@/lib/forms";
 import { CURRENCIES, formatMoney } from "@/lib/money";
 import { PLANS, PLAN_IDS, type PlanId, splitPrice } from "@/lib/plans";
@@ -130,12 +131,7 @@ export async function winLead(id: number) {
     if (!lead) return null;
     let client: number | null = lead.client_id;
     if (!client) {
-      const [known] = lead.email ? await tx`SELECT id FROM clients WHERE lower(email) = lower(${lead.email}) LIMIT 1` : [];
-      const [row] = known
-        ? [known]
-        : await tx`INSERT INTO clients (name, business, email, phone)
-            VALUES (${lead.name}, ${lead.business}, ${lead.email}, ${lead.phone}) RETURNING id`;
-      client = row.id as number;
+      client = await findOrAddClient(tx, { name: lead.name, business: lead.business, email: lead.email, phone: lead.phone });
       await tx`INSERT INTO lead_notes (lead_id, author_id, body) VALUES (${id}, ${user.id}, 'Won. Added to clients.')`;
     }
     await tx`UPDATE leads SET stage = 'won', client_id = ${client}, next_follow_up = NULL WHERE id = ${id}`;
@@ -224,15 +220,7 @@ export async function createProject(_: ActionResult, data: FormData): Promise<Ac
   if (error !== undefined) return { error };
   const { first_due, ...project } = value;
   const sql = await db();
-  const id = await sql.begin(async (tx) => {
-    const [row] = await tx`INSERT INTO projects ${tx(project)} RETURNING id`;
-    const amounts = splitPrice(project.price_minor, project.plan);
-    for (const [i, part] of PLANS[project.plan].parts.entries()) {
-      await tx`INSERT INTO installments (project_id, seq, label, percent, amount_minor, due_date)
-        VALUES (${row.id}, ${i + 1}, ${part.label}, ${part.percent}, ${amounts[i]}, ${i === 0 ? first_due : null})`;
-    }
-    return row.id as number;
-  });
+  const id = await sql.begin((tx) => addProject(tx, project, first_due));
   await logActivity(user, `Created the project ${project.title}`, `/admin/projects/${id}`);
   refresh();
   redirect(`/admin/projects/${id}`);

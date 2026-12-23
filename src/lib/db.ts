@@ -1,6 +1,7 @@
 import "server-only";
 import { createHash } from "node:crypto";
 import postgres from "postgres";
+import { AGREEMENT_SCHEMA } from "./agreement-schema";
 import { slugify } from "./content-kinds";
 import { PLACEHOLDER_PACKAGES } from "./defaults";
 import { hasPage, STARTER_CONTENT } from "./site-defaults";
@@ -106,7 +107,7 @@ CREATE TABLE IF NOT EXISTS map_searches (
   fetched_at TIMESTAMPTZ NOT NULL DEFAULT now()
 );
 `;
-const SCHEMA = [BASE_SCHEMA, STAFF_SCHEMA, SITE_SCHEMA].join("\n");
+const SCHEMA = [BASE_SCHEMA, STAFF_SCHEMA, SITE_SCHEMA, AGREEMENT_SCHEMA].join("\n");
 /** Changes with the text above, so any edit to the tables is applied on the next start. */
 const SCHEMA_VERSION = createHash("sha256").update(SCHEMA).digest("hex").slice(0, 16);
 

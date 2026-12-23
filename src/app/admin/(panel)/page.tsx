@@ -3,6 +3,7 @@ import Link from "next/link";
 import { ActionForm } from "@/components/ActionForm";
 import { DueTag, PriorityTag } from "@/components/admin/staff-ui";
 import { Field, PageTitle, StateTag } from "@/components/admin/ui";
+import { getAgreements } from "@/lib/agreement-data";
 import { requireUser } from "@/lib/auth";
 import { getLeads, getOwed, getPackages, getProjects, getReceived, getSettings } from "@/lib/data";
 import { addDays, formatDate, formatDateTime, today } from "@/lib/dates";
@@ -104,7 +105,7 @@ export default async function MyDayPage() {
   const user = await requireUser();
   const now = today();
   const support = can(user, "support");
-  const [tasks, tickets, news, leave, expenses, people, packages] = await Promise.all([
+  const [tasks, tickets, news, leave, expenses, people, packages, agreements] = await Promise.all([
     getTasks(user, { assignee: user.id, open: true }),
     getTickets(user, support ? { open: true } : { assignee: user.id, open: true }),
     getAnnouncements(3),
@@ -112,12 +113,14 @@ export default async function MyDayPage() {
     can(user, "money") ? getExpenses({ waiting: true }) : [],
     isLeader(user) ? getPeople() : [],
     can(user, "company") ? getPackages() : [],
+    can(user, "prices") ? getAgreements() : [],
   ]);
   const leaveToDecide = leave.filter((l) => mayDecide(user, "people", l.user_id)).length;
   const expensesToDecide = expenses.filter((e) => mayDecide(user, "money", e.user_id)).length;
   // Support sees requests it holds and ones nobody has picked up yet.
   const requests = tickets.filter((t) => t.assignee_id === user.id || (support && !t.assignee_id));
   const placeholders = packages.filter((p) => p.is_placeholder).length;
+  const signed = agreements.filter((a) => a.status === "signed").length;
   const named = user.name !== user.email;
 
   return (
@@ -145,6 +148,11 @@ export default async function MyDayPage() {
         <p className="notice">
           {count(placeholders, "package on your website is still a placeholder.", "packages on your website are still placeholders.")}{" "}
           <Link href="/admin/packages">Enter your real packages and prices</Link>
+        </p>
+      )}
+      {signed > 0 && (
+        <p className="notice calm">
+          <Link href="/admin/agreements">{count(signed, "signed agreement is", "signed agreements are")} waiting for you to accept</Link>
         </p>
       )}
       {leaveToDecide > 0 && (
