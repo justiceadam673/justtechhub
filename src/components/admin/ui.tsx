@@ -1,6 +1,30 @@
 import { formatMoney, moneyInput } from "@/lib/money";
 import { PLANS, PLAN_IDS, type InstallmentState } from "@/lib/plans";
+import type { Person } from "@/lib/staff-types";
 import { SOURCES, type Client, type Lead, type Package, type Project } from "@/lib/types";
+
+export function PersonSelect({
+  name,
+  people,
+  value,
+  empty = "Nobody yet",
+}: {
+  name: string;
+  people: Pick<Person, "id" | "name">[];
+  value?: number | null;
+  empty?: string;
+}) {
+  return (
+    <select name={name} defaultValue={value ?? ""}>
+      <option value="">{empty}</option>
+      {people.map((p) => (
+        <option key={p.id} value={p.id}>
+          {p.name}
+        </option>
+      ))}
+    </select>
+  );
+}
 
 export function PageTitle({ title, sub, children }: { title: string; sub?: React.ReactNode; children?: React.ReactNode }) {
   return (
@@ -63,7 +87,19 @@ export function PackageSelect({ packages, value }: { packages: Package[]; value?
   );
 }
 
-export function LeadFields({ lead, packages, currency }: { lead?: Lead; packages: Package[]; currency: string }) {
+export function LeadFields({
+  lead,
+  packages,
+  currency,
+  people,
+  me,
+}: {
+  lead?: Lead;
+  packages: Package[];
+  currency: string;
+  people: Person[];
+  me?: number;
+}) {
   return (
     <div className="fields">
       <Field label="Name">
@@ -96,6 +132,9 @@ export function LeadFields({ lead, packages, currency }: { lead?: Lead; packages
       </Field>
       <Field label="Follow up on">
         <input name="next_follow_up" type="date" defaultValue={lead?.next_follow_up ?? ""} />
+      </Field>
+      <Field label="Looked after by">
+        <PersonSelect name="owner_id" people={people} value={lead ? lead.owner_id : me} />
       </Field>
       <Field label="The problem they want solved" wide>
         <textarea name="problem" rows={5} defaultValue={lead?.problem} maxLength={4000} />
@@ -160,6 +199,15 @@ export function ProjectFields({
       </Field>
       <Field label="What we agreed to build" wide>
         <textarea name="summary" rows={5} defaultValue={project?.summary} maxLength={8000} />
+      </Field>
+      <Field label="Code">
+        <input name="repo_url" type="url" defaultValue={project?.repo_url} placeholder="https://github.com/…" maxLength={500} />
+      </Field>
+      <Field label="Preview">
+        <input name="preview_url" type="url" defaultValue={project?.preview_url} placeholder="https://" maxLength={500} />
+      </Field>
+      <Field label="Live address">
+        <input name="live_url" type="url" defaultValue={project?.live_url} placeholder="https://" maxLength={500} />
       </Field>
     </>
   );

@@ -51,6 +51,8 @@ export interface Lead {
   client_id: number | null;
   /** The OpenStreetMap entry this lead was found through. */
   map_ref: string | null;
+  /** The colleague who looks after this lead. */
+  owner_id: number | null;
   created_at: Date;
 }
 
@@ -74,6 +76,9 @@ export interface Project {
   plan: PlanId;
   status: ProjectStatus;
   deadline: string | null;
+  repo_url: string;
+  preview_url: string;
+  live_url: string;
   created_at: Date;
 }
 
@@ -103,4 +108,6 @@ export interface Settings {
   phone: string;
   whatsapp: string;
   currency: string;
+  /** Printed on invoices. Never shown on the website. */
+  bank_details: string;
 }

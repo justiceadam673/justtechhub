@@ -1,12 +1,13 @@
 import "server-only";
+import { createHash } from "node:crypto";
 import postgres from "postgres";
 import { slugify } from "./content-kinds";
 import { PLACEHOLDER_PACKAGES } from "./defaults";
 import { hasPage, STARTER_CONTENT } from "./site-defaults";
 import { SITE_SCHEMA } from "./site-schema";
+import { STAFF_SCHEMA } from "./staff-schema";
 
-const SCHEMA_VERSION = "3";
-const SCHEMA = `
+const BASE_SCHEMA = `
 CREATE TABLE IF NOT EXISTS settings (key TEXT PRIMARY KEY, value TEXT NOT NULL);
 CREATE TABLE IF NOT EXISTS users (
   id INTEGER GENERATED ALWAYS AS IDENTITY PRIMARY KEY,
@@ -105,6 +106,9 @@ CREATE TABLE IF NOT EXISTS map_searches (
   fetched_at TIMESTAMPTZ NOT NULL DEFAULT now()
 );
 `;
+const SCHEMA = [BASE_SCHEMA, STAFF_SCHEMA, SITE_SCHEMA].join("\n");
+/** Changes with the text above, so any edit to the tables is applied on the next start. */
+const SCHEMA_VERSION = createHash("sha256").update(SCHEMA).digest("hex").slice(0, 16);
 
 function connect(url: string) {
   const local = /@(localhost|127\.0\.0\.1)[:/]/.test(url) || /sslmode=disable/.test(url);
@@ -130,7 +134,7 @@ declare global {
 
 export const hasDatabase = () => Boolean(process.env.DATABASE_URL);
 
-/** Creates the tables and starter packages once. The lock keeps servers that start together from clashing. */
+/** Creates or updates the tables and adds the starter packages once. The lock keeps servers that start together from clashing. */
 async function migrate(sql: Sql) {
   const [table] = await sql`SELECT to_regclass('settings') AS name`;
   if (table.name) {
@@ -139,7 +143,7 @@ async function migrate(sql: Sql) {
   }
   await sql.begin(async (tx) => {
     await tx`SELECT pg_advisory_xact_lock(74726801)`;
-    await tx.unsafe(SCHEMA + SITE_SCHEMA);
+    await tx.unsafe(SCHEMA);
     const seeded = await tx`INSERT INTO settings (key, value) VALUES ('_seeded', '1') ON CONFLICT DO NOTHING RETURNING key`;
     if (seeded.length) {
       for (const p of PLACEHOLDER_PACKAGES) {

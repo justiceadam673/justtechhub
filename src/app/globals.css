@@ -2,6 +2,7 @@
 @import "../styles/site.css";
 @import "../styles/pages.css";
 @import "../styles/admin.css";
+@import "../styles/staff.css";
 
 :root {
   --blue: #2a1bf0;

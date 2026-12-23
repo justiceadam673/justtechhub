@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
-import { StageSelect } from "@/components/admin/StageSelect";
+import { AutoSelect } from "@/components/admin/AutoSelect";
 import { PageTitle } from "@/components/admin/ui";
 import { requireUser } from "@/lib/auth";
 import { getLeads, getSettings } from "@/lib/data";
@@ -12,7 +12,7 @@ import { setStage } from "../../actions";
 export const metadata: Metadata = { title: "Leads" };
 
 export default async function LeadsPage() {
-  await requireUser();
+  await requireUser("leads");
   const [leads, { currency }] = await Promise.all([getLeads(), getSettings()]);
   const now = today();
   return (
@@ -40,12 +40,13 @@ export default async function LeadsPage() {
                       {l.business && <span>{l.business}</span>}
                       {l.problem && <p>{l.problem}</p>}
                     </Link>
+                    {l.owner && <span className="by">{l.owner}</span>}
                     {l.next_follow_up && (
                       <span className={l.next_follow_up < now ? "tag tag-overdue" : "tag tag-upcoming"}>
                         Follow up {formatDate(l.next_follow_up)}
                       </span>
                     )}
-                    <StageSelect action={setStage.bind(null, l.id)} stage={l.stage} name={l.name} />
+                    <AutoSelect action={setStage.bind(null, l.id)} value={l.stage} options={STAGE_LABEL} label={`Stage for ${l.name}`} />
                   </li>
                 ))}
               </ul>

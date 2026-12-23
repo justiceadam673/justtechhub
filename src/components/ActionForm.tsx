@@ -1,8 +1,31 @@
 "use client";
 
-import { startTransition, useActionState, useEffect, useRef } from "react";
+import { startTransition, useActionState, useEffect, useRef, useState } from "react";
 
-export type ActionResult = { ok?: string; error?: string } | null;
+/** `link` is a path on this site for the person to copy and send to someone. */
+export type ActionResult = { ok?: string; error?: string; link?: string } | null;
+
+function CopyLink({ path }: { path: string }) {
+  const [copied, setCopied] = useState(false);
+  const url = new URL(path, window.location.origin).href;
+  return (
+    <div className="copy-link">
+      <input readOnly value={url} aria-label="Link to send" onFocus={(e) => e.currentTarget.select()} />
+      <button
+        type="button"
+        className="button quiet"
+        onClick={() =>
+          navigator.clipboard.writeText(url).then(
+            () => setCopied(true),
+            () => {}, // the link stays selectable by hand
+          )
+        }
+      >
+        {copied ? "Copied" : "Copy link"}
+      </button>
+    </div>
+  );
+}
 
 /** A form that reports the result of its server action and keeps what was typed when there is an error. */
 export function ActionForm({
@@ -50,6 +73,7 @@ export function ActionForm({
           {!pending && (result?.error ?? result?.ok)}
         </p>
       </div>
+      {!pending && result?.link && <CopyLink key={result.link} path={result.link} />}
     </form>
   );
 }

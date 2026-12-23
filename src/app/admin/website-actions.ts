@@ -22,7 +22,7 @@ const fields = z.object({
 });
 
 export async function saveContent(kind: Kind, id: number | null, _: ActionResult, data: FormData): Promise<ActionResult> {
-  await requireUser();
+  await requireUser("marketing");
   z.enum(KIND_IDS).parse(kind);
   const parsed = fields.safeParse(Object.fromEntries(data));
   if (!parsed.success) return { error: parsed.error.issues[0].message };
@@ -52,7 +52,7 @@ export async function saveContent(kind: Kind, id: number | null, _: ActionResult
 }
 
 export async function deleteContent(id: number): Promise<ActionResult> {
-  await requireUser();
+  await requireUser("marketing");
   const sql = await db();
   await sql`DELETE FROM content WHERE id = ${id}`;
   refresh();
@@ -60,14 +60,14 @@ export async function deleteContent(id: number): Promise<ActionResult> {
 }
 
 export async function setHandled(id: number, handled: boolean) {
-  await requireUser();
+  await requireUser("support", "leads", "people");
   const sql = await db();
   await sql`UPDATE messages SET handled = ${handled} WHERE id = ${id}`;
   refresh();
 }
 
 export async function deleteMessage(id: number): Promise<ActionResult> {
-  await requireUser();
+  await requireUser("support", "leads", "people");
   const sql = await db();
   await sql`DELETE FROM messages WHERE id = ${id}`;
   refresh();
@@ -75,7 +75,7 @@ export async function deleteMessage(id: number): Promise<ActionResult> {
 }
 
 export async function removeSubscriber(_: ActionResult, data: FormData): Promise<ActionResult> {
-  await requireUser();
+  await requireUser("support", "leads", "people");
   const email = String(data.get("email") ?? "").trim().toLowerCase();
   const sql = await db();
   const gone = await sql`DELETE FROM subscribers WHERE email = ${email} RETURNING email`;

@@ -1,6 +1,6 @@
 import type { Package, Settings } from "./types";
 
-export const DEFAULT_SETTINGS: Settings = { company_name: "Justtechhub", email: "", phone: "", whatsapp: "", currency: "NGN" };
+export const DEFAULT_SETTINGS: Settings = { company_name: "Justtechhub", email: "", phone: "", whatsapp: "", currency: "NGN", bank_details: "" };
 
 /** Starter packages. They carry a visible "Placeholder" label until the owner enters the real ones. */
 export const PLACEHOLDER_PACKAGES: Package[] = [

@@ -10,7 +10,7 @@ import { deleteMessage, removeSubscriber, setHandled } from "../../website-actio
 export const metadata: Metadata = { title: "Messages" };
 
 export default async function MessagesPage() {
-  await requireUser();
+  await requireUser("support", "leads", "people");
   const [messages, subscribers] = await Promise.all([getMessages(), getSubscribers()]);
   return (
     <>

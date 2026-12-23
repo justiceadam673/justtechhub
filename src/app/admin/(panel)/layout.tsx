@@ -5,7 +5,7 @@ import { AdminNav } from "@/components/admin/AdminNav";
 import { requireUser } from "@/lib/auth";
 import { signOut } from "../actions";
 
-export const metadata: Metadata = { title: { default: "Admin", template: "%s | Justtechhub admin" } };
+export const metadata: Metadata = { title: { default: "Workspace", template: "%s | Justtechhub workspace" } };
 
 export default async function PanelLayout({ children }: LayoutProps<"/admin">) {
   const user = await requireUser();
@@ -15,9 +15,9 @@ export default async function PanelLayout({ children }: LayoutProps<"/admin">) {
         <Link href="/admin">
           <Logo />
         </Link>
-        <AdminNav />
+        <AdminNav user={{ id: user.id, teams: user.teams }} />
         <form action={signOut}>
-          <span>{user.email}</span>
+          <Link href="/admin/account">{user.name}</Link>
           <button>Sign out</button>
         </form>
       </aside>

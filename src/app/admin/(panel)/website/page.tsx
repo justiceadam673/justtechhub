@@ -47,7 +47,7 @@ function ContentForm({ kind, item, next }: { kind: Kind; item?: Content; next: n
 }
 
 export default async function WebsitePage({ searchParams }: PageProps<"/admin/website">) {
-  await requireUser();
+  await requireUser("marketing");
   const { kind: asked } = await searchParams;
   const kind = KIND_IDS.find((k) => k === asked) ?? "review";
   const items = await getAllContent(kind);
