@@ -89,7 +89,7 @@ export default async function ProjectPage({ params }: PageProps<"/admin/projects
       <div className="split wide-left">
         <section>
           <h2>What we’re building</h2>
-          <p className={project.summary ? "card prose" : "empty"}>{project.summary || "Nobody has written this down yet."}</p>
+          <p className={project.summary ? "card written" : "empty"}>{project.summary || "Nobody has written this down yet."}</p>
           <dl className="facts">
             <div>
               <dt>Deadline</dt>

@@ -55,7 +55,7 @@ export default async function TaskPage({ params }: PageProps<"/admin/tasks/[id]"
 
       <div className="split wide-left">
         <section>
-          {task.details && <p className="card prose">{task.details}</p>}
+          {task.details && <p className="card written">{task.details}</p>}
           {ticket && (
             <p className="notice calm">
               A client reported this. <Link href={`/admin/support/${ticket.id}`}>Open the support request</Link>

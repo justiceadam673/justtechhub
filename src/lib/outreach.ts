@@ -16,3 +16,7 @@ export function firstMessage(lead: { name: string; business: string; source: str
   }
   return `Hello ${lead.name.split(" ")[0]}, thank you for contacting ${company}. I'd like to understand the problem properly. When is a good time to talk?`;
 }
+
+/** A web search for a business whose map entry has no phone or email. It opens in the owner's own browser, so it costs nothing. */
+export const contactSearch = (name: string, place: string) =>
+  `https://www.google.com/search?q=${encodeURIComponent(`"${name.replace(/"/g, "")}" ${place} phone number`)}`;

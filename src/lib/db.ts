@@ -1,7 +1,10 @@
 import "server-only";
 import { createHash } from "node:crypto";
 import postgres from "postgres";
+import { slugify } from "./content-kinds";
 import { PLACEHOLDER_PACKAGES } from "./defaults";
+import { hasPage, STARTER_CONTENT } from "./site-defaults";
+import { SITE_SCHEMA } from "./site-schema";
 import { STAFF_SCHEMA } from "./staff-schema";
 
 const BASE_SCHEMA = `
@@ -103,7 +106,7 @@ CREATE TABLE IF NOT EXISTS map_searches (
   fetched_at TIMESTAMPTZ NOT NULL DEFAULT now()
 );
 `;
-const SCHEMA = [BASE_SCHEMA, STAFF_SCHEMA].join("\n");
+const SCHEMA = [BASE_SCHEMA, STAFF_SCHEMA, SITE_SCHEMA].join("\n");
 /** Changes with the text above, so any edit to the tables is applied on the next start. */
 const SCHEMA_VERSION = createHash("sha256").update(SCHEMA).digest("hex").slice(0, 16);
 
@@ -146,6 +149,13 @@ async function migrate(sql: Sql) {
       for (const p of PLACEHOLDER_PACKAGES) {
         await tx`INSERT INTO packages (name, tagline, price_minor, price_from, features, delivery, is_placeholder, sort)
           VALUES (${p.name}, ${p.tagline}, ${p.price_minor}, ${p.price_from}, ${p.features}, ${p.delivery}, true, ${p.sort})`;
+      }
+    }
+    const written = await tx`INSERT INTO settings (key, value) VALUES ('_seeded_content', '1') ON CONFLICT DO NOTHING RETURNING key`;
+    if (written.length) {
+      for (const c of STARTER_CONTENT) {
+        await tx`INSERT INTO content (kind, title, detail, body, slug, published, published_on, sort)
+          VALUES (${c.kind}, ${c.title}, ${c.detail}, ${c.body}, ${hasPage(c.kind) ? slugify(c.title) : null}, ${c.published}, ${c.published_on}, ${c.sort})`;
       }
     }
     await tx`INSERT INTO settings (key, value) VALUES ('_schema', ${SCHEMA_VERSION})

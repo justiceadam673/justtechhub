@@ -1,0 +1,29 @@
+import type { Metadata } from "next";
+import { LegalPage } from "@/components/site/LegalPage";
+
+export const metadata: Metadata = { title: "Terms", description: "The rules for using the Justtechhub website and how projects are agreed and paid for." };
+
+const TEXT = `## Using this site
+You may read this site, share links to it and contact us through it. Please don’t try to break it, get into the private office or send other people’s details without their permission.
+
+## Guides
+Our guides are general advice. Your own situation may need something different, so check before you rely on them.
+
+## Packages and prices
+Packages show where a project can start. They are not a final offer. The price of your project is the one we agree with you in writing.
+
+## Projects
+Each project has its own written agreement. It says what will be built, the full price and when each payment falls due. If that agreement and this page differ, the agreement counts.
+
+## Payment
+You choose one of two plans: 70% before work begins and 30% when it is done, or 50% before work begins, then 30%, then 20%. Work starts when the first payment has arrived in full.
+
+## Links
+Our portfolio links to other websites. Each has its own rules and its own privacy page.
+
+## Changes
+We may change this page. The date at the top shows when we last did.`;
+
+export default function TermsPage() {
+  return <LegalPage title="Terms" lede="The rules for using this site, and how projects are agreed." updated="23 December 2026" text={TEXT} />;
+}

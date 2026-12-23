@@ -20,7 +20,7 @@ export const TEAMS = {
   sales: {
     name: "Sales",
     does: "Finds clients, talks to them and turns enquiries into projects.",
-    opens: "Find clients, leads, clients and project prices",
+    opens: "Find clients, leads, website messages, clients and project prices",
     areas: ["leads", "clients", "prices"],
   },
   projects: {
@@ -50,13 +50,13 @@ export const TEAMS = {
   support: {
     name: "Support",
     does: "Answers clients after launch and gets their problems fixed.",
-    opens: "Support requests, clients and all projects, without prices",
+    opens: "Support requests, website messages, clients and all projects, without prices",
     areas: ["support", "clients"],
   },
   marketing: {
     name: "Marketing",
     does: "Makes people know and trust the company.",
-    opens: "The marketing plan",
+    opens: "The marketing plan and the website’s content",
     areas: ["marketing"],
   },
   finance: {
@@ -68,7 +68,7 @@ export const TEAMS = {
   people: {
     name: "People",
     does: "Hires, welcomes and looks after everyone who works here.",
-    opens: "Staff records, time off and hiring, but not salaries",
+    opens: "Staff records, time off, hiring and website messages, but not salaries",
     areas: ["people"],
   },
 } as const satisfies Record<string, TeamInfo>;

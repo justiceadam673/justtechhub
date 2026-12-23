@@ -25,7 +25,9 @@ const GROUPS: [group: string, links: [href: string, label: string, ...areas: Are
       ["/admin/leads", "Leads", "leads"],
       ["/admin/clients", "Clients", "clients"],
       ["/admin/support", "Support", "support"],
+      ["/admin/messages", "Messages", "support", "leads", "people"],
       ["/admin/marketing", "Marketing", "marketing"],
+      ["/admin/website", "Website", "marketing"],
     ],
   ],
   [

@@ -2,6 +2,7 @@
 
 import { z } from "zod";
 import type { ActionResult } from "@/components/ActionForm";
+import { TOPIC_IDS } from "@/lib/content-kinds";
 import { db, hasDatabase } from "@/lib/db";
 import { clientIp, withinLimit } from "@/lib/ratelimit";
 
@@ -33,4 +34,45 @@ export async function sendEnquiry(_: ActionResult, data: FormData): Promise<Acti
     VALUES (${v.name}, ${v.business}, ${v.email}, ${v.phone}, 'Website',
       (SELECT id FROM packages WHERE id = ${Number(v.package_id) || 0} AND published), ${v.problem})`;
   return { ok: "Thank you. We’ve got it and we’ll be in touch." };
+}
+
+const message = z
+  .object({
+    topic: z.enum(TOPIC_IDS),
+    name: z.string().trim().min(2, "Please tell us your name.").max(120),
+    email: z.union([z.literal(""), z.email("That email address doesn’t look right.").max(200)]),
+    phone: z.string().trim().max(40),
+    body: z.string().trim().min(10, "Please write a little more.").max(4000),
+  })
+  .refine((v) => v.email || v.phone, "Leave an email or phone number so we can reply.");
+
+export async function sendMessage(_: ActionResult, data: FormData): Promise<ActionResult> {
+  const thanks = { ok: "Thank you. We’ve got your message." };
+  if (data.get("website")) return thanks;
+
+  const parsed = message.safeParse(Object.fromEntries(data));
+  if (!parsed.success) return { error: parsed.error.issues[0].message };
+  if (!hasDatabase()) return { error: "This form isn’t switched on yet. Please try again soon." };
+  if (!(await withinLimit(`message:${await clientIp()}`, 5, 3600)))
+    return { error: "You’ve sent several messages already. Please try again in an hour." };
+
+  const v = parsed.data;
+  const sql = await db();
+  await sql`INSERT INTO messages (topic, name, email, phone, body) VALUES (${v.topic}, ${v.name}, ${v.email}, ${v.phone}, ${v.body})`;
+  return thanks;
+}
+
+export async function joinList(_: ActionResult, data: FormData): Promise<ActionResult> {
+  // The same answer for an address already on the list, so nobody can check who is on it.
+  const thanks = { ok: "You’re on the list." };
+  if (data.get("website")) return thanks;
+
+  const email = z.email().max(200).safeParse(String(data.get("email") ?? "").trim().toLowerCase());
+  if (!email.success) return { error: "That email address doesn’t look right." };
+  if (!hasDatabase()) return { error: "This form isn’t switched on yet. Please try again soon." };
+  if (!(await withinLimit(`join:${await clientIp()}`, 5, 3600))) return { error: "Please try again in an hour." };
+
+  const sql = await db();
+  await sql`INSERT INTO subscribers (email) VALUES (${email.data}) ON CONFLICT DO NOTHING`;
+  return thanks;
 }

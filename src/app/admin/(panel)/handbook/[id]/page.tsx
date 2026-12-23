@@ -22,7 +22,7 @@ export default async function HandbookEntryPage({ params }: PageProps<"/admin/ha
         title={page.title}
         sub={`For ${page.team ? TEAMS[page.team].name : "the whole company"}. Written by ${page.author}, changed ${formatDateTime(page.updated_at)}.`}
       />
-      <div className="card prose">{page.body}</div>
+      <div className="card written">{page.body}</div>
       {mayEditPage(user, page) && (
         <details key={page.updated_at.getTime()} className="card package-edit lower">
           <summary>

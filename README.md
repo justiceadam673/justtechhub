@@ -2,7 +2,7 @@
 
 The company website and the private office behind it, in one Next.js app.
 
-- **Website** (`/`): 3D scroll story, packages, payment plans and an enquiry form.
+- **Website** (`/`): 3D scroll story, services, industries, pricing, portfolio, guides, FAQ, contact and the rest of the company pages.
 - **Workspace** (`/admin`): where every employee does their work, and where the company is run.
 
 ## Put it online
@@ -11,6 +11,7 @@ The company website and the private office behind it, in one Next.js app.
 2. Under **Settings, Environment Variables**, add `ADMIN_EMAIL` and `ADMIN_PASSWORD` (at least 10 characters).
 3. Redeploy, then sign in at `/admin`. Tables and placeholder packages are created on the first visit.
 4. Enter the real packages under **Packages** and the contact details under **Settings**.
+5. Under **Website**, answer the waiting questions and add reviews, team members and client names. Sections with nothing in them stay hidden.
 
 Until a database is connected, the website shows the placeholder packages and the enquiry form says it isn't switched on.
 
@@ -26,7 +27,7 @@ cp .env.example .env   # fill in the values
 npm run dev
 ```
 
-`npm test` checks the payment sums and who can open what, `npm run typecheck` the types and `npm run lint` the style.
+`npm test` checks the payment sums, map results, site search and who can open what, `npm run typecheck` the types and `npm run lint` the style.
 
 ## How the workspace works
 
@@ -35,13 +36,13 @@ Everyone gets their own day, tasks, projects, hours, time off, expenses, the sta
 | Team | Also opens |
 | --- | --- |
 | Leadership | Everything, including settings, packages and the activity log |
-| Sales | Find clients, leads, clients, project prices |
+| Sales | Find clients, leads, website messages, clients, project prices |
 | Projects | All projects with prices, all tasks and hours, clients, support |
 | Engineering, Design, Quality | Only the projects they or their team work on, without prices |
-| Support | Support requests, clients, all projects without prices |
-| Marketing | The marketing plan |
+| Support | Support requests, website messages, clients, all projects without prices |
+| Marketing | The marketing plan and the website’s content |
 | Finance | Payments, invoices, expenses, salaries, clients, project prices |
-| People | Staff records, time off, hiring. Not salaries |
+| People | Staff records, time off, hiring, website messages. Not salaries |
 
 - A person can be in several teams and gets what each one opens. `src/lib/teams.ts` holds the rules.
 - To add someone, open **People**. You get a link to send them, and they choose their own password. No email is sent for you.
@@ -61,7 +62,7 @@ A project uses the 70/30 or the 50/30/20 plan. Its price is split into instalmen
 
 ## How Find clients works
 
-It searches OpenStreetMap for businesses of one kind around a town and puts those with no website and a way to reach them first. Each search is kept for 7 days, so repeating it doesn't call the map service again.
+It searches OpenStreetMap for businesses of one kind around a town and puts those with no website and a way to reach them first. For a business with no phone or email on the map, **Find their contact** opens a web search for its name and town. Each search is kept for 7 days, so repeating it doesn't call the map service again.
 
 Two map services are tried in turn, because each goes down now and then: [Private.coffee](https://overpass.private.coffee) and [VK Maps](https://maps.vk.com/osm/tools/overpass/). Both are free for any project. The better-known overpass-api.de doesn't allow commercial use. They receive only the town and the kind of business. To use one server of your own choice instead, set `OVERPASS_URL`.
 
@@ -73,6 +74,10 @@ Map entries are written by volunteers, so check that a business really has no we
 | --- | --- |
 | `src/components/site/block-scene.ts` | The 3D scene |
 | `src/components/site/shapes.ts` | The shapes the blocks build |
+| `src/lib/offer.ts` | Services, industries, steps and the list of pages |
+| `src/lib/work.ts` | The portfolio |
+| `src/lib/content-kinds.ts` | What can be edited under Website |
+| `src/lib/site-defaults.ts` | The first guides and questions |
 | `src/lib/brand.ts`, `public/brand/` | The logo |
 | `src/lib/prospects.ts` | The map search |
 | `src/lib/teams.ts` | Teams and what each one can open |

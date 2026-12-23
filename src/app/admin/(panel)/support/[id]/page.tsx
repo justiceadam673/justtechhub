@@ -40,7 +40,7 @@ export default async function TicketPage({ params }: PageProps<"/admin/support/[
       </PageTitle>
       <div className="split wide-left">
         <section>
-          {ticket.details && <p className="card prose">{ticket.details}</p>}
+          {ticket.details && <p className="card written">{ticket.details}</p>}
           <h2>Tasks for this request</h2>
           {tasks.length ? (
             <ul className="rows">
