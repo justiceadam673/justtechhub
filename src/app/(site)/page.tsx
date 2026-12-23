@@ -1,13 +1,22 @@
+import type { Metadata } from "next";
 import Link from "next/link";
 import { ContactLinks } from "@/components/site/ContactLinks";
 import { Founder } from "@/components/site/Founder";
 import { ProblemFinder } from "@/components/site/ProblemFinder";
+import { JsonLd } from "@/components/site/JsonLd";
 import { EnquiryForm, Packages, PostList, Questions, Reviews } from "@/components/site/sections";
 import { Steps } from "@/components/site/Steps";
 import { Story } from "@/components/site/Story";
 import { getPackages, getSettings } from "@/lib/data";
 import { getContent } from "@/lib/site-content";
 import { getWork } from "@/lib/work-data";
+import { companyData } from "@/lib/structured-data";
+
+export const metadata: Metadata = {
+  title: { absolute: "Website and software developers in Nigeria | Justtechhub" },
+  description:
+    "Justtechhub is a software company in Nigeria. We design and build websites, online stores, web apps and business software, with prices in naira you can see first.",
+};
 
 export default async function Home() {
   const [packages, settings, content, works] = await Promise.all([
@@ -23,6 +32,7 @@ export default async function Home() {
 
   return (
     <>
+      <JsonLd data={companyData(settings)} />
       <Story />
 
       {clients.length > 0 && (

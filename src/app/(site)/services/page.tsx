@@ -9,8 +9,8 @@ import { SERVICES } from "@/lib/offer";
 import { getWork } from "@/lib/work-data";
 
 export const metadata: Metadata = {
-  title: "Services",
-  description: "Websites, online shops, web apps, business systems and automation, each built around the problem it has to end.",
+  title: "Web and software development services",
+  description: "Website design, online stores, web apps, business software and automation from a software company in Nigeria. See what each includes and where prices start.",
 };
 
 export default async function ServicesPage() {
@@ -38,9 +38,14 @@ export default async function ServicesPage() {
                   ))}
                 </ul>
                 {price && <p className="service-price">From {formatMoney(price, currency)}</p>}
-                <Link className="button" href="/apply">
-                  Start a project
-                </Link>
+                <p className="service-links">
+                  <Link className="button" href="/apply">
+                    Start a project
+                  </Link>
+                  <Link className="more" href={`/services/${s.id}`}>
+                    More on {s.name.toLowerCase()}
+                  </Link>
+                </p>
               </div>
               {example && (
                 <Link href={`/work/${example.slug}`}>

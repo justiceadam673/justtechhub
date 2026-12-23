@@ -43,6 +43,7 @@
 .aside-note a,
 .results > p a,
 .start .fine a,
+.prose a,
 .lost p a:not(.button) {
   font-weight: 620;
   text-decoration: underline;
@@ -1396,5 +1397,133 @@
     display: grid;
     grid-template-columns: 1fr 1fr;
     flex-basis: 100%;
+  }
+}
+
+/* ---- The page of one service ---- */
+
+.service-open {
+  margin-top: 28px;
+  --button: #fff;
+  --button-text: var(--ink);
+}
+
+.service-links {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 16px 26px;
+}
+
+.service-page {
+  display: grid;
+  grid-template-columns: minmax(0, 1.5fr) minmax(0, 1fr);
+  gap: 40px clamp(20px, 5vw, 90px);
+  align-items: start;
+  padding-right: clamp(20px, 4vw, 64px);
+}
+
+.service-page aside {
+  position: sticky;
+  top: 90px;
+  margin: clamp(50px, 6vw, 90px) 0;
+}
+
+.service-page aside h2,
+.service-others h2 {
+  font-size: clamp(1.45rem, 2.2vw, 1.95rem);
+  line-height: 1.12;
+}
+
+.service-page aside .dots {
+  margin: 22px 0 34px;
+  font-size: 1.1rem;
+}
+
+.service-page img {
+  width: 100%;
+  height: auto;
+  border-radius: 18px;
+}
+
+.service-page aside a > span {
+  display: block;
+  margin-top: 14px;
+}
+
+.service-page aside a > span strong {
+  margin-right: 8px;
+}
+
+.service-prices {
+  padding: clamp(80px, 9vw, 150px) clamp(20px, 4vw, 64px);
+  background: var(--ink);
+  color: #fff;
+}
+
+.service-prices > h2 {
+  font-size: clamp(2.2rem, 4.6vw, 4.3rem);
+  line-height: 1;
+}
+
+.service-prices ul {
+  margin: clamp(30px, 4vw, 60px) 0 34px;
+}
+
+.service-prices li {
+  display: grid;
+  grid-template-columns: 1fr 1.4fr 10em;
+  gap: 8px clamp(24px, 4vw, 70px);
+  align-items: baseline;
+  padding: 24px 0;
+  border-bottom: 1px solid rgb(255 255 255 / 0.25);
+}
+
+.service-prices h3 {
+  font-size: clamp(1.35rem, 2vw, 1.8rem);
+  line-height: 1.12;
+}
+
+@media (min-width: 900px) {
+  .service-prices strong {
+    text-align: right;
+  }
+}
+
+.service-prices strong {
+  font-size: 1.25rem;
+  font-variant-numeric: tabular-nums;
+}
+
+.service-others {
+  padding: 0 clamp(20px, 4vw, 64px) clamp(80px, 9vw, 150px);
+}
+
+.service-others ul {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 18px 34px;
+  margin-top: 24px;
+  font-size: 1.15rem;
+}
+
+@media (max-width: 899px) {
+  .service-page {
+    grid-template-columns: 1fr;
+    gap: 0;
+    padding-right: 0;
+  }
+
+  .service-page .prose {
+    padding-bottom: 0;
+  }
+
+  .service-page aside {
+    position: static;
+    margin: 50px clamp(20px, 4vw, 64px) 70px;
+  }
+
+  .service-prices li {
+    grid-template-columns: 1fr;
   }
 }

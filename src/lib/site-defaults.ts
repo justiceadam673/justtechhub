@@ -1,4 +1,5 @@
 import type { Content, Kind } from "./content-kinds";
+import { SEARCH_GUIDES } from "./search-guides.ts";
 
 type Starter = Pick<Content, "kind" | "title"> & Partial<Content>;
 
@@ -103,6 +104,7 @@ Two parts are simpler. Three parts lower the first payment and give you one more
 
 Whichever you choose, keep the agreement and every receipt in one place.`,
   },
+  ...SEARCH_GUIDES.map((g) => ({ kind: "guide" as const, ...g })),
 ];
 
 export const STARTER_CONTENT: Content[] = STARTERS.map((s, i) => ({

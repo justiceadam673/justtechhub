@@ -5,7 +5,7 @@ import { getOpenings } from "@/lib/data";
 import { TEAMS } from "@/lib/teams";
 
 export const metadata: Metadata = {
-  title: "Careers",
+  title: "Careers in design and software",
   description: "Introduce yourself to Justtechhub if you’d like to design, build or sell software with us.",
 };
 

@@ -5,7 +5,7 @@ import { EnquiryForm, MessageForm } from "@/components/site/sections";
 import { getPackages, getSettings } from "@/lib/data";
 import { INDUSTRIES, PROBLEM_IDS, PROBLEMS } from "@/lib/offer";
 
-export const metadata: Metadata = { title: "Contact", description: "Start a project with Justtechhub, or reach us about anything else." };
+export const metadata: Metadata = { title: "Contact our web and software developers", description: "Tell Justtechhub about your website, app or software project in Nigeria, or reach us about anything else." };
 
 export default async function ContactPage({ searchParams }: PageProps<"/contact">) {
   const [packages, settings, query] = await Promise.all([getPackages(true), getSettings(), searchParams]);

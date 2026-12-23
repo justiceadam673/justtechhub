@@ -70,7 +70,7 @@ export function SiteHeader() {
                   <ul className="head-services">
                     {SERVICES.map((s) => (
                       <li key={s.id}>
-                        <Link href={`/services#${s.id}`} onClick={close}>
+                        <Link href={`/services/${s.id}`} onClick={close}>
                           {s.name}
                         </Link>
                       </li>

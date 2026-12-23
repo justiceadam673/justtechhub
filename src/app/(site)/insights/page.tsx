@@ -4,8 +4,8 @@ import { PostList } from "@/components/site/sections";
 import { getContent } from "@/lib/site-content";
 
 export const metadata: Metadata = {
-  title: "Guides and news",
-  description: "Plain advice on planning, choosing and paying for software, and news from Justtechhub.",
+  title: "Guides to websites, apps and hiring developers",
+  description: "Plain advice on what websites and apps cost in Nigeria, how to choose a developer and how to be found on Google.",
 };
 
 export default async function InsightsPage() {

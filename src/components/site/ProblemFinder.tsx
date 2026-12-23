@@ -41,7 +41,7 @@ export function ProblemFinder({ works }: { works: Work[] }) {
             <Link href={`/contact?business=${who}&problem=${what}`} className="button">
               Ask us to build this
             </Link>
-            <Link href={`/services#${service.id}`}>More on {service.name.toLowerCase()}</Link>
+            <Link href={`/services/${service.id}`}>More on {service.name.toLowerCase()}</Link>
           </p>
         </div>
         {example && (

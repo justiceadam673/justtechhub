@@ -12,6 +12,7 @@ The company website and the private office behind it, in one Next.js app.
 3. Redeploy, then sign in at `/admin`. Tables, packages and prices are created on the first visit.
 4. Check the prices under **Packages** and the contact details under **Settings**. Read and save the terms under **Agreements**.
 5. Under **Website**, answer the waiting questions and add reviews, team members and client names. Sections with nothing in them stay hidden.
+6. To see how the site does on Google, add it to Google Search Console, put the code from its HTML tag in `GOOGLE_SITE_VERIFICATION`, redeploy, then submit `/sitemap.xml` there.
 
 Until a database is connected, the website shows the starter packages and the enquiry form says it isn't switched on.
 
@@ -27,7 +28,7 @@ cp .env.example .env   # fill in the values
 npm run dev
 ```
 
-`npm test` checks the payment sums, online payment rules, agreements, map results, site search and who can open what, `npm run typecheck` the types and `npm run lint` the style.
+`npm test` checks the payment sums, the service pages and guides, online payment rules, agreements, map results, site search and who can open what, `npm run typecheck` the types and `npm run lint` the style.
 
 ## How the workspace works
 
