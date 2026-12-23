@@ -2,7 +2,7 @@ import "server-only";
 import postgres from "postgres";
 import { PLACEHOLDER_PACKAGES } from "./defaults";
 
-const SCHEMA_VERSION = "1";
+const SCHEMA_VERSION = "2";
 const SCHEMA = `
 CREATE TABLE IF NOT EXISTS settings (key TEXT PRIMARY KEY, value TEXT NOT NULL);
 CREATE TABLE IF NOT EXISTS users (
@@ -95,6 +95,12 @@ CREATE TABLE IF NOT EXISTS payments (
   created_at TIMESTAMPTZ NOT NULL DEFAULT now()
 );
 CREATE INDEX IF NOT EXISTS payments_installment ON payments(installment_id);
+ALTER TABLE leads ADD COLUMN IF NOT EXISTS map_ref TEXT UNIQUE;
+CREATE TABLE IF NOT EXISTS map_searches (
+  key TEXT PRIMARY KEY,
+  result JSONB NOT NULL,
+  fetched_at TIMESTAMPTZ NOT NULL DEFAULT now()
+);
 `;
 
 function connect(url: string) {

@@ -633,3 +633,58 @@ summary {
     margin-left: 0;
   }
 }
+
+.find-form {
+  display: grid;
+  grid-template-columns: 1.4fr 1fr 1.4fr 0.7fr auto;
+  align-items: end;
+  gap: 16px;
+}
+
+.find-note {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 6px 20px;
+  margin-bottom: 14px;
+  color: var(--soft);
+}
+
+.find-note a {
+  color: var(--blue);
+  text-decoration: underline;
+}
+
+.sheet .form-end {
+  margin: 0;
+}
+
+.sheet .button {
+  min-height: 38px;
+  padding: 0 14px;
+  white-space: nowrap;
+}
+
+.first-message {
+  margin-bottom: 28px;
+}
+
+.first-message h2 {
+  margin: 0;
+}
+
+.first-message div {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.first-message small {
+  color: var(--soft);
+}
+
+@media (max-width: 899px) {
+  .find-form {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}

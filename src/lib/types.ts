@@ -49,6 +49,8 @@ export interface Lead {
   stage: Stage;
   next_follow_up: string | null;
   client_id: number | null;
+  /** The OpenStreetMap entry this lead was found through. */
+  map_ref: string | null;
   created_at: Date;
 }
 
