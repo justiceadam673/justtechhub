@@ -1,17 +1,46 @@
-Accra	Greater Accra Region	city	5.5571	-0.2012
-Bolgatanga	Upper East Region	city	10.7854	-0.8487
-Cape Coast	Central Region	city	5.1081	-1.2417
-Ho	Volta Region	city	6.6127	0.4689
-Koforidua	Eastern Region	city	6.1003	-0.2615
-Kumasi	Ashanti Region	city	6.6986	-1.6233
-Obuasi	Ashanti Region	city	6.2115	-1.6894
-Sekondi-Takoradi	Western Region	city	4.9275	-1.7490
-Sunyani	Bono Region	city	7.3384	-2.3309
-Tamale	Northern Region	city	9.4052	-0.8424
-Techiman	Bono East Region	city	7.5850	-1.9364
-Tema	Greater Accra Region	city	5.6596	-0.0097
-Wa	Upper West Region	city	10.0623	-2.5054
-Yendi	Northern Region	city	9.4466	-0.0035
+Accra	Greater Accra Region	city	5.5571	-0.2012	2388000
+Kumasi	Ashanti Region	city	6.6986	-1.6233	1517000
+Tamale	Northern Region	city	9.4052	-0.8424	950124
+Sekondi-Takoradi	Western Region	city	4.9275	-1.7490	445000
+Sunyani	Bono Region	city	7.3384	-2.3309	248500
+Obuasi	Ashanti Region	city	6.2115	-1.6894	175000
+Tema	Greater Accra Region	city	5.6596	-0.0097	160000
+Cape Coast	Central Region	city	5.1081	-1.2417	155000
+Koforidua	Eastern Region	city	6.1003	-0.2615	130000
+Wa	Upper West Region	city	10.0623	-2.5054	105000
+Techiman	Bono East Region	city	7.5850	-1.9364	104212
+Ho	Volta Region	city	6.6127	0.4689	83715
+Bolgatanga	Upper East Region	city	10.7854	-0.8487	66685
+Yendi	Northern Region	city	9.4466	-0.0035	52008
+Takoradi	Western Region	town	4.8874	-1.7519	539548
+Ashaiman	Greater Accra Region	town	5.6944	-0.0295	230000
+Teshie	Greater Accra Region	town	5.5822	-0.1135	170000
+Sekondi	Western Region	town	4.9370	-1.7128	150000
+Madina	Greater Accra Region	town	5.6865	-0.1677	140000
+La	Greater Accra Region	town	5.5602	-0.1576	98683
+Adenta	Greater Accra Region	town	5.7042	-0.1691	96478
+Nungua	Greater Accra Region	town	5.6011	-0.0704	84119
+Patriensa	Ashanti Region	town	6.6620	-1.1789	69186
+Agona Swedru	Central Region	town	5.5345	-0.7008	68216
+Aflao	Volta Region	town	6.1160	1.1914	66546
+Nkawkaw	Eastern Region	town	6.5528	-0.7698	61785
+Bawku	Upper East Region	town	11.0608	-0.2423	61000
+Hohoe	Volta Region	town	7.1532	0.4777	56202
+Kintampo	Bono East Region	town	8.0537	-1.7289	49046
+Kasoa	Central Region	town	5.5326	-0.4375	44227
+Tarkwa	Western Region	town	5.3109	-1.9924	40397
+Axim	Western Region	town	4.8654	-2.2422	27719
+Nyakrom	Central Region	town	5.6116	-0.7889	22911
+Achimota	Greater Accra Region	town	5.6242	-0.2277	22767
+Keta	Volta Region	town	5.9216	0.9911	22739
+Sakumono	Greater Accra Region	town	5.6253	-0.0570	20172
+Akosombo	Eastern Region	town	6.2698	0.0509	15000
+Weija	Greater Accra Region	town	5.5792	-0.3307	12410
+Bekwai	Ashanti Region	town	6.4567	-1.5837	10000
+Twifo Praso	Central Region	town	5.6116	-1.5497	10000
+Oyarifa	Greater Accra Region	town	5.7441	-0.1765	4283
+Darkuman	Eastern Region	town	5.7894	-0.3122	1500
+Kwahu Nkwatia	Eastern Region	town	6.6318	-0.7410	1000
 Abaasa	Central Region	town	5.3653	-0.9475
 Abakoase	Eastern Region	town	6.4194	-0.6314
 Abasi	Ashanti Region	town	6.8952	-1.2357
@@ -34,14 +63,12 @@ Aburi	Eastern Region	town	5.8475	-0.1753
 Acherensua	Ahafo Region	town	6.9794	-2.2946
 Achiase	Eastern Region	town	5.8355	-0.9967
 Achimfo	Western North Region	town	5.7829	-2.7254
-Achimota	Greater Accra Region	town	5.6242	-0.2277
 Ada Foah	Greater Accra Region	town	5.7816	0.6332
 Ada Kasseh	Greater Accra Region	town	5.8975	0.5219
 Adafienu	Volta Region	town	6.0912	1.1370
 Adamsu	Bono Region	town	7.7439	-2.8092
 Adansi Asokwa	Ashanti Region	town	6.2467	-1.5084
 Adeiso	Eastern Region	town	5.7971	-0.4872
-Adenta	Greater Accra Region	town	5.7042	-0.1691
 Adidome	Volta Region	town	6.0731	0.5032
 Adiembra	Western Region	town	4.9410	-1.7349
 Adjen Kotoku	Greater Accra Region	town	5.7363	-0.3606
@@ -49,7 +76,6 @@ Adoagyiri	Eastern Region	town	5.8185	-0.3551
 Adukrom	Eastern Region	town	6.0164	-0.0766
 Adweso	Eastern Region	town	6.0633	-0.2493
 Afienya	Greater Accra Region	town	5.7981	0.0052
-Aflao	Volta Region	town	6.1160	1.1914
 Afosu	Eastern Region	town	6.3739	-0.9980
 Afosua	Central Region	town	5.6388	-1.4537
 Agbozume	Volta Region	town	6.0785	1.0345
@@ -58,7 +84,6 @@ Agogoso	Ashanti Region	town	6.6063	-2.0660
 Agomaya	Eastern Region	town	6.1491	0.0159
 Agona	Ashanti Region	town	6.9327	-1.4900
 Agona Nsaba	Central Region	town	5.6451	-0.7501
-Agona Swedru	Central Region	town	5.5345	-0.7008
 Agona-Nkwanta	Western Region	town	4.8902	-1.9664
 Agordeke	Eastern Region	town	7.0565	0.1196
 Agorweme	Volta Region	town	6.0795	0.8531
@@ -71,7 +96,6 @@ Ajumako	Central Region	town	5.4279	-0.9585
 Akatsi	Volta Region	town	6.1310	0.7982
 Akim Abodom	Eastern Region	town	6.1607	-0.8187
 Akim Oda	Eastern Region	town	5.9204	-0.9854
-Akosombo	Eastern Region	town	6.2698	0.0509
 Akotombra Nkwanta	Western North Region	town	5.9779	-2.9423
 Akplabanya	Greater Accra Region	town	5.7892	0.3540
 Akposo Kabo	Oti Region	town	7.6182	0.3881
@@ -79,9 +103,9 @@ Akposokubi	Oti Region	town	7.5650	0.4003
 Akrodie	Ahafo Region	town	6.6943	-2.5544
 Akrofuom	Ashanti Region	town	6.1191	-1.6532
 Akrokerri	Ashanti Region	town	6.2986	-1.6289
+Akropong	Eastern Region	town	5.9706	-0.0892
 Akropong	Ashanti Region	town	6.7418	-1.7306
 Akropong	Bono East Region	town	7.5077	-1.6992
-Akropong	Eastern Region	town	5.9706	-0.0892
 Akroso	Eastern Region	town	5.7721	-0.7680
 Akumadan	Ashanti Region	town	7.3972	-1.9544
 Akuse	Eastern Region	town	6.1002	0.1275
@@ -90,8 +114,8 @@ Akwatia	Eastern Region	town	6.0422	-0.7971
 Akwidaa	Western Region	town	4.7602	-2.0345
 Amaamaso	Eastern Region	town	6.3287	-0.9948
 Amanfrom	Eastern Region	town	6.2321	-0.7727
-Amantin	Bono East Region	town	7.5422	-1.2030
 Amantin	Western Region	town	5.1235	-1.8536
+Amantin	Bono East Region	town	7.5422	-1.2030
 Amasaman	Greater Accra Region	town	5.7033	-0.2991
 Ammasu	Bono Region	town	7.2235	-2.7860
 Amoanda	Western Region	town	5.4569	-1.9105
@@ -113,7 +137,6 @@ Asankrangwa	Western Region	town	5.8087	-2.4353
 Asawinso	Western North Region	town	6.4243	-2.7091
 Asempanaye	Western North Region	town	6.5017	-2.9074
 Asesewa	Eastern Region	town	6.3969	-0.1423
-Ashaiman	Greater Accra Region	town	5.6944	-0.0295
 Asiwa	Ashanti Region	town	6.4268	-1.3314
 Asokore	Ashanti Region	town	6.8449	-1.3869
 Asonkore	Ashanti Region	town	6.2025	-1.6042
@@ -133,7 +156,6 @@ Aviefe	Volta Region	town	6.6674	0.4753
 Awaso	Western North Region	town	6.2425	-2.2846
 Awudome Tsito	Volta Region	town	6.5426	0.2888
 Awutu Bereku	Central Region	town	5.5126	-0.5127
-Axim	Western Region	town	4.8654	-2.2422
 Ayanfuri	Central Region	town	5.9602	-1.8951
 Babianiha	Bono Region	town	7.2857	-2.9686
 Badu	Bono Region	town	7.6946	-2.2328
@@ -147,12 +169,10 @@ Battor	Volta Region	town	6.0692	0.4042
 Bawdie	Western Region	town	5.6355	-2.0962
 Bawdua	Eastern Region	town	6.0540	-0.7948
 Bawjiase	Central Region	town	5.6837	-0.5562
-Bawku	Upper East Region	town	11.0608	-0.2423
 Bazua	Upper East Region	town	11.0023	-0.3558
 Bechem	Ahafo Region	town	7.0878	-2.0246
 Bedabour	Ahafo Region	town	6.7292	-2.5362
 Begoro	Eastern Region	town	6.3848	-0.3763
-Bekwai	Ashanti Region	town	6.4567	-1.5837
 Benso	Western Region	town	5.1604	-1.8938
 Bepoh	Western Region	town	5.6029	-2.0606
 Beposo	Ashanti Region	town	6.9811	-1.3523
@@ -197,8 +217,8 @@ Chirifoyili	Northern Region	town	9.4869	-1.1381
 Daboase	Western Region	town	5.1390	-1.6598
 Daboya	Savannah Region	town	9.5303	-1.3837
 Dadease	Ashanti Region	town	6.3306	-1.9808
-Dadieso	Western North Region	town	6.1156	-3.0343
 Dadieso	Western Region	town	5.8679	-1.9934
+Dadieso	Western North Region	town	6.1156	-3.0343
 Daffiamah	Upper West Region	town	10.4203	-2.5620
 Daffor	Volta Region	town	6.5856	0.2836
 Dallung	Northern Region	town	9.6247	-1.0068
@@ -207,7 +227,6 @@ Damang	Western Region	town	5.5142	-1.8635
 Damanko	Oti Region	town	8.6919	0.1812
 Dambai	Oti Region	town	8.0676	0.1795
 Damongo	Savannah Region	town	9.0851	-1.8201
-Darkuman	Eastern Region	town	5.7894	-0.3122
 Datano	Western North Region	town	6.2636	-2.4900
 Debibi	Bono Region	town	7.8960	-2.5418
 Denu	Volta Region	town	6.1013	1.1477
@@ -263,8 +282,8 @@ Gambaga	North East Region	town	10.5309	-0.4382
 Garu	Upper East Region	town	10.8532	-0.1759
 Gbawe	Greater Accra Region	town	5.5849	-0.3128
 Gbimsi	North East Region	town	10.3966	-0.7854
-Gbintiri	North East Region	town	10.3070	-0.0993
 Gbintiri	Northern Region	town	10.1331	0.0635
+Gbintiri	North East Region	town	10.3070	-0.0993
 Gblornu	Volta Region	town	6.1018	0.1740
 Gbulung	Northern Region	town	9.4872	-1.0113
 Goaso	Ahafo Region	town	6.8035	-2.5172
@@ -277,7 +296,6 @@ Half Assini	Western Region	town	5.0514	-2.8852
 Hamile	Upper West Region	town	10.9937	-2.7507
 Han	Upper West Region	town	10.6899	-2.4432
 Hiawa	Western Region	town	5.6206	-2.1632
-Hohoe	Volta Region	town	7.1532	0.4777
 Huni Valley	Western Region	town	5.4714	-1.9144
 Hwidiem	Ahafo Region	town	6.9340	-2.3596
 Insu	Western Region	town	5.5913	-1.9342
@@ -303,15 +321,12 @@ Kamompa	Bono East Region	town	8.0592	-1.2710
 Kaparigu	North East Region	town	10.2951	-0.6345
 Karaga	Northern Region	town	9.9268	-0.4317
 Kasapin	Ahafo Region	town	6.9428	-2.8071
-Kasoa	Central Region	town	5.5326	-0.4375
 Katanga	Upper East Region	town	10.8071	-0.7830
 Kayoro	Upper East Region	town	10.9741	-1.3325
 Kejeberi	Western Region	town	4.9095	-1.8345
 Kenyasi	Ahafo Region	town	6.9781	-2.3836
-Keta	Volta Region	town	5.9216	0.9911
 Kete Krachi	Oti Region	town	7.7984	-0.0491
 Kibi	Eastern Region	town	6.1657	-0.5503
-Kintampo	Bono East Region	town	8.0537	-1.7289
 Klo-Agogo	Eastern Region	town	6.2501	-0.2249
 Kofiase	Ashanti Region	town	7.1406	-1.4879
 Koluedor	Greater Accra Region	town	5.8832	0.4263
@@ -341,7 +356,6 @@ Kunso	Ashanti Region	town	6.8284	-1.8888
 Kuntanase	Ashanti Region	town	6.5408	-1.4768
 Kwabenakwa	Ashanti Region	town	6.2151	-1.5898
 Kwahu Kotoso	Eastern Region	town	6.7348	-0.6408
-Kwahu Nkwatia	Eastern Region	town	6.6318	-0.7410
 Kwahu Pepease	Eastern Region	town	6.6930	-0.7344
 Kwamang	Eastern Region	town	6.2086	-0.7188
 Kwame Boye	Eastern Region	town	6.8604	-0.6665
@@ -354,7 +368,6 @@ Kwawufoso	Eastern Region	town	6.8217	-0.3803
 Kwesimintsim	Western Region	town	4.9141	-1.7869
 Kyekyewere	Western Region	town	5.5039	-1.8807
 Kyeremasu	Bono Region	town	7.2630	-2.7585
-La	Greater Accra Region	town	5.5602	-0.1576
 Langbensi	North East Region	town	10.4035	-0.5613
 Larabanga	Savannah Region	town	9.2194	-1.8585
 Lawra	Upper West Region	town	10.6428	-2.8931
@@ -363,7 +376,6 @@ Lemu Ntrubuso	Bono East Region	town	7.7595	-0.6153
 Loagri	North East Region	town	10.2562	-1.1851
 Lungni	Northern Region	town	8.5530	-0.0064
 Maame Krobo	Eastern Region	town	6.9523	-0.4385
-Madina	Greater Accra Region	town	5.6865	-0.1677
 Mafi Kumase	Volta Region	town	6.2714	0.5709
 Mampon	Eastern Region	town	6.1430	0.0076
 Mampong	Ashanti Region	town	7.0561	-1.4043
@@ -371,8 +383,8 @@ Mamponteng	Ashanti Region	town	6.7865	-1.5664
 Manfe	Eastern Region	town	6.6036	-0.5627
 Mankessim	Central Region	town	5.2672	-1.0180
 Mankranso	Ashanti Region	town	6.8184	-1.8626
-Manso	Eastern Region	town	5.9054	-0.8845
 Manso	Western Region	town	5.0876	-1.8382
+Manso	Eastern Region	town	5.9054	-0.8845
 Manso Atwere	Ashanti Region	town	6.4574	-1.8575
 Manso Nkwanta	Ashanti Region	town	6.4690	-1.8860
 Matse	Volta Region	town	6.6951	0.4840
@@ -405,7 +417,6 @@ New Town	Western Region	town	5.0912	-3.0972
 New Yakasi	Western North Region	town	5.8116	-2.8639
 Nkaseim	Ahafo Region	town	6.8633	-2.4471
 Nkawie	Ashanti Region	town	6.6679	-1.8097
-Nkawkaw	Eastern Region	town	6.5528	-0.7698
 Nkoranza	Bono East Region	town	7.5625	-1.7039
 Nkrankwanta	Bono Region	town	7.0257	-3.0442
 Nkroful	Western Region	town	4.9677	-2.3229
@@ -419,14 +430,12 @@ Nsowaakrom	Western North Region	town	6.7743	-3.1338
 Nsuaem	Western Region	town	5.0052	-2.0283
 Nsuaem Kyekyewere	Central Region	town	5.4578	-1.1580
 Nsumia	Eastern Region	town	5.7841	-0.3504
-Nsuta	Ashanti Region	town	7.0111	-1.3830
 Nsuta	Western Region	town	5.2734	-1.9821
+Nsuta	Ashanti Region	town	7.0111	-1.3830
 Ntotroso	Ahafo Region	town	7.0644	-2.3186
 Ntronang	Eastern Region	town	6.3372	-1.0773
 Nuamakrom	Central Region	town	5.6372	-1.4613
 Nuaso	Eastern Region	town	6.1575	0.0308
-Nungua	Greater Accra Region	town	5.6011	-0.0704
-Nyakrom	Central Region	town	5.6116	-0.7889
 Nyamebekyere	Ashanti Region	town	7.0129	-1.9936
 Nyameyeadom	Ahafo Region	town	6.7158	-2.7966
 Nyankpala	Northern Region	town	9.4005	-0.9815
@@ -434,9 +443,9 @@ Nyankumasi Ahenkro	Central Region	town	5.3801	-1.1490
 Nyinahin	Ashanti Region	town	6.5992	-2.1168
 Odoben	Central Region	town	5.6365	-0.8792
 Odornor	Eastern Region	town	6.1450	0.0109
+Odumase	Eastern Region	town	6.1361	0.0053
 Odumase	Ashanti Region	town	6.6219	-1.2297
 Odumase	Bono Region	town	7.3683	-2.3126
-Odumase	Eastern Region	town	6.1361	0.0053
 Offinso	Ashanti Region	town	6.9314	-1.6671
 Okrakwadwo	Eastern Region	town	6.1114	-0.1074
 Old Ningo	Greater Accra Region	town	5.7499	0.1875
@@ -446,14 +455,12 @@ Opong Valley	Western Region	town	5.6967	-1.8470
 Oseikojokrom	Western North Region	town	6.6631	-3.2347
 Owinso	Eastern Region	town	5.7919	-0.3115
 Owlo	Upper West Region	town	10.3884	-2.5226
-Oyarifa	Greater Accra Region	town	5.7441	-0.1765
 Oyoko	Eastern Region	town	6.1372	-0.2882
 Paga	Upper East Region	town	10.9700	-1.1017
 Pai-Katanga	Oti Region	town	7.6532	0.3383
 Pankese	Eastern Region	town	6.5114	-0.8448
 Papaase No.1	Central Region	town	5.6225	-0.4697
 Parambo	Bono East Region	town	8.1337	-0.7859
-Patriensa	Ashanti Region	town	6.6620	-1.1789
 Peki	Volta Region	town	6.5231	0.2275
 Peposo	Western Region	town	5.3297	-2.1460
 Pina	Upper West Region	town	10.8874	-1.7490
@@ -467,7 +474,6 @@ Pusiga	Upper East Region	town	11.0854	-0.1277
 Saamang	Western Region	town	5.8157	-2.1290
 Saboba	Northern Region	town	9.7049	0.3166
 Sakogu	North East Region	town	10.5782	-0.2763
-Sakumono	Greater Accra Region	town	5.6253	-0.0570
 Sakyikrom	Eastern Region	town	5.8103	-0.3613
 Salaga	Savannah Region	town	8.5506	-0.5197
 Saltpond	Central Region	town	5.2030	-1.0574
@@ -483,7 +489,6 @@ Sefwi Dwenasi	Western North Region	town	6.2206	-2.4827
 Sefwi Wiawso	Western North Region	town	6.2053	-2.4882
 Sege	Greater Accra Region	town	5.8749	0.3617
 Seikwa	Bono Region	town	7.7224	-2.5154
-Sekondi	Western Region	town	4.9370	-1.7128
 Sekyedumase	Ashanti Region	town	7.3111	-1.5773
 Sekyere Kwamang	Ashanti Region	town	6.9759	-1.2715
 Senya Beraku	Central Region	town	5.3921	-0.4932
@@ -498,21 +503,18 @@ Sowutuom	Greater Accra Region	town	5.6237	-0.2788
 Subi	Eastern Region	town	6.1301	-0.8351
 Suhum	Eastern Region	town	6.0359	-0.4553
 Suma-Ahenkro	Bono Region	town	7.9168	-2.7157
-Takoradi	Western Region	town	4.8874	-1.7519
 Tali	Northern Region	town	9.4501	-1.1169
 Tampion	Northern Region	town	9.5826	-0.6784
-Tanoso	Ahafo Region	town	7.2780	-2.2419
 Tanoso	Western North Region	town	6.2462	-2.4909
+Tanoso	Ahafo Region	town	7.2780	-2.2419
 Tapa Abotoase	Oti Region	town	7.4056	0.3039
 Tapa-Amanfrom	Oti Region	town	7.4156	0.3113
-Tarkwa	Western Region	town	5.3109	-1.9924
 Tatale	Northern Region	town	9.3567	0.5266
 Teacher Mante	Eastern Region	town	5.9030	-0.3887
 Techimantia	Ahafo Region	town	7.1844	-2.0265
 Tefle	Volta Region	town	6.0036	0.5621
 Tegbi	Volta Region	town	5.8537	0.9734
 Tepa	Ashanti Region	town	7.0048	-2.1638
-Teshie	Greater Accra Region	town	5.5822	-0.1135
 Timesu Sisi	Eastern Region	town	6.5151	-0.1546
 Todome	Volta Region	town	6.6421	0.2981
 Tojeh	Greater Accra Region	town	5.9548	0.5245
@@ -525,7 +527,6 @@ Tsito Awudome	Volta Region	town	6.5299	0.2790
 Tuobodom	Bono East Region	town	7.6397	-1.9039
 Twifo Hemang	Central Region	town	5.4866	-1.5319
 Twifo Mampong	Central Region	town	5.5232	-1.5555
-Twifo Praso	Central Region	town	5.6116	-1.5497
 Vakpo	Volta Region	town	6.8564	0.2847
 Vume	Volta Region	town	6.0079	0.5540
 Walewale	North East Region	town	10.3477	-0.8023
@@ -541,7 +542,6 @@ Wassa Japa	Western Region	town	5.8468	-2.0206
 Wawase	Central Region	town	5.4157	-1.4794
 Wawaso	Oti Region	town	7.6578	0.4452
 Wechiau	Upper West Region	town	9.8296	-2.6824
-Weija	Greater Accra Region	town	5.5792	-0.3307
 Wenchi	Bono Region	town	7.7380	-2.1035
 Wenchiki	North East Region	town	10.2733	0.2083
 Wiaga	Upper East Region	town	10.6567	-1.2630
@@ -560,6 +560,14 @@ Yoggo	Northern Region	town	9.4816	-1.0955
 Zabzugu	Northern Region	town	9.2941	0.3671
 Zebilla	Upper East Region	town	10.9399	-0.4830
 Zoggu	Northern Region	town	9.6691	-0.7174
+Lashibi	Greater Accra Region	area	5.6382	-0.0628	78539
+Taifa	Greater Accra Region	area	5.6567	-0.2500	68459
+Buokrom	Ashanti Region	area	6.7275	-1.5943	39409
+Adabraka	Greater Accra Region	area	5.5625	-0.2129	36510
+Kokomlemle	Greater Accra Region	area	5.5755	-0.2089	35320
+Kentinkrono	Ashanti Region	area	6.6940	-1.5554	17613
+East Legon	Greater Accra Region	area	5.6355	-0.1617	8000
+Zonno	Upper East Region	area	10.7831	-0.7846	1813
 A.G.A	Ashanti Region	area	6.1985	-1.6641
 Abawdikro	Bono East Region	area	7.6092	-1.9606
 Abeka	Greater Accra Region	area	5.6033	-0.2453
@@ -585,7 +593,6 @@ Abusuakruwa	Ashanti Region	area	6.7327	-1.6410
 Accra Central	Greater Accra Region	area	5.5460	-0.2074
 Accra New Town	Greater Accra Region	area	5.5860	-0.2049
 Achimota	Greater Accra Region	area	5.6242	-0.2277
-Adabraka	Greater Accra Region	area	5.5625	-0.2129
 Addo Brono	Eastern Region	area	6.1722	-0.4257
 Addogonno	Greater Accra Region	area	5.6168	-0.0917
 Adedeinkpo	Greater Accra Region	area	5.5494	-0.2211
@@ -593,8 +600,8 @@ Adenta West	Greater Accra Region	area	5.7003	-0.1854
 Adenyasi	Ashanti Region	area	6.7064	-1.5793
 Adesawe	Greater Accra Region	area	5.5751	-0.1904
 Adiebeba	Ashanti Region	area	6.6641	-1.6157
-Adiembra	Ashanti Region	area	6.6575	-1.6345
 Adiembra	Greater Accra Region	area	5.5696	-0.1537
+Adiembra	Ashanti Region	area	6.6575	-1.6345
 Adienbra New Town	Western North Region	area	6.1996	-2.4957
 Adjei Kojo	Greater Accra Region	area	5.6819	-0.0575
 Adjiringanor	Greater Accra Region	area	5.6458	-0.1340
@@ -697,8 +704,8 @@ Ashiyie	Greater Accra Region	area	5.7433	-0.1553
 Ashongman	Greater Accra Region	area	5.7035	-0.2099
 Ashongman Estate	Greater Accra Region	area	5.7021	-0.2350
 Ashtown	Ashanti Region	area	6.7054	-1.6203
-Asikafoamantem	Central Region	area	5.9637	-1.8826
 Asikafoamantem	Western Region	area	5.8045	-2.4365
+Asikafoamantem	Central Region	area	5.9637	-1.8826
 Asofan	Greater Accra Region	area	5.6534	-0.2867
 Asokore	Eastern Region	area	6.1146	-0.2699
 Asokore Mampong	Ashanti Region	area	6.7078	-1.5665
@@ -767,8 +774,8 @@ Bohyen	Ashanti Region	area	6.7192	-1.6490
 Bomso	Ashanti Region	area	6.6845	-1.5800
 Borteyman	Greater Accra Region	area	5.6687	-0.0827
 Bossman	Ashanti Region	area	6.1973	-1.6284
-Brahabebome	Ashanti Region	area	6.1956	-1.6366
 Brahabebome	Western Region	area	5.3112	-1.9999
+Brahabebome	Ashanti Region	area	6.1956	-1.6366
 Breman	Ashanti Region	area	6.7375	-1.6363
 Breman North	Ashanti Region	area	6.7490	-1.6358
 Buabai	Ashanti Region	area	6.7247	-1.5592
@@ -777,7 +784,6 @@ Bubuashie Ayigbe Town	Greater Accra Region	area	5.5839	-0.2404
 Bukere	Upper East Region	area	10.7858	-0.8452
 Bukom	Greater Accra Region	area	5.5390	-0.2116
 Bulpiela	Northern Region	area	9.3861	-0.8474
-Buokrom	Ashanti Region	area	6.7275	-1.5943
 Burma Camp	Greater Accra Region	area	5.5958	-0.1535
 CCTU Ceremonial Grounds	Central Region	area	5.1544	-1.2792
 Camara	Greater Accra Region	area	5.5353	-0.2495
@@ -850,7 +856,6 @@ Dzen Ayor	Greater Accra Region	area	5.6659	-0.1431
 Dzornaman	Greater Accra Region	area	5.6757	-0.1415
 Dzorwulu	Greater Accra Region	area	5.6123	-0.2038
 East Airport	Greater Accra Region	area	5.6246	-0.1314
-East Legon	Greater Accra Region	area	5.6355	-0.1617
 East Legon Extension	Greater Accra Region	area	5.6519	-0.1658
 East Legon Hills	Greater Accra Region	area	5.6928	-0.1005
 Ecomog	Greater Accra Region	area	5.6818	-0.2036
@@ -860,8 +865,8 @@ Emena	Ashanti Region	area	6.6622	-1.5336
 Estate	Greater Accra Region	area	5.5927	-0.2008
 Fankyenebra	Ashanti Region	area	6.6638	-1.6357
 Fanliriba	Northern Region	area	9.3955	-0.8957
-Fante New Town	Ashanti Region	area	6.6926	-1.6148
 Fante New Town	Western North Region	area	5.8284	-2.8306
+Fante New Town	Ashanti Region	area	6.6926	-1.6148
 Fawoade	Ashanti Region	area	6.7822	-1.5791
 Fiapre Anhwere	Bono Region	area	7.3665	-2.3423
 Fiave	Volta Region	area	6.6316	0.4858
@@ -935,7 +940,6 @@ Kata	Greater Accra Region	area	5.6040	-0.2610
 Katamanso	Greater Accra Region	area	5.7491	-0.0821
 Katamansu No.1	Greater Accra Region	area	5.7603	-0.0160
 Kato	Bono Region	area	7.4332	-2.5628
-Kentinkrono	Ashanti Region	area	6.6940	-1.5554
 Kenyasi	Ashanti Region	area	6.7418	-1.5610
 Kenyasi No.1	Ahafo Region	area	6.9737	-2.3805
 Kenyasi No.2	Ahafo Region	area	6.9812	-2.3892
@@ -954,7 +958,6 @@ Kokobiriko No. 1	Ashanti Region	area	6.7079	-1.9870
 Kokobiriko No. 2	Ashanti Region	area	6.7098	-1.9871
 Kokobiriko No. 3	Ashanti Region	area	6.7126	-1.9847
 Kokode	Ashanti Region	area	6.6728	-1.6632
-Kokomlemle	Greater Accra Region	area	5.5755	-0.2089
 Kokomlemle East	Greater Accra Region	area	5.5728	-0.2113
 Kokomlemle West	Greater Accra Region	area	5.5753	-0.2156
 Kokompe	Greater Accra Region	area	5.5802	-0.2522
@@ -1016,7 +1019,6 @@ Lamashegu	Northern Region	area	9.3879	-0.8546
 Lantemame	Greater Accra Region	area	5.5254	-0.2465
 Lapaz	Greater Accra Region	area	5.6074	-0.2487
 Lartebiokorshie	Greater Accra Region	area	5.5494	-0.2423
-Lashibi	Greater Accra Region	area	5.6382	-0.0628
 Lebanon	Greater Accra Region	area	5.7115	-0.0445
 Legon	Greater Accra Region	area	5.6477	-0.1960
 Liberation Square	Central Region	area	5.3372	-0.6254
@@ -1091,9 +1093,9 @@ New Russia	Greater Accra Region	area	5.5538	-0.2579
 New Suame	Ashanti Region	area	6.7169	-1.6356
 New Tafo	Ashanti Region	area	6.7156	-1.6130
 New Takoradi	Western Region	area	4.9067	-1.7454
-New Town	Bono Region	area	7.3187	-2.3340
 New Town	Greater Accra Region	area	5.6979	-0.0371
 New Town	Western North Region	area	6.2052	-2.4902
+New Town	Bono Region	area	7.3187	-2.3340
 New Weija	Greater Accra Region	area	5.5495	-0.3403
 New Zongo	Ashanti Region	area	6.7032	-1.6090
 Newtown	Western Region	area	5.8126	-2.4420
@@ -1126,8 +1128,8 @@ Nsuoakyire	Western North Region	area	5.6912	-2.6497
 Nsusosowoso	Central Region	area	5.5379	-0.7037
 Ntoaso	Eastern Region	area	5.8408	-0.3537
 Nurses Bungalow	Volta Region	area	7.0402	0.4256
-Nurses Quarters	Oti Region	area	7.2342	0.5314
 Nurses Quarters	Volta Region	area	6.7601	0.2670
+Nurses Quarters	Oti Region	area	7.2342	0.5314
 Nurses' Quarters	Ashanti Region	area	6.7137	-1.6443
 Nwamase	Ashanti Region	area	6.6627	-1.6620
 Nyamekye	Greater Accra Region	area	5.6032	-0.2563
@@ -1202,8 +1204,8 @@ Race Course	Greater Accra Region	area	5.6120	-0.2672
 Railway Quarters	Eastern Region	area	5.8136	-1.0322
 Redco	Greater Accra Region	area	5.6811	-0.1774
 Regimanuel Gray Estate	Greater Accra Region	area	5.6503	-0.0667
-Ridge	Ashanti Region	area	6.6756	-1.6319
 Ridge	Greater Accra Region	area	5.5568	-0.1959
+Ridge	Ashanti Region	area	6.6756	-1.6319
 Ringway Estates	Greater Accra Region	area	5.5677	-0.1874
 Ritz	Greater Accra Region	area	5.6856	-0.1731
 Roman Down	Greater Accra Region	area	5.6838	-0.0408
@@ -1275,7 +1277,6 @@ Taabuom	Ashanti Region	area	6.7643	-1.6088
 Tabora	Greater Accra Region	area	5.6173	-0.2620
 Tafo	Ashanti Region	area	6.7341	-1.6090
 Tafo	Bono East Region	area	8.0301	-1.7326
-Taifa	Greater Accra Region	area	5.6567	-0.2500
 Takofiano	Bono East Region	area	7.6028	-1.9398
 Tamale Aboabo	Northern Region	area	9.4013	-0.8491
 Tampalpani	Upper West Region	area	10.0615	-2.4819
@@ -1338,15 +1339,30 @@ Zagyuli	Northern Region	area	9.4725	-0.8456
 Zamrama Line	Greater Accra Region	area	5.5492	-0.2584
 Zarre	Upper East Region	area	10.8197	-0.8524
 Zenu	Greater Accra Region	area	5.7219	-0.0559
+Zongo	Western North Region	area	5.8239	-2.8222
 Zongo	Bono Region	area	7.3413	-2.3232
 Zongo	Bono Region	area	7.9491	-2.6904
 Zongo	Upper West Region	area	10.0589	-2.5037
-Zongo	Western North Region	area	5.8239	-2.8222
 Zongo Laka	Greater Accra Region	area	5.6883	-0.0359
-Zonno	Upper East Region	area	10.7831	-0.7846
 Zonno Zoore	Upper East Region	area	10.7852	-0.7683
 Zoti	Greater Accra Region	area	5.5448	-0.2310
 Zujung	Northern Region	area	9.3731	-0.8716
+Ahafo Region	Ahafo Region	state	6.9169	-2.5351			AF
+Ashanti Region	Ashanti Region	state	6.8003	-1.5188			AH
+Bono East Region	Bono East Region	state	7.8035	-1.0876			BE
+Bono Region	Bono Region	state	7.6762	-2.4735			BO
+Central Region	Central Region	state	5.7244	-1.3762			CP
+Eastern Region	Eastern Region	state	6.4469	-0.3771			EP
+Greater Accra Region	Greater Accra Region	state	5.8102	0.0995			AA
+North East Region	North East Region	state	10.3960	-0.5411			NE
+Northern Region	Northern Region	state	9.6600	-0.3944			NP
+Oti Region	Oti Region	state	7.8634	0.3186			OT
+Savannah Region	Savannah Region	state	9.1401	-1.7111			SV
+Upper East Region	Upper East Region	state	10.8070	-0.6870			UE
+Upper West Region	Upper West Region	state	10.3670	-2.0921			UW
+Volta Region	Volta Region	state	6.5349	0.4556			TV
+Western North Region	Western North Region	state	6.2279	-2.8235			WN
+Western Region	Western Region	state	5.4261	-2.1287			WP
 Ablekuma South Sub Metropolitan District	Greater Accra Region	place	5.5369	-0.2355
 Ashiedu Keteke Sub Metropolitan District	Greater Accra Region	place	5.5430	-0.2134
 Okaikoi South Sub Metropolitan District	Greater Accra Region	place	5.5774	-0.2357
@@ -1611,22 +1627,42 @@ Yendi Municipal District	Northern Region	district	9.4739	0.0228
 Yilo-Krobo Municipal District	Eastern Region	district	6.1564	-0.1674
 Yunyoo-Nasuan District	North East Region	district	10.4415	-0.0277
 Zabzugu District	Northern Region	district	9.0894	0.3085
-Ahafo Region	Ahafo Region	state	6.9169	-2.5351
-Ashanti Region	Ashanti Region	state	6.8003	-1.5188
-Bono East Region	Bono East Region	state	7.8035	-1.0876
-Bono Region	Bono Region	state	7.6762	-2.4735
-Central Region	Central Region	state	5.7244	-1.3762
-Eastern Region	Eastern Region	state	6.4469	-0.3771
-Greater Accra Region	Greater Accra Region	state	5.8102	0.0995
-North East Region	North East Region	state	10.3960	-0.5411
-Northern Region	Northern Region	state	9.6600	-0.3944
-Oti Region	Oti Region	state	7.8634	0.3186
-Savannah Region	Savannah Region	state	9.1401	-1.7111
-Upper East Region	Upper East Region	state	10.8070	-0.6870
-Upper West Region	Upper West Region	state	10.3670	-2.0921
-Volta Region	Volta Region	state	6.5349	0.4556
-Western North Region	Western North Region	state	6.2279	-2.8235
-Western Region	Western Region	state	5.4261	-2.1287
+Ayanfuri	Central Region	village	5.4786	-0.8688	29748
+Alomatuope	Western Region	village	5.0626	-2.9432	20451
+Gomoa Fetteh	Central Region	village	5.4208	-0.4693	5188
+Morkwa-Bremeng	Central Region	village	5.7040	-1.6040	5000
+Bodada	Oti Region	village	7.3650	0.4889	3000
+Akim Asanteman	Eastern Region	village	5.8608	-0.8539	2270
+Sefwi Essakrom	Western North Region	village	6.4641	-2.7301	1648
+Boobo	Bono Region	village	7.3332	-2.3635	1000
+Twifo Ntafrewaso	Central Region	village	5.5594	-1.5463	1000
+Twifo Moseaso	Central Region	village	5.6294	-1.6053	900
+Dinkra	Bono East Region	village	7.7974	-1.4188	500
+Twifo Darmang	Central Region	village	5.6140	-1.5645	490
+Dwendama	Central Region	village	5.6888	-1.4511	450
+Sarponso NO.1	Western Region	village	5.5771	-1.6525	450
+Twifo Aponapon	Central Region	village	5.6613	-1.5747	450
+Twifo No. 1	Central Region	village	5.5795	-1.4872	350
+Wasando	Northern Region	village	8.7151	-0.4208	321
+Adjatey Camp	Central Region	village	5.6755	-1.4340	300
+Twifo Bisease	Central Region	village	5.6573	-1.5631	270
+New Osam	Central Region	village	5.6464	-1.5847	250
+Otuano Camp	Central Region	village	5.5822	-1.5045	250
+Asar Kweku	Central Region	village	5.6046	-1.5048	220
+Hye Woanhye	Bono East Region	village	7.5759	-1.0820	150
+Taylorkrom	Central Region	village	5.6940	-1.4317	150
+Tigla	Northern Region	village	9.8713	-0.9548	120
+Brofoyedru	Bono East Region	village	7.5780	-1.0176	90
+kyekyewere	Central Region	village	5.6603	-1.5528	60
+Adakabo	Central Region	village	5.6546	-1.5590	50
+Old Osam	Central Region	village	5.6479	-1.5836	50
+Atta Kakrakrom	Central Region	village	5.5897	-1.5052	20
+Ayaaba-Krom	Central Region	village	5.5912	-1.5042	18
+Agave	Central Region	village	5.5854	-1.5101	15
+Mmofra Mfa Adwen	Central Region	village	5.6765	-1.5913	13
+Antobam	Central Region	village	5.5945	-1.5044	10
+Obra Woarabo	Central Region	village	5.5900	-1.5103	10
+Pigry	Central Region	village	5.5916	-1.4792	8
 1000 Acre	Ahafo Region	village	6.5086	-2.5926
 AB Bokazo	Western Region	village	5.0091	-2.4366
 Aaba	North East Region	village	10.4327	-1.1046
@@ -1659,9 +1695,9 @@ Aben	Central Region	village	5.4564	-1.1914
 Abena Akokrom	Ahafo Region	village	7.0314	-2.5175
 Abenabo	Eastern Region	village	6.0263	-0.4182
 Abenaboma	Eastern Region	village	6.7195	-0.5384
-Abenase	Ashanti Region	village	6.6864	-1.4388
 Abenase	Eastern Region	village	6.0071	-1.0354
 Abenase	Eastern Region	village	6.5679	-0.7789
+Abenase	Ashanti Region	village	6.6864	-1.4388
 Abenawia	Eastern Region	village	6.0090	-0.1420
 Abenayo	Eastern Region	village	5.8747	-0.5464
 Abene	Eastern Region	village	6.7027	-0.7854
@@ -1690,22 +1726,22 @@ Abirem	Ashanti Region	village	6.7450	-1.5511
 Abirikasu	Bono Region	village	7.4913	-2.8334
 Abiriw	Eastern Region	village	5.9795	-0.0892
 Abisim Adjatey	Eastern Region	village	6.1098	-0.3945
-Abisu	Bono Region	village	7.5393	-2.3918
 Abisu	Eastern Region	village	6.6533	-0.5437
+Abisu	Bono Region	village	7.5393	-2.3918
 Abisu No.1	Eastern Region	village	6.6257	-0.5686
 Abisu No.2	Eastern Region	village	6.6202	-0.5598
 Ablornu	Volta Region	village	6.3497	0.6376
+Aboabo	Central Region	village	5.6557	-1.6210
+Aboabo	Eastern Region	village	5.9337	-0.9513
 Aboabo	Ashanti Region	village	6.2098	-1.3608
 Aboabo	Ashanti Region	village	6.3667	-1.6699
 Aboabo	Ashanti Region	village	6.4467	-2.3559
-Aboabo	Central Region	village	5.6557	-1.6210
-Aboabo	Eastern Region	village	5.9337	-0.9513
 Aboabo	Eastern Region	village	6.5862	-0.4380
 Aboabo Camp	Central Region	village	5.5684	-1.3856
 Aboabo No.1	Eastern Region	village	5.9373	-0.2362
+Aboabo No.2	Eastern Region	village	5.9371	-0.2413
 Aboabo No.2	Ashanti Region	village	6.2218	-1.3550
 Aboabo No.2	Bono Region	village	7.2090	-2.8079
-Aboabo No.2	Eastern Region	village	5.9371	-0.2413
 Aboabo No.4	Bono Region	village	7.1977	-2.8073
 Aboabo Odumase	Eastern Region	village	5.9956	-0.3992
 Aboabo Tetekaso	Ashanti Region	village	6.5690	-1.9049
@@ -1717,25 +1753,25 @@ Aboaboso	Ahafo Region	village	6.6396	-2.5488
 Aboabota	Ashanti Region	village	6.6202	-1.6444
 Aboade	Western Region	village	4.8946	-1.9392
 Aboagyaa	Ahafo Region	village	6.9886	-2.5616
-Aboagyekrom	Western North Region	village	6.4704	-2.6706
 Aboagyekrom	Western Region	village	5.6339	-2.4497
+Aboagyekrom	Western North Region	village	6.4704	-2.6706
 Aboakurom	Eastern Region	village	5.8990	-0.5251
 Aboamakurom	Eastern Region	village	6.6605	-0.4468
 Aboasa	Eastern Region	village	6.2967	0.1339
 Aboase	Central Region	village	5.3063	-1.1268
+Aboaso	Eastern Region	village	6.0018	-1.1930
 Aboaso	Ashanti Region	village	6.6197	-1.5385
 Aboaso	Ashanti Region	village	6.8093	-1.5381
 Aboaso	Ashanti Region	village	6.9355	-1.6854
-Aboaso	Eastern Region	village	6.0018	-1.1930
 Abobiri	Eastern Region	village	6.0434	-0.5489
 Aboboi	Central Region	village	5.5660	-1.5836
 Abodiem	Ashanti Region	village	6.5217	-2.2598
 Abodo	Central Region	village	5.2553	-1.3369
+Abodom	Central Region	village	5.5308	-0.8222
+Abodom	Western Region	village	5.5622	-1.6024
+Abodom	Eastern Region	village	6.3917	-1.0583
 Abodom	Ashanti Region	village	6.4237	-1.8134
 Abodom	Ashanti Region	village	6.4362	-1.5337
-Abodom	Central Region	village	5.5308	-0.8222
-Abodom	Eastern Region	village	6.3917	-1.0583
-Abodom	Western Region	village	5.5622	-1.6024
 Aboduam	Western North Region	village	6.2116	-2.4601
 Abofour	Ashanti Region	village	7.1350	-1.7319
 Abofrem	Ashanti Region	village	6.5183	-2.3433
@@ -1750,9 +1786,9 @@ Abom	Ashanti Region	village	6.5495	-1.7178
 Aboma	Eastern Region	village	6.1058	-0.1645
 Aboman	Greater Accra Region	village	5.7270	-0.1968
 Abomasarefo	Eastern Region	village	7.1206	-0.0121
-Abompe	Ashanti Region	village	6.7439	-1.9270
 Abompe	Eastern Region	village	6.2005	-0.8798
 Abompe	Eastern Region	village	6.3792	-0.4779
+Abompe	Ashanti Region	village	6.7439	-1.9270
 Abomposu	Ashanti Region	village	6.2595	-1.5916
 Abon	Eastern Region	village	6.8614	-0.4513
 Abon	Eastern Region	village	6.8747	-0.4413
@@ -1771,8 +1807,8 @@ Abortia Dorfor	Volta Region	village	6.2245	0.1214
 Aborweseso	Central Region	village	5.5433	-1.2862
 Abosamso	Ashanti Region	village	6.3150	-1.4141
 Abosikurom	Eastern Region	village	6.2574	-0.9889
-Aboso	Central Region	village	5.6176	-1.5158
 Aboso	Western Region	village	5.3624	-1.9498
+Aboso	Central Region	village	5.6176	-1.5158
 Abotakyi	Eastern Region	village	5.9241	-0.1310
 Abotanso	Ashanti Region	village	6.8884	-1.2879
 Abotanso	Ashanti Region	village	6.9350	-2.0648
@@ -1787,8 +1823,8 @@ Abour	Bono East Region	village	7.6085	-1.1208
 Abouso-Jerusalem	Ahafo Region	village	6.9297	-2.7888
 Abowinum	Central Region	village	5.3875	-0.9838
 Abrabra	Western North Region	village	6.3017	-2.6079
-Abrade	Ashanti Region	village	6.8155	-1.5699
 Abrade	Eastern Region	village	6.1114	-1.1889
+Abrade	Ashanti Region	village	6.8155	-1.5699
 Abrafo Odumase	Central Region	village	5.3352	-1.3811
 Abrakaso	Ashanti Region	village	6.9286	-1.5093
 Abrankese	Ashanti Region	village	6.5506	-1.4812
@@ -1797,8 +1833,8 @@ Abrefakrom	Bono Region	village	7.4748	-2.1702
 Abrekum	Central Region	village	5.3080	-0.7123
 Abrem Berase	Central Region	village	5.1902	-1.3952
 Abremponsu	Eastern Region	village	6.3229	-0.2436
-Abrense	Ahafo Region	village	7.0174	-2.4545
 Abrense	Ashanti Region	village	6.4995	-1.8314
+Abrense	Ahafo Region	village	7.0174	-2.4545
 Abresekurom	Ahafo Region	village	6.9904	-2.6850
 Abreshia	Central Region	village	5.1331	-1.4240
 Abrewankor	Oti Region	village	8.3496	0.5033
@@ -1838,14 +1874,14 @@ Abuom	Ahafo Region	village	6.6180	-2.7040
 Abuom	Ahafo Region	village	7.1564	-2.0840
 Abuontem	Ashanti Region	village	6.5884	-1.5653
 Abuontem	Ashanti Region	village	7.1530	-1.3941
-Abuoso	Ashanti Region	village	6.5228	-1.5400
 Abuoso	Eastern Region	village	6.5174	-0.2692
+Abuoso	Ashanti Region	village	6.5228	-1.5400
 Abura	Central Region	village	5.3104	-0.7698
 Abura Gyabankrom	Central Region	village	5.2839	-1.1173
 Abura Tetsi	Central Region	village	5.3499	-1.1585
+Aburaso	Eastern Region	village	6.6091	-0.4372
 Aburaso	Ashanti Region	village	6.6597	-1.6739
 Aburaso	Ashanti Region	village	6.9319	-1.9041
-Aburaso	Eastern Region	village	6.6091	-0.4372
 Aburi	Central Region	village	6.2732	-2.0633
 Aburi Amanase	Eastern Region	village	5.9763	-0.5888
 Aburokyire	Ashanti Region	village	6.7057	-1.9422
@@ -1857,25 +1893,25 @@ Accra Village	Eastern Region	village	6.4019	-0.5931
 Acheakwao	Western North Region	village	6.5564	-2.9397
 Acheampong Beposo	Ahafo Region	village	6.5344	-2.5642
 Achiachen	Western North Region	village	6.3790	-2.6727
-Achiase	Ashanti Region	village	6.4544	-1.3130
-Achiase	Ashanti Region	village	6.7815	-1.6825
 Achiase	Central Region	village	5.2930	-1.3084
 Achiase	Central Region	village	5.5090	-0.7371
+Achiase	Ashanti Region	village	6.4544	-1.3130
+Achiase	Ashanti Region	village	6.7815	-1.6825
 Achiase Wansamire	Ashanti Region	village	6.6715	-2.3056
 Achiasewa	Ashanti Region	village	5.9566	-1.2598
-Achiasi	Ashanti Region	village	6.3008	-1.6631
 Achiasi	Central Region	village	5.4213	-0.8341
+Achiasi	Ashanti Region	village	6.3008	-1.6631
 Achinakrom	Ashanti Region	village	6.6613	-1.4681
 Achubunyur	Savannah Region	village	9.1189	-1.6595
 Acquahkrom	Central Region	village	5.7214	-1.6621
 Acquai Allah	Western North Region	village	5.8831	-2.6648
 Ada	Eastern Region	village	5.9170	-0.5699
 Ada Boreso	Bono Region	village	7.3367	-2.4622
-Adaa	Ahafo Region	village	7.2451	-1.8520
 Adaa	Central Region	village	5.3594	-0.8398
+Adaa	Ahafo Region	village	7.2451	-1.8520
 Adaakwa	Eastern Region	village	6.0903	-0.4387
-Adaase	Ashanti Region	village	6.2459	-1.7009
 Adaase	Western Region	village	5.5375	-1.6706
+Adaase	Ashanti Region	village	6.2459	-1.7009
 Adaboi	Central Region	village	6.0919	-1.9853
 Adabokrom	Western North Region	village	6.8216	-3.0194
 Adaboso	Eastern Region	village	6.4035	0.2007
@@ -1894,7 +1930,6 @@ Adagya No.2	Ashanti Region	village	6.8793	-1.4166
 Adagya no.2	Ashanti Region	village	6.8791	-1.4164
 Adagyamem	Ahafo Region	village	7.2731	-2.0856
 Adahoma	Eastern Region	village	6.6031	-0.6956
-Adakabo	Central Region	village	5.6546	-1.5590
 Adaklu	Volta Region	village	6.5764	0.5867
 Adaklu Abuadi	Volta Region	village	6.4971	0.5137
 Adaklu Agblefe	Volta Region	village	6.5048	0.4882
@@ -1981,12 +2016,12 @@ Adidiso	Eastern Region	village	6.0690	-0.3521
 Adidwan	Ashanti Region	village	7.2526	-1.4022
 Adidwan	Ashanti Region	village	7.4548	-1.1084
 Adie Kura	Eastern Region	village	5.9673	-0.9020
+Adiembra	Western Region	village	5.1610	-1.6088
+Adiembra	Central Region	village	5.6539	-1.3349
+Adiembra	Eastern Region	village	5.8091	-0.7193
 Adiembra	Ashanti Region	village	6.6028	-2.0381
 Adiembra	Ashanti Region	village	6.7400	-1.2079
 Adiembra	Bono Region	village	7.2460	-2.5457
-Adiembra	Central Region	village	5.6539	-1.3349
-Adiembra	Eastern Region	village	5.8091	-0.7193
-Adiembra	Western Region	village	5.1610	-1.6088
 Adiembra No.3	Western North Region	village	6.9520	-3.1309
 Adiembra no 3	Western North Region	village	6.9740	-3.1017
 Adiemmra	Bono Region	village	6.9805	-2.8657
@@ -2002,11 +2037,10 @@ Adipa	Eastern Region	village	5.8126	-0.2865
 Adjakaa	Western North Region	village	5.7732	-2.7608
 Adjamam	Ashanti Region	village	6.4936	-1.3722
 Adjamesu	Ashanti Region	village	6.5227	-1.6618
-Adjatey Camp	Central Region	village	5.6755	-1.4340
+Adjeikrom	Western Region	village	5.3125	-2.3649
+Adjeikrom	Eastern Region	village	6.3039	-0.3948
 Adjeikrom	Ahafo Region	village	7.1382	-1.9466
 Adjeikrom	Bono East Region	village	7.4868	-1.8353
-Adjeikrom	Eastern Region	village	6.3039	-0.3948
-Adjeikrom	Western Region	village	5.3125	-2.3649
 Adjetey Kura	Eastern Region	village	5.8753	-0.8140
 Adjoafua	Western North Region	village	6.5906	-3.0087
 Adjoum	Western North Region	village	5.6917	-2.6576
@@ -2014,12 +2048,12 @@ Adjumako	Western Region	village	4.9212	-2.0259
 Adobease	Eastern Region	village	5.9386	-0.1698
 Adobewora	Ashanti Region	village	6.5420	-2.0133
 Adodoadjikope	Greater Accra Region	village	5.9718	0.4745
-Adoe	Bono East Region	village	7.6227	-1.7538
 Adoe	Bono Region	village	7.4584	-2.3582
+Adoe	Bono East Region	village	7.6227	-1.7538
 Adoklu Kpetsu	Volta Region	village	6.4266	0.5135
-Adokurom	Ahafo Region	village	6.5748	-2.5887
 Adokurom	Eastern Region	village	6.3213	-0.4213
 Adokurom	Eastern Region	village	6.4903	-0.8624
+Adokurom	Ahafo Region	village	6.5748	-2.5887
 Adokwae	Ashanti Region	village	6.3602	-1.5000
 Adom	Central Region	village	5.6207	-0.6253
 Adomako	Ahafo Region	village	6.7408	-2.5015
@@ -2059,24 +2093,24 @@ Aduhema	Eastern Region	village	6.6447	-0.8398
 Adukori	Central Region	village	5.6696	-0.8035
 Adukro	Ashanti Region	village	6.9503	-1.6716
 Adukro	Ashanti Region	village	6.9682	-1.6046
+Adukrom	Western Region	village	4.9099	-2.2282
+Adukrom	Eastern Region	village	5.8533	-0.2279
 Adukrom	Ashanti Region	village	6.4500	-2.0546
 Adukrom	Ashanti Region	village	6.8566	-1.3445
-Adukrom	Eastern Region	village	5.8533	-0.2279
 Adukrom	Eastern Region	village	6.9745	-0.2060
 Adukrom	Eastern Region	village	7.0146	-0.0952
-Adukrom	Western Region	village	4.9099	-2.2282
 Adukrom No.2	Eastern Region	village	6.5603	-0.4102
 Adukunama	Ashanti Region	village	6.4880	-1.8464
 Adum Banso	Western Region	village	5.0654	-1.8975
 Adum Trebuom	Western Region	village	5.0186	-1.9219
 Adumadum	Oti Region	village	7.8270	0.3650
 Aduman	Ashanti Region	village	6.8267	-1.6250
+Adumasa	Eastern Region	village	6.3757	0.0601
 Adumasa	Ashanti Region	village	6.4799	-1.4698
 Adumasa	Ashanti Region	village	6.5588	-1.3079
 Adumasa	Ashanti Region	village	6.6010	-2.0139
 Adumasa	Ashanti Region	village	6.6168	-1.6719
 Adumasa	Bono East Region	village	7.6767	-1.6161
-Adumasa	Eastern Region	village	6.3757	0.0601
 Adumaso Trayo	Eastern Region	village	6.0659	-0.3976
 Adumkrom	Western North Region	village	6.8860	-3.1490
 Adumupe	Savannah Region	village	8.4975	-0.5078
@@ -2164,7 +2198,6 @@ Afuaman	Greater Accra Region	village	5.6352	-0.3549
 Afunya	Eastern Region	village	6.2845	-0.9630
 Afuwa	Central Region	village	5.5415	-0.7659
 Agate	Volta Region	village	6.7375	0.3481
-Agave	Central Region	village	5.5854	-1.5101
 Agavedzi	Volta Region	village	6.0054	1.0434
 Agbagorme	Volta Region	village	6.0442	0.7173
 Agbakope	Volta Region	village	6.0311	0.7061
@@ -2196,8 +2229,8 @@ Agogoso	Ashanti Region	village	6.1062	-1.4969
 Agogoso	Ashanti Region	village	6.3354	-1.4759
 Agomanya	Eastern Region	village	6.4206	-0.1329
 Agomeda	Greater Accra Region	village	5.9796	0.0104
-Agona	Ahafo Region	village	7.1959	-2.3345
 Agona	Western Region	village	4.8682	-2.2041
+Agona	Ahafo Region	village	7.1959	-2.3345
 Agona Amenfi	Western Region	village	5.9476	-2.3256
 Agona Namonwora	Central Region	village	5.6422	-0.6725
 Agona Port	Central Region	village	6.1453	-2.1251
@@ -2223,8 +2256,8 @@ Agyajukrom	Ashanti Region	village	6.4393	-1.9393
 Agyaka Manso	Western Region	village	6.0368	-2.2862
 Agyakwa Kwahu	Eastern Region	village	6.7088	-0.8255
 Agyanoa	Eastern Region	village	5.8849	-0.1803
-Agyapaye	Bono Region	village	7.2993	-2.5276
 Agyapaye	Eastern Region	village	5.8717	-0.5349
+Agyapaye	Bono Region	village	7.2993	-2.5276
 Agyapoma	Eastern Region	village	6.2088	-0.4891
 Agyapongkrom	Ahafo Region	village	7.0376	-2.4941
 Agyaweimu	Bono Region	village	7.6108	-2.3001
@@ -2269,10 +2302,10 @@ Ahinkwa	Eastern Region	village	6.2893	-0.3310
 Ahinkwa	Eastern Region	village	6.3264	-0.3364
 Ahinsan	Ashanti Region	village	6.3294	-1.5161
 Ahobre Number One	Western Region	village	5.0319	-2.8025
-Ahodwo	Ashanti Region	village	6.7831	-1.5093
-Ahodwo	Ashanti Region	village	6.8562	-1.5931
 Ahodwo	Eastern Region	village	5.8067	-0.3148
 Ahodwo	Eastern Region	village	6.6688	-0.9644
+Ahodwo	Ashanti Region	village	6.7831	-1.5093
+Ahodwo	Ashanti Region	village	6.8562	-1.5931
 Ahomaho	Central Region	village	5.5716	-1.2795
 Ahomfie	Central Region	village	5.3294	-1.1225
 Ahomfie No.1	Central Region	village	5.2950	-1.2066
@@ -2290,6 +2323,7 @@ Ahwerewa	Ashanti Region	village	6.5575	-1.8588
 Ahwerewa	Ashanti Region	village	6.8296	-1.3510
 Ahwerewam	Ashanti Region	village	7.0718	-1.9213
 Ahwhiam	Greater Accra Region	village	5.7596	0.2374
+Ahwiaa	Western North Region	village	6.1965	-2.4284		Efwhia
 Ahwiaa	Ahafo Region	village	6.4548	-2.4916
 Ahwirem	Ashanti Region	village	6.4588	-1.5015
 Ahwitieso	Western Region	village	5.2338	-2.0117
@@ -2339,7 +2373,6 @@ Aketechieso	Ashanti Region	village	6.2800	-1.6883
 Akikano	Eastern Region	village	6.0017	-0.9663
 Akim Apaaso	Eastern Region	village	5.8802	-1.0082
 Akim Apapam	Eastern Region	village	6.1474	-0.5964
-Akim Asanteman	Eastern Region	village	5.8608	-0.8539
 Akim Asawaase	Eastern Region	village	5.8739	-0.9991
 Akim Asene	Eastern Region	village	5.9222	-0.9327
 Akim Awisa	Eastern Region	village	5.8867	-1.0049
@@ -2360,8 +2393,8 @@ Akoffokurom	Eastern Region	village	5.8931	-0.5237
 Akohia	Eastern Region	village	6.4237	-0.0827
 Akokoa	Bono East Region	village	7.5897	-1.1489
 Akokoamong	Ahafo Region	village	7.0906	-2.0884
-Akokoaso	Ashanti Region	village	6.8525	-1.3331
 Akokoaso	Eastern Region	village	6.1511	-1.0559
+Akokoaso	Ashanti Region	village	6.8525	-1.3331
 Akokobenom	Eastern Region	village	6.6234	-0.8049
 Akokofe	Ashanti Region	village	6.5147	-1.5162
 Akokokrom	Central Region	village	5.3062	-1.3055
@@ -2369,8 +2402,8 @@ Akokowura	Ashanti Region	village	7.3212	-0.9228
 Akokura	Eastern Region	village	5.7970	-0.9362
 Akokwaso	Ashanti Region	village	6.3283	-1.6342
 Akole	Central Region	village	5.6034	-0.5279
-Akom	Ashanti Region	village	6.8479	-1.6492
 Akom	Eastern Region	village	5.8329	-0.3738
+Akom	Ashanti Region	village	6.8479	-1.6492
 Akoma	Ashanti Region	village	7.0179	-0.7562
 Akomanin	Eastern Region	village	5.9649	-1.1756
 Akomapa	Eastern Region	village	6.2281	-0.0250
@@ -2405,9 +2438,9 @@ Akotaa	Ashanti Region	village	6.5229	-2.1991
 Akote	Eastern Region	village	6.0600	-0.4015
 Akotekurom	Eastern Region	village	5.8684	-1.1522
 Akotloko	Eastern Region	village	6.2937	-0.0824
+Akoto	Western Region	village	5.0236	-2.4691
 Akoto	Ashanti Region	village	5.9745	-1.2770
 Akoto	Eastern Region	village	6.2280	-0.0036
-Akoto	Western Region	village	5.0236	-2.4691
 Akotokrom	Bono Region	village	7.2411	-2.6487
 Akotoshie	Greater Accra Region	village	5.7477	-0.3218
 Akotosu	Western Region	village	5.3766	-1.4872
@@ -2445,23 +2478,23 @@ Akrofonso	Ashanti Region	village	6.9208	-1.4682
 Akroforo	Bono Region	village	7.4912	-2.5880
 Akrofrom	Ashanti Region	village	6.3961	-1.6057
 Akrofrom	Bono East Region	village	7.6169	-2.0028
-Akrofuom	Ashanti Region	village	6.2929	-1.5941
 Akrofuom	Central Region	village	5.5897	-1.2062
+Akrofuom	Ashanti Region	village	6.2929	-1.5941
 Akroka	Bono East Region	village	7.9642	-0.3507
 Akrokoso	Ashanti Region	village	6.5073	-1.8449
 Akromabra	North East Region	village	10.1458	0.2005
 Akronwe	Ashanti Region	village	6.4929	-1.3072
+Akropong	Western Region	village	5.0814	-2.2894
 Akropong	Central Region	village	5.9241	-1.6913
 Akropong	Eastern Region	village	6.1962	-0.6556
-Akropong	Western Region	village	5.0814	-2.2894
 Akrowa	Ashanti Region	village	6.8078	-1.6493
 Akrudwa	Bono East Region	village	7.6960	-1.6789
 Akrudwoa	Bono East Region	village	7.3391	-1.6669
 Akrukurom	Eastern Region	village	5.9488	-1.1758
 Akua Nsia	Western North Region	village	5.8142	-2.6575
 Akuaakurom	Eastern Region	village	6.6634	-0.9114
-Akuakrom	Ashanti Region	village	6.7877	-1.3034
 Akuakrom	Western Region	village	5.2991	-2.3643
+Akuakrom	Ashanti Region	village	6.7877	-1.3034
 Akuapim	Ashanti Region	village	6.3230	-1.6089
 Akuete	Volta Region	village	6.5567	0.6284
 Akuffokurom	Eastern Region	village	5.8593	-0.3524
@@ -2482,9 +2515,9 @@ Akurakurom	Eastern Region	village	6.6596	-0.9032
 Akurokra	Ahafo Region	village	7.1099	-2.1428
 Akurufi	Bono East Region	village	7.5128	-1.8778
 Akutreso	Ashanti Region	village	6.1002	-1.3061
-Akutuase	Ashanti Region	village	6.7717	-1.1750
 Akutuase	Central Region	village	5.6531	-1.4829
 Akutuase	Eastern Region	village	6.4449	-0.7508
+Akutuase	Ashanti Region	village	6.7717	-1.1750
 Akwa Kwaa	Central Region	village	5.5907	-0.7297
 Akwaa Yaw	Central Region	village	5.4418	-1.4363
 Akwaadro	Ahafo Region	village	6.7975	-2.6311
@@ -2500,8 +2533,8 @@ Akwadum	Eastern Region	village	6.1097	-0.3443
 Akwadum	Eastern Region	village	6.1290	-0.5669
 Akwaduo	Ashanti Region	village	6.5958	-1.5224
 Akwaduso	Eastern Region	village	6.2925	-0.6908
-Akwakrom	Ashanti Region	village	6.4300	-2.1891
 Akwakrom	Central Region	village	5.2306	-1.3129
+Akwakrom	Ashanti Region	village	6.4300	-2.1891
 Akwakupom	Eastern Region	village	5.8238	-0.2708
 Akwakwaa	Central Region	village	5.6781	-0.6244
 Akwamu	Eastern Region	village	6.9768	-0.2753
@@ -2528,8 +2561,8 @@ Akweteman	Eastern Region	village	6.0964	-0.0107
 Akyakyaso	Ahafo Region	village	6.8252	-2.6211
 Akyawkrom	Ashanti Region	village	6.7339	-1.4596
 Akyeansa	Eastern Region	village	6.0296	-0.5567
-Akyease	Ashanti Region	village	6.7709	-1.5602
 Akyease	Eastern Region	village	6.2376	0.0772
+Akyease	Ashanti Region	village	6.7709	-1.5602
 Akyedum	Ashanti Region	village	6.0770	-1.2091
 Akyekurom	Eastern Region	village	5.9882	-1.1221
 Akyekyere	Western Region	village	5.7117	-2.3297
@@ -2575,7 +2608,6 @@ Alipe	Savannah Region	village	9.1955	-1.0864
 Allowule	Western Region	village	5.0348	-2.6970
 Aloakpoke	Western Region	village	5.0133	-2.4656
 Alokpatsa	Oti Region	village	8.2359	0.2707
-Alomatuope	Western Region	village	5.0626	-2.9432
 Alowoe Kope	Bono East Region	village	7.9766	-0.3618
 Aluku	Western Region	village	4.9949	-2.2637
 Ama Badu	Ashanti Region	village	6.6535	-1.8647
@@ -2601,24 +2633,24 @@ Amanfokurom	Eastern Region	village	6.5003	-0.9528
 Amanforo	Eastern Region	village	6.0157	-0.4696
 Amanforo Nkwanta	Eastern Region	village	6.0127	-0.5076
 Amanforom	Eastern Region	village	6.0274	-0.8094
-Amanfoso	Bono Region	village	7.8611	-2.7228
 Amanfoso	Eastern Region	village	5.8364	-0.3224
+Amanfoso	Bono Region	village	7.8611	-2.7228
 Amanfro	Eastern Region	village	6.5194	-0.7100
-Amanfrom	Ahafo Region	village	6.9119	-2.3887
-Amanfrom	Ashanti Region	village	6.7560	-1.6807
 Amanfrom	Eastern Region	village	5.8241	-0.2470
+Amanfrom	Ashanti Region	village	6.7560	-1.6807
+Amanfrom	Ahafo Region	village	6.9119	-2.3887
 Amanganya	Eastern Region	village	6.1252	-0.1709
-Amangoase	Ahafo Region	village	7.0717	-2.4388
 Amangoase	Ashanti Region	village	6.6032	-2.0131
 Amangoase	Eastern Region	village	6.6400	-0.3970
+Amangoase	Ahafo Region	village	7.0717	-2.4388
 Amanhyia	Central Region	village	5.3957	-1.5152
 Amankwa Tornu	Eastern Region	village	7.0440	0.0626
 Amankwadei	Ashanti Region	village	6.5181	-1.5101
 Amankwahkrom	Ahafo Region	village	6.5823	-2.4397
 Amankwakrom	Eastern Region	village	7.0522	0.0271
 Amankyea	Ashanti Region	village	6.5384	-1.8673
-Amanokrom	Eastern Region	village	5.9317	-0.1247
 Amanokrom	Western Region	village	5.3022	-2.4346
+Amanokrom	Eastern Region	village	5.9317	-0.1247
 Amanor	Eastern Region	village	6.0078	-0.0177
 Amanpe	Ashanti Region	village	6.8019	-1.4700
 Amanshia	Western North Region	village	5.9414	-2.5318
@@ -2653,11 +2685,11 @@ Amoaful	Ashanti Region	village	6.4493	-1.5645
 Amoah	Eastern Region	village	6.5223	-0.9651
 Amoako	Ashanti Region	village	6.9359	-1.6135
 Amoakokrom	Bono Region	village	6.9924	-2.9516
-Amoakrom	Bono Region	village	7.5339	-2.1619
 Amoakrom	Western North Region	village	5.9366	-2.9472
+Amoakrom	Bono Region	village	7.5339	-2.1619
 Amoam Achiase	Ashanti Region	village	6.7384	-1.5357
-Amoamang	Ashanti Region	village	7.0838	-1.3195
 Amoamang	Western Region	village	5.7743	-2.4748
+Amoamang	Ashanti Region	village	7.0838	-1.3195
 Amoana	Central Region	village	5.1373	-1.3575
 Amoanda	Western Region	village	6.0283	-2.3940
 Amoawi	Ashanti Region	village	6.9555	-1.6885
@@ -2676,20 +2708,20 @@ Amowi	Central Region	village	5.6766	-0.5859
 Amoyaw	Central Region	village	5.1597	-1.2827
 Amoyaw	Eastern Region	village	5.8744	-0.2206
 Amoyaw	Eastern Region	village	6.0207	-0.5177
+Ampabame	Western North Region	village	6.4586	-2.6401
 Ampabame	Ashanti Region	village	6.7920	-1.6261
 Ampabame	Ashanti Region	village	6.9444	-1.6812
-Ampabame	Western North Region	village	6.4586	-2.6401
 Ampabame No.1	Ashanti Region	village	6.6068	-1.6254
 Ampabame No.2	Ashanti Region	village	6.5992	-1.6824
 Ampain	Western Region	village	4.9608	-2.3990
 Ampatokrom	Ashanti Region	village	6.5690	-2.2797
 Ampeha	Eastern Region	village	6.5392	-0.8535
 Ampekurom	Eastern Region	village	6.4723	-0.7402
+Ampenkro	Central Region	village	5.4578	-1.5250
 Ampenkro	Ashanti Region	village	6.6254	-2.0203
 Ampenkro	Bono Region	village	7.2636	-2.7285
-Ampenkro	Central Region	village	5.4578	-1.5250
-Ampenkrom	Bono East Region	village	7.7457	-2.0287
 Ampenkrom	Central Region	village	5.3445	-1.2633
+Ampenkrom	Bono East Region	village	7.7457	-2.0287
 Ampenkuro	Bono Region	village	7.5189	-2.5915
 Ampenyi	Central Region	village	5.0660	-1.4361
 Ampeyoo	Ashanti Region	village	6.6171	-1.6232
@@ -2721,10 +2753,10 @@ Anaman-Akura	Central Region	village	5.5885	-0.6373
 Anamanampa	Eastern Region	village	5.8828	-0.2617
 Anamasi	Eastern Region	village	5.8765	-0.9042
 Anamosi	Central Region	village	5.4251	-1.0441
-Ananekrom	Ashanti Region	village	6.9145	-1.0171
 Ananekrom	Western Region	village	5.2840	-2.4424
-Ananekurom	Ahafo Region	village	6.5815	-2.6450
+Ananekrom	Ashanti Region	village	6.9145	-1.0171
 Ananekurom	Central Region	village	6.0780	-2.0528
+Ananekurom	Ahafo Region	village	6.5815	-2.6450
 Anansu	Ashanti Region	village	6.4000	-2.4163
 Anansu	Ashanti Region	village	7.0174	-1.3668
 Anateem	Upper East Region	village	10.8273	-0.9763
@@ -2747,23 +2779,23 @@ Anhwiaso	Ashanti Region	village	6.3141	-1.2708
 Aniamoa	Ashanti Region	village	6.5376	-2.0313
 Aniamote	Western Region	village	5.6648	-1.9838
 Aniantantam	Western North Region	village	6.3991	-2.2383
-Aniantentem	Bono East Region	village	7.3950	-1.7115
 Aniantentem	Central Region	village	6.0881	-2.1042
-Aniapam	Ashanti Region	village	5.9868	-1.4989
+Aniantentem	Bono East Region	village	7.3950	-1.7115
 Aniapam	Eastern Region	village	5.8441	-0.3177
+Aniapam	Ashanti Region	village	5.9868	-1.4989
 Anibil	Western Region	village	5.0069	-2.1685
 Anibre	Ahafo Region	village	6.6043	-2.7656
 Anidzi	Eastern Region	village	6.9171	0.0861
 Anigyekurom	Ahafo Region	village	6.6238	-2.5525
 Anim Akubrifa	Central Region	village	5.6093	-0.5502
 Animkwa	Central Region	village	5.7305	-0.6599
-Ankaase	Ahafo Region	village	7.2297	-1.8829
+Ankaase	Western North Region	village	5.8944	-2.6148
 Ankaase	Ashanti Region	village	6.0049	-1.4098
+Ankaase	Eastern Region	village	6.3716	-0.5043
 Ankaase	Ashanti Region	village	6.8495	-1.5492
 Ankaase	Ashanti Region	village	7.0194	-2.0904
-Ankaase	Eastern Region	village	6.3716	-0.5043
+Ankaase	Ahafo Region	village	7.2297	-1.8829
 Ankaase	Oti Region	village	8.0239	0.0030
-Ankaase	Western North Region	village	5.8944	-2.6148
 Ankaful	Central Region	village	5.1481	-1.3059
 Ankam	Ashanti Region	village	6.3981	-1.8668
 Ankasa	Western Region	village	5.2119	-2.6496
@@ -2785,12 +2817,12 @@ Anoff	Eastern Region	village	5.8089	-0.4139
 Anokokrom	Western North Region	village	6.1489	-2.5805
 Anokoso	Eastern Region	village	5.7681	-0.6327
 Anokye	Central Region	village	5.6438	-1.5329
-Anokyi	Central Region	village	5.2277	-1.0392
 Anokyi	Western Region	village	4.9736	-2.5220
+Anokyi	Central Region	village	5.2277	-1.0392
 Anom	Eastern Region	village	5.9543	-0.4337
-Anomabo	Ashanti Region	village	6.2233	-1.2289
 Anomabo	Central Region	village	5.4383	-1.0934
 Anomabo	Eastern Region	village	5.8952	-0.7816
+Anomabo	Ashanti Region	village	6.2233	-1.2289
 Anomabu	Central Region	village	5.1783	-1.1215
 Anomakor	Eastern Region	village	6.2118	-0.0315
 Anomatoa	Bono East Region	village	7.5815	-1.8835
@@ -2802,16 +2834,15 @@ Anthony	Central Region	village	5.4655	-1.4340
 Anto Essuekyir	Central Region	village	5.1493	-1.2883
 Antoa	Ashanti Region	village	6.7575	-1.5250
 Antoakrom	Ashanti Region	village	6.4495	-1.7921
-Antobam	Central Region	village	5.5945	-1.5044
 Antseambua	Western Region	village	5.1069	-1.5909
 Antwi Agyei Nkwanta	Ashanti Region	village	6.4846	-2.2349
 Antwiagyeikrom	Ashanti Region	village	6.5018	-2.2461
 Antwikrom	Bono Region	village	7.2191	-2.3897
-Antwikurom	Ahafo Region	village	6.7992	-2.5859
 Antwikurom	Eastern Region	village	6.5144	-0.7121
+Antwikurom	Ahafo Region	village	6.7992	-2.5859
 Antwirifo	Bono Region	village	7.3034	-2.9482
-Anum	Ahafo Region	village	6.5032	-2.5724
 Anum	Eastern Region	village	6.4935	0.1506
+Anum	Ahafo Region	village	6.5032	-2.5724
 Anum Apapam	Eastern Region	village	5.9877	-0.5826
 Anum Kura	Eastern Region	village	5.9020	-0.8148
 Anumso	Ashanti Region	village	6.4298	-1.3023
@@ -2823,21 +2854,21 @@ Anweaso	Eastern Region	village	5.9927	-0.8598
 Anwheamu	Central Region	village	5.6204	-1.1586
 Anwia	Western Region	village	4.9883	-2.3272
 Anwiafufuo	Ahafo Region	village	7.0627	-2.4786
-Anwiafutu	Ashanti Region	village	6.6237	-2.0381
-Anwiafutu	Western North Region	village	5.8689	-2.9059
 Anwiafutu	Western Region	village	5.1614	-2.6870
+Anwiafutu	Western North Region	village	5.8689	-2.9059
+Anwiafutu	Ashanti Region	village	6.6237	-2.0381
 Anwiafutu Junction	Western Region	village	5.1796	-2.6766
 Anwiam	Ahafo Region	village	6.6125	-2.4057
 Anwiam	Ashanti Region	village	6.9897	-2.0827
 Anwiankwanta	Ashanti Region	village	6.4635	-1.6370
-Anwianwia	Ahafo Region	village	6.8186	-2.6796
 Anwianwia	Central Region	village	6.0510	-2.0024
+Anwianwia	Ahafo Region	village	6.8186	-2.6796
 Anwiaso	Ahafo Region	village	6.6295	-2.7811
 Anwiem	Western North Region	village	6.2067	-2.5108
 Anwolanga	Western Region	village	4.9726	-2.2291
 Anwona	Ashanti Region	village	6.0890	-1.5163
-Anwona	Ashanti Region	village	6.1634	-1.7104
 Anwona	Eastern Region	village	6.1360	-1.1913
+Anwona	Ashanti Region	village	6.1634	-1.7104
 Anyabiri No.1	Eastern Region	village	5.9044	-0.3832
 Anyabo Akura	Oti Region	village	8.0390	0.1711
 Anyaboni	Eastern Region	village	6.3588	-0.0624
@@ -2851,15 +2882,15 @@ Anyilesu	Eastern Region	village	6.4364	-0.2349
 Anyima	Bono East Region	village	7.8983	-1.8746
 Anyimaye	Ahafo Region	village	6.6934	-2.7726
 Anyimon	Bono Region	village	7.4290	-2.6630
-Anyinam	Ashanti Region	village	6.6367	-1.6449
 Anyinam	Eastern Region	village	5.8591	-0.9490
 Anyinam	Eastern Region	village	6.3754	-0.5459
+Anyinam	Ashanti Region	village	6.6367	-1.6449
 Anyinamae	Oti Region	village	8.0524	-0.1539
 Anyinamso No. 1	Ashanti Region	village	6.6498	-1.8971
 Anyinamso No. 2	Ashanti Region	village	6.6467	-1.9041
 Anyinasa	Ashanti Region	village	6.7004	-2.0016
-Anyinase	Ashanti Region	village	6.4070	-1.3338
 Anyinase	Eastern Region	village	5.9951	-1.0552
+Anyinase	Ashanti Region	village	6.4070	-1.3338
 Anyinasi	Central Region	village	5.4237	-1.0526
 Anyinasin	Eastern Region	village	6.2307	-0.4459
 Anyinaso	Central Region	village	5.5339	-1.0968
@@ -2878,8 +2909,8 @@ Apaam	Eastern Region	village	6.4137	-0.4306
 Apaasi	Ashanti Region	village	6.6264	-1.7035
 Apaaso	Ashanti Region	village	6.6139	-1.6159
 Apagya	Ashanti Region	village	5.9934	-1.3731
-Apampatia	Ashanti Region	village	6.6390	-1.6741
 Apampatia	Eastern Region	village	6.2437	-0.6176
+Apampatia	Ashanti Region	village	6.6390	-1.6741
 Apantem	Eastern Region	village	5.8536	-0.2401
 Apasare	Eastern Region	village	5.9619	-0.2178
 Apaso	Eastern Region	village	6.2154	0.0854
@@ -2902,10 +2933,10 @@ Apenten	Ashanti Region	village	7.2458	-1.7801
 Aperade	Eastern Region	village	5.7814	-1.0947
 Aperekurom	Eastern Region	village	6.4725	-0.7765
 Apersua	Eastern Region	village	6.1392	-0.1966
-Apesika	Ahafo Region	village	7.0698	-2.1947
 Apesika	Eastern Region	village	5.9766	-0.2098
 Apesika	Eastern Region	village	6.4953	-0.6333
 Apesika	Eastern Region	village	6.6704	-0.4932
+Apesika	Ahafo Region	village	7.0698	-2.1947
 Apewosika	Central Region	village	5.2010	-1.2759
 Apewu	Ashanti Region	village	6.4715	-1.4326
 Apiakwa	Central Region	village	5.5533	-0.7687
@@ -2928,8 +2959,8 @@ Aponapono	Eastern Region	village	6.0557	-0.4942
 Apowa	Western Region	village	4.8949	-1.8175
 Appeakrom	Bono Region	village	6.9906	-3.0067
 Appiadwaa	Ashanti Region	village	7.3166	-1.2776
-Appiahkrom	Western North Region	village	5.8344	-2.6650
 Appiahkrom	Western Region	village	5.6401	-2.4465
+Appiahkrom	Western North Region	village	5.8344	-2.6650
 Appiakrom	Ashanti Region	village	6.5114	-2.0935
 Appiakurom	Central Region	village	5.5995	-1.2744
 Appolonia	Greater Accra Region	village	5.7948	-0.0702
@@ -2973,10 +3004,10 @@ Asafoatse Kura	Eastern Region	village	5.9875	-0.9068
 Asafora	Central Region	village	5.1862	-1.1720
 Asain	Eastern Region	village	6.4320	-0.0395
 Asamaasa	Western Region	village	5.1013	-1.5900
-Asaman	Central Region	village	5.8516	-1.8004
 Asaman	Western Region	village	5.3082	-2.4845
-Asamang	Ahafo Region	village	7.0704	-2.4903
+Asaman	Central Region	village	5.8516	-1.8004
 Asamang	Ashanti Region	village	6.7676	-1.6936
+Asamang	Ahafo Region	village	7.0704	-2.4903
 Asamang Tamfoe	Eastern Region	village	6.3679	-0.5284
 Asamankese	Central Region	village	5.4909	-1.1591
 Asamanya	Ashanti Region	village	6.7910	-1.5811
@@ -2994,23 +3025,22 @@ Asanta	Western Region	village	4.9120	-2.2876
 Asante Asamang	Ashanti Region	village	6.9035	-1.4359
 Asante Camp	Ahafo Region	village	6.6198	-2.5432
 Asante Camp No.1	Ahafo Region	village	6.6176	-2.5434
-Asantekrom	Bono Region	village	7.6840	-2.5967
 Asantekrom	Western North Region	village	5.7747	-2.6212
 Asantekrom	Western North Region	village	6.0568	-2.5723
+Asantekrom	Bono Region	village	7.6840	-2.5967
 Asantekwa	Bono East Region	village	8.0774	-1.8263
 Asanteman Council	Ahafo Region	village	6.9452	-2.7447
 Asantemanso	Western North Region	village	5.9259	-2.9448
 Asanyansu	Eastern Region	village	7.0381	-0.5202
-Asar Kweku	Central Region	village	5.6046	-1.5048
 Asare	Bono Region	village	7.7646	-2.7679
 Asare	North East Region	village	10.0068	0.2750
 Asare Nkwanta No.1	Ashanti Region	village	7.1790	-1.2699
 Asare Nkwanta No.2	Ashanti Region	village	7.1764	-1.2724
+Asarekrom	Western Region	village	5.2782	-2.4521
 Asarekrom	Ashanti Region	village	5.9755	-1.4375
 Asarekrom	Ashanti Region	village	6.4996	-1.8076
-Asarekrom	Western Region	village	5.2782	-2.4521
-Asarekurom	Ahafo Region	village	6.5769	-2.6393
 Asarekurom	Eastern Region	village	5.9602	-0.2899
+Asarekurom	Ahafo Region	village	6.5769	-2.6393
 Asasefitaa	Eastern Region	village	6.5284	-0.9254
 Asasekorkor	Eastern Region	village	5.9952	-0.1638
 Asasetre	Western Region	village	5.0214	-2.3460
@@ -3025,27 +3055,27 @@ Aseeso	Eastern Region	village	6.7070	-0.8631
 Asekantia	Ashanti Region	village	6.7636	-1.9702
 Asekye Krukese	Bono East Region	village	7.6270	-1.7243
 Asele	Oti Region	village	7.3704	0.5427
-Asemasa	Central Region	village	5.2280	-1.3628
 Asemasa	Western Region	village	4.8536	-1.8922
+Asemasa	Central Region	village	5.2280	-1.3628
 Asemase	Central Region	village	5.2448	-1.2480
 Asemko	Western Region	village	4.8302	-1.8905
 Asemko	Western Region	village	4.9223	-2.3157
 Asemkrom	Western North Region	village	5.3883	-2.6899
 Asemndasuazo	Western Region	village	4.9884	-2.5393
 Asempanaye	Ahafo Region	village	6.5463	-2.6000
+Asempanaye	Bono Region	village	6.9458	-2.9302
 Asempanaye	Ahafo Region	village	7.0187	-2.4238
 Asempanaye	Bono East Region	village	7.5774	-1.6668
-Asempanaye	Bono Region	village	6.9458	-2.9302
-Asempaneye	Ashanti Region	village	6.6546	-1.3528
-Asempaneye	Ashanti Region	village	6.7970	-1.8216
-Asempaneye	Ashanti Region	village	7.2330	-1.8054
+Asempaneye	Western Region	village	5.1710	-2.4412
 Asempaneye	Eastern Region	village	5.9846	-0.5774
 Asempaneye	Eastern Region	village	6.3183	0.1606
 Asempaneye	Eastern Region	village	6.4016	-0.9822
 Asempaneye	Eastern Region	village	6.5299	-0.9563
 Asempaneye	Eastern Region	village	6.6399	-0.9620
+Asempaneye	Ashanti Region	village	6.6546	-1.3528
+Asempaneye	Ashanti Region	village	6.7970	-1.8216
 Asempaneye	Eastern Region	village	7.0616	-0.0049
-Asempaneye	Western Region	village	5.1710	-2.4412
+Asempaneye	Ashanti Region	village	7.2330	-1.8054
 Asempaniye	Bono Region	village	7.5078	-2.8187
 Asempenipa	Bono East Region	village	7.7656	-1.1543
 Asenema	Eastern Region	village	6.0644	-0.0988
@@ -3073,11 +3103,11 @@ Asikam	Eastern Region	village	6.6152	-0.6449
 Asikaman	Eastern Region	village	6.6698	-0.5098
 Asikaman	Eastern Region	village	6.7471	-0.6795
 Asikan	Eastern Region	village	6.6402	-0.8388
-Asikasu	Ahafo Region	village	7.1241	-1.9391
-Asikasu	Ashanti Region	village	6.3632	-1.6321
-Asikasu	Bono Region	village	7.1912	-2.8863
 Asikasu	Eastern Region	village	5.7763	-0.5657
+Asikasu	Ashanti Region	village	6.3632	-1.6321
 Asikasu	Eastern Region	village	7.0383	-0.0825
+Asikasu	Ahafo Region	village	7.1241	-1.9391
+Asikasu	Bono Region	village	7.1912	-2.8863
 Asikuma	Central Region	village	5.9060	-1.8295
 Asikuma	Eastern Region	village	6.4078	0.1734
 Asikuma	Eastern Region	village	6.6229	-0.8977
@@ -3088,8 +3118,8 @@ Asma Camp	Central Region	village	5.9055	-1.5769
 Asoafri	Bono Region	village	7.5268	-2.2589
 Asoakrom	Western North Region	village	5.8940	-2.9322
 Asoee	Bono East Region	village	7.6336	-2.0307
-Asokwa	Ashanti Region	village	7.3040	-1.7721
 Asokwa	Central Region	village	5.2286	-0.9760
+Asokwa	Ashanti Region	village	7.3040	-1.7721
 Asomase No 2	Western Region	village	5.3506	-2.4699
 Asomdwee	Central Region	village	5.3355	-1.2829
 Ason Yaw Kurom	Eastern Region	village	5.8401	-0.2722
@@ -3152,15 +3182,15 @@ Asuansi	Central Region	village	5.3024	-1.2368
 Asuasu	Eastern Region	village	5.7644	-0.5274
 Asuayaa	Central Region	village	5.6256	-1.4218
 Asubingya	Bono East Region	village	7.7409	-2.0636
-Asuboa	Ashanti Region	village	6.5781	-1.0364
 Asuboa	Eastern Region	village	5.8865	-0.8694
 Asuboa	Eastern Region	village	6.1734	-1.1117
+Asuboa	Ashanti Region	village	6.5781	-1.0364
 Asuboe	Ahafo Region	village	6.7316	-2.6046
 Asuboe	Oti Region	village	7.6876	0.4504
-Asuboi	Ahafo Region	village	7.3023	-2.0486
 Asuboi	Eastern Region	village	5.9495	-0.4124
 Asuboi	Eastern Region	village	6.1154	-1.1090
 Asuboi	Eastern Region	village	6.5852	-0.2751
+Asuboi	Ahafo Region	village	7.3023	-2.0486
 Asubone	Eastern Region	village	6.6379	-0.8665
 Asubone Camp	Eastern Region	village	5.9955	-0.8265
 Asubone No.3	Eastern Region	village	6.5460	-0.7009
@@ -3170,13 +3200,13 @@ Asuboni - Rails	Eastern Region	village	6.4702	-0.7286
 Asubonpanyin	Central Region	village	5.3758	-0.6061
 Asueyi	Bono East Region	village	7.6355	-1.9794
 Asufufuo	Ahafo Region	village	6.6427	-2.4396
-Asukawkaw	Ashanti Region	village	6.8133	-1.3305
 Asukawkaw	Eastern Region	village	6.1089	-0.1913
-Asukese	Ahafo Region	village	6.9426	-2.5148
-Asukese	Ahafo Region	village	7.0906	-2.1635
+Asukawkaw	Ashanti Region	village	6.8133	-1.3305
 Asukese	Ashanti Region	village	6.8798	-2.1275
 Asukese	Eastern Region	village	6.8881	-0.3713
 Asukese	Eastern Region	village	6.9026	-0.2147
+Asukese	Ahafo Region	village	6.9426	-2.5148
+Asukese	Ahafo Region	village	7.0906	-2.1635
 Asumesu	Eastern Region	village	6.7689	-0.8784
 Asuminem	Ashanti Region	village	5.9502	-1.2912
 Asuminkrom	Ahafo Region	village	7.0619	-2.4979
@@ -3186,9 +3216,9 @@ Asunkwaa	Bono East Region	village	7.4921	-1.8307
 Asunsu No.1	Bono Region	village	7.3817	-2.8691
 Asuoadei	Ashanti Region	village	6.9441	-1.9087
 Asuofori	Eastern Region	village	5.9813	-0.7282
+Asuogya	Eastern Region	village	6.5238	-0.4394
 Asuogya	Ashanti Region	village	6.8245	-2.0034
 Asuogya	Bono East Region	village	7.6933	-1.4743
-Asuogya	Eastern Region	village	6.5238	-0.4394
 Asuogya Krobo	Western Region	village	5.8710	-2.1590
 Asuohyiam	Western Region	village	5.6755	-2.5193
 Asuokaw	Eastern Region	village	5.8207	-0.6315
@@ -3199,10 +3229,10 @@ Asuokyerema	Eastern Region	village	5.8428	-0.4801
 Asuom	Eastern Region	village	6.2634	-0.8739
 Asuontaa	Ashanti Region	village	6.6007	-2.2806
 Asuopri	Western North Region	village	6.6437	-3.0905
-Asuoso	Ashanti Region	village	7.2662	-1.8256
-Asuoso	Bono East Region	village	7.5521	-1.6628
 Asuoso	Eastern Region	village	5.7951	-0.7926
 Asuoso	Eastern Region	village	6.4777	-0.6567
+Asuoso	Ashanti Region	village	7.2662	-1.8256
+Asuoso	Bono East Region	village	7.5521	-1.6628
 Asuoti	Bono East Region	village	7.7308	-1.8861
 Asuotiano	Bono Region	village	7.3240	-2.7066
 Asuotwene	Eastern Region	village	5.7905	-0.5428
@@ -3217,10 +3247,10 @@ Atakora	Eastern Region	village	6.9185	-0.2352
 Atakorowan	Ahafo Region	village	6.6466	-2.5628
 Atakpame	Ashanti Region	village	7.2699	-1.1963
 Atakroasi	Central Region	village	5.3989	-0.9023
-Atakurom	Ashanti Region	village	6.8366	-1.3015
 Atakurom	Central Region	village	5.5612	-1.1248
 Atakurom	Eastern Region	village	5.7856	-0.4963
 Atakurom	Eastern Region	village	5.8221	-0.2535
+Atakurom	Ashanti Region	village	6.8366	-1.3015
 Atakyem	Ahafo Region	village	6.4700	-2.4650
 Atakyem	Ahafo Region	village	6.4805	-2.4478
 Ataneata	Ahafo Region	village	6.8935	-2.4078
@@ -3253,8 +3283,8 @@ Ativuta	Volta Region	village	6.0885	1.0653
 Atiwulame	Eastern Region	village	6.9697	0.0274
 Atobiase	Ashanti Region	village	6.0048	-1.3757
 Atobiase	Ashanti Region	village	6.3867	-1.6216
-Atobiase	Ashanti Region	village	6.6076	-1.5284
 Atobiase	Eastern Region	village	6.5599	-0.5981
+Atobiase	Ashanti Region	village	6.6076	-1.5284
 Atobiriso	Eastern Region	village	6.3134	-0.9201
 Atobrakrom	Ashanti Region	village	6.4675	-1.7625
 Atokosue	Western North Region	village	5.7023	-2.7854
@@ -3264,8 +3294,8 @@ Atomfoso	Bono Region	village	7.7317	-2.4747
 Atomkongu	Upper East Region	village	10.8383	-1.0024
 Atonkor	Oti Region	village	7.4286	0.4265
 Atonso	Eastern Region	village	6.9418	-0.2289
-Atonsu	Ahafo Region	village	7.0361	-2.2194
 Atonsu	Eastern Region	village	6.5482	-0.8201
+Atonsu	Ahafo Region	village	7.0361	-2.2194
 Atonsuagya	Ashanti Region	village	7.2570	-1.4240
 Atorkor	Volta Region	village	5.7784	0.8277
 Atotrom	Ahafo Region	village	6.5887	-2.4536
@@ -3278,13 +3308,12 @@ Atsiama	Greater Accra Region	village	5.6980	-0.3280
 Atsiati	Volta Region	village	6.6562	0.5123
 Atsiekpoe	Volta Region	village	6.0479	0.3707
 Atsieve	Volta Region	village	6.0577	0.6045
-Atta Kakrakrom	Central Region	village	5.5897	-1.5052
 Atta Panyinkrom	Ashanti Region	village	6.5366	-2.1684
 Atta ne Atta	Eastern Region	village	5.8332	-0.7424
-Attakrom	Bono East Region	village	7.9766	-1.5952
+Attakrom	Western Region	village	4.9826	-2.1400
 Attakrom	Bono Region	village	7.3804	-2.2045
 Attakrom	Oti Region	village	7.4763	0.4449
-Attakrom	Western Region	village	4.9826	-2.1400
+Attakrom	Bono East Region	village	7.9766	-1.5952
 Attakura	Bono East Region	village	8.2829	-1.5980
 Attobrakrom	Western Region	village	5.7004	-2.4476
 Atuabo	Western Region	village	4.9804	-2.5548
@@ -3325,8 +3354,8 @@ Aveyime	Volta Region	village	6.0302	0.3762
 Avrebo	Western Region	village	4.9214	-2.1632
 Avukorpe	Greater Accra Region	village	5.7653	-0.3533
 Awadua Nkwanta	Ashanti Region	village	6.9071	-1.9669
-Awaham	Ashanti Region	village	6.7704	-1.2775
 Awaham	Eastern Region	village	5.9554	-0.7147
+Awaham	Ashanti Region	village	6.7704	-1.2775
 Awaradonne	Upper East Region	village	10.7138	-0.8783
 Awate	Volta Region	village	6.8671	0.2420
 Awate	Volta Region	village	6.8727	0.2143
@@ -3361,8 +3390,8 @@ Aworworso	Eastern Region	village	6.4408	-0.1081
 Awosoase	Eastern Region	village	6.4197	-0.6864
 Awoyekurom	Eastern Region	village	5.8902	-0.2202
 Awuadiokome	Volta Region	village	6.0292	0.5344
-Awuakrom	Bono Region	village	7.2291	-2.5903
 Awuakrom	Eastern Region	village	5.9669	-1.1250
+Awuakrom	Bono Region	village	7.2291	-2.5903
 Awudome Avenui	Volta Region	village	6.6012	0.3145
 Awudome Kwanta	Volta Region	village	6.5850	0.3063
 Awukugua	Eastern Region	village	5.9933	-0.0824
@@ -3378,11 +3407,9 @@ Awutu Breku	Western North Region	village	6.4269	-2.6211
 Awutu Kwaman No.2	Central Region	village	5.6668	-0.5652
 Awutu Mfafo	Central Region	village	5.6331	-0.5763
 Awutu Okwabina	Central Region	village	5.7075	-0.5360
-Ayaaba-Krom	Central Region	village	5.5912	-1.5042
 Ayaase	Central Region	village	5.7527	-1.7092
 Ayaaso	Bono East Region	village	7.6434	-2.0690
 Ayakomaso	Bono Region	village	7.3970	-2.4061
-Ayanfuri	Central Region	village	5.4786	-0.8688
 Ayankamamu	Ashanti Region	village	7.1639	-1.4805
 Ayanso	Eastern Region	village	6.3394	0.1221
 Ayasi	Ashanti Region	village	6.2841	-1.5359
@@ -3402,8 +3429,8 @@ Ayemesu	Eastern Region	village	6.1504	-0.0397
 Ayensu	Eastern Region	village	5.9329	-0.2425
 Ayensuadzi	Central Region	village	5.4845	-0.6569
 Ayensuako	Central Region	village	5.7115	-0.6138
-Ayensuano	Ahafo Region	village	7.2263	-1.9469
 Ayensuano	Eastern Region	village	5.9462	-0.5603
+Ayensuano	Ahafo Region	village	7.2263	-1.9469
 Ayensudo	Central Region	village	5.0917	-1.4485
 Ayensukrom	Western Region	village	5.5283	-1.9933
 Ayerede	Bono East Region	village	7.4841	-1.6446
@@ -3454,8 +3481,8 @@ Babatokuma	Bono East Region	village	8.1659	-1.6879
 Babayili	Ashanti Region	village	7.3924	-0.9202
 Babianeha	Central Region	village	5.9503	-1.8134
 Babiani	Bono East Region	village	7.5477	-1.7733
-Babianiha	Bono Region	village	7.5518	-2.7770
 Babianiha	Western Region	village	5.0760	-2.4126
+Babianiha	Bono Region	village	7.5518	-2.7770
 Babikye	Eastern Region	village	5.8891	-0.5541
 Babile	Upper West Region	village	10.5288	-2.8376
 Babuso	Ashanti Region	village	6.8753	-0.9837
@@ -3465,9 +3492,9 @@ Bachaso	Bono East Region	village	7.9118	-0.9721
 Bacheesa	Upper East Region	village	10.4274	-1.3383
 Bachembeli	Upper West Region	village	10.5446	-1.8666
 Badoa No.1	Central Region	village	5.9247	-1.6316
-Badukrom	Bono East Region	village	8.0779	-1.6292
-Badukrom	Central Region	village	5.3650	-1.0038
 Badukrom	Western Region	village	5.1114	-1.6016
+Badukrom	Central Region	village	5.3650	-1.0038
+Badukrom	Bono East Region	village	8.0779	-1.6292
 Badukurom	Eastern Region	village	5.7770	-0.8203
 Badule	Oti Region	village	8.6979	0.1850
 Baduli	Northern Region	village	8.7450	0.0260
@@ -3538,9 +3565,9 @@ Banko	Ashanti Region	village	7.0415	-1.6510
 Bankrumisa	Western North Region	village	6.2063	-2.3361
 Bankyease	Ahafo Region	village	6.9130	-2.8051
 Bannayili	Northern Region	village	9.4685	-0.9146
+Banso	Eastern Region	village	6.2440	-0.6285
 Banso	Ashanti Region	village	6.4719	-1.4296
 Banso	Ashanti Region	village	6.4753	-1.1979
-Banso	Eastern Region	village	6.2440	-0.6285
 Bantama	Bono East Region	village	7.7137	-0.7503
 Banu	Bono Region	village	7.6113	-2.9057
 Banu	Upper West Region	village	10.8139	-1.5983
@@ -3629,29 +3656,29 @@ Benya	Upper West Region	village	9.9630	-2.6842
 Benyadza Firi Nyame	Central Region	village	5.3828	-1.4662
 Benyarko	Bono East Region	village	7.7342	-0.6645
 Bepoase	Ashanti Region	village	5.9116	-1.4683
-Bepoase	Ashanti Region	village	7.0841	-1.5622
-Bepoase	Bono Region	village	7.7744	-2.5578
 Bepoase	Eastern Region	village	6.3186	-0.3032
 Bepoase	Western North Region	village	6.3702	-2.7163
+Bepoase	Ashanti Region	village	7.0841	-1.5622
+Bepoase	Bono Region	village	7.7744	-2.5578
 Bepobeng	Central Region	village	5.7268	-1.6892
 Bepong	Eastern Region	village	6.6034	-0.7121
-Beposo	Ahafo Region	village	6.5378	-2.6159
-Beposo	Ahafo Region	village	7.1525	-2.2878
+Beposo	Western Region	village	5.1233	-1.6128
+Beposo	Central Region	village	5.3797	-1.1784
+Beposo	Western Region	village	6.0737	-2.3651
 Beposo	Ashanti Region	village	6.4411	-2.1728
 Beposo	Ashanti Region	village	6.5069	-1.3443
 Beposo	Ashanti Region	village	6.5216	-2.1296
+Beposo	Ahafo Region	village	6.5378	-2.6159
 Beposo	Ashanti Region	village	6.7311	-1.9122
 Beposo	Ashanti Region	village	6.8157	-1.8507
+Beposo	Western North Region	village	6.8925	-3.1254
+Beposo	Bono Region	village	6.9837	-2.8890
+Beposo	Ahafo Region	village	7.1525	-2.2878
+Beposo	Bono Region	village	7.6880	-2.1060
 Beposo	Bono East Region	village	7.8738	-1.7800
 Beposo	Bono East Region	village	7.8891	-0.9424
 Beposo	Bono East Region	village	8.0250	-0.9572
-Beposo	Bono Region	village	6.9837	-2.8890
-Beposo	Bono Region	village	7.6880	-2.1060
-Beposo	Central Region	village	5.3797	-1.1784
 Beposo	Oti Region	village	8.2533	-0.1152
-Beposo	Western North Region	village	6.8925	-3.1254
-Beposo	Western Region	village	5.1233	-1.6128
-Beposo	Western Region	village	6.0737	-2.3651
 Beposo Nkran	Western Region	village	5.1213	-1.6030
 Beposo No.1	Ahafo Region	village	6.4453	-2.5130
 Beposo No.2	Ahafo Region	village	6.4452	-2.5050
@@ -3665,24 +3692,24 @@ Beredane	Eastern Region	village	6.5068	-0.7266
 Berekuso	Eastern Region	village	5.7594	-0.2250
 Beremfio	North East Region	village	10.5662	-0.0862
 Beremkurom	Eastern Region	village	6.4942	-0.8663
-Besease	Ashanti Region	village	6.4765	-1.8132
-Besease	Ashanti Region	village	6.7236	-1.4487
-Besease	Ashanti Region	village	6.7790	-1.6230
-Besease	Central Region	village	6.0407	-2.0102
 Besease	Eastern Region	village	5.9490	-0.5393
+Besease	Central Region	village	6.0407	-2.0102
 Besease	Eastern Region	village	6.0539	-1.0944
+Besease	Ashanti Region	village	6.4765	-1.8132
 Besease	Eastern Region	village	6.5335	-0.8361
 Besease	Eastern Region	village	6.6063	-0.8967
+Besease	Ashanti Region	village	6.7236	-1.4487
+Besease	Ashanti Region	village	6.7790	-1.6230
 Besiasi	Central Region	village	5.1138	-1.5049
 Besum	Central Region	village	5.5648	-0.5784
 Betekpo	Volta Region	village	6.1718	0.1618
 Betemano	Eastern Region	village	5.9670	-0.2967
-Betenase	Central Region	village	6.1545	-2.0393
 Betenase	Western North Region	village	6.1292	-2.5510
+Betenase	Central Region	village	6.1545	-2.0393
 Betenko	Ashanti Region	village	6.9849	-2.0693
-Bethlehem	Central Region	village	6.2311	-2.1193
 Bethlehem	Western Region	village	5.5262	-1.7004
 Bethlehem	Western Region	village	5.6958	-2.3143
+Bethlehem	Central Region	village	6.2311	-2.1193
 Betinko	Ashanti Region	village	6.6266	-1.9633
 Betm	Oti Region	village	8.1897	-0.1297
 Betoda	Ahafo Region	village	6.9439	-2.7757
@@ -3776,8 +3803,8 @@ Boakyekrom	Ahafo Region	village	6.5406	-2.4650
 Boakyekrom	Ashanti Region	village	6.6530	-2.3092
 Boakyekrom (Larbikrom)	Ahafo Region	village	6.8588	-2.7297
 Boakyiasua	Ahafo Region	village	6.6740	-2.8092
-Boama	Bono East Region	village	7.6601	-1.6344
 Boama	Eastern Region	village	6.8354	-0.7626
+Boama	Bono East Region	village	7.6601	-1.6344
 Boamadumase	Ashanti Region	village	6.6190	-1.3412
 Boaman	Ashanti Region	village	6.4680	-1.5610
 Boamang	Ashanti Region	village	6.9420	-1.6178
@@ -3805,9 +3832,8 @@ Bobrama	Western Region	village	4.9150	-2.2997
 Bobriase	Ashanti Region	village	6.2947	-1.6212
 Bobunu	Bono Region	village	7.4958	-2.8224
 Bodaa	Bono Region	village	7.7819	-2.8212
-Bodada	Oti Region	village	7.3650	0.4889
-Bodi	Savannah Region	village	9.2358	-2.4518
 Bodi	Western North Region	village	6.2221	-2.7569
+Bodi	Savannah Region	village	9.2358	-2.4518
 Bodinka	Bono East Region	village	7.7883	-0.3841
 Bodom	Bono East Region	village	7.7220	-1.7560
 Bodoma	Ashanti Region	village	6.3980	-1.5864
@@ -3844,8 +3870,8 @@ Bolankeni	Savannah Region	village	8.5372	-0.6354
 Bolga	North East Region	village	10.4562	-0.2512
 Bolga-Nkwanta	Bono East Region	village	7.9238	-0.9160
 Boli	Upper West Region	village	9.9478	-2.3899
-Bomaa	Ahafo Region	village	7.0805	-2.1697
 Bomaa	Eastern Region	village	6.2889	-0.5899
+Bomaa	Ahafo Region	village	7.0805	-2.1697
 Bomaketowa	Bono East Region	village	8.1640	-1.0117
 Bomase	Eastern Region	village	6.3002	-0.1675
 Bomase-Dorse	Eastern Region	village	6.2874	-0.1445
@@ -3902,14 +3928,13 @@ Bontibor	Oti Region	village	8.0897	0.4947
 Bontodiasi	Eastern Region	village	6.1656	-1.1188
 Bontomuruso	Ashanti Region	village	6.5633	-2.0329
 Bontrase	Central Region	village	5.6036	-0.5557
+Bonwire	Western North Region	village	6.2844	-2.4653
 Bonwire	Ashanti Region	village	6.5448	-2.2689
 Bonwire	Ashanti Region	village	6.7933	-1.4732
-Bonwire	Western North Region	village	6.2844	-2.4653
 Bonya	Bono East Region	village	7.7346	-1.9845
 Bonyanto	Savannah Region	village	9.1120	-1.7284
 Bonyere-Nawule Nwonda	Western Region	village	5.0342	-2.7210
 Bonyon	Ashanti Region	village	7.4276	-1.3301
-Boobo	Bono Region	village	7.3332	-2.3635
 Bopa	Western North Region	village	6.0862	-2.5734
 Borae Ahenfie	Oti Region	village	8.2559	-0.1575
 Borae Nkwanta	Oti Region	village	8.2388	-0.1195
@@ -3966,20 +3991,20 @@ Brayenda	Central Region	village	5.6977	-0.5797
 Brebia	Central Region	village	5.1980	-1.2297
 Brebianu	Central Region	village	5.3810	-0.8963
 Bredane	Ashanti Region	village	7.4121	-2.0756
+Bredi	Ashanti Region	village	6.5768	-2.2969
+Bredi	Bono Region	village	6.9836	-2.9088
 Bredi	Ahafo Region	village	7.0773	-2.1123
 Bredi	Ahafo Region	village	7.1935	-2.0759
-Bredi	Ashanti Region	village	6.5768	-2.2969
 Bredi	Bono East Region	village	7.4908	-1.5281
 Bredi	Bono East Region	village	7.7065	-1.5634
 Bredi	Bono East Region	village	7.8716	-1.7003
-Bredi	Bono Region	village	6.9836	-2.9088
 Bredi (New Chiraa)	Bono Region	village	7.0170	-2.9736
 Breku	Ashanti Region	village	6.6006	-0.9860
 Brekuline	Western North Region	village	6.5138	-2.6729
 Brekum-Kwaopretey	Ahafo Region	village	6.8618	-2.7493
 Brekumanso	Eastern Region	village	5.9181	-0.6202
-Breman	Bono East Region	village	7.5537	-1.7252
 Breman	Eastern Region	village	5.7434	-0.6104
+Breman	Bono East Region	village	7.5537	-1.7252
 Breman Amanfopong	Central Region	village	5.7391	-1.0114
 Breman Amanor Mante	Central Region	village	5.7035	-1.0503
 Breman Amoanda	Central Region	village	5.5440	-0.9558
@@ -4010,12 +4035,11 @@ Brimsu	Central Region	village	5.1918	-1.3003
 Brodeko	Ashanti Region	village	5.9836	-1.4511
 Brodekwano	Ashanti Region	village	6.5179	-1.3736
 Brodi	Bono Region	village	7.8729	-2.5876
+Brofoyedru	Central Region	village	5.4953	-0.6909
 Brofoyedru	Ashanti Region	village	6.2543	-1.4863
 Brofoyedru	Ashanti Region	village	6.2982	-1.5247
 Brofoyedru	Ashanti Region	village	6.4393	-1.3501
 Brofoyedru	Ashanti Region	village	6.7476	-1.5557
-Brofoyedru	Bono East Region	village	7.5780	-1.0176
-Brofoyedru	Central Region	village	5.4953	-0.6909
 Brofoyedu	Ashanti Region	village	6.6123	-1.6594
 Brofoyedu	Ashanti Region	village	6.7688	-1.2707
 Brofoyeduru	Ashanti Region	village	6.4570	-1.8722
@@ -4023,8 +4047,8 @@ Brofoyeduru	Ashanti Region	village	6.7907	-1.6300
 Brofrease	Eastern Region	village	5.7961	-0.1861
 Brohani	Bono Region	village	7.9802	-2.4255
 Brohoma	Bono East Region	village	7.3601	-1.8006
-Bronikrom	Bono East Region	village	8.0747	-1.3934
 Bronikrom	Western North Region	village	6.1105	-2.9391
+Bronikrom	Bono East Region	village	8.0747	-1.3934
 Bronikurom	Ashanti Region	village	6.0788	-1.3651
 Bronkrong	Ashanti Region	village	6.7725	-1.6389
 Bronyibima	Central Region	village	5.1044	-1.3601
@@ -4048,8 +4072,8 @@ Bugyinga	North East Region	village	10.3241	-1.1416
 Bui	Bono Region	village	8.2472	-2.2489
 Buipe	Bono East Region	village	7.9658	-1.1251
 Buka	Upper West Region	village	10.0499	-2.7698
-Buko	Bono Region	village	7.9949	-2.6688
 Buko	Eastern Region	village	6.0240	-0.4812
+Buko	Bono Region	village	7.9949	-2.6688
 Bukpomo	Northern Region	village	9.4110	-0.9445
 Bukruso	Central Region	village	5.4788	-1.5985
 Bukunor	Eastern Region	village	6.2276	-0.1049
@@ -4077,10 +4101,10 @@ Bungbal	Northern Region	village	9.7114	0.1658
 Bunglung	Northern Region	village	9.5953	-0.7968
 Bunguutinga	North East Region	village	10.4942	-0.2217
 Buni	Bono Region	village	7.8042	-2.6419
-Bunso	Ashanti Region	village	7.1934	-1.3345
 Bunso	Eastern Region	village	5.7765	-1.0135
 Bunso	Eastern Region	village	5.9383	-0.6712
 Bunso	Eastern Region	village	6.2874	-0.4661
+Bunso	Ashanti Region	village	7.1934	-1.3345
 Buoko	Bono Region	village	7.4864	-2.1717
 Buokrukruwa	Ahafo Region	village	7.1205	-2.0726
 Buokurom	Eastern Region	village	5.8564	-0.3413
@@ -4092,8 +4116,8 @@ Buranamoa	Central Region	village	5.2070	-1.1717
 Buraso	Ashanti Region	village	7.3346	-1.8461
 Buro	Upper West Region	village	9.9611	-2.4802
 Buronya	Central Region	village	5.6479	-1.4687
-Busa	Savannah Region	village	10.0628	-1.3119
 Busa	Upper West Region	village	10.0197	-2.3888
+Busa	Savannah Region	village	10.0628	-1.3119
 Busakope	Eastern Region	village	6.1378	0.0530
 Busane	Upper West Region	village	10.9743	-2.4604
 Bussie	Upper West Region	village	10.4807	-2.5017
@@ -4136,8 +4160,8 @@ Chamma	North East Region	village	10.0507	-0.9909
 Chanbulugu	Savannah Region	village	9.2202	-0.6071
 Changbini	Savannah Region	village	9.1371	-0.7265
 Changnayili	Northern Region	village	9.4043	-0.9436
-Chansa	Upper East Region	village	10.5747	-1.1923
 Chansa	Upper West Region	village	9.9995	-2.5618
+Chansa	Upper East Region	village	10.5747	-1.1923
 Chanshegu	Northern Region	village	9.3644	-0.8719
 Chanzegu	Northern Region	village	9.5155	-0.9061
 Chanzheni	Northern Region	village	9.3779	-0.7570
@@ -4186,8 +4210,8 @@ Chutadi	Savannah Region	village	9.3711	-1.5151
 Coaltar	Eastern Region	village	5.9091	-0.4683
 Cocoa Station	Eastern Region	village	6.4960	-0.8499
 Cocoatown	Western Region	village	5.3174	-2.7631
-Compound	Western North Region	village	5.7802	-2.8023
 Compound	Western Region	village	5.1424	-2.6144
+Compound	Western North Region	village	5.7802	-2.8023
 Congo	Ashanti Region	village	5.9952	-1.3168
 Congo	Bono Region	village	7.8553	-2.0495
 Congo Nkwanta	Ashanti Region	village	7.3425	-1.1440
@@ -4230,10 +4254,10 @@ Dadiasi	Ashanti Region	village	6.4502	-1.5211
 Dadiasi	Ashanti Region	village	6.4945	-1.4967
 Dadiesoba	Ahafo Region	village	6.7780	-2.4146
 Dadoto	Oti Region	village	7.6837	0.2640
-Dadwen	Ashanti Region	village	6.2499	-1.6716
 Dadwen	Western Region	village	4.9028	-2.1603
 Dadwen	Western Region	village	5.1305	-2.0958
 Dadwen	Western Region	village	5.3203	-2.4696
+Dadwen	Ashanti Region	village	6.2499	-1.6716
 Dadzie	Central Region	village	5.6915	-0.7988
 Dafiama?	Upper West Region	village	10.4666	-2.5364
 Dafor	Volta Region	village	7.0842	0.3085
@@ -4298,15 +4322,15 @@ Dapa	Oti Region	village	7.8207	0.5342
 Dapaah Amanta	Oti Region	village	7.8253	0.5464
 Darabateng	Upper West Region	village	9.8217	-2.4329
 Datako Kurbor	Upper East Region	village	10.7115	-0.6441
-Datano	Ashanti Region	village	6.2919	-1.9721
 Datano	Central Region	village	5.5243	-1.5893
+Datano	Ashanti Region	village	6.2919	-1.9721
 Datano	Western North Region	village	6.3134	-2.8725
 Datanokrom	Ashanti Region	village	6.6014	-2.1365
 Datekurom	Eastern Region	village	7.0242	-0.1931
 Datoyili	Northern Region	village	9.3459	-0.9102
 Daudakrom	Ashanti Region	village	7.4649	-1.1421
-Dawa	Eastern Region	village	6.1241	-0.4038
 Dawa	Greater Accra Region	village	5.8667	0.2904
+Dawa	Eastern Region	village	6.1241	-0.4038
 Dawa-Matakole	Eastern Region	village	6.3207	-0.1314
 Dawaakura	Oti Region	village	8.3193	0.2933
 Dawaamanfrom	Eastern Region	village	6.3265	-0.1486
@@ -4316,8 +4340,8 @@ Dawatlim	Eastern Region	village	6.3833	-0.2089
 Dawia	Ashanti Region	village	7.1253	-0.9163
 Dawiri	Bono Region	village	7.8282	-2.6807
 Dawomase	Ashanti Region	village	6.1010	-1.3791
-Dawu	Ashanti Region	village	6.9908	-1.4745
 Dawu	Eastern Region	village	5.9888	-0.0849
+Dawu	Ashanti Region	village	6.9908	-1.4745
 Dawudakurom	Ahafo Region	village	6.6990	-2.5814
 Dawudakwaa	Central Region	village	5.6223	-0.7005
 Dawumako	Central Region	village	5.5717	-1.2049
@@ -4328,11 +4352,11 @@ Deafor	Eastern Region	village	6.4392	-0.8800
 Deaku	Eastern Region	village	6.7103	-0.8400
 Debinamewohi	Eastern Region	village	5.7164	-0.7264
 Debisa	Central Region	village	5.4628	-0.8649
-Debiso	Ashanti Region	village	6.3752	-1.2063
 Debiso	Central Region	village	5.4757	-0.7989
+Debiso	Ashanti Region	village	6.3752	-1.2063
 Debla	Northern Region	village	9.6369	-0.5341
-Debra	Ashanti Region	village	6.6025	-2.3574
 Debra	Eastern Region	village	5.9080	-0.5592
+Debra	Ashanti Region	village	6.6025	-2.3574
 Debra Camp	Ashanti Region	village	6.6177	-2.3512
 Dechupe	Savannah Region	village	8.5901	-0.6044
 Dededo	Volta Region	village	6.4416	0.2116
@@ -4371,9 +4395,9 @@ Diabaakurom	Bono Region	village	7.0620	-2.9863
 Dibsi	North East Region	village	10.3742	-1.0489
 Dicksonkrom	Ashanti Region	village	6.4278	-1.2585
 Dida	Ashanti Region	village	6.6276	-1.7192
+Dida	Eastern Region	village	6.8437	-0.3841
 Dida	Ashanti Region	village	7.0307	-1.3343
 Dida	Ashanti Region	village	7.2032	-1.0998
-Dida	Eastern Region	village	6.8437	-0.3841
 Didaso	Ashanti Region	village	7.0844	-1.2872
 Didiatem	Bono East Region	village	7.6405	-1.8432
 Diewuoso	Ashanti Region	village	6.1734	-1.6275
@@ -4388,7 +4412,6 @@ Dindor	Oti Region	village	8.2215	-0.1945
 Dinga	Northern Region	village	9.8857	-0.9674
 Dinggani	Savannah Region	village	9.1646	-0.3114
 Dingoni	Northern Region	village	9.5260	-0.7559
-Dinkra	Bono East Region	village	7.7974	-1.4188
 Dinkyia	Ashanti Region	village	6.3153	-1.4931
 Dinyakpaligu	Northern Region	village	9.5562	-0.9053
 Dipah	Northern Region	village	9.0162	-0.1033
@@ -4399,15 +4422,15 @@ Diwurpe	Savannah Region	village	9.2799	-1.0620
 Djarwia	Upper West Region	village	10.9336	-2.1323
 Doale	Western Region	village	5.0406	-2.2288
 Doba	Upper East Region	village	10.8667	-1.0400
-Dobidi	Bono East Region	village	7.5858	-1.0817
 Dobidi	Eastern Region	village	6.6121	-0.6175
+Dobidi	Bono East Region	village	7.5858	-1.0817
 Doblogonno	Greater Accra Region	village	5.6960	-0.3426
 Dobo	Upper West Region	village	10.1163	-2.7711
 Doboro	Eastern Region	village	5.8148	-0.2910
 Dobozesi	North East Region	village	10.1968	-1.5107
 Dodakrom	Central Region	village	5.5381	-0.5441
-Dodi	Bono East Region	village	7.3813	0.1578
 Dodi	Eastern Region	village	6.5266	0.1585
+Dodi	Bono East Region	village	7.3813	0.1578
 Dodi Papaso	Oti Region	village	7.7259	0.5354
 Dodi-Mempeasem	Oti Region	village	7.6374	0.5176
 Dodo - Dompa	Oti Region	village	7.8498	0.5177
@@ -4418,8 +4441,8 @@ Dodo Tamale	Oti Region	village	7.9078	0.5387
 Dodome Avexa	Volta Region	village	6.8003	0.4977
 Dodome Awuiasu	Volta Region	village	6.7720	0.5178
 Dodosuo	Bono Region	village	7.5962	-2.8832
-Dodowa	Ahafo Region	village	6.5747	-2.4297
 Dodowa	Ashanti Region	village	6.4384	-2.1789
+Dodowa	Ahafo Region	village	6.5747	-2.4297
 Dodowraso No.1	Eastern Region	village	6.2897	-1.0727
 Dodowraso No.2	Eastern Region	village	6.3013	-1.0711
 Dodowraso-Agyeikurom	Eastern Region	village	6.2860	-1.0723
@@ -4441,38 +4464,38 @@ Doli	Upper West Region	village	10.0989	-2.7264
 Domangili	Savannah Region	village	9.7368	-2.4691
 Domasua	Bono Region	village	7.3833	-2.3602
 Domawa	Upper West Region	village	9.9830	-2.6565
+Dome	Eastern Region	village	6.0160	-0.5330
+Dome	Eastern Region	village	6.3551	-0.4412
 Dome	Ashanti Region	village	6.4321	-1.7992
 Dome	Ashanti Region	village	6.6541	-1.6911
 Dome	Ashanti Region	village	6.9345	-1.6814
 Dome	Ashanti Region	village	7.0485	-1.4900
-Dome	Ashanti Region	village	7.2878	-1.2085
-Dome	Eastern Region	village	6.0160	-0.5330
-Dome	Eastern Region	village	6.3551	-0.4412
 Dome	Eastern Region	village	7.1136	-0.6139
+Dome	Ashanti Region	village	7.2878	-1.2085
 Dome Faase	Greater Accra Region	village	5.7574	-0.3909
 Dome Keniago	Ashanti Region	village	6.3696	-2.0202
 Dome Sampaman	Greater Accra Region	village	5.7125	-0.3688
-Domeabra	Ahafo Region	village	6.5851	-2.6001
-Domeabra	Ahafo Region	village	6.6325	-2.5440
-Domeabra	Ahafo Region	village	6.7199	-2.4718
+Domeabra	Western Region	village	5.2684	-2.7386
+Domeabra	Central Region	village	5.5667	-0.6530
+Domeabra	Central Region	village	5.5759	-1.2776
 Domeabra	Ashanti Region	village	5.9092	-1.4881
 Domeabra	Ashanti Region	village	5.9131	-1.4459
+Domeabra	Eastern Region	village	5.9554	-1.1390
+Domeabra	Eastern Region	village	6.1762	0.0712
 Domeabra	Ashanti Region	village	6.2273	-1.5780
+Domeabra	Western North Region	village	6.2846	-2.4974
+Domeabra	Ahafo Region	village	6.5851	-2.6001
+Domeabra	Ahafo Region	village	6.6325	-2.5440
 Domeabra	Ashanti Region	village	6.6605	-2.3308
 Domeabra	Ashanti Region	village	6.6790	-1.5112
+Domeabra	Ahafo Region	village	6.7199	-2.4718
 Domeabra	Ashanti Region	village	6.8683	-2.0529
 Domeabra	Ashanti Region	village	6.9340	-1.5577
 Domeabra	Ashanti Region	village	7.2674	-1.7756
 Domeabra	Ashanti Region	village	7.4585	-1.1149
-Domeabra	Bono East Region	village	8.0733	-0.8364
 Domeabra	Bono Region	village	7.5138	-2.5867
-Domeabra	Central Region	village	5.5667	-0.6530
-Domeabra	Central Region	village	5.5759	-1.2776
-Domeabra	Eastern Region	village	5.9554	-1.1390
-Domeabra	Eastern Region	village	6.1762	0.0712
+Domeabra	Bono East Region	village	8.0733	-0.8364
 Domeabra	Oti Region	village	8.1260	-0.2359
-Domeabra	Western North Region	village	6.2846	-2.4974
-Domeabra	Western Region	village	5.2684	-2.7386
 Domeabra (Bila Moshi)	Bono East Region	village	7.7817	-1.2675
 Domeabra No.2	Ahafo Region	village	6.6011	-2.4961
 Domeabra-Awiebo	Western Region	village	5.1061	-2.4308
@@ -4481,20 +4504,20 @@ Domenebo	Western North Region	village	6.5148	-2.9163
 Domenose	Central Region	village	6.0243	-1.9467
 Domfete	Bono Region	village	7.4543	-2.6202
 Domiabra	Bono Region	village	7.7730	-2.8471
-Dominase	Ahafo Region	village	6.9462	-2.7167
-Dominase	Ashanti Region	village	6.5131	-1.6484
+Dominase	Western Region	village	5.0101	-2.1847
 Dominase	Central Region	village	6.0475	-1.9608
 Dominase	Eastern Region	village	6.1991	-0.2747
 Dominase	Eastern Region	village	6.4990	-0.2298
-Dominase	Western Region	village	5.0101	-2.1847
+Dominase	Ashanti Region	village	6.5131	-1.6484
+Dominase	Ahafo Region	village	6.9462	-2.7167
 Dommebo 1	Western North Region	village	6.3767	-2.2904
 Dommebo 2	Western North Region	village	6.3555	-2.2807
 Domokyi	Central Region	village	5.5139	-0.6633
 Domowa	Upper West Region	village	10.0220	-2.6888
 Dompa	Ashanti Region	village	6.4722	-1.4081
-Dompim	Eastern Region	village	6.1724	-0.6341
 Dompim	Western Region	village	5.1034	-1.6733
 Dompim	Western Region	village	5.1541	-2.0747
+Dompim	Eastern Region	village	6.1724	-0.6341
 Dompoase	Ashanti Region	village	6.3095	-1.5310
 Dompofie	Bono Region	village	8.1497	-2.3663
 Dompomase	Eastern Region	village	5.8268	-0.5169
@@ -4562,9 +4585,9 @@ Dufa	Northern Region	village	9.3542	-0.7488
 Duflumkpa	Oti Region	village	8.1338	0.5424
 Duko	Northern Region	village	9.5623	-0.8324
 Dulizugu	Northern Region	village	9.5178	-0.9192
-Dumakwae	Ahafo Region	village	7.0627	-2.1503
 Dumakwae	Ashanti Region	village	6.6094	-1.6996
 Dumakwae	Ashanti Region	village	6.8499	-1.4621
+Dumakwae	Ahafo Region	village	7.0627	-2.1503
 Dumanafo	Ashanti Region	village	6.7883	-1.5447
 Dumbole	Bono Region	village	8.1187	-2.5181
 Dumisi	North East Region	village	10.3542	-0.7240
@@ -4585,8 +4608,8 @@ Duodukurom	Eastern Region	village	5.9394	-0.4932
 Duropaam	Ashanti Region	village	6.5677	-1.6317
 Durowaakurom	Ahafo Region	village	6.5884	-2.6014
 Dutch Komenda	Central Region	village	5.0529	-1.4856
-Duuni	North East Region	village	10.3215	-0.3373
 Duuni	Northern Region	village	9.2304	0.0207
+Duuni	North East Region	village	10.3215	-0.3373
 Duusi	Upper East Region	village	10.7695	-0.6937
 Duuyin	Northern Region	village	9.3420	-0.7441
 Dwabenmma	Ashanti Region	village	6.7150	-1.3527
@@ -4594,11 +4617,10 @@ Dwafoakwa	Eastern Region	village	5.9080	-0.6997
 Dwaha	Eastern Region	village	6.0604	-0.9743
 Dwankrom	Bono East Region	village	7.7031	-0.6659
 Dwease	Ashanti Region	village	6.5342	-1.2451
-Dwenase	Ahafo Region	village	7.0624	-2.2329
 Dwenase	Eastern Region	village	6.3686	-0.4697
+Dwenase	Ahafo Region	village	7.0624	-2.2329
 Dwendabi	Ashanti Region	village	7.2944	-1.7786
 Dwendama	Ashanti Region	village	5.9409	-1.4868
-Dwendama	Central Region	village	5.6888	-1.4511
 Dwendwenase	Ashanti Region	village	6.4084	-1.2005
 Dwenem	Bono Region	village	7.6876	-2.7827
 Dwenewoho	Ashanti Region	village	6.8011	-1.8291
@@ -4659,14 +4681,13 @@ Edwinase	Ashanti Region	village	6.5693	-1.4567
 Edwuakrom	Western North Region	village	6.0047	-2.8170
 Effasu	Western Region	village	5.0817	-3.0503
 Effutu Manpong	Central Region	village	5.2167	-1.3496
-Efwhia	Western North Region	village	6.1965	-2.4284
 Egambodo	Northern Region	village	8.7470	0.2671
 Egbazo	Western Region	village	5.0319	-2.7934
 Eggu	Upper West Region	village	10.1453	-2.6665
 Egotsia Kokodo	Central Region	village	5.2721	-1.1168
 Egotsia Konmu	Central Region	village	5.2626	-1.1145
-Eguafo	Central Region	village	5.1620	-1.4122
 Eguafo	Western Region	village	4.8762	-2.2020
+Eguafo	Central Region	village	5.1620	-1.4122
 Eguase	Central Region	village	5.1474	-1.2116
 Egyaa No.1	Central Region	village	5.1814	-1.1069
 Egyaa No.2	Central Region	village	5.1839	-1.1051
@@ -4686,9 +4707,9 @@ Ekebaku	Western Region	village	4.9833	-2.5722
 Ekenyamezor	Western Region	village	5.0513	-2.3976
 Ekompoano	Central Region	village	5.2079	-0.8953
 Ekon	Central Region	village	5.1189	-1.2142
+Ekoso	Western Region	village	5.6598	-2.3370
 Ekoso	Eastern Region	village	6.3150	-0.6888
 Ekoso	Eastern Region	village	6.5475	-0.7927
-Ekoso	Western Region	village	5.6598	-2.3370
 Ekoso-Birimso	Eastern Region	village	6.3117	-0.7009
 Ekotsi	Central Region	village	5.2932	-0.9116
 Ekpu	Western Region	village	5.0472	-2.8660
@@ -4731,23 +4752,23 @@ Epamso	Eastern Region	village	5.8248	-0.8872
 Erebieteng	Savannah Region	village	9.7746	-2.3864
 Eremon	Upper West Region	village	10.6447	-2.7538
 Esaaman	Central Region	village	5.2400	-1.2737
+Esaase	Central Region	village	5.8731	-1.8134
 Esaase	Ashanti Region	village	6.4859	-1.3245
 Esaase	Ashanti Region	village	6.4942	-1.4465
 Esaase	Ashanti Region	village	6.5580	-1.8908
+Esaase	Eastern Region	village	6.5686	-0.8554
 Esaase	Ashanti Region	village	6.7366	-1.7119
 Esaase	Ashanti Region	village	6.8375	-1.6671
-Esaase	Central Region	village	5.8731	-1.8134
-Esaase	Eastern Region	village	6.5686	-0.8554
 Esaman	Central Region	village	5.4351	-0.9116
-Esaso	Ashanti Region	village	6.6336	-1.5569
 Esaso	Eastern Region	village	5.7674	-0.6992
+Esaso	Ashanti Region	village	6.6336	-1.5569
 Eselenu	Western Region	village	4.9020	-2.1363
 Eselkwaa	Central Region	village	5.6626	-0.6499
 Eserentiatia	Ashanti Region	village	7.4329	-2.0362
 Esereso	Ahafo Region	village	7.2833	-2.1452
+Eshiem	Western Region	village	5.1373	-2.1941
 Eshiem	Central Region	village	5.4666	-0.9424
 Eshiem	Eastern Region	village	5.7161	-0.7599
-Eshiem	Western Region	village	5.1373	-2.1941
 Esibon	Ashanti Region	village	6.5368	-1.6089
 Esienimpon	Ahafo Region	village	6.6632	-2.5244
 Esikado	Central Region	village	5.4535	-0.8845
@@ -4789,8 +4810,8 @@ Faaman	Bono East Region	village	7.5700	-2.0277
 Faaman	Bono East Region	village	7.6500	-1.9028
 Faaman	Bono Region	village	7.6701	-2.7694
 Fahiakobo	Ashanti Region	village	6.0275	-1.3581
-Fahiakobo	Ashanti Region	village	6.5460	-1.3356
 Fahiakobo	Western North Region	village	6.4004	-2.2977
+Fahiakobo	Ashanti Region	village	6.5460	-1.3356
 Fahiakochwiri	Bono Region	village	7.7637	-2.8475
 Fakwasi	Bono East Region	village	7.7763	-1.3430
 Famisa	North East Region	village	10.1970	0.2669
@@ -4807,10 +4828,10 @@ Fantikrom	Bono East Region	village	7.5348	-1.8555
 Fatchu	Upper West Region	village	10.9576	-2.3973
 Fatelanyili	Northern Region	village	9.8070	-0.3943
 Fawohoyeden	Ahafo Region	village	6.7315	-2.5729
-Fawoman	Bono Region	village	8.1210	-2.2401
-Fawoman	Savannah Region	village	8.0207	-1.0250
-Fawoman	Western North Region	village	6.4464	-2.5416
 Fawoman	Western Region	village	5.3466	-2.7105
+Fawoman	Western North Region	village	6.4464	-2.5416
+Fawoman	Savannah Region	village	8.0207	-1.0250
+Fawoman	Bono Region	village	8.1210	-2.2401
 Fawomang	Ashanti Region	village	7.1000	-1.2928
 Fawomanye	Central Region	village	5.1887	-1.3158
 Fawomanye	Central Region	village	5.1955	-1.2783
@@ -4827,13 +4848,13 @@ Fereso No.2	Ashanti Region	village	6.3119	-1.3822
 Ferkaa Akuraa	Western North Region	village	6.5155	-2.9440
 Fete Kraba	Central Region	village	5.5148	-0.5028
 Fetentaa	Bono Region	village	7.4668	-2.6735
+Feyiase	Eastern Region	village	6.5081	-0.4538
 Feyiase	Ashanti Region	village	6.6123	-1.5594
 Feyiase	Ashanti Region	village	6.8265	-1.3529
-Feyiase	Eastern Region	village	6.5081	-0.4538
 Fian	Upper West Region	village	10.3911	-2.4676
-Fianko	Ahafo Region	village	6.8798	-2.7001
 Fianko	Central Region	village	5.7188	-0.5296
 Fianko	Eastern Region	village	5.8252	-0.5229
+Fianko	Ahafo Region	village	6.8798	-2.7001
 Fiankuma	Ashanti Region	village	6.3149	-1.7267
 Fiapre	Western North Region	village	6.8860	-3.1308
 Fiasolo	Western Region	village	5.1279	-2.4825
@@ -4893,8 +4914,8 @@ Fuo	Savannah Region	village	9.2657	-0.6254
 Furel	North East Region	village	10.3440	-0.1113
 Futa	Northern Region	village	9.3485	-0.6619
 Fuveme Agorkedzi	Volta Region	village	5.7749	0.7234
-Ga	Northern Region	village	9.8078	-0.4465
 Ga	Upper West Region	village	9.7985	-2.4931
+Ga	Northern Region	village	9.8078	-0.4465
 Gaaja	Northern Region	village	9.3340	-0.8261
 Gaakukorpe	Volta Region	village	6.3661	0.6270
 Gadorkope	Eastern Region	village	6.7284	-0.4193
@@ -4990,8 +5011,8 @@ Gingani	Northern Region	village	9.5150	-0.9994
 Glang	Upper West Region	village	10.0033	-2.2322
 Glinkula	Savannah Region	village	9.3941	-2.6183
 Gmadan	Oti Region	village	8.2032	-0.1396
-Gnani	North East Region	village	10.3391	-0.2297
 Gnani	Northern Region	village	9.3576	0.1983
+Gnani	North East Region	village	10.3391	-0.2297
 Goagtiang	North East Region	village	10.6142	-0.0175
 Goam No.1	Ahafo Region	village	7.0257	-2.4676
 Goatifi	Ahafo Region	village	7.0252	-2.5034
@@ -5025,7 +5046,6 @@ Gomoa Denkyira	Central Region	village	5.4267	-0.7895
 Gomoa Dominase	Central Region	village	5.4829	-0.5935
 Gomoa Enyemen	Central Region	village	5.4107	-0.7953
 Gomoa Eshiem	Central Region	village	5.4990	-0.8502
-Gomoa Fetteh	Central Region	village	5.4208	-0.4693
 Gomoa Gyaman	Central Region	village	5.4949	-0.7643
 Gomoa Hasowodze	Central Region	village	5.5256	-0.8834
 Gomoa Jukwa	Central Region	village	5.5059	-0.6916
@@ -5106,8 +5126,8 @@ Gwira Aiyinasi	Western Region	village	5.0246	-2.1695
 Gwolu	Upper West Region	village	10.9800	-2.2196
 Gyaakye	Ahafo Region	village	7.0964	-2.1038
 Gyade	Eastern Region	village	6.4848	-0.8306
-Gyadem	Ashanti Region	village	6.3197	-1.2533
 Gyadem	Eastern Region	village	5.9274	-1.0398
+Gyadem	Ashanti Region	village	6.3197	-1.2533
 Gyaekuntabuo	Ashanti Region	village	7.3007	-1.7944
 Gyaenkontabuo	Ahafo Region	village	6.9375	-2.6229
 Gyaesayor	Oti Region	village	7.9017	-0.0523
@@ -5139,9 +5159,9 @@ Gyapongkrom	Western North Region	village	6.1628	-2.9828
 Gyaragbo	Bono Region	village	7.8276	-2.6440
 Gyarman	Western Region	village	5.7704	-2.4176
 Gyasi	Bono Region	village	6.9280	-2.9198
-Gyasikrom	Ahafo Region	village	6.8099	-2.7095
 Gyasikrom	Western North Region	village	5.6834	-2.7724
 Gyasikrom	Western North Region	village	5.9108	-2.6808
+Gyasikrom	Ahafo Region	village	6.8099	-2.7095
 Gyatakurom	Eastern Region	village	5.8825	-0.4372
 Gyato	Oti Region	village	8.1792	0.0747
 Gyato Mamulai	Eastern Region	village	6.0312	-0.3816
@@ -5224,16 +5244,15 @@ Hweakwai	Eastern Region	village	6.3446	-1.0533
 Hwediem	Ashanti Region	village	5.9283	-1.4829
 Hwediem	Ashanti Region	village	6.5666	-2.2845
 Hweehwee	Eastern Region	village	6.7146	-0.8182
-Hwereso	Ashanti Region	village	6.6772	-1.3823
 Hwereso	Eastern Region	village	5.9173	-0.4223
+Hwereso	Ashanti Region	village	6.6772	-1.3823
 Hwibaa	Ashanti Region	village	6.9200	-2.0452
+Hwidiem	Eastern Region	village	6.6024	-0.8608
 Hwidiem	Ashanti Region	village	6.6247	-1.7884
 Hwidiem	Ashanti Region	village	6.7785	-1.1036
 Hwidiem	Ashanti Region	village	7.0088	-1.4256
 Hwidiem	Bono East Region	village	7.4306	-1.7527
-Hwidiem	Eastern Region	village	6.6024	-0.8608
 Hwiremuasi	Ashanti Region	village	6.2324	-1.4877
-Hye Woanhye	Bono East Region	village	7.5759	-1.0820
 Hyewoden	Eastern Region	village	6.5514	-0.4257
 Hyewohoden	Eastern Region	village	6.8179	-0.6718
 Imbraim	Central Region	village	5.8119	-1.7664
@@ -5318,12 +5337,12 @@ Jensue	Western North Region	village	5.8407	-2.8448
 Jentilpe	Savannah Region	village	9.2430	-2.3498
 Jenwa	Oti Region	village	8.0733	-0.0802
 Jerba	Northern Region	village	8.6696	-0.0608
-Jerusalem	Ahafo Region	village	6.9301	-2.7752
-Jerusalem	Ashanti Region	village	6.6283	-2.3374
-Jerusalem	Bono East Region	village	7.5694	-1.6273
-Jerusalem	Bono Region	village	6.9911	-2.9895
 Jerusalem	Greater Accra Region	village	5.9345	0.3784
+Jerusalem	Ashanti Region	village	6.6283	-2.3374
+Jerusalem	Ahafo Region	village	6.9301	-2.7752
+Jerusalem	Bono Region	village	6.9911	-2.9895
 Jerusalem	Oti Region	village	7.4438	0.1388
+Jerusalem	Bono East Region	village	7.5694	-1.6273
 Jetiase	Ashanti Region	village	7.0343	-1.3737
 Jetini	North East Region	village	10.5386	-0.1152
 Jeyiri	Savannah Region	village	9.6407	-2.6437
@@ -5414,8 +5433,8 @@ Kakraka	Central Region	village	5.7350	-0.6812
 Kakraka	Oti Region	village	8.1403	0.5368
 Kakraka	Oti Region	village	8.1672	-0.1392
 Kakraka Akura	Bono East Region	village	7.8267	-0.5319
-Kakrakrom	Ahafo Region	village	7.3094	-2.1810
 Kakrakrom	Central Region	village	5.5931	-1.5084
+Kakrakrom	Ahafo Region	village	7.3094	-2.1810
 Kakusuazo	Western Region	village	5.0438	-2.1426
 Kakusuazo	Western Region	village	5.1130	-3.0312
 Kakyireakuraa	Eastern Region	village	6.6334	-0.4841
@@ -5500,9 +5519,9 @@ Katreka	Eastern Region	village	6.5200	-0.7423
 Katua	Upper West Region	village	9.9848	-1.9281
 Kawbin	Ashanti Region	village	6.1901	-1.4329
 Kawompe	Bono East Region	village	8.4493	-1.5645
+Kayera	Eastern Region	village	6.9810	-0.0440
 Kayera	Ashanti Region	village	7.0283	-1.7091
 Kayera	Bono East Region	village	7.4043	-1.7793
-Kayera	Eastern Region	village	6.9810	-0.0440
 Kayera No.2	Eastern Region	village	6.9576	-0.0611
 Kayira	Eastern Region	village	6.5235	-0.6173
 Kayireku	Central Region	village	5.6126	-1.6318
@@ -5602,12 +5621,12 @@ Kofie Akura	Oti Region	village	8.3174	0.4071
 Kofifakurom	Ashanti Region	village	6.9104	-2.0979
 Kofigya	Eastern Region	village	6.0425	-0.4346
 Kofihiakrom	Ashanti Region	village	6.6172	-1.9755
-Kofikrom	Western North Region	village	6.1646	-2.5691
 Kofikrom	Western Region	village	5.0599	-2.0973
+Kofikrom	Western North Region	village	6.1646	-2.5691
 Kofikum	Central Region	village	5.7075	-0.6383
-Kofikurom	Ahafo Region	village	7.2232	-1.9551
 Kofikurom	Eastern Region	village	5.8949	-0.5874
 Kofikurom	Eastern Region	village	6.1695	-0.3186
+Kofikurom	Ahafo Region	village	7.2232	-1.9551
 Kofikusi	Eastern Region	village	6.5731	-0.7811
 Kofikyere	Eastern Region	village	5.7852	-0.6475
 Kofimanukrom	Ahafo Region	village	7.0938	-2.3796
@@ -5619,12 +5638,12 @@ Kofinyinakurom	Eastern Region	village	6.6485	-0.5940
 Kofipare	Eastern Region	village	5.9507	-0.5739
 Kofisa	Eastern Region	village	5.8427	-0.3968
 Kofiten	Eastern Region	village	5.8854	-0.4367
-Koforidua	Ahafo Region	village	7.0569	-2.5004
-Koforidua	Ahafo Region	village	7.2012	-2.1263
-Koforidua	Ashanti Region	village	7.0862	-1.7128
-Koforidua	Bono East Region	village	7.5482	-1.7774
 Koforidua	Central Region	village	5.2375	-1.3323
 Koforidua	Eastern Region	village	5.7995	-0.7500
+Koforidua	Ahafo Region	village	7.0569	-2.5004
+Koforidua	Ashanti Region	village	7.0862	-1.7128
+Koforidua	Ahafo Region	village	7.2012	-2.1263
+Koforidua	Bono East Region	village	7.5482	-1.7774
 Kofotwere	Ahafo Region	village	7.2994	-2.1545
 Kogni	Northern Region	village	9.5368	-0.8376
 Kogua	Bono Region	village	7.6071	-2.4764
@@ -5647,10 +5666,10 @@ Kokoado	Central Region	village	5.6012	-0.6646
 Kokoado	Central Region	village	5.6546	-0.6532
 Kokoado No.1	Central Region	village	5.1993	-1.3363
 Kokoase	Western Region	village	5.6086	-2.4871
-Kokoben	Ashanti Region	village	6.6128	-1.7184
-Kokoben	Ashanti Region	village	7.0605	-1.4671
 Kokoben	Central Region	village	5.4879	-0.9672
 Kokoben	Eastern Region	village	5.8183	-0.2186
+Kokoben	Ashanti Region	village	6.6128	-1.7184
+Kokoben	Ashanti Region	village	7.0605	-1.4671
 Kokobin	Ashanti Region	village	6.3188	-1.1402
 Kokobin	Ashanti Region	village	6.4465	-1.3665
 Kokobiriko	Ashanti Region	village	6.7105	-1.9864
@@ -5659,12 +5678,12 @@ Kokodie	Ashanti Region	village	6.7691	-1.3899
 Kokofa	Eastern Region	village	6.0348	-0.1905
 Kokofakesi	Eastern Region	village	6.0383	-0.2043
 Kokofakitiwa	Eastern Region	village	6.0336	-0.2031
+Kokofu	Central Region	village	5.5116	-0.8254
+Kokofu	Ashanti Region	village	6.5022	-1.5346
 Kokofu	Ahafo Region	village	6.7548	-2.6049
 Kokofu	Ahafo Region	village	6.8313	-2.4882
 Kokofu	Ahafo Region	village	6.8825	-2.5498
-Kokofu	Ashanti Region	village	6.5022	-1.5346
 Kokofu	Bono East Region	village	7.7205	-0.8805
-Kokofu	Central Region	village	5.5116	-0.8254
 Kokofu No.1	Ahafo Region	village	6.9903	-2.6675
 Kokone Abetima	Eastern Region	village	6.4028	-0.2235
 Kokone-Akute	Eastern Region	village	6.4139	-0.2472
@@ -5690,8 +5709,8 @@ Kokroko	Central Region	village	5.7315	-0.6718
 Kokromote	Eastern Region	village	6.5151	-0.8019
 Kokuma	Bono East Region	village	7.8247	-1.7579
 Kokwaado	Central Region	village	5.6905	-0.7099
-Kokwado	Ashanti Region	village	6.5460	-1.4394
 Kokwado	Central Region	village	5.2891	-1.2649
+Kokwado	Ashanti Region	village	6.5460	-1.4394
 Koleman	Greater Accra Region	village	5.7676	-0.3090
 Kolik	North East Region	village	10.3332	-0.2493
 Kolinvai	North East Region	village	10.4002	-0.3004
@@ -5777,9 +5796,9 @@ Kotokolikope	Greater Accra Region	village	5.8937	0.3604
 Kotokori Zongo	Central Region	village	5.5450	-0.6696
 Kotokubanku	Oti Region	village	8.2036	0.3404
 Kotokugyani	Oti Region	village	7.9156	0.1797
-Kotokuom	Ashanti Region	village	6.6785	-1.9820
-Kotokuom	Eastern Region	village	6.2044	-1.1188
 Kotokuom	Western Region	village	5.0478	-2.2743
+Kotokuom	Eastern Region	village	6.2044	-1.1188
+Kotokuom	Ashanti Region	village	6.6785	-1.9820
 Kotokuom Nwonda	Western Region	village	5.0432	-2.3031
 Kotope	Bono East Region	village	7.9688	-1.0733
 Kotoya	Northern Region	village	8.6384	-0.0393
@@ -5906,15 +5925,15 @@ Krakor No.2	Eastern Region	village	6.5115	-0.7577
 Krakrom	Bono Region	village	6.9578	-3.0368
 Krakyekrom	Bono Region	village	6.9543	-2.8626
 Krakyekurom	Ahafo Region	village	7.0318	-2.7284
+Kramokrom	Western Region	village	5.5405	-2.4525
+Kramokrom	Western North Region	village	5.7691	-2.7868
 Kramokrom	Ashanti Region	village	5.9991	-1.4035
 Kramokrom	Ashanti Region	village	6.4416	-2.1955
 Kramokrom	Ashanti Region	village	6.5407	-2.2591
 Kramokrom	Ashanti Region	village	6.6140	-2.2861
-Kramokrom	Western North Region	village	5.7691	-2.7868
-Kramokrom	Western Region	village	5.5405	-2.4525
 Kramokrom Agoso/Sekyerekrom	Ahafo Region	village	6.9455	-2.7303
-Kramokurom	Ahafo Region	village	7.0688	-2.4517
 Kramokurom	Ashanti Region	village	6.8019	-1.9120
+Kramokurom	Ahafo Region	village	7.0688	-2.4517
 Kramokurom	Ashanti Region	village	7.2892	-1.3965
 Kramotawia	Central Region	village	5.1815	-1.2900
 Kranchi Akura	Oti Region	village	8.2001	0.3430
@@ -5922,12 +5941,12 @@ Kranka	Bono East Region	village	7.6711	-1.8106
 Krapa	Ashanti Region	village	6.7215	-1.4792
 Krasosua	Ashanti Region	village	6.8940	-2.3547
 Krisan	Western Region	village	4.9627	-2.4637
+Krobo	Central Region	village	5.2457	-1.3985
+Krobo	Eastern Region	village	6.5760	-0.6018
 Krobo	Ashanti Region	village	6.7729	-1.5043
 Krobo	Ashanti Region	village	7.0834	-1.4261
 Krobo	Bono East Region	village	7.6047	-1.9864
 Krobo	Bono East Region	village	8.0264	-1.2698
-Krobo	Central Region	village	5.2457	-1.3985
-Krobo	Eastern Region	village	6.5760	-0.6018
 Krobo Line	Western Region	village	5.3183	-2.4829
 Krobo Oboyambo	Eastern Region	village	5.7318	-0.7013
 Kroboa	Ashanti Region	village	6.9915	-2.1483
@@ -5935,16 +5954,16 @@ Kroboase No.1	Eastern Region	village	5.8929	-1.1036
 Kroboase No.2	Eastern Region	village	5.8875	-1.1010
 Krobofoakuraa	Ahafo Region	village	6.6012	-2.5860
 Kroboto	Oti Region	village	7.3104	0.5546
-Krodua	Ashanti Region	village	6.3314	-1.6120
 Krodua	Eastern Region	village	5.7586	-0.6036
+Krodua	Ashanti Region	village	6.3314	-1.6120
 Krofofordo	Central Region	village	5.3186	-1.2759
 Krofofordo	Central Region	village	5.4628	-1.5251
 Krofofrodo	Central Region	village	5.1733	-1.2898
-Krofofrom	Ahafo Region	village	7.3041	-2.1123
-Krofofrom	Ashanti Region	village	6.6139	-1.6255
-Krofofrom	Eastern Region	village	5.8357	-0.7056
 Krofofrom	Western Region	village	5.1233	-1.7064
 Krofofrom	Western Region	village	5.6300	-2.4741
+Krofofrom	Eastern Region	village	5.8357	-0.7056
+Krofofrom	Ashanti Region	village	6.6139	-1.6255
+Krofofrom	Ahafo Region	village	7.3041	-2.1123
 Krofrom	Ashanti Region	village	6.6735	-2.2787
 Krofu	Central Region	village	5.2651	-1.0596
 Krokorkor	Central Region	village	5.6960	-0.6159
@@ -6074,8 +6093,8 @@ Kusease	Ashanti Region	village	6.4651	-1.4739
 Kusebi	Northern Region	village	9.2468	0.1692
 Kusi	Eastern Region	village	6.0334	-0.8743
 Kusi Camp	Eastern Region	village	6.0384	-0.8587
-Kusikrom	Ahafo Region	village	6.6287	-2.7718
 Kusikrom	Western North Region	village	5.7614	-2.7334
+Kusikrom	Ahafo Region	village	6.6287	-2.7718
 Kusikurom	Ahafo Region	village	6.6231	-2.6372
 Kusiyiga	North East Region	village	10.0379	-0.9838
 Kusobi	North East Region	village	10.1359	-1.1282
@@ -6145,9 +6164,9 @@ Kwadwobone	Northern Region	village	8.4852	-0.1825
 Kwadwofodwokurom	Eastern Region	village	6.4983	-0.7409
 Kwadwokesikurom	Eastern Region	village	6.4770	-0.7483
 Kwadwokumikrom	Bono Region	village	6.8941	-2.8767
-Kwadwokurom	Ahafo Region	village	7.0006	-2.4859
 Kwadwokurom	Eastern Region	village	5.7677	-0.2387
 Kwadwokurom	Eastern Region	village	6.0844	-0.0993
+Kwadwokurom	Ahafo Region	village	7.0006	-2.4859
 Kwadwonkrommakurom	Ahafo Region	village	7.0304	-2.7529
 Kwadwowusu	Central Region	village	5.6169	-0.5836
 Kwae	Eastern Region	village	6.2450	-0.9698
@@ -6160,8 +6179,8 @@ Kwagura Akura	Central Region	village	5.6682	-0.6220
 Kwagyei	Ashanti Region	village	7.0333	-1.3473
 Kwagyirikwa	Central Region	village	5.6511	-0.6879
 Kwahia	Eastern Region	village	6.0354	-0.3915
-Kwahu	Ahafo Region	village	6.9519	-2.4769
 Kwahu	Ashanti Region	village	6.4536	-1.8969
+Kwahu	Ahafo Region	village	6.9519	-2.4769
 Kwahu Amanforom	Eastern Region	village	6.6109	-0.3560
 Kwahu Asakraka	Eastern Region	village	6.6291	-0.6931
 Kwahu Jejeti	Eastern Region	village	6.4800	-0.6611
@@ -6201,13 +6220,13 @@ Kwakurukurom	Eastern Region	village	6.6759	-0.9731
 Kwakwaduam	Eastern Region	village	6.4363	-0.7753
 Kwakwamankrom	Ashanti Region	village	7.2565	-1.7810
 Kwakye	Eastern Region	village	5.9880	-0.3618
-Kwakyekurom	Bono Region	village	7.3578	-2.5593
 Kwakyekurom	Eastern Region	village	5.8534	-0.3035
-Kwaman	Ashanti Region	village	6.4271	-1.5556
+Kwakyekurom	Bono Region	village	7.3578	-2.5593
 Kwaman	Central Region	village	5.2950	-1.0948
 Kwaman	Central Region	village	5.5809	-0.8309
-Kwamang	Ashanti Region	village	6.8871	-1.6181
+Kwaman	Ashanti Region	village	6.4271	-1.5556
 Kwamang	Eastern Region	village	6.5774	-0.8087
+Kwamang	Ashanti Region	village	6.8871	-1.6181
 Kwamang-Esereso	Ashanti Region	village	7.0358	-1.2442
 Kwame Abam	Central Region	village	5.6795	-0.6716
 Kwame Adjei	Ashanti Region	village	6.0759	-1.3637
@@ -6247,11 +6266,11 @@ Kwameduakrom	Ashanti Region	village	6.1644	-1.6544
 Kwamedwamenakurom	Eastern Region	village	6.7376	-0.3115
 Kwamedweaa	Eastern Region	village	6.5334	-0.9222
 Kwamekrakrom	Bono Region	village	7.4570	-2.3696
-Kwamekrom	Ahafo Region	village	6.7264	-2.4790
 Kwamekrom	Western North Region	village	6.4218	-2.3029
+Kwamekrom	Ahafo Region	village	6.7264	-2.4790
 Kwamekumakurom	Ashanti Region	village	6.9241	-2.0972
-Kwamekurom	Ahafo Region	village	7.0398	-2.0915
 Kwamekurom	Eastern Region	village	6.9533	-0.3206
+Kwamekurom	Ahafo Region	village	7.0398	-2.0915
 Kwamekyekrom	Ashanti Region	village	6.9872	-1.9405
 Kwamemensakurom	Ahafo Region	village	7.1075	-2.6189
 Kwamena Boafokurom	Eastern Region	village	5.8551	-0.2989
@@ -6292,8 +6311,8 @@ Kwasama No.2	Central Region	village	5.4408	-1.2710
 Kwasem	Central Region	village	5.6545	-0.6128
 Kwashiekuma	Greater Accra Region	village	5.7039	-0.3554
 Kwasi Addae	Eastern Region	village	7.0091	-0.2320
-Kwasi Addaekrom	Bono Region	village	6.9231	-2.8761
 Kwasi Addaekrom	Western North Region	village	6.3869	-2.7113
+Kwasi Addaekrom	Bono Region	village	6.9231	-2.8761
 Kwasi Adukrom	Western North Region	village	6.3372	-2.7207
 Kwasi Doi	Eastern Region	village	5.8188	-0.2594
 Kwasi Ganga	Eastern Region	village	5.8383	-0.6405
@@ -6307,8 +6326,8 @@ Kwasi Tenten	Eastern Region	village	5.8086	-0.4222
 Kwasibuokrom	Bono Region	village	7.5778	-2.7933
 Kwasikrom	Western North Region	village	6.1946	-2.9537
 Kwasikuma	Eastern Region	village	7.0117	-0.0925
-Kwasikurom	Ahafo Region	village	6.5926	-2.5104
 Kwasikurom	Eastern Region	village	5.8531	-0.2924
+Kwasikurom	Ahafo Region	village	6.5926	-2.5104
 Kwasilabi	Eastern Region	village	6.5368	-0.4452
 Kwasimanya	Eastern Region	village	6.3236	-0.8815
 Kwasitwukrom	Central Region	village	5.5607	-0.6239
@@ -6354,10 +6373,10 @@ Kyalan	Northern Region	village	9.6387	-0.7884
 Kyeaboso	Ashanti Region	village	6.3285	-1.5459
 Kyeakrom	Bono Region	village	7.1527	-2.6358
 Kyeamekrom	Ashanti Region	village	6.5881	-2.3300
-Kyebi	Ahafo Region	village	7.2514	-1.8781
+Kyebi	Eastern Region	village	6.2199	-0.1738
 Kyebi	Ashanti Region	village	7.0166	-1.3441
 Kyebi	Ashanti Region	village	7.1048	-1.7731
-Kyebi	Eastern Region	village	6.2199	-0.1738
+Kyebi	Ahafo Region	village	7.2514	-1.8781
 Kyeiase	Ashanti Region	village	7.1924	-1.0113
 Kyekulabi	Eastern Region	village	5.9770	-0.5051
 Kyekyebiase	Ashanti Region	village	6.6889	-1.1464
@@ -6365,17 +6384,17 @@ Kyekyebon	Ashanti Region	village	6.6117	-1.7399
 Kyekyebon	Ashanti Region	village	7.1569	-1.0708
 Kyekyeku	Eastern Region	village	6.2549	-0.1792
 Kyekyenase	Ashanti Region	village	6.1185	-1.2045
-Kyekyewere	Ashanti Region	village	6.6815	-2.1749
-Kyekyewere	Ashanti Region	village	6.9690	-1.4437
-Kyekyewere	Ashanti Region	village	6.9777	-2.1123
-Kyekyewere	Ashanti Region	village	7.1423	-1.6397
-Kyekyewere	Bono East Region	village	7.3351	-1.6851
-Kyekyewere	Bono Region	village	6.9723	-2.8524
+Kyekyewere	Western Region	village	4.9807	-2.0038
 Kyekyewere	Central Region	village	5.4792	-1.1579
 Kyekyewere	Central Region	village	5.7024	-0.8322
 Kyekyewere	Central Region	village	5.9178	-1.6802
 Kyekyewere	Eastern Region	village	5.9291	-0.3965
-Kyekyewere	Western Region	village	4.9807	-2.0038
+Kyekyewere	Ashanti Region	village	6.6815	-2.1749
+Kyekyewere	Ashanti Region	village	6.9690	-1.4437
+Kyekyewere	Bono Region	village	6.9723	-2.8524
+Kyekyewere	Ashanti Region	village	6.9777	-2.1123
+Kyekyewere	Ashanti Region	village	7.1423	-1.6397
+Kyekyewere	Bono East Region	village	7.3351	-1.6851
 Kyekyewere Beposo	Eastern Region	village	5.9092	-0.3907
 Kyemfere	Eastern Region	village	6.9533	-0.1140
 Kyenkyenase	Ashanti Region	village	6.4573	-1.9779
@@ -6525,10 +6544,10 @@ Maabang	Ashanti Region	village	6.9945	-2.2207
 Maaluu	Ashanti Region	village	7.3004	-0.9227
 Maame Dede	Eastern Region	village	5.8207	-0.4363
 Maame Dede Nkwanta	Eastern Region	village	5.8078	-0.4298
+Maase	Eastern Region	village	6.1981	-0.4177
 Maase	Ashanti Region	village	6.7848	-1.6140
 Maase	Ashanti Region	village	6.9307	-1.6848
 Maase	Ashanti Region	village	6.9480	-1.6190
-Maase	Eastern Region	village	6.1981	-0.4177
 Maasi	Upper West Region	village	10.0025	-2.7130
 Mable	Northern Region	village	9.6033	-0.9494
 Macheliyili	Northern Region	village	9.2967	-0.0986
@@ -6603,11 +6622,11 @@ Mammiriwa No.2	Ashanti Region	village	6.2310	-1.7121
 Mampamhwe	Ashanti Region	village	6.2322	-1.6097
 Mampehia	Bono East Region	village	7.5599	-2.0486
 Mampehia	Bono East Region	village	7.6399	-1.9238
-Mampong	Ahafo Region	village	6.6110	-2.5328
-Mampong	Bono East Region	village	7.5241	-2.0840
 Mampong	Central Region	village	5.4931	-0.8205
 Mampong	Eastern Region	village	5.9135	-0.1401
 Mampong	Eastern Region	village	6.3880	-0.5291
+Mampong	Ahafo Region	village	6.6110	-2.5328
+Mampong	Bono East Region	village	7.5241	-2.0840
 Mampong Abebrese	Ashanti Region	village	6.6445	-2.3355
 Mampong Akrofoso	Ashanti Region	village	6.9161	-1.4000
 Mampong Nkwanta	Eastern Region	village	5.9552	-0.1952
@@ -6622,29 +6641,29 @@ Mandari	Savannah Region	village	9.0235	-2.5799
 Mando	Central Region	village	5.3886	-0.9296
 Mandu	Central Region	village	5.0698	-1.4667
 Manga	North East Region	village	10.4414	-0.7000
-Mangoase	Ashanti Region	village	6.8048	-1.3197
-Mangoase	Ashanti Region	village	7.0089	-1.9635
-Mangoase	Bono East Region	village	7.4947	-2.1030
+Mangoase	Western Region	village	5.1859	-2.4410
+Mangoase	Western Region	village	5.2521	-2.7368
 Mangoase	Central Region	village	5.6218	-0.6822
 Mangoase	Central Region	village	5.6515	-0.4994
 Mangoase	Eastern Region	village	5.9438	-0.2973
-Mangoase	Eastern Region	village	6.2626	0.0763
 Mangoase	Greater Accra Region	village	5.9746	0.4798
-Mangoase	Oti Region	village	8.3381	0.4628
+Mangoase	Eastern Region	village	6.2626	0.0763
 Mangoase	Western North Region	village	6.6692	-2.8751
 Mangoase	Western North Region	village	6.6778	-2.8628
 Mangoase	Western North Region	village	6.6813	-2.8633
-Mangoase	Western Region	village	5.1859	-2.4410
-Mangoase	Western Region	village	5.2521	-2.7368
+Mangoase	Ashanti Region	village	6.8048	-1.3197
+Mangoase	Ashanti Region	village	7.0089	-1.9635
+Mangoase	Bono East Region	village	7.4947	-2.1030
+Mangoase	Oti Region	village	8.3381	0.4628
 Manguli	Northern Region	village	9.3414	-0.8620
 Manguli	Northern Region	village	9.4779	-0.7801
 Manguli-Kukou	Northern Region	village	9.3329	-0.8751
 Mangyea	Western Region	village	5.0772	-3.0313
 Manhean	Greater Accra Region	village	5.6438	-0.3457
 Manhyia	Ahafo Region	village	6.4742	-2.5166
+Manhyia	Ashanti Region	village	6.5628	-1.8877
 Manhyia	Ahafo Region	village	6.6078	-2.6854
 Manhyia	Ahafo Region	village	6.6304	-2.6258
-Manhyia	Ashanti Region	village	6.5628	-1.8877
 Manhyia	Ashanti Region	village	6.7188	-1.4396
 Manhyia	Ashanti Region	village	6.7592	-1.5692
 Manhyia No.1	Ahafo Region	village	6.6220	-2.5249
@@ -6684,20 +6703,20 @@ Mante	Eastern Region	village	5.7336	-0.7829
 Manteware	Bono Region	village	7.1949	-2.8365
 Manteykrom	Central Region	village	5.6781	-1.5216
 Mantsi	Greater Accra Region	village	5.7629	-0.2950
+Mantukwa	Western Region	village	5.2525	-2.3973
 Mantukwa	Ashanti Region	village	6.5391	-1.7098
 Mantukwa	Ashanti Region	village	6.5531	-2.2601
 Mantukwa	Ashanti Region	village	6.8614	-2.0889
+Mantukwa	Bono Region	village	7.0176	-3.0782
 Mantukwa	Ashanti Region	village	7.1597	-1.2748
 Mantukwa	Ashanti Region	village	7.3312	-1.8221
-Mantukwa	Bono East Region	village	7.5632	-1.6020
-Mantukwa	Bono Region	village	7.0176	-3.0782
 Mantukwa	Bono Region	village	7.3855	-2.3716
 Mantukwa	Bono Region	village	7.4850	-2.7039
+Mantukwa	Bono East Region	village	7.5632	-1.6020
 Mantukwa	Bono Region	village	7.9092	-2.6926
-Mantukwa	Western Region	village	5.2525	-2.3973
 Mantukwa-Awiebo	Western Region	village	5.0990	-2.4245
-Manukrom	Ahafo Region	village	6.6528	-2.7730
 Manukrom	Ashanti Region	village	6.0147	-1.7643
+Manukrom	Ahafo Region	village	6.6528	-2.7730
 Manukrom	Ashanti Region	village	6.7383	-2.0036
 Manukrom (Foriwaa Nkwanta)	Ashanti Region	village	6.4810	-2.2354
 Manwe	Upper West Region	village	9.9802	-2.3183
@@ -6719,8 +6738,8 @@ Matse Dzokpe	Volta Region	village	6.7326	0.4759
 Maudaso	Central Region	village	6.1233	-2.1611
 Mawabambu	Ashanti Region	village	6.7369	-1.3608
 Mawaninso	Ahafo Region	village	7.1521	-1.9542
-Mawoekpor	Bono East Region	village	7.7012	-0.1611
 Mawoekpor	Volta Region	village	6.2007	0.5500
+Mawoekpor	Bono East Region	village	7.7012	-0.1611
 Mawosekannyenam	Ahafo Region	village	6.5990	-2.5297
 Maye	Oti Region	village	8.1527	0.1125
 Mayeden	Ashanti Region	village	6.8122	-2.1359
@@ -6750,10 +6769,10 @@ Mensa Akura	Central Region	village	5.7060	-0.7046
 Mensa-Dawa	Eastern Region	village	6.3172	-0.1323
 Mensah Bar	Greater Accra Region	village	5.8414	-0.1159
 Mensahkrom	Western North Region	village	5.7569	-2.7688
-Mensakrom	Central Region	village	5.5995	-0.7190
 Mensakrom	Western Region	village	5.5599	-1.9163
-Mensakurom	Ahafo Region	village	6.6211	-2.6060
+Mensakrom	Central Region	village	5.5995	-0.7190
 Mensakurom	Eastern Region	village	5.9326	-0.3808
+Mensakurom	Ahafo Region	village	6.6211	-2.6060
 Mensakwaa	Central Region	village	5.6581	-0.6491
 Mensinasi	Ashanti Region	village	6.5147	-1.5491
 Mensonso No.1	Ashanti Region	village	6.0413	-1.5897
@@ -6788,8 +6807,8 @@ Mfantsefokrom	Central Region	village	5.4323	-1.5947
 Mfawaninto	Ashanti Region	village	6.9010	-2.0630
 Mfensi	Ashanti Region	village	6.7668	-1.7805
 Mfoum	Central Region	village	5.3742	-1.4060
-Mframa	Bono East Region	village	7.6485	-0.7150
 Mframa	Eastern Region	village	6.6886	-0.9518
+Mframa	Bono East Region	village	7.6485	-0.7150
 Mframakurom	Western North Region	village	6.3902	-2.2346
 Mframandwe	Central Region	village	5.2089	-1.2243
 Mframaso	Bono Region	village	7.6538	-2.1196
@@ -6797,17 +6816,17 @@ Mfranor	Eastern Region	village	5.9988	-0.5667
 Mfranta	Eastern Region	village	5.9948	-0.5254
 Mfrebi	Eastern Region	village	5.8676	-0.1969
 Miaso	Eastern Region	village	6.5521	-0.4784
+Miawani	Western North Region	village	5.8352	-2.6705
 Miawani	Bono East Region	village	7.4328	-1.7945
 Miawani	Bono East Region	village	8.1229	-1.4599
-Miawani	Western North Region	village	5.8352	-2.6705
 Miegyinla	Western Region	village	5.0192	-2.5728
 Miemia	Western Region	village	4.8094	-2.1699
 Mile 2	Western North Region	village	6.3504	-2.5677
 Mile 3	Western North Region	village	6.3381	-2.5827
 Mile 3 Junction	Western Region	village	4.9771	-2.2791
 Mile 4	Western North Region	village	5.7822	-2.7991
-Mile 5	Western North Region	village	6.3222	-2.5963
 Mile 5	Western Region	village	5.1546	-2.6260
+Mile 5	Western North Region	village	6.3222	-2.5963
 Mile 81	Western North Region	village	6.3925	-2.6150
 Mile 82	Western North Region	village	6.3859	-2.6259
 Mile Fifteen	Ashanti Region	village	6.1689	-1.8205
@@ -6838,7 +6857,6 @@ Mmem	Central Region	village	5.3033	-1.3647
 Mmeso	Ahafo Region	village	6.5444	-2.4001
 Mmirenga	Bono Region	village	6.8848	-2.8636
 Mmisasuo	Bono Region	village	7.4378	-2.7221
-Mmofra Mfa Adwen	Central Region	village	5.6765	-1.5913
 Mmofram	Eastern Region	village	5.8039	-0.8599
 Mmoframfaadwen	Central Region	village	5.4912	-1.2263
 Mmoframfaadwene	Eastern Region	village	5.7507	-1.1423
@@ -6873,7 +6891,6 @@ Montanaya	Northern Region	village	8.5830	-0.0023
 Monyindo	Northern Region	village	8.6677	-0.0659
 Mopti	Eastern Region	village	6.8178	-0.1352
 Moree	Central Region	village	5.1302	-1.2039
-Morkwa-Bremeng	Central Region	village	5.7040	-1.6040
 Morle	Bono Region	village	7.8720	-2.7272
 Morrison	Western North Region	village	6.4856	-3.0207
 Morso	Ashanti Region	village	6.6537	-1.1083
@@ -6906,11 +6923,11 @@ Mpatasie	Ashanti Region	village	6.3829	-1.8433
 Mpatasie	Ashanti Region	village	6.5805	-1.6951
 Mpatuam	Ashanti Region	village	6.5415	-1.9327
 Mpatuase	Ashanti Region	village	7.0413	-1.3428
+Mpeasem	Western Region	village	5.0705	-2.9981
 Mpeasem	Central Region	village	5.1703	-1.3007
+Mpeasem	Western Region	village	5.3705	-2.6637
 Mpeasem	Central Region	village	6.1244	-2.1061
 Mpeasem	Eastern Region	village	6.1326	-0.6754
-Mpeasem	Western Region	village	5.0705	-2.9981
-Mpeasem	Western Region	village	5.3705	-2.6637
 Mpeasem-Adubrim	Western Region	village	5.0677	-2.3366
 Mpehi	Ashanti Region	village	6.9288	-1.6837
 Mpem	Bono East Region	village	7.5786	-1.6710
@@ -7065,8 +7082,8 @@ Narung	Northern Region	village	9.4473	-0.9063
 Nasa	Upper West Region	village	10.1376	-2.3542
 Nasaaba	Northern Region	village	8.7955	0.0607
 Nasana	Bono Region	village	7.7848	-2.5416
-Nasia	North East Region	village	10.1633	-0.8035
 Nasia	Northern Region	village	9.0297	-0.1500
+Nasia	North East Region	village	10.1633	-0.8035
 Nasondo	Northern Region	village	8.5913	-0.1416
 Nassah	Upper West Region	village	9.8671	-2.4394
 Nasuani	Northern Region	village	8.9496	-0.0916
@@ -7138,7 +7155,6 @@ New Nyakpala	Northern Region	village	9.2004	0.3204
 New Obuase	Central Region	village	6.1058	-2.0518
 New Odonase	Central Region	village	5.3276	-1.1491
 New Opembo	Central Region	village	5.6829	-0.5367
-New Osam	Central Region	village	5.6464	-1.5847
 New Papaase	Western North Region	village	6.5883	-2.9229
 New Pipie Village	Ashanti Region	village	6.5435	-1.3688
 New Salem	Greater Accra Region	village	5.9718	0.4849
@@ -7167,8 +7183,8 @@ Niifio	Eastern Region	village	6.0638	-0.4648
 Nima	Central Region	village	5.5640	-0.7119
 Nimebeso	Ashanti Region	village	6.0787	-1.8569
 Ningo	Eastern Region	village	5.9858	-0.5063
-Ningo Kope	Bono East Region	village	7.7283	-0.2191
 Ningo Kope	Greater Accra Region	village	6.0015	0.0541
+Ningo Kope	Bono East Region	village	7.7283	-0.2191
 Nininsin	Eastern Region	village	5.7590	-0.7302
 Ninkyininkyi	Ahafo Region	village	7.2587	-1.8893
 Ninting	Ashanti Region	village	7.0052	-1.4365
@@ -7208,8 +7224,8 @@ Nkonya Ntumda	Oti Region	village	7.1561	0.3242
 Nkonya Tepo	Oti Region	village	7.1699	0.3240
 Nkonya Wurupong	Oti Region	village	7.1795	0.3366
 Nkorankwagya	Bono Region	village	7.8801	-2.3181
-Nkoranza	Ashanti Region	village	6.5936	-1.6639
 Nkoranza	Central Region	village	5.3680	-0.7973
+Nkoranza	Ashanti Region	village	6.5936	-1.6639
 Nkotem	Ashanti Region	village	6.0039	-1.4840
 Nkotumso	Central Region	village	5.9997	-1.9194
 Nkowi	Ashanti Region	village	6.5411	-1.4027
@@ -7222,41 +7238,41 @@ Nkrankese	Ashanti Region	village	5.9290	-1.4247
 Nkrankese	Bono Region	village	7.2643	-2.3031
 Nkrankese	Bono Region	village	7.3102	-2.4844
 Nkranketewa	Bono Region	village	7.2888	-2.4837
+Nkrankrom	Western North Region	village	5.5225	-2.6207
+Nkrankrom	Ashanti Region	village	6.6688	-2.3345
 Nkrankrom	Ahafo Region	village	6.7847	-2.5448
 Nkrankrom	Ahafo Region	village	6.9189	-2.5018
 Nkrankrom	Ahafo Region	village	7.0769	-2.4247
 Nkrankrom	Ahafo Region	village	7.1999	-2.3322
-Nkrankrom	Ashanti Region	village	6.6688	-2.3345
 Nkrankrom	Bono East Region	village	7.4974	-2.0952
 Nkrankrom	Bono Region	village	7.6229	-2.4069
-Nkrankrom	Western North Region	village	5.5225	-2.6207
 Nkroful	Central Region	village	6.0897	-2.0052
 Nkroma	Ashanti Region	village	6.6172	-1.9826
 Nkronso	Eastern Region	village	6.1388	-0.4883
 Nkronua Anafu	Central Region	village	6.2583	-2.0865
 Nkuban	Central Region	village	5.5932	-1.1507
-Nkubem	Bono East Region	village	7.3928	-1.8263
 Nkubem	Western Region	village	5.3291	-2.7599
+Nkubem	Bono East Region	village	7.3928	-1.8263
 Nkubeta	Eastern Region	village	6.9094	-0.2425
 Nkujua	Ashanti Region	village	7.1460	-1.2882
 Nkukua Buoho	Ashanti Region	village	6.7947	-1.6459
 Nkum	Central Region	village	5.6292	-0.8368
 Nkumkurom	Eastern Region	village	5.8348	-0.2043
-Nkurakan	Ashanti Region	village	6.6382	-0.9247
 Nkurakan	Eastern Region	village	5.9445	-0.7944
 Nkurakan	Eastern Region	village	6.1264	-0.2127
 Nkurakan	Eastern Region	village	6.2811	-0.7618
+Nkurakan	Ashanti Region	village	6.6382	-0.9247
 Nkwabirem	Ashanti Region	village	7.0449	-1.3550
 Nkwakaw	Central Region	village	5.4924	-1.2752
 Nkwakubew	Eastern Region	village	6.4486	0.1609
 Nkwanka	Ashanti Region	village	7.2151	-1.7925
 Nkwankwanua	Ashanti Region	village	6.7529	-1.2617
 Nkwankyemaso	Central Region	village	5.6755	-1.4850
-Nkwanta	Ashanti Region	village	6.5710	-1.5735
-Nkwanta	Ashanti Region	village	7.1264	-1.3970
+Nkwanta	Western Region	village	4.9888	-2.0086
 Nkwanta	Eastern Region	village	5.8876	-0.4848
 Nkwanta	Western North Region	village	6.3836	-2.8413
-Nkwanta	Western Region	village	4.9888	-2.0086
+Nkwanta	Ashanti Region	village	6.5710	-1.5735
+Nkwanta	Ashanti Region	village	7.1264	-1.3970
 Nkwanta 10	Central Region	village	5.7532	-0.8367
 Nkwanta 8	Central Region	village	5.6962	-0.8152
 Nkwanta Awaham	Eastern Region	village	5.9368	-0.7349
@@ -7342,8 +7358,8 @@ Nsuansa 2	Central Region	village	5.7306	-0.8533
 Nsuapem	Eastern Region	village	6.3290	-0.4680
 Nsuapemkrom	Ahafo Region	village	7.1238	-2.1866
 Nsubirim	Central Region	village	5.7115	-0.7945
-Nsuekyir	Central Region	village	5.6869	-1.4970
 Nsuekyir	Western Region	village	5.3860	-1.5131
+Nsuekyir	Central Region	village	5.6869	-1.4970
 Nsuguasua	Ashanti Region	village	7.3995	-1.8799
 Nsugum	Bono East Region	village	7.3520	-1.7817
 Nsuhia	Bono Region	village	7.1843	-2.8959
@@ -7354,14 +7370,14 @@ Nsuogya	Oti Region	village	8.3933	0.4155
 Nsuogyasu	Ashanti Region	village	7.1538	-0.5556
 Nsuontem	Ashanti Region	village	6.4833	-2.3729
 Nsuotem	Ashanti Region	village	6.9248	-1.6339
-Nsuta	Ahafo Region	village	7.0878	-2.6073
 Nsuta	Ashanti Region	village	6.0225	-1.3079
+Nsuta	Eastern Region	village	6.0555	-0.5083
 Nsuta	Ashanti Region	village	6.1527	-1.2583
+Nsuta	Eastern Region	village	6.5641	-0.7777
 Nsuta	Ashanti Region	village	7.0150	-2.0069
+Nsuta	Ahafo Region	village	7.0878	-2.6073
 Nsuta	Ashanti Region	village	7.3401	-1.2515
 Nsuta	Bono East Region	village	7.5339	-2.0746
-Nsuta	Eastern Region	village	6.0555	-0.5083
-Nsuta	Eastern Region	village	6.5641	-0.7777
 Nsuta Aboabo	Ashanti Region	village	6.0379	-1.2553
 Nsuta Subriso	Ashanti Region	village	6.0328	-1.2411
 Nsutam	Eastern Region	village	6.1162	-0.1329
@@ -7369,9 +7385,9 @@ Nsutam	Eastern Region	village	6.3068	-0.4702
 Nsutamu	Eastern Region	village	6.5384	-0.6052
 Nsutapon	Eastern Region	village	6.2529	-0.2724
 Nsutapon	Eastern Region	village	6.3173	-0.2660
-Nsutem	Ashanti Region	village	6.8724	-1.3978
 Nsutem	Central Region	village	5.7335	-0.8813
 Nsutem	Eastern Region	village	6.4633	-0.3548
+Nsutem	Ashanti Region	village	6.8724	-1.3978
 Ntabea	Eastern Region	village	6.1360	-0.4171
 Ntanaaso	Bono East Region	village	7.4719	-1.7841
 Ntankoro	Bono East Region	village	8.0467	-1.6715
@@ -7388,8 +7404,8 @@ Ntiamoa Kura	Eastern Region	village	5.9907	-0.8925
 Ntinanko	Ashanti Region	village	6.4259	-1.6896
 Ntiri Buoho	Ashanti Region	village	6.7903	-1.6649
 Ntobroso	Ashanti Region	village	6.5336	-2.0452
-Ntom	Central Region	village	6.2047	-2.1239
 Ntom	Western North Region	village	6.0183	-2.5612
+Ntom	Central Region	village	6.2047	-2.1239
 Nton-Aboma	Bono East Region	village	7.2318	0.0308
 Ntonso	Ahafo Region	village	6.4646	-2.5243
 Ntonso	Ashanti Region	village	6.8297	-1.5200
@@ -7456,10 +7472,10 @@ Nyambong Junction Akyode	Oti Region	village	8.3264	0.4725
 Nyame Ama II	Ashanti Region	village	7.0945	-0.9740
 Nyame Ani	Ashanti Region	village	7.5155	-0.9704
 Nyame Bekyere	Central Region	village	5.3834	-1.4725
-Nyame Bekyere	Eastern Region	village	5.8359	-0.7581
-Nyame Bekyere	Western North Region	village	6.4452	-2.6387
 Nyame Bekyere	Western Region	village	5.5161	-2.5364
+Nyame Bekyere	Eastern Region	village	5.8359	-0.7581
 Nyame Bekyere	Western Region	village	5.9371	-2.1351
+Nyame Bekyere	Western North Region	village	6.4452	-2.6387
 Nyame Nnae	Western Region	village	5.7975	-2.3479
 Nyame Nti	Ashanti Region	village	6.3769	-2.4030
 Nyame Ye Nam	Central Region	village	5.7273	-1.2317
@@ -7472,40 +7488,40 @@ Nyameama-Brofoyedru	Bono Region	village	7.0477	-3.0079
 Nyameani	Central Region	village	5.2887	-1.3458
 Nyameasem	Bono Region	village	7.9194	-1.9638
 Nyamebebu	Central Region	village	5.3605	-1.2442
-Nyamebekyere	Ahafo Region	village	6.6257	-2.6190
-Nyamebekyere	Ashanti Region	village	6.1345	-1.2756
-Nyamebekyere	Ashanti Region	village	6.4567	-2.1944
-Nyamebekyere	Ashanti Region	village	6.5190	-2.2667
-Nyamebekyere	Ashanti Region	village	6.6985	-1.9416
-Nyamebekyere	Ashanti Region	village	6.7407	-2.0276
-Nyamebekyere	Ashanti Region	village	6.8623	-1.9877
-Nyamebekyere	Ashanti Region	village	7.0928	-1.3082
-Nyamebekyere	Ashanti Region	village	7.0967	-0.9963
-Nyamebekyere	Ashanti Region	village	7.1051	-1.7219
-Nyamebekyere	Ashanti Region	village	7.3229	-1.1958
-Nyamebekyere	Ashanti Region	village	7.4260	-1.4469
-Nyamebekyere	Bono East Region	village	7.4191	-1.6578
-Nyamebekyere	Bono East Region	village	7.4983	-1.5998
-Nyamebekyere	Bono Region	village	7.2204	-2.3462
 Nyamebekyere	Central Region	village	5.3462	-1.1414
 Nyamebekyere	Central Region	village	5.4357	-1.0519
 Nyamebekyere	Central Region	village	5.4780	-1.4880
 Nyamebekyere	Central Region	village	5.4989	-1.1018
 Nyamebekyere	Central Region	village	5.5759	-0.8535
 Nyamebekyere	Central Region	village	5.5944	-1.1573
+Nyamebekyere	Western Region	village	5.6338	-1.9514
 Nyamebekyere	Central Region	village	5.6469	-0.5996
 Nyamebekyere	Central Region	village	5.7238	-1.6603
 Nyamebekyere	Central Region	village	5.7656	-1.7900
 Nyamebekyere	Eastern Region	village	5.9506	-0.8757
-Nyamebekyere	Eastern Region	village	6.4417	-0.9613
-Nyamebekyere	Eastern Region	village	6.4682	-0.8664
+Nyamebekyere	Ashanti Region	village	6.1345	-1.2756
 Nyamebekyere	Western North Region	village	6.2060	-2.4483
-Nyamebekyere	Western Region	village	5.6338	-1.9514
+Nyamebekyere	Eastern Region	village	6.4417	-0.9613
+Nyamebekyere	Ashanti Region	village	6.4567	-2.1944
+Nyamebekyere	Eastern Region	village	6.4682	-0.8664
+Nyamebekyere	Ashanti Region	village	6.5190	-2.2667
+Nyamebekyere	Ahafo Region	village	6.6257	-2.6190
+Nyamebekyere	Ashanti Region	village	6.6985	-1.9416
+Nyamebekyere	Ashanti Region	village	6.7407	-2.0276
+Nyamebekyere	Ashanti Region	village	6.8623	-1.9877
+Nyamebekyere	Ashanti Region	village	7.0928	-1.3082
+Nyamebekyere	Ashanti Region	village	7.0967	-0.9963
+Nyamebekyere	Ashanti Region	village	7.1051	-1.7219
+Nyamebekyere	Bono Region	village	7.2204	-2.3462
+Nyamebekyere	Ashanti Region	village	7.3229	-1.1958
+Nyamebekyere	Bono East Region	village	7.4191	-1.6578
+Nyamebekyere	Ashanti Region	village	7.4260	-1.4469
+Nyamebekyere	Bono East Region	village	7.4983	-1.5998
 Nyamebekyere 1	Eastern Region	village	6.1164	-1.1741
 Nyamebekyere 2	Eastern Region	village	6.1095	-1.1695
 Nyamebekyere No. 2	Bono East Region	village	8.0971	-1.5975
-Nyamebekyere No.1	Ahafo Region	village	6.8407	-2.4683
 Nyamebekyere No.1	Ashanti Region	village	6.1444	-1.7188
+Nyamebekyere No.1	Ahafo Region	village	6.8407	-2.4683
 Nyamebekyere No.2	Ahafo Region	village	6.8428	-2.5478
 Nyamebekyere No.3	Ahafo Region	village	6.5479	-2.4925
 Nyamebekyere-Anwiafutu	Western Region	village	5.1825	-2.6822
@@ -7531,9 +7547,9 @@ Nyanawase	Eastern Region	village	5.7916	-0.3849
 Nyanfeku Ekroful	Central Region	village	5.2608	-1.1933
 Nyankamam	Western North Region	village	5.8475	-2.7996
 Nyankomagokrom	Ahafo Region	village	6.9890	-2.6976
-Nyankomase	Ashanti Region	village	6.1831	-1.3018
 Nyankomase	Eastern Region	village	5.8121	-1.0645
 Nyankomase	Eastern Region	village	5.9805	-0.7563
+Nyankomase	Ashanti Region	village	6.1831	-1.3018
 Nyankomase Nkwanta	Eastern Region	village	5.9802	-0.7641
 Nyankontreh	Bono East Region	village	7.7949	-0.3446
 Nyankumasi	Central Region	village	5.2803	-1.2885
@@ -7589,10 +7605,10 @@ Obawale	Eastern Region	village	6.2064	-0.1883
 Obayeboe	Western Region	village	5.1178	-2.4656
 Obeman	Greater Accra Region	village	5.6557	-0.4796
 Obeng	Western Region	village	5.6625	-2.3293
-Obengkrom	Ahafo Region	village	6.6146	-2.4490
+Obengkrom	Western Region	village	5.3101	-2.3552
 Obengkrom	Central Region	village	5.3254	-1.2530
 Obengkrom	Central Region	village	5.8316	-1.7840
-Obengkrom	Western Region	village	5.3101	-2.3552
+Obengkrom	Ahafo Region	village	6.6146	-2.4490
 Obengkrom-Salma	Western Region	village	4.9761	-2.2404
 Obengkurom	Ahafo Region	village	6.9355	-2.4109
 Obenimase	Ashanti Region	village	6.6758	-1.1667
@@ -7641,7 +7657,6 @@ Oboyam	Central Region	village	5.7109	-0.6532
 Oboyan 1	Eastern Region	village	6.7326	-0.8533
 Oboyan 2	Eastern Region	village	6.7307	-0.8704
 Obra Twa Owu	Central Region	village	5.3211	-1.2444
-Obra Woarabo	Central Region	village	5.5900	-1.5103
 Obrachire	Central Region	village	5.6531	-0.5812
 Obrayebona	Western Region	village	5.0389	-1.9219
 Obrayeko	Central Region	village	5.6485	-0.5729
@@ -7655,8 +7670,8 @@ Obuoho	Eastern Region	village	6.0177	-0.6253
 Obuom	Eastern Region	village	5.8004	-0.1941
 Ochereso	Ashanti Region	village	6.4591	-1.4810
 Ochiso	Central Region	village	5.4987	-0.9207
-Oda	Eastern Region	village	5.9034	-0.9961
 Oda	Western Region	village	5.8505	-2.4857
+Oda	Eastern Region	village	5.9034	-0.9961
 Oda Anwiam	Western Region	village	5.8412	-2.4957
 Oda Nkwanta	Eastern Region	village	5.9811	-1.0131
 Oda-Akrofonso	Eastern Region	village	6.3937	-1.0158
@@ -7683,27 +7698,27 @@ Odugya	Central Region	village	5.6609	-0.6096
 Odumakrom	Ahafo Region	village	6.4567	-2.4591
 Oduman	Greater Accra Region	village	5.6406	-0.3304
 Odumanim	Central Region	village	5.5050	-1.1111
-Odumase	Ashanti Region	village	5.9235	-1.4295
-Odumase	Ashanti Region	village	5.9652	-1.2625
-Odumase	Ashanti Region	village	6.1572	-1.6555
-Odumase	Ashanti Region	village	6.3234	-1.6398
-Odumase	Ashanti Region	village	6.3693	-1.1913
-Odumase	Ashanti Region	village	6.4423	-1.5509
-Odumase	Ashanti Region	village	7.2099	-1.1788
 Odumase	Central Region	village	5.2745	-1.2689
 Odumase	Central Region	village	5.5440	-1.1276
 Odumase	Eastern Region	village	5.7559	-0.5761
 Odumase	Eastern Region	village	5.8306	-0.5987
+Odumase	Greater Accra Region	village	5.8981	-0.0791
+Odumase	Ashanti Region	village	5.9235	-1.4295
+Odumase	Ashanti Region	village	5.9652	-1.2625
 Odumase	Eastern Region	village	5.9722	-0.8688
 Odumase	Eastern Region	village	6.1026	-0.5335
+Odumase	Ashanti Region	village	6.1572	-1.6555
+Odumase	Ashanti Region	village	6.3234	-1.6398
+Odumase	Ashanti Region	village	6.3693	-1.1913
+Odumase	Ashanti Region	village	6.4423	-1.5509
 Odumase	Eastern Region	village	6.5948	-0.5308
 Odumase	Eastern Region	village	6.9831	-0.1921
-Odumase	Greater Accra Region	village	5.8981	-0.0791
+Odumase	Ashanti Region	village	7.2099	-1.1788
 Odumase	Oti Region	village	8.2563	0.4335
 Odumase No.1	Ahafo Region	village	6.7904	-2.6162
+Odumasi	Eastern Region	village	6.0736	-1.1546
 Odumasi	Bono East Region	village	7.5447	-1.7364
 Odumasi	Bono East Region	village	7.6503	-1.6741
-Odumasi	Eastern Region	village	6.0736	-1.1546
 Odumasi	Oti Region	village	8.3182	0.2506
 Odumasua	Eastern Region	village	6.5620	-0.8658
 Odumesua	Eastern Region	village	6.9033	-0.2723
@@ -7724,9 +7739,9 @@ Ofasu	Central Region	village	5.5140	-0.7651
 Offabill	Central Region	village	5.3785	-1.0372
 Offuman	Bono East Region	village	7.7878	-1.9702
 Ofinso	Eastern Region	village	6.9220	-0.2105
+Ofoase	Eastern Region	village	6.1626	-1.1391
 Ofoase	Ashanti Region	village	6.3913	-1.2840
 Ofoase	Ashanti Region	village	6.7749	-1.3771
-Ofoase	Eastern Region	village	6.1626	-1.1391
 Ofoase Kuma	Eastern Region	village	6.1783	-1.1448
 Ofoase-Kokoben	Ashanti Region	village	6.4828	-1.6421
 Oforikrom	Ashanti Region	village	6.5229	-2.1167
@@ -7797,8 +7812,8 @@ Okotorkurom	Eastern Region	village	5.9296	-0.4614
 Okoyotse	Ahafo Region	village	6.7428	-2.3966
 Okpen	Eastern Region	village	5.9328	-0.6729
 Okragyei	Eastern Region	village	6.7014	-0.4799
-Okroase	Ashanti Region	village	6.8501	-1.9068
 Okroase	Eastern Region	village	5.7416	-0.5951
+Okroase	Ashanti Region	village	6.8501	-1.9068
 Oktrope	Eastern Region	village	6.2564	-0.1151
 Oku	Ashanti Region	village	7.4062	-0.9902
 Oku Junction	Ashanti Region	village	7.3441	-1.0007
@@ -7807,8 +7822,8 @@ Okushibiade	Greater Accra Region	village	5.6980	-0.3631
 Okwampa	Central Region	village	5.7168	-0.5785
 Okwenya	Eastern Region	village	6.0950	0.0356
 Okwesikrom	Central Region	village	5.3187	-1.2637
-Okyeamekrom	Bono East Region	village	7.7799	-0.4780
 Okyeamekrom	Western North Region	village	6.2795	-2.5296
+Okyeamekrom	Bono East Region	village	7.7799	-0.4780
 Okyere Krom	Ashanti Region	village	6.8618	-2.2453
 Okyere Kwa	Central Region	village	5.5724	-0.8898
 Okyerekrom	Ashanti Region	village	6.4268	-2.1853
@@ -7835,7 +7850,6 @@ Old Longoro	Bono East Region	village	8.1864	-1.8985
 Old Mpanease	Ashanti Region	village	6.4986	-1.7476
 Old Naminboku	North East Region	village	10.5499	-0.2503
 Old Odonase	Central Region	village	5.3111	-1.1423
-Old Osam	Central Region	village	5.6479	-1.5836
 Old Osramani	Oti Region	village	7.9561	0.0010
 Old Papaase	Western North Region	village	6.5662	-2.9013
 Old Pusuga	Northern Region	village	8.9250	-0.0150
@@ -7858,16 +7872,16 @@ Onuku	Eastern Region	village	6.4660	-0.3156
 Onumaku	Eastern Region	village	6.1880	-0.1024
 Onwana	Eastern Region	village	6.6583	-0.9417
 Onwane	Central Region	village	5.4001	-0.9354
+Onwe	Ashanti Region	village	6.6848	-1.4497
 Onwe	Ahafo Region	village	6.7948	-2.5907
 Onwe	Ahafo Region	village	7.0862	-2.1224
-Onwe	Ashanti Region	village	6.6848	-1.4497
 Onwe Nkwanta	Ahafo Region	village	7.0253	-2.1250
 Onwe No.2	Ashanti Region	village	6.5316	-1.5001
 Onyaase	Eastern Region	village	5.8082	-0.1909
 Onyadze	Central Region	village	5.3610	-0.7065
-Onyamebekyere	Ahafo Region	village	6.5332	-2.6162
 Onyamebekyere	Eastern Region	village	5.9161	-0.6767
 Onyamebekyere	Eastern Region	village	6.1196	-0.1501
+Onyamebekyere	Ahafo Region	village	6.5332	-2.6162
 Onyansana	Greater Accra Region	village	5.7146	-0.3793
 Onyenso	Eastern Region	village	6.8274	-0.7658
 Onyimso	Eastern Region	village	6.7471	-0.9719
@@ -7894,9 +7908,9 @@ Osedi	Central Region	village	5.4537	-0.9229
 Oseedu	Central Region	village	5.6578	-0.6107
 Osei krom	Ahafo Region	village	6.6044	-2.4158
 OseiKwasi/Kwankobi	Ahafo Region	village	6.9423	-2.8348
-Oseikrom	Ahafo Region	village	6.5985	-2.6642
 Oseikrom	Ashanti Region	village	6.4181	-2.1851
 Oseikrom	Ashanti Region	village	6.5904	-2.3507
+Oseikrom	Ahafo Region	village	6.5985	-2.6642
 Oseikrom	Ashanti Region	village	6.8209	-2.1143
 Oseikrom	Ashanti Region	village	7.2940	-1.3958
 Oseikurom	Ahafo Region	village	6.8117	-2.4633
@@ -7939,7 +7953,6 @@ Otopa	Eastern Region	village	5.8024	-0.9593
 Otopakurom	Eastern Region	village	5.8554	-0.2956
 Otopayayawkurom	Eastern Region	village	5.8875	-0.2286
 Otu Kwadwo	Eastern Region	village	5.8771	-0.3111
-Otuano Camp	Central Region	village	5.5822	-1.5045
 Otumi	Eastern Region	village	6.2183	-0.9125
 Oturoku	Eastern Region	village	6.4047	-0.9003
 Otwekrom	Central Region	village	5.5488	-0.6184
@@ -7959,11 +7972,11 @@ Owurahai	Eastern Region	village	6.2762	-0.1942
 Owuraku	Eastern Region	village	5.8329	-0.3537
 Owuratwum	Eastern Region	village	6.1078	-0.5488
 Owusu Ansahkrom	Ahafo Region	village	7.0045	-2.4348
-Owusukrom	Ashanti Region	village	6.4519	-2.3958
 Owusukrom	Western North Region	village	5.8979	-2.7260
+Owusukrom	Ashanti Region	village	6.4519	-2.3958
+Owusukurom	Eastern Region	village	5.8924	-0.4757
 Owusukurom	Ashanti Region	village	5.9130	-1.5090
 Owusukurom	Ashanti Region	village	6.5267	-2.1037
-Owusukurom	Eastern Region	village	5.8924	-0.4757
 Owusukwai	Eastern Region	village	5.8257	-0.7663
 Oyibi	Greater Accra Region	village	5.8143	-0.1213
 Oyoko	Ashanti Region	village	6.5537	-1.5705
@@ -8025,10 +8038,10 @@ Pataban	Ashanti Region	village	6.7679	-0.9956
 Patakro	Ashanti Region	village	6.2798	-1.6446
 Patakru	Western North Region	village	6.2817	-2.9222
 Patanga	Ashanti Region	village	7.3512	-0.9372
+Patase	Western Region	village	5.3260	-2.7365
 Patase	Ashanti Region	village	6.3797	-1.6561
 Patase	Ashanti Region	village	6.8347	-1.6734
 Patase	Ashanti Region	village	7.0691	-1.4380
-Patase	Western Region	village	5.3260	-2.7365
 Patatwumso	Western Region	village	5.5216	-1.6972
 Patoako	Central Region	village	5.3125	-1.1071
 Patoako	Central Region	village	5.3509	-1.1087
@@ -8067,19 +8080,18 @@ Peraso	Western North Region	village	6.3297	-2.2538
 Pesewkrom	Ahafo Region	village	6.5733	-2.4857
 Petefuo	Eastern Region	village	6.5902	-0.2319
 Petepom	Western Region	village	5.5450	-1.9956
-Peterkrom	Ahafo Region	village	6.8852	-2.7718
 Peterkrom	Central Region	village	5.7356	-1.8111
+Peterkrom	Ahafo Region	village	6.8852	-2.7718
 Peteyiri	Upper West Region	village	10.5305	-2.7632
 Pewodee	Ashanti Region	village	6.8919	-2.1163
 Pewodeɛ	Western North Region	village	6.8255	-3.1872
-Pewodie	Ashanti Region	village	6.1598	-1.5079
-Pewodie	Bono Region	village	7.8929	-1.9565
 Pewodie	Central Region	village	5.4884	-1.5424
 Pewodie	Western Region	village	6.0941	-2.2859
+Pewodie	Ashanti Region	village	6.1598	-1.5079
+Pewodie	Bono Region	village	7.8929	-1.9565
 Pianyina	Bono East Region	village	7.6260	-1.4154
 Piase	Ashanti Region	village	6.5877	-1.4513
 Piengwa Dawa	Eastern Region	village	6.4115	-0.1356
-Pigry	Central Region	village	5.5916	-1.4792
 Pigu	Northern Region	village	9.9809	-0.8241
 Piina	Upper West Region	village	10.8371	-2.6446
 Piisi	Upper West Region	village	9.9673	-2.4603
@@ -8128,8 +8140,8 @@ Pramso	Ashanti Region	village	6.5580	-1.5096
 Praprabaabida	Eastern Region	village	6.0370	-0.4922
 Praprababida	Bono Region	village	7.2498	-2.5660
 Praprabon	Bono East Region	village	7.8549	-0.9553
-Praso	Ashanti Region	village	6.5145	-1.2660
 Praso	Eastern Region	village	6.1995	-1.1699
+Praso	Ashanti Region	village	6.5145	-1.2660
 Praso Amoada	Eastern Region	village	6.5072	-0.9838
 Prasokuma	Eastern Region	village	6.3971	-1.0380
 Premuase	Bono East Region	village	7.7961	-0.2943
@@ -8154,8 +8166,8 @@ Putsi	Western North Region	village	6.2562	-3.1342
 Putubiw	Central Region	village	5.2043	-1.2648
 Putuom	Ashanti Region	village	6.8139	-1.3150
 Pwalugu	Upper East Region	village	10.6037	-0.8582
-Quarters	Bono East Region	village	7.6625	-0.3873
 Quarters	Central Region	village	5.6650	-1.5394
+Quarters	Bono East Region	village	7.6625	-0.3873
 Quasokrom	Ashanti Region	village	5.9477	-1.3391
 Quyii	Oti Region	village	8.4488	0.5662
 Railway Camp No.2	Central Region	village	6.0867	-2.0941
@@ -8167,11 +8179,11 @@ Saadi	Ashanti Region	village	6.6434	-1.7130
 Saakrom	Ashanti Region	village	6.7580	-2.0309
 Saakuba	Northern Region	village	9.5961	-0.9970
 Saakwa-kwa	Central Region	village	5.7286	-0.6809
-Saaman	Ashanti Region	village	6.7741	-1.5425
 Saaman	Central Region	village	5.3838	-1.1870
+Saaman	Ashanti Region	village	6.7741	-1.5425
 Saamang	Eastern Region	village	6.3240	-0.4977
-Saase	Bono Region	village	8.1511	-2.3606
 Saase	Eastern Region	village	5.9219	-0.6440
+Saase	Bono Region	village	8.1511	-2.3606
 Saati	Eastern Region	village	6.5825	-0.8272
 Sabaa	Northern Region	village	9.3737	-0.8370
 Sabare No. 1	Northern Region	village	9.2802	0.2592
@@ -8193,16 +8205,16 @@ Sada	Eastern Region	village	6.7260	-0.7398
 Sadan	Eastern Region	village	6.9382	-0.2222
 Safam	Northern Region	village	9.9832	-0.9409
 Safana Akura	Oti Region	village	8.4614	0.5664
-Safo	Ashanti Region	village	6.8437	-1.4818
 Safo	Eastern Region	village	6.0751	-0.1353
+Safo	Ashanti Region	village	6.8437	-1.4818
 Safoano	Oti Region	village	8.5322	0.5557
 Safobare	Northern Region	village	8.8690	0.4167
 Safokrom	Ashanti Region	village	7.2876	-1.7333
 Saforo	Eastern Region	village	5.9584	-0.1304
 Sagadugu	North East Region	village	10.3636	-0.6511
 Saganayiri	Northern Region	village	9.8831	-0.4457
-Sagu	Upper West Region	village	10.1599	-2.4576
 Sagu	Upper West Region	village	9.8636	-2.5205
+Sagu	Upper West Region	village	10.1599	-2.4576
 Saguli	Northern Region	village	9.6211	-0.4013
 Sagyimase	Eastern Region	village	6.2361	-0.5179
 Sahanayili	Northern Region	village	9.5098	-0.8073
@@ -8227,8 +8239,8 @@ Sakpita No. 1	Bono East Region	village	7.6680	-0.1058
 Sakra Wonoo	Ashanti Region	village	6.7960	-1.5031
 Sakrame	Eastern Region	village	5.9125	-0.6094
 Sakunpe	Savannah Region	village	9.2350	-1.0428
-Sakyikrom	Ahafo Region	village	6.6245	-2.7919
 Sakyikrom	Ashanti Region	village	5.9670	-1.4016
+Sakyikrom	Ahafo Region	village	6.6245	-2.7919
 Sakyikurom	Eastern Region	village	6.0679	-0.7462
 Salaamkurom	Bono East Region	village	7.3653	-1.6752
 Salamba	Northern Region	village	9.5241	-0.8740
@@ -8241,12 +8253,12 @@ Salma	Western Region	village	4.9996	-2.2237
 Salnayili Battor	Northern Region	village	8.9678	0.1826
 Salo	Volta Region	village	5.8257	0.7925
 Salom	Greater Accra Region	village	5.8653	0.4340
-Salugu	North East Region	village	10.0395	-0.9853
 Salugu	Savannah Region	village	9.8052	-1.3196
+Salugu	North East Region	village	10.0395	-0.9853
 Samahu	Western Region	village	5.3650	-1.9994
 Samambo	Upper West Region	village	9.8119	-2.4811
-Samankrom	Ashanti Region	village	6.0060	-1.4742
 Samankrom	Western Region	village	5.6468	-2.0296
+Samankrom	Ashanti Region	village	6.0060	-1.4742
 Sambang	Northern Region	village	9.9394	0.0249
 Sambu	Northern Region	village	9.4120	-0.1167
 Sambuli	Northern Region	village	9.5960	0.2767
@@ -8283,9 +8295,9 @@ Sansame	Eastern Region	village	5.8526	-0.3474
 Sanso	Ashanti Region	village	6.1520	-1.7001
 Santa	North East Region	village	10.3882	-1.3958
 Santasi	Ahafo Region	village	7.3013	-2.0695
-Santaso	Ashanti Region	village	7.3191	-1.2431
-Santaso	Bono Region	village	7.0038	-2.8074
 Santaso	Western Region	village	5.2585	-2.4292
+Santaso	Bono Region	village	7.0038	-2.8074
+Santaso	Ashanti Region	village	7.3191	-1.2431
 Santokrom	Western Region	village	5.3119	-2.4807
 Santramor	Eastern Region	village	6.0012	-0.3639
 Santrokofi Benua	Oti Region	village	7.2100	0.4751
@@ -8306,7 +8318,6 @@ Sarkodie	Ahafo Region	village	6.8991	-2.7938
 Sarpeiman	Greater Accra Region	village	5.7264	-0.3109
 Sarper	Ashanti Region	village	6.6489	-1.4706
 Sarpongkrom	Western Region	village	5.2655	-2.4035
-Sarponso NO.1	Western Region	village	5.5771	-1.6525
 Saru	Savannah Region	village	9.4892	-2.6728
 Sasa	Ashanti Region	village	6.8030	-1.6602
 Sasakrom	Ashanti Region	village	6.0873	-1.2278
@@ -8342,7 +8353,6 @@ Sefwi Asuontaa	Western North Region	village	6.5421	-2.9671
 Sefwi Ayinabrim	Western North Region	village	6.3719	-2.5524
 Sefwi Bowobra	Western North Region	village	6.2828	-2.5182
 Sefwi Camp	Western North Region	village	6.3541	-2.5418
-Sefwi Essakrom	Western North Region	village	6.4641	-2.7301
 Sefwi Ewiakyiren	Western North Region	village	6.2884	-2.2737
 Sege Nakonkope	Greater Accra Region	village	5.8367	0.3667
 Segese	Greater Accra Region	village	5.8295	0.3516
@@ -8360,8 +8370,8 @@ Sembrofo	Central Region	village	5.7105	-0.6450
 Sempekurom	Ashanti Region	village	6.8256	-2.2814
 Sempoakurom	Eastern Region	village	6.8417	-0.7547
 Senchem	Western Region	village	5.4733	-1.6525
-Senchi	Ashanti Region	village	6.8105	-1.3258
 Senchi	Eastern Region	village	6.2063	0.0907
+Senchi	Ashanti Region	village	6.8105	-1.3258
 Sendu	Western Region	village	5.1285	-2.4740
 Senewin	Central Region	village	5.1564	-1.2815
 Senfi	Ashanti Region	village	6.5062	-1.6345
@@ -8378,10 +8388,10 @@ Seripe	Savannah Region	village	8.9283	-2.3953
 Seseaman North	Eastern Region	village	6.4606	-0.1510
 Seseaman South	Eastern Region	village	6.4354	-0.1829
 Sesease	Ashanti Region	village	7.0634	-1.4639
+Seseko	Central Region	village	5.4909	-1.2223
 Seseko	Ashanti Region	village	6.6791	-1.8792
 Seseko	Ashanti Region	village	7.2684	-1.9488
 Seseko	Bono East Region	village	7.3729	-1.7547
-Seseko	Central Region	village	5.4909	-1.2223
 Sesiman	Bono East Region	village	7.5814	-1.7114
 Sessemi	Greater Accra Region	village	5.7431	-0.2177
 Seva	Volta Region	village	5.9834	0.9425
@@ -8503,19 +8513,19 @@ Suben	Central Region	village	5.6987	-0.7365
 Subende	Bono East Region	village	8.0212	-1.0096
 Subin	Ashanti Region	village	5.9671	-1.4508
 Subinkrom	Bono Region	village	7.2506	-2.7640
-Subinso	Ashanti Region	village	6.4051	-1.1255
 Subinso	Eastern Region	village	6.0636	-0.9593
+Subinso	Ashanti Region	village	6.4051	-1.1255
 Subinso No.1	Bono Region	village	7.8984	-2.0682
 Subinso No.2	Bono Region	village	7.9406	-2.0521
 Subiritwe	Eastern Region	village	6.5756	-0.8389
 Subodom	Bono East Region	village	7.3707	-1.6079
 Subompang	Ahafo Region	village	7.0262	-2.1827
-Subri	Western North Region	village	6.2785	-2.2908
 Subri	Western Region	village	5.5425	-1.7652
-Subriso	Ahafo Region	village	7.2993	-2.0143
-Subriso	Ashanti Region	village	6.8257	-2.2847
+Subri	Western North Region	village	6.2785	-2.2908
 Subriso	Central Region	village	5.6572	-1.6768
 Subriso	Eastern Region	village	6.3311	-0.8649
+Subriso	Ashanti Region	village	6.8257	-2.2847
+Subriso	Ahafo Region	village	7.2993	-2.0143
 Subriso No.1	Ahafo Region	village	7.3151	-2.0997
 Subriso No.2	Ahafo Region	village	7.3195	-2.1426
 Subrisu	Eastern Region	village	6.4075	-0.6599
@@ -8545,10 +8555,10 @@ Sumoi	Eastern Region	village	6.3095	-0.2915
 Sumpini	Savannah Region	village	9.1588	-1.4273
 Sumpini	Savannah Region	village	9.1612	-1.4172
 Sung	Northern Region	village	9.9387	-0.5471
-Sunkwa	Bono Region	village	6.9969	-2.8521
 Sunkwa	Central Region	village	5.3784	-1.4120
-Suntreso	Ahafo Region	village	6.8686	-2.7712
+Sunkwa	Bono Region	village	6.9969	-2.8521
 Suntreso	Ashanti Region	village	6.4477	-1.9323
+Suntreso	Ahafo Region	village	6.8686	-2.7712
 Sunuroase	Bono Region	village	7.2870	-2.6257
 Suomo	Savannah Region	village	9.4646	-2.3222
 Suowoturmu	Central Region	village	5.5952	-1.1360
@@ -8633,8 +8643,8 @@ Talibanya	Greater Accra Region	village	5.9941	0.4500
 Tama	Savannah Region	village	8.3000	-2.1796
 Tamakloe	Western Region	village	5.8828	-2.0783
 Tamalabilh	Savannah Region	village	8.3780	-0.4244
-Tamaligu	Northern Region	village	10.1047	-0.8436
 Tamaligu	Northern Region	village	9.8517	-0.7331
+Tamaligu	Northern Region	village	10.1047	-0.8436
 Tamanery	Northern Region	village	9.5171	-1.1920
 Tamare	Upper West Region	village	10.0921	-2.7312
 Tamatoku	Greater Accra Region	village	5.9131	0.5350
@@ -8657,13 +8667,13 @@ Tankpe	Savannah Region	village	9.0272	-2.5503
 Tano Odumasi	Ashanti Region	village	6.8922	-1.5015
 Tano-Odumase	Ashanti Region	village	6.5003	-2.4008
 Tanoboase	Bono East Region	village	7.6579	-1.8712
-Tanokrom	Ahafo Region	village	7.0455	-2.1673
 Tanokrom	Ashanti Region	village	6.6903	-1.0135
+Tanokrom	Ahafo Region	village	7.0455	-2.1673
 Tanom	Bono Region	village	7.3288	-2.1691
+Tanoso	Western North Region	village	6.3337	-2.2657
 Tanoso	Ahafo Region	village	6.4260	-2.4937
 Tanoso	Ahafo Region	village	6.7067	-2.4260
 Tanoso	Bono East Region	village	7.4584	-1.9733
-Tanoso	Western North Region	village	6.3337	-2.2657
 Tanshegu	Northern Region	village	9.4824	-0.9816
 Tantala	North East Region	village	10.1995	-1.5376
 Tantum	Central Region	village	5.2220	-0.8086
@@ -8681,12 +8691,11 @@ Tarsaw	Upper West Region	village	10.6574	-1.9366
 Tasundo No.1	Northern Region	village	9.3058	0.4075
 Tawasare	Eastern Region	village	6.4815	-0.7605
 Tawia Kwaa	Central Region	village	5.7183	-0.6791
+Tawiakrom	Western North Region	village	5.8633	-2.7493
 Tawiakrom	Ashanti Region	village	6.4007	-2.1755
 Tawiakrom	Bono East Region	village	7.8365	-1.8797
-Tawiakrom	Western North Region	village	5.8633	-2.7493
 Tawiankwanta	Central Region	village	5.4988	-1.4441
 Tayi	Oti Region	village	7.1369	0.3363
-Taylorkrom	Central Region	village	5.6940	-1.4317
 Teacher Danso	Eastern Region	village	5.7971	-0.4772
 Teacherkrom	Ashanti Region	village	7.3251	-1.4335
 Teacherkrom	Bono Region	village	7.5869	-2.2701
@@ -8729,12 +8738,12 @@ Tetekasum	Eastern Region	village	6.0096	-0.4716
 Tetekurom	Ahafo Region	village	6.6288	-2.5469
 Tetekwao	Ahafo Region	village	6.5327	-2.6598
 Teteman	Oti Region	village	7.3075	0.5118
-Tetenkwanta	Ahafo Region	village	6.5462	-2.5909
 Tetenkwanta	Eastern Region	village	6.0443	-0.4244
+Tetenkwanta	Ahafo Region	village	6.5462	-2.5909
 Tetrefu	Ashanti Region	village	6.6200	-1.5177
+Tetrem	Western Region	village	4.9477	-1.9788
 Tetrem	Ashanti Region	village	6.5548	-1.9138
 Tetrem	Ashanti Region	village	7.0375	-1.6339
-Tetrem	Western Region	village	4.9477	-1.9788
 Tetsetetse	Ashanti Region	village	7.0569	-1.1813
 Tettehkrom	Ahafo Region	village	6.8518	-2.5117
 Tettenku	Eastern Region	village	5.9816	-0.5410
@@ -8758,7 +8767,6 @@ Tidrope	Savannah Region	village	9.2641	-1.0476
 Tieko	Eastern Region	village	5.9357	-0.2686
 Tieku Agaveh	Western Region	village	5.8331	-2.0956
 Tigbando	Northern Region	village	8.5684	-0.1555
-Tigla	Northern Region	village	9.8713	-0.9548
 Tignaayili	Northern Region	village	9.5397	-0.9349
 Tigu	Northern Region	village	9.6586	-0.6618
 Tikayido	Northern Region	village	8.6998	0.0824
@@ -8917,16 +8925,16 @@ Tuya	Northern Region	village	9.4078	-0.4544
 Tuzia	North East Region	village	10.4713	-0.3220
 Twabidi	Ashanti Region	village	6.8462	-2.3489
 Twala	Bono East Region	village	7.9888	-1.9298
-Twapease	Ashanti Region	village	6.5377	-1.7035
 Twapease	Central Region	village	5.4206	-1.4250
 Twapease	Eastern Region	village	6.3821	-0.9127
+Twapease	Ashanti Region	village	6.5377	-1.7035
 Tweakor	Western Region	village	5.1386	-2.5555
-Tweapease	Ahafo Region	village	6.8903	-2.4825
-Tweapease	Ahafo Region	village	7.2587	-2.0156
+Tweapease	Eastern Region	village	5.7849	-0.8359
 Tweapease	Ashanti Region	village	6.0499	-1.2372
 Tweapease	Ashanti Region	village	6.1453	-1.7422
-Tweapease	Eastern Region	village	5.7849	-0.8359
 Tweapease	Eastern Region	village	6.2717	-0.8097
+Tweapease	Ahafo Region	village	6.8903	-2.4825
+Tweapease	Ahafo Region	village	7.2587	-2.0156
 Twedie	Ashanti Region	village	6.6597	-1.7235
 Tweneboakrom	Ahafo Region	village	6.6364	-2.5715
 Twenedaso	Ashanti Region	village	6.6897	-1.9372
@@ -8938,15 +8946,9 @@ Twetweboaso	Ashanti Region	village	6.0354	-1.3497
 Twewa	Eastern Region	village	6.6319	-0.5467
 Twewaa	Eastern Region	village	6.5785	-0.5666
 Twifo Agona	Central Region	village	5.7430	-1.6055
-Twifo Aponapon	Central Region	village	5.6613	-1.5747
-Twifo Bisease	Central Region	village	5.6573	-1.5631
-Twifo Darmang	Central Region	village	5.6140	-1.5645
 Twifo Kyebi	Central Region	village	5.7645	-1.7935
 Twifo Mampoma	Central Region	village	5.6715	-1.6281
 Twifo Mmaa Baasa	Central Region	village	5.6496	-1.5725
-Twifo Moseaso	Central Region	village	5.6294	-1.6053
-Twifo No. 1	Central Region	village	5.5795	-1.4872
-Twifo Ntafrewaso	Central Region	village	5.5594	-1.5463
 Twifo Somnyamekodur	Central Region	village	5.6648	-1.5846
 Twimakuraa	Eastern Region	village	6.5320	-0.7479
 Twimia	Bono East Region	village	7.5504	-1.9777
@@ -9022,7 +9024,6 @@ Wanyiato	Central Region	village	5.6500	-0.8469
 Wapuli	Northern Region	village	9.7392	0.1043
 Warabeba	Central Region	village	5.3597	-0.5838
 Wasakuse (Ngwa)	Greater Accra Region	village	5.8369	0.5627
-Wasando	Northern Region	village	8.7151	-0.4208
 Wasikakope	Eastern Region	village	6.4044	-0.0304
 Wasipe	Savannah Region	village	8.5446	-2.2097
 Wassa Adesu	Western Region	village	5.8031	-2.0736
@@ -9058,9 +9059,9 @@ Weila	Bono East Region	village	8.1008	-1.9754
 Welteng	Upper West Region	village	9.8686	-2.4219
 Weme	Volta Region	village	5.8453	0.8885
 Wenamda No.1	Ashanti Region	village	6.9891	-1.0997
+Wenchi	Western North Region	village	6.3703	-2.3102
 Wenchi	Ashanti Region	village	6.6382	-1.0808
 Wenchi	Ashanti Region	village	6.9944	-1.6503
-Wenchi	Western North Region	village	6.3703	-2.3102
 Wenchi (New Town)	Eastern Region	village	5.9854	-0.9322
 Wenchi Akim	Eastern Region	village	5.9672	-0.9309
 Weneso	Ahafo Region	village	7.0847	-2.4148
@@ -9075,9 +9076,9 @@ Wiae	Northern Region	village	8.3232	-0.1601
 Wiamoa	Central Region	village	5.1756	-1.2769
 Wiamoase	Ashanti Region	village	7.0518	-1.5195
 Wiase	Bono East Region	village	7.7300	-0.7015
+Wiawso	Western Region	village	5.2122	-2.1907
 Wiawso	Ashanti Region	village	6.2809	-1.6615
 Wiawso	Ashanti Region	village	6.7945	-1.1855
-Wiawso	Western Region	village	5.2122	-2.1907
 Widnaba	Upper East Region	village	10.9714	-0.5654
 Wiesi Atong Yeri	Upper East Region	village	10.3572	-1.3365
 Wiiro	Upper West Region	village	10.9812	-2.5088
@@ -9140,8 +9141,8 @@ Yaakrom	Bono Region	village	7.0894	-3.0214
 Yaase	Ashanti Region	village	6.5265	-1.4754
 Yabi	Ashanti Region	village	6.6501	-1.7091
 Yabologu	Northern Region	village	9.4989	-1.2423
-Yabraso	Bono East Region	village	8.0720	-1.8012
 Yabraso	Bono Region	village	7.8339	-2.2366
+Yabraso	Bono East Region	village	8.0720	-1.8012
 Yabu	Western Region	village	4.9038	-1.8512
 Yabum	Savannah Region	village	10.0156	-1.3209
 Yachado	Northern Region	village	9.4063	0.4571
@@ -9158,9 +9159,9 @@ Yama	North East Region	village	10.3386	-1.0148
 Yamenakurom	Eastern Region	village	5.7602	-1.0140
 Yamoa Nkwanta	Central Region	village	5.6353	-0.4793
 Yamoransa	Central Region	village	5.1623	-1.2013
+Yankazia	Northern Region	village	9.7661	0.0902
 Yankazia	North East Region	village	10.1967	-0.6889
 Yankazia	North East Region	village	10.5324	-0.2278
-Yankazia	Northern Region	village	9.7661	0.0902
 Yankazia No. 3	North East Region	village	10.3227	-0.1958
 Yankye No.1	Ahafo Region	village	6.6694	-2.4754
 Yapalisi	Northern Region	village	9.3075	-0.8666
@@ -9224,8 +9225,8 @@ Yazore	Upper East Region	village	10.7432	-0.7591
 Yazori	Savannah Region	village	9.4346	-1.6386
 Yazori	Savannah Region	village	9.4390	-1.6241
 Yeboahkrom	Bono Region	village	7.2265	-2.3359
-Yeboakurom	Ahafo Region	village	6.9016	-2.8027
 Yeboakurom	Eastern Region	village	5.8442	-0.2710
+Yeboakurom	Ahafo Region	village	6.9016	-2.8027
 Yedeyesele	Western Region	village	4.8989	-2.1441
 Yefri	Bono East Region	village	7.6924	-1.7486
 Yehe	Volta Region	village	6.0009	0.4246
@@ -9366,7 +9367,6 @@ Zukpeni	North East Region	village	10.1412	-1.6026
 Zuo	Northern Region	village	9.3712	-0.7416
 Zuorugu	Northern Region	village	9.3374	-0.8901
 addokrom	Ashanti Region	village	6.7323	-1.3348
-kyekyewere	Central Region	village	5.6603	-1.5528
 sanguli Teasani	Northern Region	village	9.8218	0.3010
 village	Western North Region	village	6.1650	-3.0070
 yawkrom	Bono Region	village	7.2014	-2.9588

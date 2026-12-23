@@ -1,0 +1,75 @@
+Tirana	Tirana County	city	41.3284	19.8180	557422	Tiranë
+Durrës	Durrës County	city	41.3133	19.4462	113249
+Vlora	Vlorë County	city	40.4708	19.4913	79513	Vlorë
+Elbasan	Elbasan County	city	41.1127	20.0821	78703
+Shkoder	Shkodër County	city	42.0681	19.5121	77075	Shkodër
+Fier	Fier County	city	40.7251	19.5582	55845
+Korçë	Korçë County	city	40.6159	20.7772	51152
+Berat	Berat County	city	40.7019	19.9581	32606
+Lushnja	Fier County	city	40.9422	19.7060	31105	Lushnjë
+Pogradec	Korçë County	city	40.8999	20.6574	20848
+Kamëz	Tirana County	city	41.3835	19.7604
+Kavaja	Tirana County	town	41.1834	19.5599	20192	Kavajë
+Gjirokastra	Gjirokastër County	town	40.0771	20.1393	19836	Gjirokastër
+Fushë-Krujë	Durrës County	town	41.4791	19.7206	18477
+Saranda	Vlorë County	town	39.8752	20.0065	17233	Sarandë
+Laç	Lezhë County	town	41.6357	19.7124	17086
+Kukës	Kukës County	town	42.0769	20.4163	16719
+Lezhë	Lezhë County	town	41.7817	19.6434	15510
+Patos	Fier County	town	40.6843	19.6160	15397
+Mamurras	Lezhë County	town	41.5782	19.6926	15284
+Peshkopi	Dibër County	town	41.6849	20.4287	13251
+Kuçovë	Berat County	town	40.8044	19.9134	12654
+Ballsh	Fier County	town	40.5993	19.7360	12000
+Kruja	Durrës County	town	41.5112	19.7929	11721	Krujë
+Vorë	Tirana County	town	41.3939	19.6546	10901
+Burrel	Dibër County	town	41.6104	20.0131	10862
+Rrëshen	Lezhë County	town	41.7681	19.8770	8803
+Belsh	Elbasan County	town	40.9808	19.8899	8781
+Milot	Lezhë County	town	41.6839	19.7160	8461
+Divjakë	Fier County	town	40.9956	19.5331	8445
+Gramsh	Elbasan County	town	40.8654	20.1864	8440
+Bulqizë	Dibër County	town	41.4922	20.2184	8177
+Vau i Dejës	Shkodër County	town	42.0075	19.6400	8117
+Shëngjin	Lezhë County	town	41.8098	19.5990	8091
+Klos	Dibër County	town	41.5072	20.0851	7873
+Shijak	Durrës County	town	41.3435	19.5677	7568
+Dimal	Berat County	town	40.7720	19.8760	7232
+Rrogozhinë	Tirana County	town	41.0759	19.6650	7049
+Librazhd	Elbasan County	town	41.1802	20.3168	6937
+Cërrik	Elbasan County	town	41.0266	19.9888	6695
+Peqin	Elbasan County	town	41.0461	19.7494	6353
+Bilisht	Korçë County	town	40.6240	20.9866	6250
+Krumë	Kukës County	town	42.1958	20.4162	6006
+Përmet	Gjirokastër County	town	40.2332	20.3534	5945
+Delvinë	Vlorë County	town	39.9499	20.0975	5754
+Orikum	Vlorë County	town	40.3268	19.4749	5503
+Bajram Curri	Kukës County	town	42.3576	20.0753	5340
+Roskovec	Fier County	town	40.7382	19.7035	4975
+Rubik	Lezhë County	town	41.7720	19.7873	4454
+Tepelena	Gjirokastër County	town	40.2982	20.0209	4342	Tepelenë
+Poliçan	Berat County	town	40.6122	20.0990	4318
+Maliq	Korçë County	town	40.7086	20.6996	4290
+Çorovodë	Berat County	town	40.5036	20.2283	4051
+Ersekë	Korçë County	town	40.3384	20.6810	3746
+Koplik	Shkodër County	town	42.2113	19.4372	3734
+Pukë	Shkodër County	town	42.0443	19.9001	3607
+Himarë	Vlorë County	town	40.1022	19.7473	2822
+Këlcyrë	Gjirokastër County	town	40.3135	20.1923	2651
+Memaliaj	Gjirokastër County	town	40.3517	19.9834	2647
+Fushë-Arrëz	Shkodër County	town	42.0701	20.0339	2513
+Selenicë	Vlorë County	town	40.5311	19.6378	2235
+Konispol	Vlorë County	town	39.6595	20.1830	2123
+Leskovik	Korçë County	town	40.1524	20.5990	1525
+Tirana County	Tirana County	state	41.2584	19.8303	749365	Qarku i Tiranës	11
+Fier County	Fier County	state	40.7420	19.5701	310331	Qarku i Fierit	04
+Elbasan County	Elbasan County	state	41.0511	20.1399	295827	Qarku i Elbasanit	03
+Durrës County	Durrës County	state	41.4280	19.5373	262785	Qarku i Durrësit	02
+Korçë County	Korçë County	state	40.5859	20.7361	220357	Qarku i Korçës	06
+Shkodër County	Shkodër County	state	42.2508	19.5960	215347	Qarku i Shkodrës	10
+Vlorë County	Vlorë County	state	40.1542	19.7522	175640	Qarku i Vlorës	12
+Berat County	Berat County	state	40.6084	20.1089	141944	Qarku i Beratit	01
+Dibër County	Dibër County	state	41.6222	20.1808	137047	Qarku i Dibrës	09
+Lezhë County	Lezhë County	state	41.7932	19.8891	134027	Qarku i Lezhës	08
+Kukës County	Kukës County	state	42.1886	20.3770	85292	Qarku i Kukësit	07
+Gjirokastër County	Gjirokastër County	state	40.1556	20.2139	72176	Qarku i Gjirokastrës	05

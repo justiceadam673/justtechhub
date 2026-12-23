@@ -1,0 +1,1680 @@
+Quezon City	Metro Manila	city	14.6511	121.0486	3084270
+Manila	Metro Manila	city	14.5904	120.9804	1902590
+Davao City	Davao Region	city	7.0648	125.6080	1848947
+Caloocan	Metro Manila	city	14.6513	120.9722	1712945
+Taguig	Metro Manila	city	14.5271	121.0745	1308085
+Zamboanga City	Zamboanga Peninsula	city	6.9047	122.0765	1018849
+Cebu City	Central Visayas	city	10.2935	123.9018	965332
+Antipolo	Calabarzon	city	14.5872	121.1759	913712
+Pasig	Metro Manila	city	14.5605	121.0764	853050
+Dasmariñas	Calabarzon	city	14.3271	120.9371	744511
+Cagayan de Oro	Northern Mindanao	city	8.4756	124.6422	741617
+Valenzuela	Metro Manila	city	14.6915	120.9699	725173
+General Santos	Soccsksargen	city	6.1122	125.1722	722059
+Parañaque	Metro Manila	city	14.5008	120.9915	703245
+Bacoor	Calabarzon	city	14.4593	120.9402	661381
+San Jose del Monte	Central Luzon	city	14.8102	121.0474	651813
+Bacolod	Negros Island Region	city	10.6763	122.9514	624787
+Las Piñas	Metro Manila	city	14.4809	120.9818	615549
+Biñan	Calabarzon	city	14.3388	121.0842	584479
+Calamba	Calabarzon	city	14.2060	121.1556	575046
+Muntinlupa	Metro Manila	city	14.3893	121.0449	552225
+Lapu-Lapu	Central Visayas	city	10.3127	123.9488	497813
+Angeles	Central Luzon	city	15.1348	120.5907	483452
+General Trias	Calabarzon	city	14.3861	120.8803	482453
+Imus	Calabarzon	city	14.4290	120.9366	481949
+Iloilo City	Western Visayas	city	10.6926	122.5737	473728
+Marikina	Metro Manila	city	14.6331	121.0993	471323
+Mandaluyong	Metro Manila	city	14.5774	121.0339	465902
+Pasay	Metro Manila	city	14.5437	120.9946	453186
+Santa Rosa	Calabarzon	city	14.3141	121.1123	430920
+Malabon	Metro Manila	city	14.6579	120.9511	389929
+Lipa	Calabarzon	city	13.9414	121.1643	387392
+Butuan	Caraga	city	8.9477	125.5432	385530
+Tarlac City	Central Luzon	city	15.4861	120.5893	385398
+Cotabato City	Bangsamoro	city	7.2238	124.2467	383383
+Baguio	Cordillera Administrative Region	city	16.4120	120.5934	368426
+Iligan	Northern Mindanao	city	8.2282	124.2411	368132
+Cabuyao	Calabarzon	city	14.2801	121.1235	365202
+Mandaue	Central Visayas	city	10.3269	123.9427	364482
+Batangas City	Calabarzon	city	13.7553	121.0591	358267
+San Fernando	Central Luzon	city	15.0283	120.6938	354666
+San Pedro	Calabarzon	city	14.3639	121.0568	348968
+Puerto Princesa	Mimaropa	city	9.7399	118.7438	316384
+Makati	Metro Manila	city	14.5568	121.0211	309770
+Mabalacat	Central Luzon	city	15.2251	120.5734	306594
+Cabanatuan	Central Luzon	city	15.4905	120.9684	302231
+San Pablo	Calabarzon	city	14.0700	121.3256	300166
+Tagum	Davao Region	city	7.4471	125.8095	300042
+Lucena	Calabarzon	city	13.9358	121.6128	280331
+Olongapo	Central Luzon	city	14.8389	120.2843	264903
+Talisay	Central Visayas	city	10.2430	123.8488	263048
+Malolos	Central Luzon	city	14.8438	120.8114	261189
+Tacloban	Eastern Visayas	city	11.2432	125.0083	259353
+Navotas	Metro Manila	city	14.6572	120.9480	252878
+Ormoc	Eastern Visayas	city	11.0053	124.6091	238545
+Trece Martires	Calabarzon	city	14.2822	120.8684	227892
+Santo Tomas	Calabarzon	city	14.1078	121.1453	226772
+Meycauayan	Central Luzon	city	14.7345	120.9572	225673
+Valencia	Northern Mindanao	city	7.9029	125.0898	216546
+Panabo	Davao Region	city	7.2999	125.6807	211242
+Kabankalan	Negros Island Region	city	9.9889	122.8134	210893
+Naga	Bicol Region	city	13.6240	123.1850	210545
+Naga City	Bicol Region	city	13.6240	123.1850	210545
+Tanauan	Calabarzon	city	14.0852	121.1528	209697
+Legazpi	Bicol Region	city	13.1389	123.7346	209533
+Marawi	Bangsamoro	city	8.0047	124.2854	207010
+Pagadian	Zamboanga Peninsula	city	7.8273	123.4365	206483
+Koronadal	Soccsksargen	city	6.5004	124.8435	201844
+Malaybalay	Northern Mindanao	city	8.1542	125.1289	195046
+Bago	Negros Island Region	city	10.5376	122.8353	192993
+Digos	Davao Region	city	6.7441	125.3555	192063
+San Carlos	Ilocos Region	city	15.9268	120.3476	188571
+Calbayog	Eastern Visayas	city	12.0670	124.5947	187848
+Sorsogon City	Bicol Region	city	12.9711	124.0015	187670
+Roxas City	Western Visayas	city	11.5829	122.7532	185236
+Surigao City	Caraga	city	9.7904	125.4939	177333
+Dagupan	Ilocos Region	city	16.0430	120.3337	174777
+Toledo	Central Visayas	city	10.3749	123.6344	170335
+Baliwag	Central Luzon	city	14.9542	120.9009	168470
+Tuguegarao	Cagayan Valley	city	17.6119	121.7300	167297
+Ilagan	Cagayan Valley	city	17.1486	121.8886	164020
+Cadiz	Negros Island Region	city	10.9567	123.3057	161558
+Kidapawan	Soccsksargen	city	7.0091	125.0909	160864
+Danao	Central Visayas	city	10.5196	124.0271	156321
+Sagay	Negros Island Region	city	10.8961	123.4155	152543
+Isabela	Bangsamoro	city	6.7054	121.9710	151297
+Santiago	Cagayan Valley	city	16.6916	121.5479	150313
+Mati	Davao Region	city	6.9522	126.2167	148672
+Calapan	Mimaropa	city	13.4145	121.1795	148558
+Cauayan	Cagayan Valley	city	16.9344	121.7745	143539
+Ozamiz	Northern Mindanao	city	8.1470	123.8460	141828
+Tabaco	Bicol Region	city	13.3593	123.7302	140961
+San Jose	Central Luzon	city	15.7917	120.9891	139738
+Gingoog	Northern Mindanao	city	8.8281	125.0993	138895
+Silay	Negros Island Region	city	10.7994	122.9756	136802
+Dipolog	Zamboanga Peninsula	city	8.5864	123.3450	136528
+Carcar	Central Visayas	city	10.1056	123.6407	136453
+San Juan	Metro Manila	city	14.6044	121.0299	134312
+Dumaguete	Negros Island Region	city	9.3055	123.3080	134103
+Naga	Central Visayas	city	10.2085	123.7591	133184
+San Carlos	Negros Island Region	city	10.4860	123.4190	133175
+Urdaneta	Ilocos Region	city	15.9760	120.5669	132940
+Tabuk	Cordillera Administrative Region	city	17.4111	121.4414	122771
+Bayawan	Negros Island Region	city	9.3662	122.8048	122747
+San Fernando	Ilocos Region	city	16.6163	120.3171	121812
+Samal	Davao Region	city	7.0741	125.7082	119701
+Ligao	Bicol Region	city	13.2403	123.5365	118096
+Himamaylan	Negros Island Region	city	10.0993	122.8705	117286
+Baybay	Eastern Visayas	city	10.6776	124.7977	114708
+Iriga	Bicol Region	city	13.4223	123.4129	114457
+Tayabas	Calabarzon	city	14.0263	121.5918	112658
+Carmona	Calabarzon	city	14.3135	121.0574	112140
+Laoag	Ilocos Region	city	18.1954	120.5927	112117
+Gapan	Central Luzon	city	15.3123	120.9479	110303
+Talisay	Negros Island Region	city	10.7373	122.9673	109204
+Catbalogan	Eastern Visayas	city	11.7753	124.8831	107896
+Tagbilaran	Central Visayas	city	9.6403	123.8560	104976
+Balanga	Central Luzon	city	14.6796	120.5410	104173
+Bayugan	Caraga	city	8.7146	125.7482	103202
+Guihulngan	Negros Island Region	city	10.1196	123.2739	102656
+Lamitan	Bangsamoro	city	6.6576	122.1450	100150
+Alaminos	Ilocos Region	city	16.1554	119.9792	99397
+Bislig	Caraga	city	8.2131	126.3156	99290
+Cavite City	Calabarzon	city	14.4821	120.9089	98673
+Tacurong	Soccsksargen	city	6.6884	124.6787	98316
+Escalante	Negros Island Region	city	10.8413	123.4993	97050
+Masbate City	Bicol Region	city	12.3711	123.6239	95389
+Calaca	Calabarzon	city	13.9338	120.8140	92281
+Victorias	Negros Island Region	city	10.9013	123.0715	90290
+Bogo	Central Visayas	city	11.0513	124.0035	88867
+Tagaytay	Calabarzon	city	14.0993	120.9392	87811
+Maasin	Eastern Visayas	city	10.1325	124.8385	85560
+Bais	Negros Island Region	city	9.5915	123.1214	84317
+Tanjay	Negros Island Region	city	9.5164	123.1566	82642
+Dapitan	Zamboanga Peninsula	city	8.6549	123.4244	82418
+Muñoz	Central Luzon	city	15.7135	120.9039	81483
+Passi	Western Visayas	city	11.1052	122.6417	80544
+Cabadbaran	Caraga	city	9.1233	125.5322	80354
+Sipalay	Negros Island Region	city	9.7491	122.4040	73847
+Oroquieta	Northern Mindanao	city	8.4859	123.8078	70757
+Borongan	Eastern Visayas	city	11.6080	125.4322	69297
+La Carlota	Negros Island Region	city	10.4269	122.9208	67740
+Tangub	Northern Mindanao	city	8.0609	123.7512	63011
+Candon	Ilocos Region	city	17.1928	120.4484	61315
+Canlaon	Negros Island Region	city	10.3870	123.2186	58822
+El Salvador	Northern Mindanao	city	8.5597	124.5270	58771
+Batac	Ilocos Region	city	18.0547	120.5645	56781
+Tandag	Caraga	city	9.0800	126.1974	56364
+Vigan	Ilocos Region	city	17.5754	120.3875	53879
+Palayan	Central Luzon	city	15.5409	121.0843	41041
+Montalban	Calabarzon	town	14.7325	121.1453	443954
+Taytay	Calabarzon	town	14.5705	121.1319	397111
+Cainta	Calabarzon	town	14.5780	121.1163	386321
+Tanza	Calabarzon	town	14.4007	120.8573	339308
+Binangonan	Calabarzon	town	14.4648	121.1923	313631
+Silang	Calabarzon	town	14.2234	120.9743	313145
+Santa Maria	Central Luzon	town	14.8188	120.9607	289820
+San Mateo	Calabarzon	town	14.6952	121.1174	273306
+Marilao	Central Luzon	town	14.7576	120.9485	254453
+Naic	Calabarzon	town	14.3192	120.7643	236978
+General Mariano Alvarez	Calabarzon	town	14.2955	121.0071	176927
+Lubao	Central Luzon	town	14.9378	120.6005	173502
+Polomolok	Soccsksargen	town	6.2202	125.0628	172605
+San Miguel	Central Luzon	town	15.1405	120.9771	172073
+Toril District	Davao Region	town	7.0188	125.4974	171032
+Concepcion	Central Luzon	town	15.3249	120.6554	169953
+Sariaya	Calabarzon	town	13.9630	121.5243	161868
+Capas	Central Luzon	town	15.3360	120.5896	156056
+Pandi	Central Luzon	town	14.8654	120.9572	155115
+Mexico	Central Luzon	town	15.0643	120.7205	154624
+Lilo-an	Central Visayas	town	10.3998	123.9987	153197
+Minglanilla	Central Visayas	town	10.2460	123.7960	151002
+Mariveles	Central Luzon	town	14.4356	120.4903	149879
+Consolacion	Central Visayas	town	10.3758	123.9570	148012
+Porac	Central Luzon	town	15.0726	120.5430	147551
+Arayat	Central Luzon	town	15.1505	120.7727	144875
+San Jose	Mimaropa	town	12.3533	121.0676	143495
+Malasiqui	Ilocos Region	town	15.9199	120.4138	143094
+La Trinidad	Cordillera Administrative Region	town	16.4498	120.5901	142925
+Bocaue	Central Luzon	town	14.7954	120.9254	141412
+Nasugbu	Calabarzon	town	14.0733	120.6327	141063
+Guagua	Central Luzon	town	14.9654	120.6336	137948
+Candelaria	Calabarzon	town	13.9289	121.4247	137881
+Talavera	Central Luzon	town	15.5843	120.9184	137444
+Jolo	Zamboanga Peninsula	town	6.0531	121.0008	137266
+Jaro	Western Visayas	town	10.7244	122.5573	136274
+Norzagaray	Central Luzon	town	14.9056	121.0423	136064
+Floridablanca	Central Luzon	town	14.9746	120.5277	135542
+Daraga	Bicol Region	town	13.1480	123.7121	133893
+Magalang	Central Luzon	town	15.2141	120.6616	133883
+Hagonoy	Central Luzon	town	14.8355	120.7335	133448
+Rosario	Calabarzon	town	13.8452	121.2034	131365
+Santo Tomas	Davao Region	town	7.5328	125.6232	131100
+Angono	Calabarzon	town	14.5258	121.1530	130494
+Bayambang	Ilocos Region	town	15.8093	120.4570	129506
+Santa Cruz	Calabarzon	town	14.2818	121.4149	126844
+Candaba	Central Luzon	town	15.0924	120.8272	124019
+Kawit	Calabarzon	town	14.4443	120.9035	123631
+Calumpit	Central Luzon	town	14.9152	120.7662	122187
+Guimba	Central Luzon	town	15.6603	120.7669	118655
+Malita	Davao Region	town	6.4144	125.6109	118438
+Guiguinto	Central Luzon	town	14.8282	120.8786	118173
+Manolo Fortich	Northern Mindanao	town	8.3678	124.8663	118075
+Tanay	Calabarzon	town	14.4985	121.2856	117830
+Apalit	Central Luzon	town	14.9499	120.7588	117160
+Los Baños	Calabarzon	town	14.1791	121.2218	117030
+Datu Odin Sinsuat	Bangsamoro	town	7.0236	124.3157	116768
+Bongao	Bangsamoro	town	5.0290	119.7713	116118
+Midsayap	Soccsksargen	town	7.1895	124.5329	115735
+San Ildefonso	Central Luzon	town	15.0781	120.9398	115713
+Plaridel	Central Luzon	town	14.8863	120.8599	114432
+San Juan	Calabarzon	town	13.8260	121.3964	114068
+Libmanan	Bicol Region	town	13.6940	123.0602	113254
+Rosario	Calabarzon	town	14.4167	120.8553	112572
+Cauayan	Negros Island Region	town	9.9734	122.6260	110899
+Quezon	Northern Mindanao	town	7.7296	125.1018	109624
+Glan	Soccsksargen	town	5.8227	125.2049	109547
+Pulilan	Central Luzon	town	14.9023	120.8488	108836
+Lingayen	Ilocos Region	town	16.0206	120.2307	107728
+Dinalupihan	Central Luzon	town	14.8674	120.4610	106371
+Mangaldan	Ilocos Region	town	16.0703	120.4038	106331
+Tiaong	Calabarzon	town	13.9597	121.3223	106265
+Malungon	Soccsksargen	town	6.3780	125.2727	105465
+Sultan Kudarat	Bangsamoro	town	7.2711	124.2919	105121
+Daet	Bicol Region	town	14.1123	122.9557	104799
+Santa Cruz	Davao Region	town	6.8336	125.4152	104793
+Subic	Central Luzon	town	14.8775	120.2345	104771
+Sindangan	Zamboanga Peninsula	town	8.2374	122.9986	103952
+San Rafael	Central Luzon	town	14.9581	120.9636	103097
+Paniqui	Central Luzon	town	15.6687	120.5858	103003
+Naujan	Mimaropa	town	13.3242	121.3031	102998
+Parang	Bangsamoro	town	7.3756	124.2675	102914
+Calinan	Davao Region	town	7.1902	125.4525	102485	Calinan District
+Maramag	Northern Mindanao	town	7.7611	125.0052	102089
+Labo	Bicol Region	town	14.1544	122.8285	101082
+T'Boli	Soccsksargen	town	6.2138	124.8229	101049
+Bulan	Bicol Region	town	12.6689	123.8769	100076
+M'lang	Soccsksargen	town	6.9466	124.8789	98646
+Oton	Western Visayas	town	10.6931	122.4783	98509
+Catarman	Eastern Visayas	town	12.4996	124.6365	97879
+Balayan	Calabarzon	town	13.9382	120.7295	96939
+Monkayo	Davao Region	town	7.8240	126.0537	96405
+Lopez	Calabarzon	town	13.8825	122.2611	95167
+Calasiao	Ilocos Region	town	16.0089	120.3572	95154
+Balamban	Central Visayas	town	10.5048	123.7131	95136
+Gerona	Central Luzon	town	15.6069	120.5986	94485
+Bauan	Calabarzon	town	13.7899	121.0078	94016
+Daanbantayan	Central Visayas	town	11.2504	123.9991	93502
+Palimbang	Soccsksargen	town	6.2103	124.1884	92828
+Santa Barbara	Ilocos Region	town	16.0005	120.4036	92420
+Sablayan	Mimaropa	town	12.8470	120.7799	91406
+Camiling	Central Luzon	town	15.6869	120.4144	91400
+Echague	Cagayan Valley	town	16.7054	121.6749	91320
+Pantukan	Davao Region	town	7.1268	125.8971	91312
+Baggao	Cagayan Valley	town	17.9342	121.7717	90723
+Isulan	Soccsksargen	town	6.6341	124.5971	90682
+Hinigaran	Negros Island Region	town	10.2714	122.8520	90403
+Pinamalayan	Mimaropa	town	13.0387	121.4802	90383
+Murcia	Negros Island Region	town	10.6066	123.0405	90123
+Solana	Cagayan Valley	town	17.6509	121.6909	89840
+Calauan	Calabarzon	town	14.1454	121.3150	89670
+Pili	Bicol Region	town	13.5562	123.2741	89545
+Ipil	Zamboanga Peninsula	town	7.7822	122.5867	89401
+Surallah	Soccsksargen	town	6.3755	124.7476	89340
+Compostela	Davao Region	town	7.6675	126.0856	89224
+Banga	Soccsksargen	town	6.4232	124.7762	89164
+Lebak	Soccsksargen	town	6.6337	124.0657	88868
+Makilala	Soccsksargen	town	6.9596	125.0891	88522
+Polangui	Bicol Region	town	13.2938	123.4844	88221
+Maco	Davao Region	town	7.3688	125.8557	87680
+Binmaley	Ilocos Region	town	16.0289	120.2685	86881
+Nabua	Bicol Region	town	13.4075	123.3731	86490
+Bantayan	Central Visayas	town	11.1667	123.7189	86247
+Aroroy	Bicol Region	town	12.5123	123.3987	86168
+Nabunturan	Davao Region	town	7.6006	125.9654	85949
+Carmen	Davao Region	town	7.3557	125.7045	85423
+Bolinao	Ilocos Region	town	16.3887	119.8932	84658
+Calatrava	Negros Island Region	town	10.5940	123.4764	83813
+Laak	Davao Region	town	7.8190	125.7922	83632
+Taytay	Mimaropa	town	10.8250	119.5179	83357
+Siaton	Negros Island Region	town	9.0627	123.0338	83082
+Calabanga	Bicol Region	town	13.7085	123.2157	83033
+San Fabian	Ilocos Region	town	16.1221	120.4032	83025
+Mabinay	Negros Island Region	town	9.7355	122.9264	82953
+Macabebe	Central Luzon	town	14.9082	120.7150	82933
+Prosperidad	Caraga	town	8.6024	125.9116	82631
+La Castellana	Negros Island Region	town	10.3230	123.0187	82500
+Guinobatan	Bicol Region	town	13.1905	123.5999	82361
+Ubay	Central Visayas	town	10.0540	124.4741	81799
+Matalam	Soccsksargen	town	7.0834	124.9008	81610
+Buhi	Bicol Region	town	13.4342	123.5171	81306
+Bulakan	Central Luzon	town	14.7947	120.8793	81232
+Lake Sebu	Soccsksargen	town	6.2260	124.7123	81221
+Indanan	Zamboanga Peninsula	town	5.9729	120.9702	80883
+Kapalong	Davao Region	town	7.5855	125.7076	80731
+Barili	Central Visayas	town	10.1165	123.5094	80715
+Kalibo	Western Visayas	town	11.7089	122.3640	80605
+Alabel	Soccsksargen	town	6.1028	125.2920	80359
+Talipao	Zamboanga Peninsula	town	5.9751	121.1145	80255
+San Jose	Calabarzon	town	13.8785	121.1041	79868
+Carmen	Soccsksargen	town	7.2048	124.7953	79741
+Lambayong	Soccsksargen	town	6.7986	124.6346	79739
+Cabiao	Central Luzon	town	15.2513	120.8568	79007
+Pagbilao	Calabarzon	town	13.9716	121.6864	78700
+Bauang	Ilocos Region	town	16.5266	120.3293	78449
+Bamban	Central Luzon	town	15.2733	120.5673	78260
+Argao	Central Visayas	town	9.8814	123.6086	78187
+Kabacan	Soccsksargen	town	7.1083	124.8233	77945
+San Antonio	Central Luzon	town	15.3067	120.8500	77836
+Santa Catalina	Negros Island Region	town	9.3331	122.8631	77501
+Bustos	Central Luzon	town	14.9535	120.9188	77199
+Tumauini	Cagayan Valley	town	17.2740	121.8099	77153
+Talakag	Northern Mindanao	town	8.2324	124.6031	77027
+Balagtas	Central Luzon	town	14.8178	120.9064	77018
+Malapatan	Soccsksargen	town	5.9708	125.2883	76914
+Palo	Eastern Visayas	town	11.1594	124.9908	76213
+Infanta	Calabarzon	town	14.7465	121.6491	76186
+Bataraza	Mimaropa	town	8.6733	117.6287	75468
+Libon	Bicol Region	town	13.2989	123.4361	75172
+Pozorrubio	Ilocos Region	town	16.1100	120.5442	75143
+Pinamungajan	Central Visayas	town	10.2700	123.5840	75131
+Pototan	Western Visayas	town	10.9421	122.6358	75070
+Alicia	Cagayan Valley	town	16.7789	121.6992	74699
+Dalaguete	Central Visayas	town	9.7619	123.5334	74596
+Malvar	Calabarzon	town	14.0473	121.1576	74565
+Pilar	Bicol Region	town	12.9236	123.6754	74564
+San Francisco	Caraga	town	8.5050	125.9771	74542
+Virac	Bicol Region	town	13.5804	124.2312	73650
+Lambunao	Western Visayas	town	11.0553	122.4746	73640
+Tupi	Soccsksargen	town	6.3313	124.9512	73459
+Umingan	Ilocos Region	town	15.9272	120.8407	73252
+Mangatarem	Ilocos Region	town	15.7885	120.2939	73241
+Narra	Mimaropa	town	9.2685	118.4035	73212
+Jaen	Central Luzon	town	15.3371	120.9059	73184
+Tagoloan	Northern Mindanao	town	8.5387	124.7544	73150
+Calauag	Calabarzon	town	13.9583	122.2931	73139
+Cordova	Central Visayas	town	10.2522	123.9495	72915
+Bayombong	Cagayan Valley	town	16.4829	121.1505	72890
+Carles	Western Visayas	town	11.5736	123.1336	72637
+Binalbagan	Negros Island Region	town	10.1937	122.8588	72594
+Jose Abad Santos	Davao Region	town	5.9125	125.6446	72552
+Gumaca	Calabarzon	town	13.9222	122.0991	72454
+San Fernando	Central Visayas	town	10.1629	123.7074	72224
+Bongabong	Mimaropa	town	12.7480	121.4892	72073
+Alamada	Soccsksargen	town	7.3806	124.5559	71523
+Talibon	Central Visayas	town	10.1508	124.3268	71450
+Catanauan	Calabarzon	town	13.5930	122.3223	71073
+Pavia	Western Visayas	town	10.7748	122.5419	70388
+Mauban	Calabarzon	town	14.1901	121.7315	70135
+Indang	Calabarzon	town	14.1958	120.8785	70092
+Bay	Calabarzon	town	14.1810	121.2848	69802
+Roxas	Mimaropa	town	10.3196	119.3430	69729
+Manaoag	Ilocos Region	town	16.0436	120.4873	69497
+Santa Rosa	Central Luzon	town	15.4247	120.9380	69467
+Coron	Mimaropa	town	11.9986	120.2051	69439
+Bula	Bicol Region	town	13.4685	123.2778	69430
+Victoria	Central Luzon	town	15.5771	120.6812	69370
+Baras	Calabarzon	town	14.5218	121.2658	69300
+Solano	Cagayan Valley	town	16.5179	121.1807	69296
+Don Carlos	Northern Mindanao	town	7.6808	124.9955	69273
+Dumangas	Western Visayas	town	10.8216	122.7124	69108
+San Pascual	Calabarzon	town	13.7879	121.0210	69009
+La Paz	Central Luzon	town	15.4411	120.7289	68952
+Bacacay	Bicol Region	town	13.2926	123.7912	68906
+Lupon	Davao Region	town	6.8977	126.0118	68717
+Aparri	Cagayan Valley	town	18.3574	121.6375	68368
+Tuburan	Central Visayas	town	10.7285	123.8254	68167
+Miag-ao	Western Visayas	town	10.6411	122.2355	68115
+Miagao	Western Visayas	town	10.6411	122.2355	68115
+Limay	Central Luzon	town	14.5625	120.5950	68071
+Oas	Bicol Region	town	13.2570	123.5002	67960
+Maragusan	Davao Region	town	7.3176	126.1227	67759
+Lala	Northern Mindanao	town	7.9734	123.7477	67727
+Siasi	Zamboanga Peninsula	town	5.5452	120.8151	67705
+Tinambac	Bicol Region	town	13.8183	123.3253	67572
+San Mateo	Cagayan Valley	town	16.8812	121.5878	67433
+Bugallon	Ilocos Region	town	15.9541	120.2150	67348
+Pateros	Metro Manila	town	14.5448	121.0671	67319
+Pikit	Soccsksargen	town	7.0537	124.6746	67220
+Bagumbayan	Soccsksargen	town	6.5334	124.5638	67061
+Balingasag	Northern Mindanao	town	8.7429	124.7756	67059
+Cawayan	Bicol Region	town	11.9284	123.7692	67033
+Orani	Central Luzon	town	14.8012	120.5362	66909
+Camalig	Bicol Region	town	13.1816	123.6553	66904
+Bongabon	Central Luzon	town	15.6322	121.1459	66839
+Opol	Northern Mindanao	town	8.5213	124.5747	66836
+Roxas	Cagayan Valley	town	17.1219	121.6199	66593
+Brooke's Point	Mimaropa	town	8.7736	117.8390	66374
+Nagcarlan	Calabarzon	town	14.1332	121.4153	66351
+Tuao	Cagayan Valley	town	17.7341	121.4555	66147
+Esperanza	Soccsksargen	town	6.7226	124.5206	66095
+Hermosa	Central Luzon	town	14.8302	120.5086	65862
+San Simon	Central Luzon	town	14.9954	120.7792	65760
+San Remigio	Central Visayas	town	11.0835	123.9366	65744
+Enrique B. Magalona	Negros Island Region	town	10.8771	122.9814	65730
+Lutayan	Soccsksargen	town	6.5597	124.8581	65644
+Angat	Central Luzon	town	14.9278	121.0291	65617
+Isabela	Negros Island Region	town	10.2048	122.9893	65399
+San Leonardo	Central Luzon	town	15.3618	120.9580	65299
+San Jose de Buenavista	Western Visayas	town	10.7441	121.9410	65140
+Cuyapo	Central Luzon	town	15.7785	120.6641	65039
+Sipocot	Bicol Region	town	13.7666	122.9786	64855
+Castillejos	Central Luzon	town	14.9321	120.2005	64841
+Bansalan	Davao Region	town	6.7870	125.2107	64816
+Pililla	Calabarzon	town	14.4812	121.3076	64812
+Malay	Western Visayas	town	11.9001	121.9099	64723
+San Luis	Central Luzon	town	15.0387	120.7898	64674
+Hilongos	Eastern Visayas	town	10.3733	124.7488	64514
+Hinoba-an	Negros Island Region	town	9.6022	122.4671	64364
+Sibulan	Negros Island Region	town	9.3589	123.2853	64343
+Atimonan	Calabarzon	town	13.9989	121.9208	64260
+Rizal	Central Luzon	town	15.7088	121.1050	64087
+Teresa	Calabarzon	town	14.5589	121.2080	64072
+Janiuay	Western Visayas	town	10.9491	122.5020	63905
+Governor Generoso	Davao Region	town	6.6535	126.0720	63695
+Agoo	Ilocos Region	town	16.3224	120.3670	63692
+Aliaga	Central Luzon	town	15.5033	120.8455	63543
+Ilog	Negros Island Region	town	10.0242	122.7692	63444
+Goa	Bicol Region	town	13.6973	123.4885	63308
+Rosales	Ilocos Region	town	15.8924	120.6330	63081
+Asuncion	Davao Region	town	7.5383	125.7539	62929
+Kapatagan	Northern Mindanao	town	7.8959	123.7671	62853
+Matanao	Davao Region	town	6.7097	125.2170	62773
+Tigbauan	Western Visayas	town	10.6744	122.3761	62706
+Villasis	Ilocos Region	town	15.9016	120.5883	62333
+Patikul	Zamboanga Peninsula	town	6.0889	121.1055	62287
+Parang	Zamboanga Peninsula	town	5.9139	120.9070	62172
+Tulunan	Soccsksargen	town	6.8312	124.8750	61901
+San Mariano	Cagayan Valley	town	16.9836	122.0128	61876
+Lantapan	Northern Mindanao	town	7.9983	125.0229	61776
+Buenavista	Caraga	town	8.9745	125.4091	61614
+Baao	Bicol Region	town	13.4532	123.3664	61493
+San Francisco	Calabarzon	town	13.3469	122.5201	61473
+Taal	Calabarzon	town	13.8801	120.9239	61460
+Laoang	Eastern Visayas	town	12.5689	125.0153	61359
+Abuyog	Eastern Visayas	town	10.7468	125.0121	61216
+Obando	Central Luzon	town	14.7099	120.9365	61073
+Kiamba	Soccsksargen	town	5.9880	124.6241	61058
+Quezon	Mimaropa	town	9.2377	117.9964	60980
+Sultan Naga Dimaporo	Northern Mindanao	town	7.7949	123.7187	60904
+Alfonso	Calabarzon	town	14.1380	120.8554	60583
+New Corella	Davao Region	town	7.5871	125.8240	60454
+Calatagan	Calabarzon	town	13.8330	120.6326	60420
+Calinog	Western Visayas	town	11.1225	122.5380	60413
+Sibalom	Western Visayas	town	10.7889	122.0175	60306
+Santa Barbara	Western Visayas	town	10.8272	122.5315	60215
+Paracale	Bicol Region	town	14.2797	122.7873	60198
+Bambang	Cagayan Valley	town	16.3851	121.1055	60146
+Baganga	Davao Region	town	7.5747	126.5616	59796
+Itogon	Cordillera Administrative Region	town	16.3598	120.6772	59756
+Gattaran	Cagayan Valley	town	18.0603	121.6415	59704
+Kananga	Eastern Visayas	town	11.1847	124.5611	59696
+Jose Panganiban	Bicol Region	town	14.2903	122.6915	59639
+Medellin	Central Visayas	town	11.1284	123.9615	59605
+Maimbung	Zamboanga Peninsula	town	5.9328	121.0247	59597
+Gubat	Bicol Region	town	12.9176	124.1232	59534
+Maasim	Soccsksargen	town	5.8610	124.9967	59468
+San Francisco	Central Visayas	town	10.6459	124.3818	59236
+North Upi	Bangsamoro	town	7.0111	124.1565	59004
+Santa Maria	Davao Region	town	6.5509	125.4749	58886
+Hagonoy	Davao Region	town	6.6885	125.2972	58689
+Ibaan	Calabarzon	town	13.8185	121.1332	58673
+Cabatuan	Western Visayas	town	10.8799	122.4819	58442
+Balo-i	Northern Mindanao	town	8.1156	124.2220	58383
+Palompon	Eastern Visayas	town	11.0484	124.3826	58313
+Diffun	Cagayan Valley	town	16.5935	121.5024	58254
+Ragay	Bicol Region	town	13.8211	122.7876	58214
+Naval	Eastern Visayas	town	11.5618	124.3965	58187
+Santa Cruz	Central Luzon	town	15.7626	119.9100	58151
+Morong	Calabarzon	town	14.5151	121.2381	58118
+Masantol	Central Luzon	town	14.8929	120.7053	57990
+Santo Domingo	Central Luzon	town	15.5830	120.8775	57943
+Magsaysay	Davao Region	town	6.7517	125.1505	57936
+Carmen	Central Visayas	town	10.5873	124.0181	57897
+Castilla	Bicol Region	town	12.9539	123.8752	57827
+Dumanjug	Central Visayas	town	10.0584	123.4352	57823
+Libungan	Soccsksargen	town	7.2417	124.5175	57776
+Pila	Calabarzon	town	14.2347	121.3641	57776
+Botolan	Central Luzon	town	15.2890	120.0247	57707
+Basey	Eastern Visayas	town	11.2803	125.0691	57645
+Milagros	Bicol Region	town	12.2182	123.5093	57473
+Tanauan	Eastern Visayas	town	11.1112	125.0169	57455
+Ramon	Cagayan Valley	town	16.7815	121.5351	57412
+Buluan	Bangsamoro	town	6.7166	124.7866	57406
+Asingan	Ilocos Region	town	16.0038	120.6702	57355
+Alangalang	Eastern Visayas	town	11.2067	124.8466	57185
+Lian	Calabarzon	town	14.0370	120.6527	56788
+Irosin	Bicol Region	town	12.7038	124.0321	56662
+Pangantucan	Northern Mindanao	town	7.8298	124.8288	56580
+Urbiztondo	Ilocos Region	town	15.8224	120.3294	56349
+Uson	Bicol Region	town	12.2251	123.7846	56168
+Rizal	Mimaropa	town	9.0341	117.6426	56162
+San Fernando	Northern Mindanao	town	7.9171	125.3287	56138
+Orion	Central Luzon	town	14.6216	120.5772	56002
+Manapla	Negros Island Region	town	10.9591	123.1235	55882
+Compostela	Central Visayas	town	10.4538	124.0127	55874
+Placer	Bicol Region	town	11.8703	123.9182	55826
+Paombong	Central Luzon	town	14.8364	120.7875	55696
+Iba	Central Luzon	town	15.3265	119.9801	55581
+Lagonoy	Bicol Region	town	13.7354	123.5209	55465
+Rosario	Ilocos Region	town	16.2299	120.4877	55458
+Cabagan	Cagayan Valley	town	17.4265	121.7649	55445
+Asturias	Central Visayas	town	10.5677	123.7160	55397
+Tigaon	Bicol Region	town	13.6303	123.4965	55272
+Magpet	Soccsksargen	town	7.1028	125.1248	55255
+Santa Ana	Central Luzon	town	15.0947	120.7660	55178
+San Isidro	Central Luzon	town	15.3091	120.9068	55108
+Pontevedra	Negros Island Region	town	10.3751	122.8668	54941
+Esperanza	Caraga	town	8.6788	125.6468	54801
+Tagkawayan	Calabarzon	town	13.9656	122.5392	54709
+Carigara	Eastern Visayas	town	11.3017	124.6872	54656
+Sara	Western Visayas	town	11.2567	123.0144	54637
+Binalonan	Ilocos Region	town	16.0444	120.5918	54555
+Mansalay	Mimaropa	town	12.5205	121.4390	54533
+Jasaan	Northern Mindanao	town	8.6504	124.7547	54478
+Boac	Mimaropa	town	13.4479	121.8400	54365
+Buenavista	Western Visayas	town	10.6970	122.6480	54352
+San Manuel	Ilocos Region	town	16.0644	120.6682	54271
+Naguilian	Ilocos Region	town	16.5313	120.3941	54221
+Barotac Nuevo	Western Visayas	town	10.8940	122.7034	54146
+Titay	Zamboanga Peninsula	town	7.8692	122.5607	53994
+Dauis	Central Visayas	town	9.6252	123.8652	53864
+Impasugong	Northern Mindanao	town	8.3039	125.0009	53863
+Kitaotao	Northern Mindanao	town	7.6390	125.0090	53796
+Kiblawan	Davao Region	town	6.6206	125.2542	53757
+Pigcawayan	Soccsksargen	town	7.2786	124.4243	53593
+Alaminos	Calabarzon	town	14.0650	121.2464	53589
+Padre Garcia	Calabarzon	town	13.8799	121.2138	53526
+Sibonga	Central Visayas	town	10.0174	123.6205	53424
+Roxas	Mimaropa	town	12.5909	121.5170	53201
+Estancia	Western Visayas	town	11.4561	123.1511	53200
+Mulanay	Calabarzon	town	13.5218	122.4040	53123
+Tiwi	Bicol Region	town	13.4569	123.6797	53120
+Lucban	Calabarzon	town	14.1144	121.5548	53091
+Aurora	Zamboanga Peninsula	town	7.9486	123.5860	52995
+Guiuan	Eastern Visayas	town	11.0307	125.7237	52991
+Hamtic	Western Visayas	town	10.7004	121.9808	52685
+Burauen	Eastern Visayas	town	10.9749	124.8932	52511
+Ibajay	Western Visayas	town	11.8208	122.1618	52364
+Ajuy	Western Visayas	town	11.1713	123.0199	52268
+Bato	Bicol Region	town	13.3573	123.3677	52137
+Molave	Zamboanga Peninsula	town	8.0928	123.4849	52006
+Leon	Western Visayas	town	10.7806	122.3874	51990
+San Joaquin	Western Visayas	town	10.5868	122.1420	51892
+Minalabac	Bicol Region	town	13.5675	123.1814	51841
+Caramoan	Bicol Region	town	13.7681	123.8625	51728
+Santa Ignacia	Central Luzon	town	15.6162	120.4359	51626
+Santa Cruz	Mimaropa	town	13.4764	122.0279	51594
+Arakan	Soccsksargen	town	7.3529	125.1281	51584
+Trento	Caraga	town	8.0435	126.0633	51565
+El Nido	Mimaropa	town	11.1800	119.3905	51367
+Tapaz	Western Visayas	town	11.2620	122.5359	51313
+President Roxas	Soccsksargen	town	7.1578	125.0513	51245
+Amulung	Cagayan Valley	town	17.8363	121.7231	50903
+Peñablanca	Cagayan Valley	town	17.6249	121.7845	50856
+Mercedes	Bicol Region	town	14.1094	123.0093	50841
+Victoria	Mimaropa	town	13.1734	121.2788	50492
+Aringay	Ilocos Region	town	16.3947	120.3543	50380
+Wao	Bangsamoro	town	7.6382	124.7242	50366
+Cataingan	Bicol Region	town	11.9996	123.9978	50327
+Bani	Ilocos Region	town	16.1840	119.8619	50306
+Donsol	Bicol Region	town	12.9077	123.5986	50281
+New Bataan	Davao Region	town	7.5480	126.1372	50212
+Cardona	Calabarzon	town	14.4850	121.2311	50143
+Minalin	Central Luzon	town	14.9675	120.6831	50126
+Mabini	Calabarzon	town	13.7481	120.9408	49876
+Barobo	Caraga	town	8.5365	126.1207	49730
+Zaragoza	Central Luzon	town	15.4476	120.7935	49387
+Tuba	Cordillera Administrative Region	town	16.3924	120.5601	49268
+Carmen	Central Visayas	town	9.8243	124.1984	49191
+Malabang	Bangsamoro	town	7.5928	124.0686	49088
+Kalamansig	Soccsksargen	town	6.5546	124.0506	49059
+Vinzons	Bicol Region	town	14.1740	122.9076	49042
+Pasacao	Bicol Region	town	13.5102	123.0411	49035
+Dulag	Eastern Visayas	town	10.9532	125.0334	48992
+Claveria	Northern Mindanao	town	8.6119	124.8934	48906
+Barotac Viejo	Western Visayas	town	11.0435	122.8515	48614
+Tantangan	Soccsksargen	town	6.6191	124.7489	48570
+Inabanga	Central Visayas	town	10.0309	124.0656	48534
+San Narciso	Calabarzon	town	13.5656	122.5665	48461
+Lal-lo	Cagayan Valley	town	18.2001	121.6620	48404
+Bangued	Cordillera Administrative Region	town	17.5964	120.6179	48331
+Odiongan	Mimaropa	town	12.3998	121.9820	48133
+Panglima Sugala	Bangsamoro	town	5.0722	119.8842	48055
+Banisilan	Soccsksargen	town	7.5039	124.6945	48013
+Tubigon	Central Visayas	town	9.9515	123.9619	47886
+General Tinio	Central Luzon	town	15.3501	121.0498	47865
+Masinloc	Central Luzon	town	15.5386	119.9497	47719
+Sogod	Eastern Visayas	town	10.3846	124.9808	47552
+Sison	Ilocos Region	town	16.1727	120.5097	47518
+Dumingag	Zamboanga Peninsula	town	8.1545	123.3448	47485
+Malinao	Bicol Region	town	13.3975	123.7050	47395
+Sumisip	Bangsamoro	town	6.4193	122.0341	47345
+Tubod	Northern Mindanao	town	8.0487	123.7962	47165
+Albuera	Eastern Visayas	town	10.9167	124.6944	47151
+Ayungon	Negros Island Region	town	9.8584	123.1435	47102
+Siocon	Zamboanga Peninsula	town	7.7064	122.1359	46907
+Senator Ninoy Aquino	Soccsksargen	town	6.4596	124.3221	46882
+Kasibu	Cagayan Valley	town	16.3177	121.2941	46845
+Isabel	Eastern Visayas	town	10.9261	124.4344	46781
+Pio Duran	Bicol Region	town	13.0297	123.4431	46693
+Cordon	Cagayan Valley	town	16.6737	121.4663	46688
+Rosario	Caraga	town	8.3815	126.0018	46683
+Norala	Soccsksargen	town	6.5203	124.6603	46682
+Montevista	Davao Region	town	7.7030	125.9879	46581
+Tuy	Calabarzon	town	14.0195	120.7304	46519
+Mahayag	Zamboanga Peninsula	town	8.1295	123.4379	46516
+Tungawan	Zamboanga Peninsula	town	7.6012	122.4213	46497
+Talisay	Calabarzon	town	14.0937	121.0206	46477
+Pontevedra	Western Visayas	town	11.4818	122.8327	46428
+Pagalungan	Bangsamoro	town	7.0599	124.6992	46277
+Narvacan	Ilocos Region	town	17.4187	120.4754	46265
+Banaybanay	Davao Region	town	6.9669	126.0107	46231
+Noveleta	Calabarzon	town	14.4278	120.8808	46172
+Jones	Cagayan Valley	town	16.5613	121.7022	46160
+Dumarao	Western Visayas	town	11.2630	122.6878	46157
+Panay	Western Visayas	town	11.5552	122.7933	46114
+Angadanan	Cagayan Valley	town	16.7568	121.7481	45970
+Ocampo	Bicol Region	town	13.5582	123.3729	45934
+Lupao	Central Luzon	town	15.8770	120.8995	45917
+Maluso	Bangsamoro	town	6.5462	121.8706	45730
+Buguias	Cordillera Administrative Region	town	16.8003	120.8218	45703
+Don Marcelino	Davao Region	town	6.1979	125.6978	45681
+Cateel	Davao Region	town	7.7901	126.4538	45623
+Pagsanjan	Calabarzon	town	14.2729	121.4558	45602
+Dingle	Western Visayas	town	11.0001	122.6718	45335
+Pilar	Western Visayas	town	11.4861	122.9963	45287
+Tayug	Ilocos Region	town	16.0276	120.7444	45241
+Victoria	Calabarzon	town	14.2270	121.3281	45230
+Guinayangan	Calabarzon	town	13.8964	122.4522	45155
+Bunawan	Caraga	town	8.1788	125.9942	45151
+Gloria	Mimaropa	town	12.9688	121.4785	45073
+New Washington	Western Visayas	town	11.6509	122.4320	45007
+Aritao	Cagayan Valley	town	16.2969	121.0341	45000
+Toboso	Negros Island Region	town	10.7169	123.5136	44973
+Moises Padilla	Negros Island Region	town	10.2708	123.0734	44864
+Manjuyod	Negros Island Region	town	9.6789	123.1488	44799
+Laurel	Calabarzon	town	14.0505	120.9333	44791
+Katipunan	Zamboanga Peninsula	town	8.5125	123.2846	44661
+San Pascual	Bicol Region	town	13.1281	122.9776	44641
+Maitum	Soccsksargen	town	6.0610	124.4966	44595
+Mamburao	Mimaropa	town	13.2248	120.5959	44554
+Culasi	Western Visayas	town	11.4258	122.0561	44494
+Santo Tomas	Central Luzon	town	14.9888	120.7090	44376
+Kabasalan	Zamboanga Peninsula	town	7.7975	122.7619	44336
+General Mamerto Natividad	Central Luzon	town	15.6031	121.0508	44311
+Loon	Central Visayas	town	9.7998	123.7945	44224
+Amadeo	Calabarzon	town	14.1699	120.9218	44190
+Mabini	Davao Region	town	7.3084	125.8534	43971
+Libona	Northern Mindanao	town	8.3335	124.7484	43969
+Labason	Zamboanga Peninsula	town	8.0651	122.5249	43934
+Nueva Valencia	Western Visayas	town	10.5264	122.5400	43822
+Jaro	Eastern Visayas	town	11.1895	124.7832	43758
+Badian	Central Visayas	town	9.8701	123.3990	43735
+Kalilangan	Northern Mindanao	town	7.7465	124.7476	43711
+Veruela	Caraga	town	8.0694	125.9553	43706
+Roseller Lim	Zamboanga Peninsula	town	7.6564	122.4631	43646
+Alcala	Ilocos Region	town	15.8443	120.5214	43402
+South Upi	Bangsamoro	town	6.8549	124.1440	43197
+Concepcion	Western Visayas	town	11.2147	123.1087	43159
+Santa Rita	Central Luzon	town	15.0001	120.6173	42915
+Caluya	Western Visayas	town	11.9311	121.5477	42895
+Daram	Eastern Visayas	town	11.6350	124.7958	42879
+Dolores	Eastern Visayas	town	12.0374	125.4831	42866
+Villaba	Eastern Visayas	town	11.2133	124.3914	42859
+Anda	Ilocos Region	town	16.2896	119.9496	42688
+Bansud	Mimaropa	town	12.8641	121.4555	42671
+Balabac	Mimaropa	town	7.9865	117.0647	42662
+Siniloan	Calabarzon	town	14.4215	121.4444	42533
+Loreto	Caraga	town	8.1859	125.8533	42501
+Tukuran	Zamboanga Peninsula	town	7.8540	123.5793	42429
+Santa Rita	Eastern Visayas	town	11.4495	124.9416	42397
+Datu Montawal	Bangsamoro	town	7.0770	124.7487	42181
+Bacnotan	Ilocos Region	town	16.7203	120.3526	42078
+Lasam	Cagayan Valley	town	18.0650	121.6012	42042
+Madridejos	Central Visayas	town	11.2962	123.7329	42039
+Gonzaga	Cagayan Valley	town	18.2612	121.9966	41994
+Maragondon	Calabarzon	town	14.2741	120.7349	41977
+Nasipit	Caraga	town	8.9884	125.3408	41957
+Kibawe	Northern Mindanao	town	7.5687	124.9857	41897
+Maddela	Cagayan Valley	town	16.3403	121.6831	41867
+Pilar	Central Luzon	town	14.6669	120.5528	41823
+Labangan	Zamboanga Peninsula	town	7.8633	123.5153	41790
+Mambajao	Northern Mindanao	town	9.2457	124.7269	41782
+Panglao	Central Visayas	town	9.5792	123.7453	41760
+Socorro	Mimaropa	town	13.0552	121.4069	41585
+Alcala	Cagayan Valley	town	17.9024	121.6541	41468
+Aguilar	Ilocos Region	town	15.8890	120.2384	41463
+Tabogon	Central Visayas	town	10.9399	124.0277	41432
+President Quirino	Soccsksargen	town	6.7003	124.7381	41408
+Mandaon	Bicol Region	town	12.2266	123.2849	41262
+Lobo	Calabarzon	town	13.6475	121.2102	41251
+Bacong	Negros Island Region	town	9.2452	123.2951	41207
+San Jose	Central Luzon	town	15.4776	120.4640	41182
+Carranglan	Central Luzon	town	15.9607	121.0639	41131
+Matnog	Bicol Region	town	12.5855	124.0848	41101
+La Libertad	Negros Island Region	town	10.0259	123.2348	41089
+Mawab	Davao Region	town	7.5076	125.9207	41050
+Tampakan	Soccsksargen	town	6.4438	124.9269	41018
+Basud	Bicol Region	town	14.0690	122.9628	41017
+Old Panamao	Zamboanga Peninsula	town	5.9819	121.2141	40998
+Magsaysay	Mimaropa	town	12.3120	121.1473	40987
+San Jacinto	Ilocos Region	town	16.0735	120.4371	40848
+Santa Elena	Bicol Region	town	14.1799	122.3923	40786
+Vallehermoso	Negros Island Region	town	10.3354	123.3267	40779
+Maria Aurora	Central Luzon	town	15.7983	121.4723	40734
+Claveria	Bicol Region	town	12.9035	123.2457	40733
+Mambusao	Western Visayas	town	11.4302	122.5971	40690
+Agoncillo	Calabarzon	town	13.9345	120.9286	40662
+Jordan	Western Visayas	town	10.5960	122.5878	40647
+San Jose	Bicol Region	town	13.6982	123.5181	40623
+Quezon	Central Luzon	town	15.5536	120.8102	40592
+Siay	Zamboanga Peninsula	town	7.7097	122.8672	40585
+Valladolid	Negros Island Region	town	10.4615	122.8234	40487
+Polanco	Zamboanga Peninsula	town	8.5311	123.3630	40485
+Leyte	Eastern Visayas	town	11.3705	124.4867	40397
+Balaoan	Ilocos Region	town	16.8222	120.4029	40339
+Rizal	Mimaropa	town	12.4590	120.9642	40319
+Banga	Western Visayas	town	11.6391	122.3329	40318
+Bindoy	Negros Island Region	town	9.7573	123.1392	40308
+Panit-an	Western Visayas	town	11.4632	122.7688	40289
+Panitan	Western Visayas	town	11.4632	122.7688	40289
+Malalag	Davao Region	town	6.5919	125.4009	40280
+Cabatuan	Cagayan Valley	town	16.9533	121.6689	40223
+Dingras	Ilocos Region	town	18.1031	120.6975	40176
+Taysan	Calabarzon	town	13.7977	121.1890	40146
+San Nicolas	Ilocos Region	town	16.0694	120.7619	40144
+Sulop	Davao Region	town	6.5967	125.3450	40134
+Santa Cruz	Mimaropa	town	13.0740	120.7218	40010
+Liliw	Calabarzon	town	14.1303	121.4358	39976
+Abucay	Central Luzon	town	14.7213	120.5349	39880
+Santa Cruz	Ilocos Region	town	17.0843	120.4504	39868
+Hinatuan	Caraga	town	8.3656	126.3358	39842
+Liloy	Zamboanga Peninsula	town	8.1216	122.6737	39812
+Pamplona	Negros Island Region	town	9.4733	123.1211	39805
+Santo Niño	Soccsksargen	town	6.4286	124.6803	39796
+Llanera	Central Luzon	town	15.6625	121.0220	39701
+Buldon	Bangsamoro	town	7.5144	124.3711	39684
+Talacogon	Caraga	town	8.4487	125.7862	39678
+Caraga	Davao Region	town	7.3282	126.5653	39630
+Baler	Central Luzon	town	15.7591	121.5627	39562
+Kalingalan Caluang	Zamboanga Peninsula	town	5.8890	121.3094	39549
+Bacolor	Central Luzon	town	14.9966	120.6514	39460
+Alicia	Zamboanga Peninsula	town	7.5068	122.9407	39456
+Sogod	Central Visayas	town	10.7472	124.0045	39447
+Villanueva	Northern Mindanao	town	8.5837	124.7698	39378
+San Miguel	Caraga	town	8.9321	126.0386	39340
+Tagudin	Ilocos Region	town	16.9346	120.4450	39277
+Manay	Davao Region	town	7.2109	126.5399	39271
+President Manuel A. Roxas	Zamboanga Peninsula	town	8.5205	123.2312	39198
+Bagabag	Cagayan Valley	town	16.6055	121.2533	39138
+San Nicolas	Ilocos Region	town	18.1734	120.5944	39116
+Bulalacao	Mimaropa	town	12.3262	121.3437	39107
+Santo Tomas	Ilocos Region	town	16.2823	120.3867	39092
+Sual	Ilocos Region	town	16.0654	120.0962	39091
+Romblon	Mimaropa	town	12.5771	122.2694	39004
+Cabugao	Ilocos Region	town	17.7915	120.4566	38981
+Plaridel	Northern Mindanao	town	8.6198	123.7114	38900
+Tagbina	Caraga	town	8.4574	126.1591	38833
+Mobo	Bicol Region	town	12.3366	123.6581	38813
+San Dionisio	Western Visayas	town	11.2712	123.0949	38775
+Aborlan	Mimaropa	town	9.4371	118.5484	38736
+Valencia	Negros Island Region	town	9.2818	123.2447	38733
+Mondragon	Eastern Visayas	town	12.5161	124.7526	38726
+Real	Calabarzon	town	14.6645	121.6044	38678
+Margosatubig	Zamboanga Peninsula	town	7.5756	123.1659	38660
+Mankayan	Cordillera Administrative Region	town	16.8571	120.7931	38647
+Naga	Zamboanga Peninsula	town	7.7953	122.6942	38547
+Bato	Eastern Visayas	town	10.3279	124.7893	38505
+Olutanga	Zamboanga Peninsula	town	7.3107	122.8451	38438
+Buug	Zamboanga Peninsula	town	7.7309	123.0599	38425
+Ma-ayon	Western Visayas	town	11.3871	122.7812	38416
+Alimodian	Western Visayas	town	10.8167	122.4317	38408
+Borbon	Central Visayas	town	10.8379	124.0306	38187
+Tayasan	Negros Island Region	town	9.9226	123.1715	38159
+Balud	Bicol Region	town	12.0384	123.1934	38124
+Mapandan	Ilocos Region	town	16.0269	120.4537	38058
+Bangar	Ilocos Region	town	16.8933	120.4234	38041
+Aleosan	Soccsksargen	town	7.1586	124.5759	38023
+Las Navas	Eastern Visayas	town	12.3382	125.0310	37947
+Basista	Ilocos Region	town	15.8531	120.4031	37840
+Malilipot	Bicol Region	town	13.3190	123.7393	37785
+Clarin	Northern Mindanao	town	8.1999	123.8616	37548
+San Antonio	Central Luzon	town	14.9488	120.0889	37450
+San Narciso	Central Luzon	town	15.0155	120.0794	37450
+Sofronio Española	Mimaropa	town	8.9636	118.0004	37416
+Mabuhay	Zamboanga Peninsula	town	7.4171	122.8364	37390
+Sitangkai	Bangsamoro	town	4.6625	119.3939	37319
+Luna	Ilocos Region	town	16.8529	120.3776	37318
+Baco	Mimaropa	town	13.3581	121.0963	37215
+Aurora	Cagayan Valley	town	16.9909	121.6358	37191
+San Juan	Ilocos Region	town	16.6699	120.3385	37188
+Patnongon	Western Visayas	town	10.9144	121.9953	37176
+Baungon	Northern Mindanao	town	8.3126	124.6872	37111
+Salay	Northern Mindanao	town	8.8589	124.7868	37098
+Languyan	Bangsamoro	town	5.2676	120.0788	37096
+Bantay	Ilocos Region	town	17.5811	120.3895	37088
+Magallanes	Bicol Region	town	12.8285	123.8344	37038
+Moalboal	Central Visayas	town	9.9372	123.3922	36930
+Maasin	Western Visayas	town	10.8908	122.4333	36922
+Basilisa	Caraga	town	9.9982	125.5098	36880
+San Andres	Bicol Region	town	13.5989	124.0970	36779
+Jamindan	Western Visayas	town	11.4089	122.5106	36677
+Puerto Galera	Mimaropa	town	13.5017	120.9543	36606
+Oras	Eastern Visayas	town	12.1410	125.4408	36540
+Mendez	Calabarzon	town	14.1301	120.9051	36518
+Enrile	Cagayan Valley	town	17.5618	121.7007	36481
+Cuenca	Calabarzon	town	13.9007	121.0501	36453
+Malidegao	Bangsamoro	town	7.0607	124.6774	36438
+Nabas	Western Visayas	town	11.8287	122.0924	36435
+Pamplona	Bicol Region	town	13.5922	123.0827	36390
+Dinas	Zamboanga Peninsula	town	7.6159	123.3391	36291
+Dagami	Eastern Visayas	town	11.0654	124.9032	36178
+San Luis	Calabarzon	town	13.8549	120.9162	36172
+Tambulig	Zamboanga Peninsula	town	8.0693	123.5363	36160
+Lumba-Bayabao	Bangsamoro	town	7.8634	124.3705	36151
+Rapu-Rapu	Bicol Region	town	13.1857	124.1268	36151
+Barira	Bangsamoro	town	7.4706	124.3557	36143
+Braulio E. Dujali	Davao Region	town	7.4487	125.6896	36092
+Gutalac	Zamboanga Peninsula	town	7.9810	122.4053	36090
+Sibuco	Zamboanga Peninsula	town	7.2925	122.0667	36049
+Matanog	Bangsamoro	town	7.4668	124.2586	36034
+San Isidro	Davao Region	town	6.8345	126.0872	35984
+Allacapan	Cagayan Valley	town	18.2259	121.5560	35946
+San Antonio	Calabarzon	town	13.8962	121.2931	35891
+Jagna	Central Visayas	town	9.6502	124.3661	35832
+San Andres	Calabarzon	town	13.3231	122.6759	35780
+Bautista	Ilocos Region	town	15.8104	120.4761	35728
+Manukan	Zamboanga Peninsula	town	8.5162	123.0919	35669
+Laur	Central Luzon	town	15.5797	121.1865	35656
+Medina	Northern Mindanao	town	8.9116	125.0246	35612
+Dupax del Norte	Cagayan Valley	town	16.3073	121.1017	35509
+Gabaldon	Central Luzon	town	15.4509	121.3383	35383
+Abulug	Cagayan Valley	town	18.4435	121.4573	35347
+Tago	Caraga	town	9.0195	126.2332	35329
+Gasan	Mimaropa	town	13.3242	121.8467	35315
+Samal	Central Luzon	town	14.7694	120.5422	35298
+San Fernando	Bicol Region	town	13.5644	123.1443	35258
+San Luis	Caraga	town	8.4988	125.7374	35196
+Trinidad	Central Visayas	town	10.0792	124.3430	35119
+Balasan	Western Visayas	town	11.4720	123.0887	35064
+Vintar	Ilocos Region	town	18.2304	120.6490	35051
+Pinukpuk	Cordillera Administrative Region	town	17.5737	121.3650	35033
+Santo Domingo	Bicol Region	town	13.2377	123.7781	34967
+Siayan	Zamboanga Peninsula	town	8.2514	123.1143	34966
+Payao	Zamboanga Peninsula	town	7.5873	122.8018	34952
+Palauig	Central Luzon	town	15.4336	119.9108	34947
+Jalajala	Calabarzon	town	14.3536	121.3238	34901
+Alfonso Lista	Cordillera Administrative Region	town	16.9204	121.4889	34810
+San Manuel	Cagayan Valley	town	17.0269	121.6308	34740
+Leganes	Western Visayas	town	10.7855	122.5888	34725
+Cabarroguis	Cagayan Valley	town	16.5096	121.5276	34720
+Pola	Mimaropa	town	13.1435	121.4416	34701
+Magsaysay	Northern Mindanao	town	9.0193	125.1805	34605
+Santa Ana	Cagayan Valley	town	18.4572	122.1422	34595
+Ballesteros	Cagayan Valley	town	18.4093	121.5146	34562
+Sagñay	Bicol Region	town	13.6045	123.5216	34546
+Naguilian	Cagayan Valley	town	17.0231	121.8356	34520
+Bayog	Zamboanga Peninsula	town	7.8498	123.0430	34519
+Barugo	Eastern Visayas	town	11.3247	124.7349	34497
+Santa Fe	Central Visayas	town	11.1538	123.8069	34471
+Aloguinsan	Central Visayas	town	10.2225	123.5485	34466
+Gandara	Eastern Visayas	town	12.0133	124.8114	34434
+Pandan	Western Visayas	town	11.7199	122.0946	34333
+Tandubas	Bangsamoro	town	5.1350	120.3460	34316
+Palapag	Eastern Visayas	town	12.5456	125.1150	34286
+Simunul	Bangsamoro	town	4.8980	119.8218	34245
+Sibutu	Bangsamoro	town	4.8408	119.4590	34243
+Dueñas	Western Visayas	town	11.0652	122.6183	34242
+General Nakar	Calabarzon	town	14.7637	121.6353	34225
+Canaman	Bicol Region	town	13.6476	123.1706	34210
+Talayan	Bangsamoro	town	6.9842	124.3560	34156
+Guindulman	Central Visayas	town	9.7619	124.4879	34104
+Santa Maria	Calabarzon	town	14.4700	121.4230	34102
+Cabanglasan	Northern Mindanao	town	8.0773	125.2988	33997
+Shariff Aguak	Bangsamoro	town	6.8610	124.4445	33982
+Sibagat	Caraga	town	8.8195	125.6931	33957
+San Enrique	Western Visayas	town	11.0724	122.6559	33911
+Initao	Northern Mindanao	town	8.4975	124.3056	33902
+Lianga	Caraga	town	8.6330	126.0935	33869
+Tabango	Eastern Visayas	town	11.3062	124.3716	33868
+Guimbal	Western Visayas	town	10.6615	122.3229	33820
+Tobias Fornier	Western Visayas	town	10.5163	121.9451	33816
+Kadingilan	Northern Mindanao	town	7.6002	124.9098	33778
+Catmon	Central Visayas	town	10.7238	124.0138	33745
+Capoocan	Eastern Visayas	town	11.2932	124.6427	33721
+Midsalip	Zamboanga Peninsula	town	8.0308	123.3172	33711
+Datu Paglas	Bangsamoro	town	6.7466	124.8700	33682
+Milaor	Bicol Region	town	13.5980	123.1779	33680
+San Marcelino	Central Luzon	town	14.9738	120.1563	33665
+Bugasong	Western Visayas	town	11.0441	122.0647	33642
+Sapa-Sapa	Bangsamoro	town	5.0902	120.2733	33580
+Columbio	Soccsksargen	town	6.6851	124.9614	33527
+Getafe	Central Visayas	town	10.1497	124.1535	33422
+Malangas	Zamboanga Peninsula	town	7.6321	123.0304	33380
+Calape	Central Visayas	town	9.8905	123.8719	33079
+Pambujan	Eastern Visayas	town	12.5640	124.9282	33062
+Santa Maria	Ilocos Region	town	15.9810	120.7004	33038
+Claveria	Cagayan Valley	town	18.6052	121.0806	32997
+Marantao	Bangsamoro	town	7.9483	124.2316	32974
+Munai	Northern Mindanao	town	8.0788	124.0524	32973
+San Quintin	Ilocos Region	town	15.9843	120.8132	32945
+Dumalinao	Zamboanga Peninsula	town	7.8173	123.3626	32928
+Casiguran	Bicol Region	town	12.8720	124.0067	32842
+Lemery	Calabarzon	town	13.8835	120.9138	32836
+Badoc	Ilocos Region	town	17.9270	120.4751	32832
+Lumban	Calabarzon	town	14.2975	121.4590	32793
+Claver	Caraga	town	9.5730	125.7327	32773
+Bacarra	Ilocos Region	town	18.2515	120.6102	32734
+Mayantoc	Central Luzon	town	15.6193	120.3780	32597
+Matalom	Eastern Visayas	town	10.2821	124.7859	32586
+Diplahan	Zamboanga Peninsula	town	7.6915	122.9851	32585
+Mogpog	Mimaropa	town	13.4736	121.8608	32577
+Balindong	Bangsamoro	town	7.9163	124.2055	32573
+Banate	Western Visayas	town	11.0013	122.8186	32532
+Dolores	Calabarzon	town	14.0170	121.4016	32514
+Mallig	Cagayan Valley	town	17.2112	121.6109	32509
+Dao	Western Visayas	town	11.3940	122.6852	32496
+Buguey	Cagayan Valley	town	18.2882	121.8321	32351
+Bonifacio	Northern Mindanao	town	8.0523	123.6139	32345
+Juban	Bicol Region	town	12.8479	123.9891	32320
+Jimalalud	Negros Island Region	town	9.9791	123.2004	32256
+Capalonga	Bicol Region	town	14.3310	122.4925	32215
+Salug	Zamboanga Peninsula	town	8.1074	122.7577	32204
+Catubig	Eastern Visayas	town	12.4079	125.0544	32174
+Lupi	Bicol Region	town	13.7905	122.9107	32167
+Luuk	Zamboanga Peninsula	town	5.9680	121.3135	32162
+Sasmuan	Central Luzon	town	14.9362	120.6226	32081
+Batan	Western Visayas	town	11.5869	122.4962	32032
+Igbaras	Western Visayas	town	10.7167	122.2651	32004
+Magsingal	Ilocos Region	town	17.6849	120.4248	31970
+Pulupandan	Negros Island Region	town	10.5192	122.8034	31942
+San Remigio	Western Visayas	town	10.8315	122.0887	31935
+Numancia	Western Visayas	town	11.7044	122.3289	31934
+Mataasnakahoy	Calabarzon	town	13.9580	121.1139	31912
+Abra de Ilog	Mimaropa	town	13.4445	120.7288	31910
+Polillo	Calabarzon	town	14.7145	121.9381	31908
+Salvador	Northern Mindanao	town	7.9032	123.8408	31845
+Pantabangan	Central Luzon	town	15.8074	121.1442	31763
+Calubian	Eastern Visayas	town	11.4467	124.4287	31646
+Aglipay	Cagayan Valley	town	16.4908	121.5858	31596
+Merida	Eastern Visayas	town	10.9081	124.5383	31574
+Laoac	Ilocos Region	town	16.0481	120.5471	31497
+Cantilan	Caraga	town	9.3358	125.9770	31492
+Lingig	Caraga	town	8.0383	126.4123	31485
+Bauko	Cordillera Administrative Region	town	16.9816	120.8583	31470
+Iguig	Cagayan Valley	town	17.7502	121.7354	31342
+Dimataling	Zamboanga Peninsula	town	7.5285	123.3648	31340
+Ivisan	Western Visayas	town	11.5217	122.6908	31278
+General Salipada K. Pendatun	Bangsamoro	town	6.8268	124.7540	31263
+San Vicente	Mimaropa	town	10.5270	119.2563	31232
+Sirawai	Zamboanga Peninsula	town	7.5852	122.1405	31163
+Balungao	Ilocos Region	town	15.8977	120.6718	31106
+Calintaan	Mimaropa	town	12.5714	120.9410	31088
+Datu Saudi Ampatuan	Bangsamoro	town	6.9261	124.4145	31060
+Lantawan	Bangsamoro	town	6.6387	121.8403	31040
+La Paz	Caraga	town	8.2795	125.8067	30969
+Delfin Albano	Cagayan Valley	town	17.3046	121.7789	30860
+Lemery	Western Visayas	town	11.2258	122.9274	30851
+Gamu	Cagayan Valley	town	17.0473	121.8334	30850
+San Isidro	Eastern Visayas	town	11.4058	124.3505	30722
+Benito Soliven	Cagayan Valley	town	16.9865	121.9578	30682
+Balatan	Bicol Region	town	13.3169	123.2403	30669
+Tugunan	Bangsamoro	town	7.0452	124.6164	30651
+Pangutaran	Zamboanga Peninsula	town	6.3041	120.5718	30613
+San Roque	Eastern Visayas	town	12.5397	124.8749	30580
+Paranas	Eastern Visayas	town	11.7716	125.0226	30557
+Pasuquin	Ilocos Region	town	18.3335	120.6185	30521
+San Jacinto	Bicol Region	town	12.5677	123.7337	30372
+Al Barka	Bangsamoro	town	6.4911	122.1419	30318
+Al-Barka	Bangsamoro	town	6.4911	122.1419	30318
+Damulog	Northern Mindanao	town	7.4849	124.9425	30302
+San Lorenzo	Western Visayas	town	10.5879	122.7018	30266
+Candelaria	Central Luzon	town	15.6271	119.9301	30263
+Sergio Osmeña	Zamboanga Peninsula	town	8.2957	123.5082	30220
+Sergio Osmeña Sr.	Zamboanga Peninsula	town	8.2957	123.5082	30220
+Paracelis	Cordillera Administrative Region	town	17.1804	121.4033	30143
+Sigma	Western Visayas	town	11.4218	122.6658	30134
+Candijay	Central Visayas	town	9.8178	124.4962	30119
+Datu Abdullah Sangki	Bangsamoro	town	6.7667	124.4817	30117
+Santa Maria	Ilocos Region	town	17.3675	120.4818	30076
+Caramoran	Bicol Region	town	13.9838	124.1339	30056
+Buenavista	Calabarzon	town	13.7377	122.4674	30047
+Mapun	Bangsamoro	town	6.9753	118.5139	30038
+Dauin	Negros Island Region	town	9.1897	123.2658	30018
+Hinunangan	Eastern Visayas	town	10.3940	125.2002	29976
+Morong	Central Luzon	town	14.6780	120.2653	29901
+Padada	Davao Region	town	6.6389	125.3419	29888
+Peñaranda	Central Luzon	town	15.3526	120.9999	29882
+Ligawasan	Bangsamoro	town	6.9941	124.7040	29784
+Dipaculao	Central Luzon	town	15.8484	121.5368	29736
+Alubijid	Northern Mindanao	town	8.5705	124.4712	29724
+Buenavista	Central Visayas	town	10.0809	124.1117	29711
+President Roxas	Western Visayas	town	11.4299	122.9250	29676
+South Ubian	Bangsamoro	town	5.1874	120.4955	29583
+Zamboanguita	Negros Island Region	town	9.1005	123.1994	29569
+Kumalarang	Zamboanga Peninsula	town	7.7479	123.1439	29479
+Dumalag	Western Visayas	town	11.3042	122.6215	29466
+Lavezares	Eastern Visayas	town	12.5343	124.3305	29390
+Santo Domingo	Ilocos Region	town	17.6390	120.4098	29372
+Oslob	Central Visayas	town	9.5204	123.4335	29264
+Masiu	Bangsamoro	town	7.8184	124.3308	29176
+Dasol	Ilocos Region	town	15.9902	119.8811	29110
+Santo Niño	Cagayan Valley	town	17.8839	121.5692	29066
+Dapa	Caraga	town	9.7577	126.0529	29006
+Ampatuan	Bangsamoro	town	6.8322	124.4571	28941
+Tudela	Northern Mindanao	town	8.2412	123.8469	28932
+Balete	Western Visayas	town	11.5556	122.3800	28920
+Siquijor	Negros Island Region	town	9.2156	123.5138	28915
+Tabuelan	Central Visayas	town	10.8229	123.8723	28907
+Bontoc	Eastern Visayas	town	10.3544	124.9706	28905
+Jose Dalman	Zamboanga Peninsula	town	8.4413	123.0229	28881
+Babatngon	Eastern Visayas	town	11.4232	124.8448	28823
+Panglima Estino	Zamboanga Peninsula	town	5.9579	121.1963	28817
+Tubao	Ilocos Region	town	16.3470	120.4126	28729
+Tibiao	Western Visayas	town	11.2886	122.0342	28703
+Mabini	Central Visayas	town	9.8650	124.5231	28701
+Pilar	Central Visayas	town	9.8366	124.3337	28693
+Anilao	Western Visayas	town	10.9789	122.7512	28684
+Talaingod	Davao Region	town	7.6326	125.5751	28665
+Doña Remedios Trinidad	Central Luzon	town	14.9706	121.0648	28656
+Kapalawan	Bangsamoro	town	7.2421	124.7911	28643
+Torrijos	Mimaropa	town	13.3204	122.0860	28535
+Basay	Negros Island Region	town	9.4079	122.6405	28531
+Manticao	Northern Mindanao	town	8.4033	124.2888	28422
+Las Nieves	Caraga	town	8.7360	125.6015	28414
+Saint Bernard	Eastern Visayas	town	10.2795	125.1395	28414
+Valencia	Central Visayas	town	9.6082	124.2079	28392
+Moncada	Central Luzon	town	15.7337	120.5727	28387
+San Manuel	Central Luzon	town	15.7992	120.6073	28387
+Datu Piang	Bangsamoro	town	7.0288	124.4995	28380
+Quezon	Cagayan Valley	town	17.3119	121.6054	28376
+Conner	Cordillera Administrative Region	town	17.7961	121.3225	28360
+Licab	Central Luzon	town	15.5403	120.7634	28254
+Datu Blah T. Sinsuat	Bangsamoro	town	7.0679	124.0190	28243
+Libacao	Western Visayas	town	11.4807	122.3024	28241
+Nabalawag	Bangsamoro	town	7.1033	124.4923	28239
+Don Salvador Benedicto	Negros Island Region	town	10.5771	123.2204	28231
+Villareal	Eastern Visayas	town	11.5675	124.9282	28230
+Datu Anggal Midtimbang	Bangsamoro	town	6.9932	124.3415	28224
+Reina Mercedes	Cagayan Valley	town	16.9851	121.8279	28222
+Macalelon	Calabarzon	town	13.7464	122.1381	28188
+Magdalena	Calabarzon	town	14.1996	121.4293	28131
+Agno	Ilocos Region	town	16.1157	119.7990	28052
+Alitagtag	Calabarzon	town	13.8649	121.0060	28033
+Talusan	Zamboanga Peninsula	town	7.4266	122.8088	27873
+Pantao Ragat	Northern Mindanao	town	8.0611	124.1846	27866
+Kayapa	Cagayan Valley	town	16.3581	120.8871	27865
+Mahaplag	Eastern Visayas	town	10.6052	124.9647	27865
+Rajah Buayan	Bangsamoro	town	6.9077	124.5514	27832
+Mamasapano	Bangsamoro	town	6.8927	124.5009	27807
+Majayjay	Calabarzon	town	14.1456	121.4725	27792
+Lapuyan	Zamboanga Peninsula	town	7.6366	123.1981	27737
+San Miguel	Western Visayas	town	10.7814	122.4651	27686
+Sumilao	Northern Mindanao	town	8.3273	124.9780	27660
+Jimenez	Northern Mindanao	town	8.3344	123.8400	27654
+Leon B. Postigo	Zamboanga Peninsula	town	8.1503	122.9243	27639
+Aloran	Northern Mindanao	town	8.4164	123.8211	27625
+Sawata	Davao Region	town	7.7477	125.7263	27552
+Cuartero	Western Visayas	town	11.3412	122.6694	27408
+San Luis	Central Luzon	town	15.7191	121.5179	27352
+Tarragona	Davao Region	town	7.0498	126.4490	27349
+San Isidro	Cagayan Valley	town	16.7342	121.6345	27326
+Ramon Magsaysay	Zamboanga Peninsula	town	8.0055	123.4868	27280
+Makato	Western Visayas	town	11.7116	122.2925	27262
+Placer	Caraga	town	9.6567	125.6023	27094
+Pitogo	Zamboanga Peninsula	town	7.4532	123.3127	27057
+Poona Piagapo	Northern Mindanao	town	8.1329	124.1178	27018
+Garchitorena	Bicol Region	town	13.8818	123.6977	27010
+Badiangan	Western Visayas	town	10.9863	122.5367	27005
+Kolambugan	Northern Mindanao	town	8.1113	123.8966	27005
+Busuanga	Mimaropa	town	12.1318	119.9371	26974
+Antipas	Soccsksargen	town	7.2501	125.0560	26946
+Bagac	Central Luzon	town	14.5968	120.3923	26936
+Hadji Muhtamad	Bangsamoro	town	6.6622	121.5863	26867
+Balabagan	Bangsamoro	town	7.5093	124.1278	26819
+Labrador	Ilocos Region	town	16.0255	120.1462	26811
+Mainit	Caraga	town	9.5378	125.5226	26741
+Burgos	Cagayan Valley	town	17.0678	121.6936	26729
+Santa Josefa	Caraga	town	7.9845	126.0288	26729
+San Juan	Ilocos Region	town	17.7447	120.4583	26709
+Datu Hoffer Ampatuan	Bangsamoro	town	6.8581	124.4250	26660
+Javier	Eastern Visayas	town	10.7929	124.9363	26658
+San Isidro	Eastern Visayas	town	12.3854	124.3306	26650
+Monreal	Bicol Region	town	12.6441	123.6638	26614
+Macrohon	Eastern Visayas	town	10.0766	124.9400	26580
+Nagtipunan	Cagayan Valley	town	16.2178	121.6053	26541
+Lamut	Cordillera Administrative Region	town	16.6515	121.2187	26520
+General Luna	Calabarzon	town	13.6883	122.1711	26494
+San Pablo	Cagayan Valley	town	17.4485	121.7944	26462
+Del Gallego	Bicol Region	town	13.9226	122.5938	26403
+San Jose	Caraga	town	10.0084	125.5695	26375
+Pandag	Bangsamoro	town	6.7412	124.7837	26356
+Santa Margarita	Eastern Visayas	town	12.0380	124.6578	26348
+Sarrat	Ilocos Region	town	18.1568	120.6448	26294
+Sanchez Mira	Cagayan Valley	town	18.5604	121.2342	26292
+Bien Unido	Central Visayas	town	10.1359	124.3796	26278
+Kauswagan	Northern Mindanao	town	8.1887	124.0864	26278
+Northern Kabuntalan	Bangsamoro	town	7.1928	124.4538	26277
+Solsona	Ilocos Region	town	18.0927	120.7726	26249
+Infanta	Ilocos Region	town	15.8251	119.9057	26242
+Poro	Central Visayas	town	10.6288	124.4073	26232
+Palanas	Bicol Region	town	12.1460	123.9222	26222
+Mangudadatu	Bangsamoro	town	6.6468	124.7860	26203
+Santa Lucia	Ilocos Region	town	17.1159	120.4484	26200
+Dimasalang	Bicol Region	town	12.1931	123.8586	26192
+Manito	Bicol Region	town	13.1243	123.8678	26162
+Baleno	Bicol Region	town	12.4739	123.4975	26096
+Sierra Bullones	Central Visayas	town	9.8079	124.2913	26095
+Dangcagan	Northern Mindanao	town	7.6101	125.0043	26076
+Laua-an	Western Visayas	town	11.1429	122.0416	26072
+Sinait	Ilocos Region	town	17.8652	120.4572	26059
+Imelda	Zamboanga Peninsula	town	7.6419	122.9358	26020
+Santo Tomas	Cagayan Valley	town	17.3989	121.7668	25997
+Santa Maria	Cagayan Valley	town	17.4688	121.7525	25919
+Pandami	Zamboanga Peninsula	town	5.5418	120.8013	25885
+Tamparan	Bangsamoro	town	7.8765	124.3265	25874
+Talisay	Bicol Region	town	14.1350	122.9237	25841
+Magallanes	Calabarzon	town	14.1875	120.7573	25826
+Sapian	Western Visayas	town	11.4942	122.6040	25821
+Pura	Central Luzon	town	15.6237	120.6469	25781
+Magarao	Bicol Region	town	13.6607	123.1852	25694
+Camalaniugan	Cagayan Valley	town	18.2735	121.6757	25629
+Alegria	Central Visayas	town	9.7294	123.3397	25620
+Zarraga	Western Visayas	town	10.8224	122.6096	25605
+Kadayangan	Bangsamoro	town	7.1230	124.4766	25573
+Pagudpud	Ilocos Region	town	18.5591	120.7870	25565
+Amlan	Negros Island Region	town	9.4648	123.2231	25513
+Dingalan	Central Luzon	town	15.3894	121.3927	25482
+Unisan	Calabarzon	town	13.8393	121.9763	25448
+Piagapo	Bangsamoro	town	7.9898	124.1796	25440
+Kabuntalan	Bangsamoro	town	7.1181	124.3640	25439
+Piat	Cagayan Valley	town	17.7916	121.4771	25436
+San Miguel	Central Visayas	town	9.9863	124.3386	25356
+Sultan Mastura	Bangsamoro	town	7.2982	124.2852	25331
+Pangil	Calabarzon	town	14.4029	121.4678	25318
+Quezon	Cagayan Valley	town	16.4902	121.2640	25306
+Paete	Calabarzon	town	14.3641	121.4816	25254
+Kalayaan	Calabarzon	town	14.3276	121.4799	25243
+Allen	Eastern Visayas	town	12.5011	124.2826	25228
+Quirino	Cagayan Valley	town	17.1358	121.7367	25205
+Pamplona	Cagayan Valley	town	18.4641	121.3406	25182
+Cabangan	Central Luzon	town	15.1589	120.0555	25163
+Omar	Zamboanga Peninsula	town	6.0084	121.3877	25116
+Shariff Saydona Mustapha	Bangsamoro	town	6.8816	124.4844	25080
+Tabina	Zamboanga Peninsula	town	7.4632	123.4092	25061
+Lopez Jaena	Northern Mindanao	town	8.5531	123.7658	25055
+Tarangnan	Eastern Visayas	town	11.9027	124.7475	24992
+Guindulungan	Bangsamoro	town	6.9767	124.3863	24933
+Tubay	Caraga	town	9.1651	125.5227	24932
+Ternate	Calabarzon	town	14.2862	120.7160	24891
+Mabini	Ilocos Region	town	16.0699	119.9395	24765
+Tuburan	Bangsamoro	town	6.6102	122.1846	24742
+Cavinti	Calabarzon	town	14.2454	121.5070	24740
+Cuyo	Mimaropa	town	10.8551	121.0085	24702
+Tampilisan	Zamboanga Peninsula	town	7.9759	122.6639	24680
+Hadji Mohammad Ajul	Bangsamoro	town	6.6428	122.2732	24625
+Altavas	Western Visayas	town	11.5376	122.4871	24619
+Saguiaran	Bangsamoro	town	8.0341	124.2687	24619
+Maguing	Bangsamoro	town	7.8883	124.3718	24531
+Talisayan	Northern Mindanao	town	8.9975	124.8846	24505
+Sultan sa Barongis	Bangsamoro	town	6.8760	124.6033	24476
+Malitbog	Northern Mindanao	town	8.5351	124.8781	24453
+Garcia Hernandez	Central Visayas	town	9.6143	124.2954	24430
+San Enrique	Negros Island Region	town	10.4197	122.8495	24424
+Laguindingan	Northern Mindanao	town	8.5747	124.4409	24405
+Alicia	Central Visayas	town	9.8984	124.4408	24374
+Sagbayan	Central Visayas	town	9.9132	124.0932	24335
+Casiguran	Central Luzon	town	16.2770	122.1233	24313
+Natividad	Ilocos Region	town	16.0427	120.7947	24299
+General Emilio Aguinaldo	Calabarzon	town	14.1843	120.7964	24264
+Paoay	Ilocos Region	town	18.0620	120.5206	24204
+Balete	Calabarzon	town	14.0180	121.0947	24202
+Santiago	Caraga	town	9.2655	125.5603	24200
+Lagonglong	Northern Mindanao	town	8.8059	124.7877	24190
+Tabuan-Lasa	Bangsamoro	town	6.3192	121.9291	24188
+Tabuan-lasa	Bangsamoro	town	6.3192	121.9291	24188
+Banguingui	Zamboanga Peninsula	town	6.0711	121.7849	24161
+Buenavista	Mimaropa	town	13.2542	121.9426	24136
+Camaligan	Bicol Region	town	13.6210	123.1639	24109
+Rio Tuba	Mimaropa	town	8.5288	117.4345	24085
+Ungkaya Pukan	Bangsamoro	town	6.4951	122.1056	24016
+Culion	Mimaropa	town	11.8905	120.0221	23985
+Lilo-an	Eastern Visayas	town	10.1563	125.1178	23981
+Pakil	Calabarzon	town	14.3808	121.4786	23972
+Bayang	Bangsamoro	town	7.7967	124.1962	23965
+President Carlos P. Garcia	Central Visayas	town	10.1207	124.5531	23858
+Talugtug	Central Luzon	town	15.7781	120.8080	23817
+Tugaya	Bangsamoro	town	7.8837	124.1780	23814
+Kalawit	Zamboanga Peninsula	town	7.9078	122.5239	23812
+Calamba	Northern Mindanao	town	8.5605	123.6442	23808
+Catigbi-an	Central Visayas	town	9.8593	124.0054	23805
+Sibunag	Western Visayas	town	10.5040	122.6318	23787
+Vincenzo A. Sagun	Zamboanga Peninsula	town	7.5150	123.1709	23759
+Dumaran	Mimaropa	town	10.5290	119.7692	23734
+San Agustin	Mimaropa	town	12.5669	122.1336	23698
+Bobon	Eastern Visayas	town	12.5258	124.5642	23668
+San Fernando	Mimaropa	town	12.3027	122.6006	23660
+Taraka	Bangsamoro	town	7.8999	124.3339	23644
+Mina	Western Visayas	town	10.9301	122.5743	23546
+Gamay	Eastern Visayas	town	12.3867	125.3015	23511
+Cajidiocan	Mimaropa	town	12.3684	122.6861	23488
+Padre Burgos	Calabarzon	town	13.9159	121.8149	23488
+Bontoc	Cordillera Administrative Region	town	17.0905	120.9769	23466
+New Lucena	Western Visayas	town	10.8777	122.5967	23240
+Pio V. Corpus	Bicol Region	town	11.8837	124.0489	23236
+Malinao	Western Visayas	town	11.6438	122.3077	23194
+Jabonga	Caraga	town	9.3425	125.5164	23184
+San Felipe	Central Luzon	town	15.0611	120.0703	23183
+Madalum	Bangsamoro	town	7.8540	124.1140	23127
+Caba	Ilocos Region	town	16.4318	120.3456	23119
+San Fernando	Bicol Region	town	12.4843	123.7628	23057
+Bacolod	Northern Mindanao	town	8.1901	124.0240	23034
+Ganassi	Bangsamoro	town	7.8260	124.1019	23016
+Calbiga	Eastern Visayas	town	11.6274	125.0170	22982
+Malitbog	Eastern Visayas	town	10.1583	125.0013	22923
+Bulusan	Bicol Region	town	12.7517	124.1352	22884
+Ramos	Central Luzon	town	15.6659	120.6397	22879
+General Luna	Caraga	town	9.7826	126.1564	22853
+Piddig	Ilocos Region	town	18.1652	120.7164	22781
+San Agustin	Caraga	town	8.7432	126.2213	22779
+Butig	Bangsamoro	town	7.7433	124.3101	22768
+Burdeos	Calabarzon	town	14.8436	121.9693	22742
+Barbaza	Western Visayas	town	11.1953	122.0377	22704
+San Nicolas	Calabarzon	town	13.9299	120.9521	22623
+Baroy	Northern Mindanao	town	8.0245	123.7794	22600
+Baliguian	Zamboanga Peninsula	town	7.8097	122.1451	22588
+Salcedo	Eastern Visayas	town	11.1491	125.6632	22532
+Caibiran	Eastern Visayas	town	11.5723	124.5813	22524
+Pitogo	Calabarzon	town	13.7832	122.0878	22499
+Lazi	Negros Island Region	town	9.1284	123.6339	22488
+Carrascal	Caraga	town	9.3688	125.9495	22479
+Baclayon	Central Visayas	town	9.6222	123.9132	22461
+Tubungan	Western Visayas	town	10.7653	122.3183	22449
+Prieto Diaz	Bicol Region	town	13.0404	124.1935	22442
+Dupax del Sur	Cagayan Valley	town	16.2843	121.0913	22388
+Bubong	Bangsamoro	town	7.9834	124.3855	22336
+Socorro	Caraga	town	9.6184	125.9657	22314
+Ditsa-an Ramain	Bangsamoro	town	7.9789	124.3516	22299
+San Agustin	Cagayan Valley	town	16.5067	121.7474	22228
+Poon-a-Bayabao	Bangsamoro	town	7.8531	124.3394	22227
+Maribojoc	Central Visayas	town	9.7409	123.8430	22178
+Pata	Zamboanga Peninsula	town	5.8457	121.1445	22163
+Batad	Western Visayas	town	11.4181	123.1099	22157
+Santa Fe	Eastern Visayas	town	11.1859	124.9153	22102
+Candoni	Negros Island Region	town	9.8307	122.6430	22083
+Binidayan	Bangsamoro	town	7.7949	124.1670	22079
+Sarangani	Davao Region	town	5.4122	125.4217	22041
+Looc	Mimaropa	town	12.2602	121.9916	21964
+San Jose	Negros Island Region	town	9.4142	123.2418	21956
+Tangalan	Western Visayas	town	11.7771	122.2602	21916
+Lugus	Zamboanga Peninsula	town	5.7021	120.8190	21897
+Luisiana	Calabarzon	town	14.1850	121.5100	21824
+Pantar	Northern Mindanao	town	8.0612	124.2642	21773
+Mabitac	Calabarzon	town	14.4259	121.4294	21748
+Guipos	Zamboanga Peninsula	town	7.7292	123.3213	21738
+Tigbao	Zamboanga Peninsula	town	7.8208	123.2235	21675
+Maigo	Northern Mindanao	town	8.1586	123.9611	21666
+Burgos	Ilocos Region	town	16.0594	119.8649	21637
+Luna	Cordillera Administrative Region	town	18.3329	121.3547	21630
+Viga	Bicol Region	town	13.8715	124.3087	21624
+MacArthur	Eastern Visayas	town	10.8355	124.9959	21578
+Lakewood	Zamboanga Peninsula	town	7.8545	123.1515	21559
+Santa Teresita	Calabarzon	town	13.8695	120.9765	21559
+Inopacan	Eastern Visayas	town	10.5003	124.7398	21389
+Marogong	Bangsamoro	town	7.6755	124.1533	21319
+Sapad	Northern Mindanao	town	7.8458	123.8365	21309
+Bato	Bicol Region	town	13.6080	124.2978	21279
+Naawan	Northern Mindanao	town	8.4336	124.2910	21213
+Anini-y	Western Visayas	town	10.4311	121.9260	21201
+Clarin	Central Visayas	town	9.9626	124.0244	21158
+San Guillermo	Cagayan Valley	town	16.7210	121.8095	21043
+Can-avid	Eastern Visayas	town	11.9969	125.4485	21015
+Luna	Cagayan Valley	town	16.9684	121.7293	21015
+Magallanes	Caraga	town	9.0237	125.5185	21007
+Ronda	Central Visayas	town	10.0012	123.4092	21005
+Villaverde	Cagayan Valley	town	16.6051	121.1836	21001
+Presentacion	Bicol Region	town	13.7102	123.7456	20996
+Barcelona	Bicol Region	town	12.8682	124.1419	20990
+Aguinaldo	Cordillera Administrative Region	town	16.9790	121.3269	20924
+Tublay	Cordillera Administrative Region	town	16.4748	120.6330	20886
+Gigaquit	Caraga	town	9.5958	125.6976	20864
+Hindang	Eastern Visayas	town	10.4344	124.7267	20849
+Bacolod-Kalawi	Bangsamoro	town	7.8577	124.1423	20841
+Carmen	Caraga	town	8.9902	125.2957	20839
+Cabucgayan	Eastern Visayas	town	11.4730	124.5750	20788
+Tolosa	Eastern Visayas	town	11.0634	125.0376	20708
+Pandan	Bicol Region	town	14.0492	124.1702	20516
+Kapatagan	Bangsamoro	town	7.5419	124.2143	20498
+Rizal	Cordillera Administrative Region	town	17.5009	121.5849	20491
+Diadi	Cagayan Valley	town	16.6606	121.3693	20438
+Cagwait	Caraga	town	8.9183	126.2982	20384
+Samboan	Central Visayas	town	9.5284	123.3064	20373
+Linamon	Northern Mindanao	town	8.1840	124.1569	20341
+Kawayan	Eastern Visayas	town	11.6799	124.3570	20291
+Danao	Central Visayas	town	9.9470	124.2206	20245
+Piñan	Zamboanga Peninsula	town	8.4817	123.4507	20221
+Llorente	Eastern Visayas	town	11.4123	125.5456	20149
+Banaue	Cordillera Administrative Region	town	16.9118	121.0614	20143
+Cervantes	Ilocos Region	town	16.9900	120.7356	20065
+Kapangan	Cordillera Administrative Region	town	16.5761	120.6055	20048
+Sapang Dalaga	Northern Mindanao	town	8.5422	123.5670	19983
+Buruanga	Western Visayas	town	11.8445	121.8882	19878
+Dagohoy	Central Visayas	town	9.8964	124.2712	19874
+San Miguel	Zamboanga Peninsula	town	7.6485	123.2674	19838
+Santiago	Ilocos Region	town	17.2941	120.4454	19771
+Malabuyoc	Central Visayas	town	9.6506	123.3244	19770
+Lugait	Northern Mindanao	town	8.3432	124.2598	19758
+San Miguel	Eastern Visayas	town	11.2945	124.8298	19753
+Caoayan	Ilocos Region	town	17.5468	120.3827	19715
+Pugo	Ilocos Region	town	16.3203	120.4673	19690
+Pahamuddin	Bangsamoro	town	7.1691	124.3640	19627
+Rizal	Cagayan Valley	town	17.8457	121.3457	19577
+Paluan	Mimaropa	town	13.4158	120.4626	19461
+Banna	Ilocos Region	town	17.9799	120.6550	19363
+Pastrana	Eastern Visayas	town	11.1367	124.8864	19359
+Atok	Cordillera Administrative Region	town	16.6275	120.7668	19346
+Tingloy	Calabarzon	town	13.6608	120.8713	19215
+Alcoy	Central Visayas	town	9.7087	123.5074	19186
+La Paz	Eastern Visayas	town	10.8905	124.9578	19174
+Tipo-Tipo	Bangsamoro	town	6.5003	122.1206	19163
+Lagawe	Cordillera Administrative Region	town	16.7976	121.1235	19124
+Valderrama	Western Visayas	town	11.0019	122.1294	19124
+Lumbatan	Bangsamoro	town	7.7849	124.2552	19105
+Lumbayanague	Bangsamoro	town	7.7831	124.2816	19091
+Sominot	Zamboanga Peninsula	town	8.0412	123.3829	19061
+Magsaysay	Northern Mindanao	town	8.0348	123.9132	19019
+Santa Fe	Cagayan Valley	town	16.1590	120.9382	18950
+Taft	Eastern Visayas	town	11.9049	125.4164	18915
+Picong	Bangsamoro	town	7.6695	123.9670	18907
+Kapai	Bangsamoro	town	8.0736	124.3638	18894
+Madalag	Western Visayas	town	11.5265	122.3065	18890
+Cabusao	Bicol Region	town	13.7260	123.1138	18882
+Rizal	Calabarzon	town	14.1100	121.3934	18864
+Duero	Central Visayas	town	9.7085	124.4060	18861
+Datu Salibo	Bangsamoro	town	6.9767	124.4824	18795
+Lubang	Mimaropa	town	13.8593	120.1228	18761
+Paglat	Bangsamoro	town	6.7807	124.7851	18727
+Balilihan	Central Visayas	town	9.7565	123.9728	18694
+Mintal	Davao Region	town	7.0924	125.5019	18677
+Kitcharao	Caraga	town	9.4554	125.5755	18659
+Esperanza	Bicol Region	town	11.7370	124.0417	18568
+Santander	Central Visayas	town	9.4171	123.3352	18527
+Marihatag	Caraga	town	8.8006	126.2985	18518
+Bilar	Central Visayas	town	9.7070	124.1044	18512
+Del Carmen	Caraga	town	9.8688	125.9705	18392
+Nunungan	Northern Mindanao	town	7.7875	123.9105	18367
+Cortes	Central Visayas	town	9.7218	123.8788	18344
+Jiabong	Eastern Visayas	town	11.7628	124.9502	18342
+Flora	Cordillera Administrative Region	town	18.2149	121.4192	18271
+Pinabacdao	Eastern Visayas	town	11.6135	124.9837	18252
+Tapul	Zamboanga Peninsula	town	5.7052	120.8818	18197
+Catarman	Northern Mindanao	town	9.1245	124.6758	18186
+San Gabriel	Ilocos Region	town	16.6739	120.4012	18172
+Marcos	Ilocos Region	town	18.0435	120.6782	18105
+Palanan	Cagayan Valley	town	17.0629	122.4293	18091
+Tadian	Cordillera Administrative Region	town	16.9956	120.8214	18073
+Mayorga	Eastern Visayas	town	10.9034	125.0059	18071
+Malimono	Caraga	town	9.6183	125.4016	18054
+Calayan	Cagayan Valley	town	19.2613	121.4756	18008
+Sebaste	Western Visayas	town	11.5897	122.0959	17907
+San Teodoro	Mimaropa	town	13.4365	121.0199	17904
+Saguday	Cagayan Valley	town	16.5401	121.5636	17863
+Loay	Central Visayas	town	9.6001	124.0104	17855
+Kiangan	Cordillera Administrative Region	town	16.7764	121.0868	17849
+Marabut	Eastern Visayas	town	11.1076	125.2125	17842
+Anda	Central Visayas	town	9.7441	124.5754	17778
+Bucay	Cordillera Administrative Region	town	17.5387	120.7188	17775
+Siruma	Bicol Region	town	14.0206	123.2587	17764
+Libjo	Caraga	town	10.1942	125.5316	17760
+Madamba	Bangsamoro	town	7.8588	124.0507	17756
+Pinili	Ilocos Region	town	17.9524	120.5272	17705
+Famy	Calabarzon	town	14.4354	121.4491	17668
+Biliran	Eastern Visayas	town	11.4666	124.4741	17662
+Sibutad	Zamboanga Peninsula	town	8.6127	123.4802	17645
+Santa Fe	Mimaropa	town	12.1543	121.9954	17578
+San Jose	Eastern Visayas	town	12.5302	124.4878	17561
+Akbar	Bangsamoro	town	6.6653	122.1954	17531
+Boljoon	Central Visayas	town	9.6289	123.4800	17525
+Matag-Ob	Eastern Visayas	town	11.1456	124.4723	17522
+Matag-ob	Eastern Visayas	town	11.1456	124.4723	17522
+Godod	Zamboanga Peninsula	town	8.0019	122.8439	17510
+Talitay	Bangsamoro	town	7.0352	124.3745	17463	Sultan Sumagka
+Loboc	Central Visayas	town	9.6371	124.0309	17418
+Jovellar	Bicol Region	town	13.0693	123.6003	17308
+San Jorge	Eastern Visayas	town	11.9789	124.8249	17184
+Baliangao	Northern Mindanao	town	8.6602	123.6027	17092
+Sudipen	Ilocos Region	town	16.9061	120.4618	17056
+Almeria	Eastern Visayas	town	11.6203	124.3817	16951
+Alcantara	Central Visayas	town	9.9702	123.4029	16910
+Ginatilan	Central Visayas	town	9.5699	123.3124	16906
+Kibungan	Cordillera Administrative Region	town	16.6937	120.6533	16884
+Santa Magdalena	Bicol Region	town	12.6463	124.1079	16848
+Cagdianao	Caraga	town	9.9239	125.6698	16808
+Linapacan	Mimaropa	town	11.4912	119.8680	16782
+Bokod	Cordillera Administrative Region	town	16.4913	120.8301	16701
+Old Kaabakan	Bangsamoro	town	7.2329	124.8447	16658
+Madrid	Caraga	town	9.2618	125.9638	16653
+Tomas Oppus	Eastern Visayas	town	10.3050	124.9795	16608
+Tinoc	Cordillera Administrative Region	town	16.6751	120.9369	16559
+San Rafael	Western Visayas	town	11.1759	122.8284	16532
+Bombon	Bicol Region	town	13.6858	123.1989	16512
+Libertad	Western Visayas	town	11.7694	121.9188	16429
+Tagana-an	Caraga	town	9.6974	125.5827	16428
+Kabugao	Cordillera Administrative Region	town	18.0246	121.1845	16425
+Alcantara	Mimaropa	town	12.2582	122.0543	16417
+Ambaguio	Cagayan Valley	town	16.5331	121.0278	16401
+Gitagum	Northern Mindanao	town	8.5944	124.4057	16373
+San Juan	Negros Island Region	town	9.1584	123.4934	16363
+Arteche	Eastern Visayas	town	12.2695	125.3713	16360
+San Andres	Mimaropa	town	12.5198	122.0098	16350
+Zumarraga	Eastern Visayas	town	11.6382	124.8403	16295
+Buadiposo-Buntong	Bangsamoro	town	7.9512	124.3848	16130
+Asipulo	Cordillera Administrative Region	town	16.7207	121.0687	16088
+Tangcal	Northern Mindanao	town	8.0449	123.9439	16075
+Mulondo	Bangsamoro	town	7.9171	124.3616	16067
+Remedios T. Romualdez	Caraga	town	9.0538	125.5863	16058
+La Paz	Cordillera Administrative Region	town	17.6708	120.6837	16014
+Alegria	Caraga	town	9.4642	125.5761	16011
+Cortes	Caraga	town	9.2756	126.1909	15912
+Kabayan	Cordillera Administrative Region	town	16.6234	120.8380	15841
+Dilasag	Central Luzon	town	16.3938	122.2115	15835
+Pudtol	Cordillera Administrative Region	town	18.2349	121.3726	15676
+Alabat	Calabarzon	town	14.1058	122.0147	15630
+Julita	Eastern Visayas	town	10.9723	124.9623	15598
+Patnanungan	Calabarzon	town	14.7537	122.2184	15554
+Mayoyao	Cordillera Administrative Region	town	16.9726	121.2222	15525
+Bakun	Cordillera Administrative Region	town	16.7917	120.6616	15399
+Sulat	Eastern Visayas	town	11.8152	125.4530	15377
+Rizal	Zamboanga Peninsula	town	8.5248	123.5513	15347
+Maydolong	Eastern Visayas	town	11.5010	125.5017	15314
+Silvino Lobos	Eastern Visayas	town	12.3267	124.8469	15299
+Nampicuan	Central Luzon	town	15.7337	120.6355	15297
+Quezon	Calabarzon	town	14.0067	122.1827	15228
+Bangui	Ilocos Region	town	18.5367	120.7655	15227
+Lezo	Western Visayas	town	11.6671	122.3287	15224
+Bingawan	Western Visayas	town	11.2333	122.5670	15199
+Magdiwang	Mimaropa	town	12.4913	122.5147	15170
+Libagon	Eastern Visayas	town	10.2963	125.0509	15169
+Santa	Ilocos Region	town	17.4860	120.4348	15164
+Motiong	Eastern Visayas	town	11.7782	124.9987	15156
+Tagoloan	Northern Mindanao	town	8.1269	124.2767	15091
+Batuan	Bicol Region	town	12.4216	123.7795	15086
+Boston	Davao Region	town	7.8703	126.3764	15074
+Kapatagan	Davao Region	town	6.9284	125.3428	15070
+Santo Tomas	Ilocos Region	town	15.8782	120.5861	15022
+San Miguel	Bicol Region	town	13.6403	124.3031	15006
+Antequera	Central Visayas	town	9.7809	123.8981	14990
+Mahinog	Northern Mindanao	town	9.1559	124.7877	14905
+Dimiao	Central Visayas	town	9.6057	124.1623	14889
+San Juan	Eastern Visayas	town	10.2629	125.1729	14858
+Victoria	Eastern Visayas	town	12.4467	124.3123	14817
+Tayum	Cordillera Administrative Region	town	17.6180	120.6537	14808
+Quinapondan	Eastern Visayas	town	11.1578	125.5213	14779
+Tubaran	Bangsamoro	town	7.7450	124.1842	14749
+Lope de Vega	Eastern Visayas	town	12.2995	124.6250	14687
+San Policarpo	Eastern Visayas	town	12.1797	125.5072	14687
+Araceli	Mimaropa	town	10.5536	119.9891	14554
+San Francisco	Caraga	town	9.7786	125.4220	14552
+General MacArthur	Eastern Visayas	town	11.2453	125.5397	14550
+San Julian	Eastern Visayas	town	11.7550	125.4553	14498
+Bacuag	Caraga	town	9.6084	125.6382	14486
+Larena	Negros Island Region	town	9.2489	123.5910	14454
+Maria	Negros Island Region	town	9.1962	123.6552	14385
+Santa Catalina	Ilocos Region	town	17.5885	120.3626	14319
+Lagangilang	Cordillera Administrative Region	town	17.6127	120.7336	14255
+Tubod	Caraga	town	9.5551	125.5697	14206
+Kinoguitan	Northern Mindanao	town	8.9840	124.7911	14091
+Balangiga	Eastern Visayas	town	11.1074	125.3875	14085
+San Lorenzo Ruiz	Bicol Region	town	14.0369	122.8687	14063
+Santa Marcela	Cordillera Administrative Region	town	18.2874	121.4381	14049
+Mapanas	Eastern Visayas	town	12.4752	125.2555	14025
+Matungao	Northern Mindanao	town	8.1332	124.1671	13975
+Batuan	Central Visayas	town	9.7841	124.1491	13845
+Calanogas	Bangsamoro	town	7.7335	124.0789	13750
+Malabog	Davao Region	town	7.3246	125.4619	13693
+Hinabangan	Eastern Visayas	town	11.7011	125.0663	13673
+Sampaloc	Calabarzon	town	14.1610	121.6383	13629
+Panukulan	Calabarzon	town	14.9338	121.8151	13546
+Belison	Western Visayas	town	10.8375	121.9621	13539
+Bagulin	Ilocos Region	town	16.6062	120.4373	13456
+San Francisco	Eastern Visayas	town	10.0563	125.1581	13402
+Agutaya	Mimaropa	town	11.1512	120.9395	13351
+Balbalan	Cordillera Administrative Region	town	17.5014	121.2009	13332
+Tinglayan	Cordillera Administrative Region	town	17.2649	121.1488	13311
+Giporlos	Eastern Visayas	town	11.1211	125.4489	13308
+Nueva Era	Ilocos Region	town	17.9151	120.6642	13305
+Magsaysay	Mimaropa	town	10.8654	121.0515	13273
+Sagay	Northern Mindanao	town	9.1046	124.7248	13192
+Sison	Caraga	town	9.6590	125.5269	13155
+Pagayawan	Bangsamoro	town	7.7966	124.1002	13139
+Santo Niño	Eastern Visayas	town	11.9262	124.4488	13088
+San Vicente	Ilocos Region	town	17.5938	120.3741	13074
+Burgos	Ilocos Region	town	17.3331	120.4947	13026
+Lapinig	Eastern Visayas	town	12.3172	125.3016	13020
+Datu Unsay	Bangsamoro	town	6.8813	124.4356	12890
+Pualas	Bangsamoro	town	7.8197	124.0795	12866
+Baras	Bicol Region	town	13.6591	124.3705	12848
+Silago	Eastern Visayas	town	10.5285	125.1623	12775
+Agdangan	Calabarzon	town	13.8759	121.9142	12764
+Lawaan	Eastern Visayas	town	11.1403	125.3010	12742
+Mutia	Zamboanga Peninsula	town	8.4200	123.4763	12675
+San Clemente	Central Luzon	town	15.7122	120.3602	12657
+Pilar	Central Visayas	town	10.8067	124.5652	12506
+Santol	Ilocos Region	town	16.7722	120.4601	12476
+Sablan	Cordillera Administrative Region	town	16.4973	120.4872	12436
+Libertad	Northern Mindanao	town	8.5627	124.3523	12354
+Culaba	Eastern Visayas	town	11.6556	124.5406	12325
+Hinundayan	Eastern Visayas	town	10.3513	125.2530	12285
+Currimao	Ilocos Region	town	18.0201	120.4865	12256
+Lila	Central Visayas	town	9.5907	124.0953	12240
+Anao	Central Luzon	town	15.7287	120.6266	12208
+Josefina	Zamboanga Peninsula	town	8.2148	123.5436	12205
+Calanasan	Cordillera Administrative Region	town	18.2551	121.0437	12176
+Perez	Calabarzon	town	14.1935	121.9244	12173
+Capul	Eastern Visayas	town	12.4231	124.1822	12127
+Amai Manabilang	Bangsamoro	town	7.7855	124.6821	12124
+Pidigan	Cordillera Administrative Region	town	17.5705	120.5900	12058
+Lanuza	Caraga	town	9.2337	126.0604	12001
+Dolores	Cordillera Administrative Region	town	17.6486	120.7082	11967
+Tabontabon	Eastern Visayas	town	11.0426	124.9651	11902
+Maranding	Northern Mindanao	town	7.9239	123.7729	11897
+Babak	Davao Region	town	7.1352	125.6910	11814
+San Jose	Mimaropa	town	12.0617	121.9589	11626
+Bagamanoc	Bicol Region	town	13.9396	124.2878	11551
+Suyo	Ilocos Region	town	16.9838	120.5151	11446
+Sevilla	Central Visayas	town	9.7032	124.0457	11376
+Dinalungan	Central Luzon	town	16.1403	121.9575	11322
+Tudela	Central Visayas	town	10.6363	124.4700	11304
+Sultan Dumalondong	Bangsamoro	town	7.7575	124.2575	11298
+Gainza	Bicol Region	town	13.6163	123.1415	11262
+Calatrava	Mimaropa	town	12.6190	122.0707	11254
+Alburquerque	Central Visayas	town	9.6104	123.9569	11246
+Salcedo	Ilocos Region	town	17.1510	120.5366	11196
+Tagoloan II	Bangsamoro	town	8.0798	124.4157	11169
+Padre Burgos	Eastern Visayas	town	10.0308	125.0167	11159
+Sagada	Cordillera Administrative Region	town	17.0845	120.9005	11127
+Tanudan	Cordillera Administrative Region	town	17.2813	121.2314	11103
+Manabo	Cordillera Administrative Region	town	17.4324	120.7044	11087
+Balingoan	Northern Mindanao	town	9.0039	124.8502	11051
+Biri	Eastern Visayas	town	12.6816	124.3618	11005
+Burgos	Ilocos Region	town	18.5118	120.6443	10962
+Plaridel	Calabarzon	town	13.9568	122.0173	10935
+San Juan	Cordillera Administrative Region	town	17.6841	120.7329	10777
+Pasil	Cordillera Administrative Region	town	17.3895	121.1598	10690
+Dinagat	Caraga	town	9.9611	125.5910	10632
+Rosario	Eastern Visayas	town	12.5226	124.4253	10520
+Pilar	Cordillera Administrative Region	town	17.4150	120.5955	10498
+San Ricardo	Eastern Visayas	town	9.9140	125.2765	10494
+San Vicente	Bicol Region	town	14.1066	122.8732	10396
+Carmen	Caraga	town	9.2309	126.0152	10347
+Galimuyod	Ilocos Region	town	17.1833	120.4680	10263
+Don Victoriano	Northern Mindanao	town	8.2492	123.5674	10214
+Panaon	Northern Mindanao	town	8.3628	123.8409	10209
+Balangkayan	Eastern Visayas	town	11.4728	125.5108	10014
+Hingyon	Cordillera Administrative Region	town	16.8520	121.0993	9966
+San Isidro	Central Visayas	town	9.8596	123.9562	9909
+Pintuyan	Eastern Visayas	town	9.9446	125.2483	9826
+Sugbongcogon	Northern Mindanao	town	8.9563	124.7881	9764
+Pilar	Caraga	town	9.8641	126.1003	9752
+Loreto	Caraga	town	10.3596	125.5789	9690
+Basco	Cagayan Valley	town	20.4490	121.9683	9647
+Corella	Central Visayas	town	9.6877	123.9213	9479
+Quirino	Ilocos Region	town	17.1372	120.6779	9460
+Looc	Mimaropa	town	13.7198	120.2502	9426
+Concepcion	Northern Mindanao	town	8.4233	123.6033	9324
+Sabangan	Cordillera Administrative Region	town	17.0045	120.9232	9315
+Panganiban	Bicol Region	town	13.9082	124.3008	9287
+Tagapul-an	Eastern Visayas	town	12.0479	124.1586	9139
+Corcuera	Mimaropa	town	12.7841	122.0475	9021
+Hungduan	Cordillera Administrative Region	town	16.8388	121.0058	8970
+Alfonso Castañeda	Cagayan Valley	town	15.7933	121.3035	8933
+Natonin	Cordillera Administrative Region	town	17.1090	121.2798	8906
+San Antonio	Eastern Visayas	town	12.4138	124.2791	8904
+Santa Monica	Caraga	town	10.0188	126.0364	8808
+Anahawan	Eastern Visayas	town	10.2751	125.2552	8766
+Lubuagan	Cordillera Administrative Region	town	17.3528	121.1758	8733
+San Esteban	Ilocos Region	town	17.3294	120.4453	8621
+Hernani	Eastern Visayas	town	11.3232	125.6191	8573
+Almagro	Eastern Visayas	town	11.9105	124.2851	8571
+La Libertad	Zamboanga Peninsula	town	8.4686	123.5257	8406
+Gigmoto	Bicol Region	town	13.7787	124.3912	8368
+Santa Maria	Mimaropa	town	12.3940	122.0944	8360
+Tubajon	Caraga	town	10.3201	125.5589	8276
+San Ildefonso	Ilocos Region	town	17.6239	120.3938	8213
+Bayabas	Caraga	town	8.9674	126.2828	8164
+Burgos	Ilocos Region	town	16.5189	120.4583	8067
+San Sebastian	Eastern Visayas	town	11.7101	125.0176	8057
+Talalora	Eastern Visayas	town	11.5310	124.8355	8057
+Banayoyo	Ilocos Region	town	17.2360	120.4795	7953
+Pagsanghan	Eastern Visayas	town	11.9654	124.7213	7945
+Jipapad	Eastern Visayas	town	12.2861	125.2353	7885
+Jomalig	Calabarzon	town	14.6959	122.3307	7884
+Ferrol	Mimaropa	town	12.3364	121.9395	7826
+Sadanga	Cordillera Administrative Region	town	17.1682	121.0264	7781
+San Jose de Buan	Eastern Visayas	town	12.0530	125.0255	7769
+Alilem	Ilocos Region	town	16.8868	120.5307	7736
+Tunga	Eastern Visayas	town	11.2459	124.7508	7656
+Binuangan	Northern Mindanao	town	8.9211	124.7850	7515
+San Emilio	Ilocos Region	town	17.2378	120.5787	7513
+San Isidro	Caraga	town	9.9365	126.0870	7325
+San Vicente	Eastern Visayas	town	12.2731	124.0997	7308
+Matuguinao	Eastern Visayas	town	12.1444	124.8853	7288
+Lumbaca-Unayan	Bangsamoro	town	7.7496	124.2059	7260
+Cagayancillo	Mimaropa	town	9.5779	121.1993	7164
+Peñarrubia	Cordillera Administrative Region	town	17.5645	120.6507	7003
+Sikatuna	Central Visayas	town	9.6879	123.9740	6906
+Guinsiliban	Northern Mindanao	town	9.0965	124.7849	6827
+Enrique Villanueva	Negros Island Region	town	9.2762	123.6471	6790
+Luba	Cordillera Administrative Region	town	17.3175	120.6945	6402
+Hadji Panglima Tahil	Zamboanga Peninsula	town	6.1105	120.9666	6375
+Peñaplata	Davao Region	town	7.0729	125.7095	6363
+Sallapadan	Cordillera Administrative Region	town	17.4553	120.7600	6328
+Besao	Cordillera Administrative Region	town	17.0952	120.8563	6315
+Dinapigue	Cagayan Valley	town	16.5258	122.2621	6116
+Maripipi	Eastern Visayas	town	11.7765	124.3486	6070
+Mercedes	Eastern Visayas	town	11.0986	125.7103	6070
+Limasawa	Eastern Visayas	town	9.9251	125.0741	6061
+San Quintin	Cordillera Administrative Region	town	17.5429	120.5183	5963
+Divilacan	Cagayan Valley	town	17.3326	122.2996	5871
+Banton	Mimaropa	town	12.9459	122.0960	5848
+Turtle Islands	Bangsamoro	town	6.0731	118.3126	5683
+Villaviciosa	Cordillera Administrative Region	town	17.4378	120.6257	5674
+Maslog	Eastern Visayas	town	12.1579	125.2472	5407
+San Benito	Caraga	town	9.9585	126.0060	5404
+Nagbukel	Ilocos Region	town	17.4468	120.5254	5259
+Lagayan	Cordillera Administrative Region	town	17.7208	120.7059	5154
+Tineg	Cordillera Administrative Region	town	17.7220	120.8216	5059
+Tubo	Cordillera Administrative Region	town	17.2584	120.7246	4941
+Kaputian	Davao Region	town	6.9661	125.7246	4886
+Gregorio del Pilar	Ilocos Region	town	17.1460	120.6117	4875
+Lidlidda	Ilocos Region	town	17.2515	120.5203	4846
+Barlig	Cordillera Administrative Region	town	17.0410	121.0997	4819
+San Isidro	Cordillera Administrative Region	town	17.4657	120.6028	4771
+Santa Praxedes	Cagayan Valley	town	18.5635	120.9908	4643
+Santa Teresita	Cagayan Valley	town	18.2496	121.9093	4643
+Sugpon	Ilocos Region	town	16.8445	120.5167	4585
+Licuan-Baay	Cordillera Administrative Region	town	17.6091	120.9048	4301
+Maconacon	Cagayan Valley	town	17.3871	122.2379	4252
+Malibcong	Cordillera Administrative Region	town	17.5632	120.9893	4167
+Burgos	Caraga	town	10.0181	126.0743	4034
+Boliney	Cordillera Administrative Region	town	17.3793	120.8206	3778
+Lacub	Cordillera Administrative Region	town	17.6644	120.9445	3649
+Langiden	Cordillera Administrative Region	town	17.5757	120.5644	3457
+Dumalneg	Ilocos Region	town	18.5224	120.8089	3452
+Concepcion	Mimaropa	town	12.9131	121.7204	3427
+Itbayat	Cagayan Valley	town	20.7878	121.8415	2937
+Adams	Ilocos Region	town	18.4614	120.9016	2279
+Bucloc	Cordillera Administrative Region	town	17.4413	120.8589	2264
+Carasi	Ilocos Region	town	18.1401	120.8212	1775
+Sabtang	Cagayan Valley	town	20.3348	121.8723	1774
+Daguioman	Cordillera Administrative Region	town	17.4590	120.9267	1773
+Danglas	Cordillera Administrative Region	town	17.6819	120.6648	1773
+Mahatao	Cagayan Valley	town	20.4165	121.9484	1745
+Uyugan	Cagayan Valley	town	20.3495	121.9380	1466
+Ivana	Cagayan Valley	town	20.3709	121.9145	1368
+Bacon	Bicol Region	town	13.0394	124.0411
+Calbayog District	Eastern Visayas	town	12.0670	124.5947
+Oquendo	Eastern Visayas	town	12.1293	124.5369
+Sigay	Ilocos Region	town	17.0795	120.6099
+Sinacaban	Northern Mindanao	town	8.2852	123.8428
+Tinambacan	Eastern Visayas	town	12.0949	124.5022
+Calabarzon	Calabarzon	state	14.1658	121.3535	16933234		40
+Metro Manila	Metro Manila	state	14.5736	121.0330	14001751		00
+Central Luzon	Central Luzon	state	15.3943	120.6873	12989074		03
+Central Visayas	Central Visayas	state	10.4734	123.8648	6640875		07
+Bicol Region	Bicol Region	state	13.0764	123.5162	6064426		05
+Davao Region	Davao Region	state	6.6481	125.3562	5389422		11
+Ilocos Region	Ilocos Region	state	17.2017	120.4718	5342453		01
+Northern Mindanao	Northern Mindanao	state	8.3980	124.7107	5178326		10
+Zamboanga Peninsula	Zamboanga Peninsula	state	7.7787	122.7571	5089934		09
+Negros Island Region	Negros Island Region	state	10.0204	122.8118	4904944
+Soccsksargen	Soccsksargen	state	6.5647	124.4840	4901486		12
+Western Visayas	Western Visayas	state	11.2367	122.6878	4861911		06
+Eastern Visayas	Eastern Visayas	state	11.2945	124.9959	4625929		08
+Bangsamoro	Bangsamoro	state	5.1463	120.2270	4545486		14
+Cagayan Valley	Cagayan Valley	state	17.6703	121.8966	3777608		02
+Mimaropa	Mimaropa	state	13.0106	121.4116	3245446		41
+Caraga	Caraga	state	9.2499	125.8513	2865196		13
+Cordillera Administrative Region	Cordillera Administrative Region	state	17.3462	121.0493	1808985		15

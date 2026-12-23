@@ -1,0 +1,63 @@
+Tallinn	Harju County	city	59.4372	24.7573	443623
+Tartu	Tartu County	city	58.3780	26.7290	102414	Tartu linn
+Narva	Ida-Viru County	town	59.3767	28.1919	53360	Narva linn
+Kohtla-Järve	Ida-Viru County	town	59.4025	27.2880	44500
+Pärnu linn	Pärnu County	town	58.3871	24.5026	43528
+Viljandi	Viljandi County	town	58.3645	25.5878	19100	Viljandi linn
+Rakvere	Lääne-Viru County	town	59.3482	26.3617	16953	Rakvere linn
+Sillamäe linn	Ida-Viru County	town	59.3963	27.7626	16567
+Maardu	Harju County	town	59.4682	24.9897	16529	Maardu linn
+Kuressaare	Saare County	town	58.2528	22.4849	15170	Kuressaare linn
+Võru linn	Võru County	town	57.8386	27.0086	12951
+Valga city	Valga County	town	57.7770	26.0316	12040	Valga linn
+Jõhvi	Ida-Viru County	town	59.3579	27.4136	11600	Jõhvi linn
+Haapsalu	Lääne County	town	58.9399	23.5415	11593	Haapsalu linn
+Keila	Harju County	town	59.3111	24.4209	10030	Keila linn
+Tapa	Lääne-Viru County	town	59.2619	25.9627	9448	Tapa linn
+Paide	Järva County	town	58.8869	25.5699	9200
+Paide linn	Järva County	town	58.8869	25.5699	9200
+Türi linn	Järva County	town	58.8102	25.4252	6333
+Põlva linn	Põlva County	town	58.0536	27.0583	6330
+Elva	Tartu County	town	58.2233	26.4131	6258	Elva linn
+Jõgeva	Jõgeva County	town	58.7441	26.3872	5813
+Saue	Harju County	town	59.3200	24.5567	5241	Saue linn
+Rapla	Rapla County	town	59.0057	24.7944	4860	Rapla linn
+Kiviõli linn	Ida-Viru County	town	59.3554	26.9685	4844
+Põltsamaa linn	Jõgeva County	town	58.6549	25.9791	4640
+Paldiski	Harju County	town	59.3491	24.0802	4154	Paldiski linn
+Otepää linn	Valga County	town	58.0585	26.4961	4123
+Sindi	Pärnu County	town	58.4075	24.6583	3980	Sindi linn
+Kunda	Lääne-Viru County	town	59.5022	26.5176	3669	Kunda linn
+Kärdla	Hiiu County	town	58.9988	22.7478	3634
+Tõrva linn	Valga County	town	58.0028	25.9254	3130
+Räpina linn	Põlva County	town	58.0977	27.4638	2867
+Loksa	Harju County	town	59.5816	25.7220	2738	Loksa linn
+Kehra	Harju County	town	59.3363	25.3293	2641	Kehra linn
+Tamsalu linn	Lääne-Viru County	town	59.1614	26.1106	2629
+Narva-Jõesuu linn	Ida-Viru County	town	59.4596	28.0421	2602
+Kilingi-Nõmme linn	Pärnu County	town	58.1530	24.9627	2295
+Karksi-Nuia	Viljandi County	town	58.1027	25.5470	1975	Karksi-Nuia linn
+Lihula	Pärnu County	town	58.6846	23.8324	1614	Lihula linn
+Mustvee	Jõgeva County	town	58.8484	26.9348	1596	Mustvee linn
+Võhma linn	Viljandi County	town	58.6319	25.5549	1540
+Antsla	Võru County	town	57.8292	26.5289	1276	Antsla linn
+Suure-Jaani	Viljandi County	town	58.5374	25.4649	1238	Suure-Jaani linn
+Kallaste	Tartu County	town	58.6631	27.1631	1115	Kallaste linn
+Püssi linn	Ida-Viru County	town	59.3610	27.0445	1083
+Abja-Paluoja	Viljandi County	town	58.1266	25.3584	1041	Abja-Paluoja linn
+Mõisaküla linn	Viljandi County	town	58.0920	25.1836	775
+Harju County	Harju County	state	59.4090	24.7370		Harju maakond	37
+Hiiu County	Hiiu County	state	59.0087	22.4225		Hiiu maakond	39
+Ida-Viru County	Ida-Viru County	state	59.2198	27.3905		Ida-Viru maakond	45
+Järva County	Järva County	state	58.9380	25.7332		Järva maakond	52
+Jõgeva County	Jõgeva County	state	58.7710	26.5686		Jõgeva maakond	50
+Lääne County	Lääne County	state	59.0980	23.5716		Lääne maakond	56
+Lääne-Viru County	Lääne-Viru County	state	59.4076	26.3100		Lääne-Viru maakond	60
+Pärnu County	Pärnu County	state	58.3195	24.3026		Pärnu maakond	68
+Põlva County	Põlva County	state	58.1695	27.1567		Põlva maakond	64
+Rapla County	Rapla County	state	58.9420	24.6984		Rapla maakond	71
+Saare County	Saare County	state	58.2057	22.4849		Saare maakond	74
+Tartu County	Tartu County	state	58.4075	26.7347		Tartu maakond	79
+Valga County	Valga County	state	57.8689	26.1049		Valga maakond	81
+Viljandi County	Viljandi County	state	58.3229	25.5825		Viljandi maakond	84
+Võru County	Võru County	state	57.8133	26.9848		Võru maakond	87

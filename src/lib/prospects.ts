@@ -1,16 +1,38 @@
 import "server-only";
 import { readFile } from "node:fs/promises";
 import path from "node:path";
-import { type CountryId, COUNTRY_BOXES } from "./countries";
+import { countriesIn, countryName, regionName } from "./countries";
 import { db } from "./db";
-import { boxAround, type Found, type KindId, type MapPlace, matchTowns, plain, readBusinesses, readTowns, townLabel } from "./map-data";
-import { latestRelease, listFiles, overlaps, type Part, readIndex, readParts, readRows } from "./overture";
+import {
+  boxAround,
+  type Business,
+  inCountries,
+  inState,
+  isCity,
+  isWanted,
+  type MapPlace,
+  matchTowns,
+  overlaps,
+  partsFor,
+  plain,
+  reachKm,
+  readBusinesses,
+  readTowns,
+  type Town,
+  townLabel,
+  type Wanted,
+  within,
+} from "./map-data";
+import { latestRelease, listFiles, type Part, readIndex, readParts, readRows } from "./overture";
 
 const KEEP_DAYS = 7;
 /** A new map comes out about once a month and the old one is removed some weeks later. */
 const CHECK_RELEASE_HOURS = 24;
 /** Leaves room inside the 60 seconds a page may take. */
 const SEARCH_SECONDS = 50;
+/** All of Nigeria fits in one step of this many parts. Bigger areas take more steps, the biggest cities first. */
+const PARTS_PER_STEP = 24;
+const KEEP_BUSINESSES = 1000;
 
 const PLACE_COLUMNS = [
   "id",
@@ -27,34 +49,125 @@ const PLACE_COLUMNS = [
   "bbox",
 ];
 
-interface SearchResult extends Found {
-  place: string;
+interface SearchResult {
+  /** How many were found, also when only the best are kept. */
+  count: number;
+  businesses: Business[];
 }
 
-/** Which parts of the current map cover our countries. Reading that from the map takes some seconds, so it is kept. */
-async function mapParts(signal: AbortSignal): Promise<Part[]> {
+export interface Question extends Omit<Wanted, "isInside"> {
+  /** A country code, a continent or the world. */
+  region: string;
+  /** A town or state. Empty for the whole region. */
+  place: string;
+  /** Only look for a state of that name. */
+  wholeState: boolean;
+  step: number;
+}
+
+export interface OtherPlace {
+  label: string;
+  country: string;
+  place: string;
+  wholeState: boolean;
+}
+
+/** Where each part of the current map is. Reading that from the map takes some seconds, so it is kept. */
+async function mapParts(signal: AbortSignal): Promise<{ release: string; parts: Part[] }> {
   const sql = await db();
   const [kept] = await sql<{ release: string; parts: Part[]; fresh: boolean }[]>`
     SELECT release, parts, checked_at > now() - ${CHECK_RELEASE_HOURS}::int * interval '1 hour' AS fresh
-    FROM map_releases ORDER BY release DESC LIMIT 1`;
-  if (kept?.fresh) return kept.parts;
+    FROM map_index ORDER BY release DESC LIMIT 1`;
+  if (kept?.fresh) return kept;
 
   const release = await latestRelease(signal);
   if (kept?.release === release) {
-    await sql`UPDATE map_releases SET checked_at = now() WHERE release = ${release}`;
-    return kept.parts;
+    await sql`UPDATE map_index SET checked_at = now() WHERE release = ${release}`;
+    return kept;
   }
   const parts: Part[] = [];
   const files = await listFiles(release, "theme=places/type=place", signal);
   // Each index takes a lot of memory once read, so only a few are held at a time.
   for (let i = 0; i < files.length; i += 4) {
     const read = await Promise.all(files.slice(i, i + 4).map(async (file) => readParts(file, await readIndex(file, signal))));
-    parts.push(...read.flat().filter((part) => Object.values(COUNTRY_BOXES).some((box) => overlaps(part, box))));
+    parts.push(...read.flat());
   }
-  await sql`INSERT INTO map_releases (release, parts) VALUES (${release}, ${sql.json(parts as never)})
+  await sql`INSERT INTO map_index (release, parts) VALUES (${release}, ${sql.json(parts as never)})
     ON CONFLICT (release) DO UPDATE SET parts = excluded.parts, checked_at = now()`;
-  await sql`DELETE FROM map_releases WHERE release < ${release}`;
-  return parts;
+  await sql`DELETE FROM map_index WHERE release < ${release}`;
+  return { release, parts };
+}
+
+async function readPlaces(parts: Part[], wanted: Wanted, signal: AbortSignal): Promise<MapPlace[]> {
+  const files = [...Map.groupBy(parts, (part) => part.key).values()];
+  const found: MapPlace[] = [];
+  for (let i = 0; i < files.length; i += 4) {
+    await Promise.all(
+      files.slice(i, i + 4).map(async (own) => {
+        const index = await readIndex(own[0], signal);
+        for (let g = 0; g < own.length; g += 8) {
+          const groups = own.slice(g, g + 8).map((part) => part.group);
+          const rows = await readRows<MapPlace>(own[0], index, groups, PLACE_COLUMNS, signal);
+          for (const row of rows) if (isWanted(row, wanted)) found.push(row);
+        }
+      }),
+    );
+  }
+  return found;
+}
+
+const loadTowns = async (countries: string[]) =>
+  (
+    await Promise.all(
+      countries.map(async (country) => {
+        // A few tiny territories have no towns on the map.
+        const file = await readFile(path.join(process.cwd(), "data/towns", `${country}.tsv`), "utf8").catch(() => "");
+        return readTowns(file, country);
+      }),
+    )
+  ).flat();
+
+/** Turns what was typed into an area. Null when no place has that name. */
+async function locate(question: Question) {
+  const countries = countriesIn(question.region);
+  if (!countries) return null;
+  const across = countries.length > 1;
+  const towns = await loadTowns(countries);
+
+  if (!plain(question.place)) {
+    return {
+      label: regionName(question.region),
+      key: question.region,
+      others: [] as OtherPlace[],
+      isInside: inCountries(countries),
+      pick: (parts: Part[]) => partsFor(parts, across ? towns.filter(isCity) : towns),
+    };
+  }
+
+  const all = matchTowns(towns, question.place.slice(0, 80), across);
+  const [town, ...rest] = question.wholeState ? all.filter((t) => t.size === "state") : all;
+  if (!town) return null;
+  const named = (t: Town) => (across ? `${townLabel(t)}, ${countryName(t.country)}` : townLabel(t));
+  const area = {
+    label: named(town),
+    key: [town.country, plain(named(town)), town.lat, town.lon].join("|"),
+    others: (question.wholeState ? all.filter((t) => t !== town) : rest).slice(0, 5).map(
+      (t): OtherPlace => ({
+        label: named(t),
+        country: t.country,
+        place: t.size === "state" || !t.state ? t.name : `${t.name}, ${t.state}`,
+        wholeState: t.size === "state",
+      }),
+    ),
+  };
+  if (town.size === "state") {
+    const own = towns.filter((t) => t.country === town.country);
+    const inside = own.filter((t) => t.state === town.name || t === town);
+    return { ...area, isInside: inState(town, own), pick: (parts: Part[]) => partsFor(parts, inside) };
+  }
+  const km = reachKm(town);
+  const box = boxAround(town, km);
+  return { ...area, isInside: within(town, km), pick: (parts: Part[]) => parts.filter((part) => overlaps(part, box)) };
 }
 
 export async function readSearch(key: string): Promise<SearchResult | null> {
@@ -64,41 +177,30 @@ export async function readSearch(key: string): Promise<SearchResult | null> {
   return row?.result ?? null;
 }
 
-/** Null when no town has that name. */
-export async function findBusinesses(country: CountryId, typed: string, kind: KindId, km: number) {
-  const towns = readTowns(await readFile(path.join(process.cwd(), "data/towns", `${country}.tsv`), "utf8"));
-  const [town, ...others] = matchTowns(towns, typed.slice(0, 80));
-  if (!town) return null;
-  const alternatives = others.slice(0, 4).map(townLabel);
-  const place = townLabel(town);
-  const key = ["overture", country, plain(place), kind, km].join("|");
+/** Null when no place has that name. */
+export async function findBusinesses(question: Question) {
+  const area = await locate(question);
+  if (!area) return null;
+  const signal = AbortSignal.timeout(SEARCH_SECONDS * 1000);
+  const { release, parts } = await mapParts(signal);
+  const chosen = area.pick(parts);
+  const steps = Math.max(1, Math.ceil(chosen.length / PARTS_PER_STEP));
+  const step = Math.min(question.step, steps - 1);
+  const { kind, contact, withWebsite, word } = question;
+  const key = ["v3", release, area.key, kind ?? "all", contact, withWebsite, plain(word), step].join("|");
 
   let result = await readSearch(key);
   if (!result) {
-    const signal = AbortSignal.timeout(SEARCH_SECONDS * 1000);
-    const box = boxAround(town, km);
-    const files = Map.groupBy(
-      (await mapParts(signal)).filter((part) => overlaps(part, box)),
-      (part) => part.key,
-    );
-    const rows = await Promise.all(
-      [...files.values()].map(async (parts) =>
-        readRows<MapPlace>(
-          parts[0],
-          await readIndex(parts[0], signal),
-          parts.map((p) => p.group),
-          PLACE_COLUMNS,
-          signal,
-        ),
-      ),
-    );
-    result = { place, ...readBusinesses(rows.flat(), kind, town, km) };
+    const wanted: Wanted = { kind, contact, withWebsite, word, isInside: area.isInside };
+    const own = chosen.slice(step * PARTS_PER_STEP, (step + 1) * PARTS_PER_STEP);
+    const businesses = readBusinesses(await readPlaces(own, wanted, signal), wanted);
+    result = { count: businesses.length, businesses: businesses.slice(0, KEEP_BUSINESSES) };
     const sql = await db();
     await sql`DELETE FROM map_searches WHERE fetched_at < now() - ${KEEP_DAYS}::int * interval '1 day'`;
     await sql`INSERT INTO map_searches (key, result) VALUES (${key}, ${sql.json(result as never)})
       ON CONFLICT (key) DO UPDATE SET result = excluded.result, fetched_at = now()`;
   }
-  return { key, alternatives, ...result };
+  return { key, label: area.label, others: area.others, step, steps, ...result };
 }
 
 export async function savedRefs(): Promise<Map<string, number>> {

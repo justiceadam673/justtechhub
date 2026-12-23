@@ -1,0 +1,99 @@
+Victoria		city	36.0429	14.2398	6901	Ir-Rabat
+Valletta		city	35.8990	14.5137	5721
+Birkirkara		town	35.8995	14.4650	22247
+Saint Paul's Bay		town	35.9479	14.3972	21046	San Pawl il-Baħar
+Mosta		town	35.9079	14.4242	20241	Il-Mosta
+Sliema		town	35.9128	14.5021	16854	Tas-Sliema
+Qormi		town	35.8775	14.4740	16779	Ħal Qormi
+Zabbar		town	35.8753	14.5375	15404	Ħaż-Żabbar
+Naxxar		town	35.9133	14.4433	13443	In-Naxxar
+San Ġwann		town	35.9093	14.4788	12523
+Marsascala		town	35.8629	14.5592	12134	Wied il-Għajn
+Ħaż-Żebbuġ		town	35.8726	14.4399	11903
+Żurrieq		town	35.8295	14.4745	11823	Iż-Żurrieq
+Il-Fgura		town	35.8728	14.5208	11670
+Żejtun		town	35.8537	14.5315	11508	Iż-Żejtun
+Rabat		town	35.8819	14.3988	11497	Ir-Rabat
+Attard		town	35.8909	14.4430	10650	Ħ'Attard
+Saint Julian's		town	35.9199	14.4877	10232	San Ġiljan
+Birzebbugia		town	35.8269	14.5274	9736	Birżebbuġa
+Hamrun		town	35.8868	14.4854	9513	Il-Ħamrun
+Gżira		town	35.9078	14.4961	8029	Il-Gżira
+Paola		town	35.8718	14.5074	7864	Raħal Ġdid
+Swieqi		town	35.9236	14.4695	7749	Is-Swieqi
+Msida		town	35.8957	14.4892	7623	L-Imsida
+Cospicua		town	35.8826	14.5227	5395	Bormla
+Pembroke		town	35.9281	14.4796	3645
+Birgu		town	35.8881	14.5238	2629	Il-Birgu
+Floriana		town	35.8930	14.5053	2205	Il-Furjana
+Ta' Xbiex		town	35.8991	14.4949	1846
+Mdina		town	35.8859	14.4025	292	L-Imdina
+Senglea		town	35.8872	14.5173		L-Isla
+Sliema	Sliema	state	35.9120	14.5003	16854	Tas-Sliema	56
+Attard	Attard	state	35.8919	14.4332		Ħ'Attard	01
+Balzan	Balzan	state	35.8974	14.4518		Ħal Balzan	02
+Birgu	Birgu	state	35.8866	14.5234		Il-Birgu	03
+Birkirkara	Birkirkara	state	35.8957	14.4662			04
+Birżebbuġa	Birżebbuġa	state	35.8269	14.5274			05
+Cospicua	Cospicua	state	35.8825	14.5227		Bormla	06
+Dingli	Dingli	state	35.8595	14.3803		Ħad-Dingli	07
+Fgura	Fgura	state	35.8724	14.5199		Il-Fgura	08
+Floriana	Floriana	state	35.8926	14.5043		Il-Furjana	09
+Fontana	Fontana	state	36.0369	14.2362		Il-Fontana	10
+Gudja	Gudja	state	35.8488	14.5038		Il-Gudja	11
+Għajnsielem	Għajnsielem	state	36.0262	14.2855			13
+Għarb	Għarb	state	36.0670	14.1989		L-Għarb	14
+Għargħur	Għargħur	state	35.9229	14.4547		Ħal Għargħur	15
+Għasri	Għasri	state	36.0659	14.2205		L-Għasri	16
+Għaxaq	Għaxaq	state	35.8466	14.5181		Ħal Għaxaq	17
+Gżira	Gżira	state	35.9033	14.5019		Il-Gżira	12
+Iklin	Iklin	state	35.9096	14.4562		L-Iklin	19
+Kalkara	Kalkara	state	35.8916	14.5338		Il-Kalkara	21
+Kerċem	Kerċem	state	36.0431	14.2173		Ta' Kerċem	22
+Kirkop	Kirkop	state	35.8432	14.4853		Ħal Kirkop	23
+Lija	Lija	state	35.9010	14.4429		Ħal Lija	24
+Luqa	Luqa	state	35.8518	14.4871		Ħal Luqa	25
+Marsa	Marsa	state	35.8763	14.4917		Il-Marsa	26
+Marsaskala	Marsaskala	state	35.8609	14.5619		Wied il-Għajn	27
+Marsaxlokk	Marsaxlokk	state	35.8342	14.5582			28
+Mdina	Mdina	state	35.8872	14.4049		L-Imdina	29
+Mellieħa	Mellieħa	state	35.9644	14.3674		Il-Mellieħa	30
+Mosta	Mosta	state	35.9130	14.4189		Il-Mosta	32
+Mqabba	Mqabba	state	35.8457	14.4672		L-Imqabba	33
+Msida	Msida	state	35.8974	14.4857		L-Imsida	34
+Mtarfa	Mtarfa	state	35.8899	14.3954		L-Imtarfa	35
+Munxar	Munxar	state	36.0288	14.2260		Il-Munxar	36
+Mġarr	Mġarr	state	35.9186	14.3622		L-Imġarr	31
+Nadur	Nadur	state	36.0498	14.2988		In-Nadur	37
+Naxxar	Naxxar	state	35.9299	14.4348		In-Naxxar	38
+Paola	Paola	state	35.8743	14.5071		Raħal Ġdid	39
+Pembroke	Pembroke	state	35.9305	14.4788			40
+Pietà	Pietà	state	35.8922	14.4939		Tal-Pietà	41
+Qala	Qala	state	36.0379	14.3189		Il-Qala	42
+Qormi	Qormi	state	35.8766	14.4679		Ħal Qormi	43
+Qrendi	Qrendi	state	35.8307	14.4487		Il-Qrendi	44
+Rabat	Rabat	state	35.8845	14.3639		Ir-Rabat	46
+Safi	Safi	state	35.8351	14.4926		Ħal Safi	47
+Saint Julian's	Saint Julian's	state	35.9201	14.4910		San Ġiljan	48
+Saint Laurence	Saint Laurence	state	36.0480	14.1985		San Lawrenz	50
+Saint Paul's Bay	Saint Paul's Bay	state	35.9355	14.4001		San Pawl il-Baħar	51
+San Ġwann	San Ġwann	state	35.9095	14.4757			49
+Sannat	Sannat	state	36.0210	14.2512		Ta' Sannat	52
+Santa Luċija	Santa Luċija	state	35.8613	14.5069			53
+Santa Venera	Santa Venera	state	35.8894	14.4786			54
+Senglea	Senglea	state	35.8874	14.5174		L-Isla	20
+Siġġiewi	Siġġiewi	state	35.8471	14.4226		Is-Siġġiewi	55
+Swieqi	Swieqi	state	35.9231	14.4738		Is-Swieqi	57
+Ta' Xbiex	Ta' Xbiex	state	35.8992	14.4957			58
+Tarxien	Tarxien	state	35.8666	14.5118		Ħal Tarxien	59
+Valletta	Valletta	state	35.8984	14.5121		Il-Belt Valletta	60
+Victoria	Victoria	state	36.0431	14.2425		Ir-Rabat	45
+Xagħra	Xagħra	state	36.0560	14.2674		Ix-Xagħra	61
+Xewkija	Xewkija	state	36.0316	14.2564		Ix-Xewkija	62
+Xgħajra	Xgħajra	state	35.8849	14.5478		Ix-Xgħajra	63
+Ħamrun	Ħamrun	state	35.8866	14.4892		Il-Ħamrun	18
+Żabbar	Żabbar	state	35.8755	14.5441		Ħaż-Żabbar	64
+Żebbuġ	Żebbuġ	state	35.8735	14.4371		Ħaż-Żebbuġ	66
+Żebbuġ	Żebbuġ	state	36.0660	14.2465		Iż-Żebbuġ	65
+Żejtun	Żejtun	state	35.8568	14.5346		Iż-Żejtun	67
+Żurrieq	Żurrieq	state	35.8263	14.4991		Iż-Żurrieq	68

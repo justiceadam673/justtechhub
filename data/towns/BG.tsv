@@ -1,0 +1,283 @@
+Sofia	Sofia-City	city	42.6977	23.3217	1286383	София
+Varna	Varna	city	43.2074	27.9167	348058	Варна
+Plovdiv	Plovdiv	city	42.1419	24.7499	333994	Пловдив
+Burgas	Burgas	city	42.4937	27.4721	189741	Бургас
+Ruse	Ruse	city	43.8480	25.9542	159798	Русе
+Stara Zagora	Stara Zagora	city	42.4248	25.6257	149266	Стара Загора
+Pleven	Pleven	city	43.4090	24.6180	111567	Плевен
+Dobrich	Dobrich	city	43.5688	27.8297	89627	Добрич
+Shumen	Shumen	city	43.2704	26.9247	85504	Шумен
+Pernik	Pernik	city	42.6092	23.0309	78342	Перник
+Sliven	Sliven	city	42.6818	26.3153	77832	Сливен
+Yambol	Yambol	city	42.4839	26.5106	76599	Ямбол
+Haskovo	Haskovo	city	41.9346	25.5557	76587	Хасково
+Blagoevgrad	Blagoevgrad	city	42.0111	23.0906	75079	Благоевград
+Veliko Tarnovo	Veliko Tarnovo	city	43.0821	25.6321	71150	Велико Търново
+Vratsa	Vratsa	city	43.2028	23.5480	60877	Враца
+Gabrovo	Gabrovo	city	42.8710	25.3158	59611	Габрово
+Pazardzhik	Pazardzhik	city	42.1884	24.3318	53693	Пазарджик
+Vidin	Vidin	city	43.9857	22.8772	50977	Видин
+Kardzhali	Kardzhali	city	41.6437	25.3722	49421	Кърджали
+Kyustendil	Kyustendil	city	42.2810	22.6890	47640	Кюстендил
+Montana	Montana	city	43.4089	23.2203	44502	Монтана
+Targovishte	Targovishte	city	43.2468	26.5723	39578	Търговище
+Silistra	Silistra	city	44.1183	27.2600	37923	Силистра
+Lovech	Lovech	city	43.1350	24.7154	37297	Ловеч
+Razgrad	Razgrad	city	43.5258	26.5231	35049	Разград
+Smolyan	Smolyan	city	41.5754	24.7127	30507	Смолян
+Asenovgrad	Plovdiv	town	42.0074	24.8763	54778	Асеновград
+Dimitrovgrad	Haskovo	town	42.0582	25.5916	49061	Димитровград
+Kazanlak	Stara Zagora	town	42.6191	25.3933	49032	Казанлък
+Gorna Oryahovitsa	Veliko Tarnovo	town	43.1223	25.6888	40000	Горна Оряховица
+Dupnitsa	Kyustendil	town	42.2628	23.1144	37081	Дупница
+Svishtov	Veliko Tarnovo	town	43.6159	25.3510	33000	Свищов
+Petrich	Blagoevgrad	town	41.3953	23.2068	30772	Петрич
+Sandanski	Blagoevgrad	town	41.5654	23.2786	28058	Сандански
+Samokov	Sofia	town	42.3378	23.5593	25138	Самоков
+Lom	Montana	town	43.8202	23.2387	24181	Лом
+Karlovo	Plovdiv	town	42.6358	24.8048	23919	Карлово
+Troyan	Lovech	town	42.8911	24.7124	23422	Троян
+Sevlievo	Gabrovo	town	43.0263	25.1041	22676	Севлиево
+Nova Zagora	Sliven	town	42.4935	26.0090	22507	Нова Загора
+Botevgrad	Sofia	town	42.9078	23.7929	21241	Ботевград
+Peshtera	Pazardzhik	town	42.0336	24.3052	20753	Пещера
+Harmanli	Haskovo	town	41.9303	25.9015	20719	Харманли
+Velingrad	Pazardzhik	town	42.0277	23.9914	19843	Велинград
+Aytos	Burgas	town	42.7019	27.2520	19615	Айтос
+Svilengrad	Haskovo	town	41.7682	26.1979	18842	Свиленград
+Karnobat	Burgas	town	42.6498	26.9823	18156	Карнобат
+Panagyurishte	Pazardzhik	town	42.5043	24.1888	17755	Панагюрище
+Gotse Delchev	Blagoevgrad	town	41.5733	23.7281	17672	Гоце Делчев
+Krumovgrad	Kardzhali	town	41.4731	25.6546	16937	Крумовград
+Chirpan	Stara Zagora	town	42.2000	25.3257	16315	Чирпан
+Popovo	Targovishte	town	43.3481	26.2272	15878	Попово
+Rakovski	Plovdiv	town	42.2873	24.9660	15571	Раковски
+Provadia	Varna	town	43.1786	27.4439	15095	Провадия
+Radomir	Pernik	town	42.5462	22.9629	14232	Радомир
+Parvomay	Plovdiv	town	42.0995	25.2247	13984	Първомай
+Novi Iskar	Sofia-City	town	42.8144	23.3583	13964	Нови Искър
+Pomorie	Burgas	town	42.5684	27.6168	13919	Поморие
+Nesebar	Burgas	town	42.6608	27.7167	13866	Несебър
+Cherven Bryag	Pleven	town	43.2789	24.0824	13818	Червен бряг
+Kozloduy	Vratsa	town	43.7751	23.7293	13593	Козлодуй
+Ihtiman	Sofia	town	42.4385	23.8144	13568	Ихтиман
+Novi Pazar	Shumen	town	43.3472	27.1956	13554	Нови пазар
+Berkovitsa	Montana	town	43.2373	23.1288	13532	Берковица
+Radnevo	Stara Zagora	town	42.2890	25.9339	13160	Раднево
+Balchik	Dobrich	town	43.4049	28.1681	12690	Балчик
+Byala Slatina	Vratsa	town	43.4697	23.9451	12519	Бяла Слатина
+Kavarna	Dobrich	town	43.4333	28.3390	11788	Каварна
+Bankya	Sofia-City	town	42.7101	23.1465	11667	Банкя
+Kostinbrod	Sofia	town	42.8132	23.2157	11423	Костинброд
+Razlog	Blagoevgrad	town	41.8861	23.4661	11025	Разлог
+Etropole	Sofia	town	42.8327	23.9964	10936	Етрополе
+Knezha	Pleven	town	43.4990	24.0745	10925	Кнежа
+Pavlikeni	Veliko Tarnovo	town	43.2379	25.3070	10784	Павликени
+Mezdra	Vratsa	town	43.1433	23.7153	10670	Мездра
+Elhovo	Yambol	town	42.1723	26.5676	10384	Елхово
+Bansko	Blagoevgrad	town	41.8344	23.4842	10189	Банско
+Teteven	Lovech	town	42.9178	24.2651	10077	Тетевен
+Stamboliyski	Plovdiv	town	42.1364	24.5377	9671	Стамболийски
+Lukovit	Lovech	town	43.2064	24.1619	9546	Луковит
+Dulovo	Silistra	town	43.8213	27.1399	9511	Дулово
+Tutrakan	Silistra	town	44.0460	26.6163	9503	Тутракан
+Tryavna	Gabrovo	town	42.8674	25.4925	9478	Трявна
+Devnya	Varna	town	43.2184	27.5565	9322	Девня
+Sredets	Burgas	town	42.3458	27.1809	9134	Средец
+Omurtag	Targovishte	town	43.1086	26.4175	9114	Омуртаг
+Isperih	Razgrad	town	43.7169	26.8301	9006	Исперих
+Veliki Preslav	Shumen	town	43.1608	26.8121	8843	Велики Преслав
+Byala	Ruse	town	43.4594	25.7366	8831	Бяла
+Sopot	Plovdiv	town	42.6544	24.7555	8754	Сопот
+Galabovo	Stara Zagora	town	42.1390	25.8673	8612	Гълъбово
+Septemvri	Pazardzhik	town	42.2195	24.1228	8590	Септември
+Lyaskovets	Veliko Tarnovo	town	43.1079	25.7144	8557	Лясковец
+Momchilgrad	Kardzhali	town	41.5263	25.4109	8509	Момчилград
+Beloslav	Varna	town	43.1905	27.7048	8382	Белослав
+Svoge	Sofia	town	42.9597	23.3482	8258	Своге
+Aksakovo	Varna	town	43.2586	27.8174	8042	Аксаково
+Rakitovo	Pazardzhik	town	41.9899	24.0876	7749	Ракитово
+Lyubimets	Haskovo	town	41.8442	26.0821	7634	Любимец
+Kubrat	Razgrad	town	43.7967	26.5007	7624	Кубрат
+Pirdop	Sofia	town	42.7007	24.1803	7439	Пирдоп
+Simitli	Blagoevgrad	town	41.8934	23.1081	7243	Симитли
+Zlatograd	Smolyan	town	41.3809	25.0950	7169	Златоград
+Krichim	Plovdiv	town	42.0423	24.4703	7094	Кричим
+Dolni Chiflik	Varna	town	42.9926	27.7188	7052	Долни чифлик
+Slivnitsa	Sofia	town	42.8518	23.0380	7032	Сливница
+Simeonovgrad	Haskovo	town	42.0338	25.8316	6853	Симеоновград
+Elin Pelin	Sofia	town	42.6691	23.6021	6835	Елин Пелин
+General Toshevo	Dobrich	town	43.7001	28.0362	6835	Генерал Тошево
+Kostenets	Sofia	town	42.3076	23.8588	6556	Костенец
+Madan	Smolyan	town	41.4986	24.9394	6526	Мадан
+Straldzha	Yambol	town	42.6002	26.6916	6372	Стралджа
+Tsarevo	Burgas	town	42.1703	27.8483	6236	Царево
+Varshets	Montana	town	43.1992	23.2894	6220	Вършец
+Tvarditsa	Sliven	town	42.7014	25.8979	6091	Твърдица
+Bobov Dol	Kyustendil	town	42.3662	23.0074	5956	Бобов дол
+Hisarya	Plovdiv	town	42.5133	24.6948	5844	Хисаря
+Saedinenie	Plovdiv	town	42.2692	24.5426	5804	Съединение
+Bozhurishte	Sofia	town	42.7637	23.1968	5616	Божурище
+Elena	Veliko Tarnovo	town	42.9299	25.8774	5596	Елена
+Oryahovo	Vratsa	town	43.7346	23.9591	5501	Оряхово
+Kotel	Sliven	town	42.8874	26.4492	5370	Котел
+Belogradchik	Vidin	town	43.6267	22.6861	5334	Белоградчик
+Kameno	Burgas	town	42.5712	27.2910	5329	Камено
+Sozopol	Burgas	town	42.4182	27.6943	5195	Созопол
+Devin	Smolyan	town	41.7434	24.3985	5183	Девин
+Slavyanovo	Pleven	town	43.4647	24.8710	4600	Славяново
+Yakoruda	Blagoevgrad	town	42.0173	23.6678	4587	Якоруда
+Dve Mogili	Ruse	town	43.5909	25.8691	4497	Две могили
+Ignatievo	Varna	town	43.2496	27.7747	4282	Игнатиево
+Strelcha	Pazardzhik	town	42.5067	24.3191	4230	Стрелча
+Sveti Vlas	Burgas	town	42.7138	27.7588	4141	Свети Влас
+Kostandovo	Pazardzhik	town	42.0246	24.1094	4099	Костандово
+Nikopol	Pleven	town	43.7071	24.8997	4000	Никопол
+Ardino	Kardzhali	town	41.5810	25.1339	3989	Ардино
+Kresna	Blagoevgrad	town	41.7226	23.1634	3628	Кресна
+Valchedram	Montana	town	43.6901	23.4426	3578	Вълчедръм
+Primorsko	Burgas	town	42.2699	27.7506	3531	Приморско
+Valchi Dol	Varna	town	43.4072	27.5550	3378	Вълчи дол
+Sarnitsa	Pazardzhik	town	41.7384	24.0242	3336	Сърница
+Maglizh	Stara Zagora	town	42.6058	25.5460	3295	Мъглиж
+Sungurlare	Burgas	town	42.7631	26.7773	3262	Сунгурларе
+Nikolaevo	Stara Zagora	town	42.6289	25.7914	3119	Николаево
+Kran	Stara Zagora	town	42.6678	25.3807	3095	Крън
+Rila	Kyustendil	town	42.1278	23.1324	3044	Рила
+Gurkovo	Stara Zagora	town	42.6577	25.7933	3017	Гурково
+Belitsa	Blagoevgrad	town	41.9510	23.5584	2943	Белица
+Kableshkovo	Burgas	town	42.6598	27.5649	2906	Каблешково
+Obzor	Burgas	town	42.8206	27.8794	2650	Обзор
+Pavel Banya	Stara Zagora	town	42.5941	25.2059	2643	Павел баня
+Kalofer	Plovdiv	town	42.6123	24.9738	2639	Калофер
+Buhovo	Sofia-City	town	42.7648	23.5665	2580	Бухово
+Dobrinishte	Blagoevgrad	town	41.8211	23.5630	2537	Добринище
+Batak	Pazardzhik	town	41.9430	24.2183	2491	Батак
+Tran	Pernik	town	42.8354	22.6518	2443	Трън
+Kocherinovo	Kyustendil	town	42.0860	23.0581	2400	Кочериново
+Malko Tarnovo	Burgas	town	41.9803	27.5244	2344	Малко Търново
+Hadzhidimovo	Blagoevgrad	town	41.5158	23.8518	2232	Хаджидимово
+Chernomorets	Burgas	town	42.4438	27.6382	2221	Черноморец
+Opaka	Targovishte	town	43.4454	26.1694	2189	Опака
+Aheloy	Burgas	town	42.6486	27.6477	2087	Ахелой
+Bulgarovo	Burgas	town	42.6209	27.3058	1990	Българово
+Dospat	Smolyan	town	41.6483	24.1593	1838	Доспат
+Senovo	Ruse	town	43.6522	26.3679	1518	Сеново
+Ahtopol	Burgas	town	42.0996	27.9434	1419	Ахтопол
+Shipka	Stara Zagora	town	42.7124	25.3325	1267	Шипка
+Plachkovtsi	Gabrovo	town	42.8240	25.4833	1220	Плачковци
+Kiten	Burgas	town	42.2358	27.7742	1113	Китен
+Melnik	Blagoevgrad	town	41.5229	23.3932	325	Мелник
+Alfatar	Silistra	town	43.9440	27.2870		Алфатар
+Antonovo	Targovishte	town	43.1498	26.1617		Антоново
+Apriltsi	Lovech	town	42.8408	24.9134		Априлци
+Belene	Pleven	town	43.6478	25.1258		Белене
+Belovo	Pazardzhik	town	42.2126	24.0187		Белово
+Boboshevo	Kyustendil	town	42.1527	23.0001		Бобошево
+Bolyarovo	Yambol	town	42.1491	26.8115		Болярово
+Borovo	Ruse	town	43.4883	25.8089		Борово
+Boychinovtsi	Montana	town	43.4711	23.3324		Бойчиновци
+Bratsigovo	Pazardzhik	town	42.0271	24.3689		Брацигово
+Bregovo	Vidin	town	44.1519	22.6386		Брегово
+Breznik	Pernik	town	42.7398	22.9103		Брезник
+Brezovo	Plovdiv	town	42.3480	25.0790		Брезово
+Brusartsi	Montana	town	43.6631	23.0669		Брусарци
+Byala	Varna	town	42.8766	27.8845		Бяла
+Byala Cherkva	Veliko Tarnovo	town	43.2053	25.3110		Бяла черква
+Chepelare	Smolyan	town	41.7257	24.6853		Чепеларе
+Chiprovtsi	Montana	town	43.3844	22.8808		Чипровци
+Dalgopol	Varna	town	43.0526	27.3460		Дългопол
+Debelets	Veliko Tarnovo	town	43.0431	25.6238		Дебелец
+Dimovo	Vidin	town	43.7399	22.7263		Димово
+Dolna Mitropolia	Pleven	town	43.4673	24.5261		Долна Митрополия
+Dolna Oryahovitsa	Veliko Tarnovo	town	43.1598	25.7408		Долна Оряховица
+Dolna banya	Sofia	town	42.3109	23.7645		Долна баня
+Dolni Dabnik	Pleven	town	43.4080	24.4416		Долни Дъбник
+Dragoman	Sofia	town	42.9219	22.9302		Драгоман
+Dryanovo	Gabrovo	town	42.9735	25.4724		Дряново
+Dunavtsi	Vidin	town	43.9140	22.8154		Дунавци
+Dzhebel	Kardzhali	town	41.4974	25.3021		Джебел
+Glavinitsa	Silistra	town	43.9119	26.8343		Главиница
+Godech	Sofia	town	43.0158	23.0470		Годеч
+Gramada	Vidin	town	43.8345	22.6521		Грамада
+Gulyantsi	Pleven	town	43.6409	24.6944		Гулянци
+Iskar	Pleven	town	43.4598	24.2558		Искър
+Ivaylovgrad	Haskovo	town	41.5258	26.1235		Ивайловград
+Kaolinovo	Shumen	town	43.6206	27.1071		Каолиново
+Kaynardzha	Silistra	town	43.9923	27.5076		Кайнарджа
+Kermen	Sliven	town	42.5056	26.2561		Кермен
+Kilifarevo	Veliko Tarnovo	town	42.9932	25.6211		Килифарево
+Klisura	Plovdiv	town	42.6937	24.4494		Клисура
+Koprivshtitsa	Sofia	town	42.6375	24.3578		Копривщица
+Krivodol	Vratsa	town	43.3675	23.4751		Криводол
+Krushari	Dobrich	town	43.8189	27.7564		Крушари
+Kuklen	Plovdiv	town	42.0338	24.7878		Куклен
+Kula	Vidin	town	43.8874	22.5204		Кула
+Laki	Plovdiv	town	41.8332	24.8296		Лъки
+Letnitsa	Lovech	town	43.3058	25.0541		Летница
+Levski	Pleven	town	43.3597	25.1422		Левски
+Loznitsa	Razgrad	town	43.3707	26.6021		Лозница
+Madzharovo	Haskovo	town	41.6336	25.8603		Маджарово
+Marten	Ruse	town	43.9172	26.0812		Мартен
+Merichleri	Haskovo	town	42.1344	25.4980		Меричлери
+Mizia	Vratsa	town	43.6897	23.8536		Мизия
+Momin Prohod	Sofia	town	42.3328	23.8722		Момин проход
+Nedelino	Smolyan	town	41.4563	25.0786		Неделино
+Perushtitsa	Plovdiv	town	42.0556	24.5452		Перущица
+Pliska	Shumen	town	43.3621	27.1248		Плиска
+Polski Trambesh	Veliko Tarnovo	town	43.3698	25.6359		Полски Тръмбеш
+Pordim	Pleven	town	43.3771	24.8470		Пордим
+Pravets	Sofia	town	42.8957	23.9149		Правец
+Roman	Vratsa	town	43.1464	23.9255		Роман
+Rudozem	Smolyan	town	41.4861	24.8467		Рудозем
+Sadovo	Plovdiv	town	42.1342	24.9375		Садово
+Sapareva Banya	Kyustendil	town	42.2889	23.2635		Сапарева баня
+Shabla	Dobrich	town	43.5407	28.5339		Шабла
+Shivachevo	Sliven	town	42.6862	26.0285		Шивачево
+Sitovo	Silistra	town	44.0257	27.0182		Ситово
+Slivo Pole	Ruse	town	43.9438	26.2060		Сливо поле
+Smyadovo	Shumen	town	43.0662	27.0204		Смядово
+Strazhitsa	Veliko Tarnovo	town	43.2278	25.9605		Стражица
+Suhindol	Veliko Tarnovo	town	43.1863	25.1664		Сухиндол
+Suvorovo	Varna	town	43.3288	27.5917		Суворово
+Tervel	Dobrich	town	43.7481	27.4059		Тервел
+Topolovgrad	Haskovo	town	42.0847	26.3321		Тополовград
+Trastenik	Pleven	town	43.5210	24.4694		Тръстеник
+Tsar Kaloyan	Razgrad	town	43.6066	26.2412		Цар Калоян
+Ugarchin	Lovech	town	43.0960	24.4210		Угърчин
+Varbitsa	Shumen	town	42.9937	26.6698		Върбица
+Vetovo	Ruse	town	43.7043	26.2636		Ветово
+Vetren	Pazardzhik	town	42.2797	24.0481		Ветрен
+Yablanitsa	Lovech	town	43.0250	24.1006		Ябланица
+Zavet	Razgrad	town	43.7592	26.6781		Завет
+Zemen	Pernik	town	42.4799	22.7503		Земен
+Zlataritsa	Veliko Tarnovo	town	43.0455	25.8908		Златарица
+Zlatitsa	Sofia	town	42.7117	24.1390		Златица
+Blagoevgrad	Blagoevgrad	state	41.7503	23.4873		Благоевград	01
+Burgas	Burgas	state	42.4445	27.2083		Бургас	02
+Dobrich	Dobrich	state	43.6638	27.9002		Добрич	08
+Gabrovo	Gabrovo	state	42.9639	25.2120		Габрово	07
+Haskovo	Haskovo	state	41.7631	25.9256		Хасково	26
+Kardzhali	Kardzhali	state	41.5688	25.3949		Кърджали	09
+Kyustendil	Kyustendil	state	42.3349	22.8884		Кюстендил	10
+Lovech	Lovech	state	43.0444	24.4910		Ловеч	11
+Montana	Montana	state	43.4816	23.1160		Монтана	12
+Pazardzhik	Pazardzhik	state	42.1487	24.1532		Пазарджик	13
+Pernik	Pernik	state	42.6284	22.8823		Перник	14
+Pleven	Pleven	state	43.4810	24.6061		Плевен	15
+Plovdiv	Plovdiv	state	42.2383	24.7884		Пловдив	16
+Razgrad	Razgrad	state	43.6395	26.7022		Разград	17
+Ruse	Ruse	state	43.6999	26.0871		Русе	18
+Shumen	Shumen	state	43.3088	27.0197		Шумен	27
+Silistra	Silistra	state	43.9057	27.0705		Силистра	19
+Sliven	Sliven	state	42.6417	26.2634		Сливен	20
+Smolyan	Smolyan	state	41.6241	24.5913		Смолян	21
+Sofia	Sofia	state	42.6419	23.9736		Софийска	23
+Sofia-City	Sofia-City	state	42.6543	23.3332		София-град	22
+Stara Zagora	Stara Zagora	state	42.4132	25.5507		Стара Загора	24
+Targovishte	Targovishte	state	43.2530	26.4142		Търговище	25
+Varna	Varna	state	43.2132	27.6194		Варна	03
+Veliko Tarnovo	Veliko Tarnovo	state	43.2152	25.6122		Велико Търново	04
+Vidin	Vidin	state	43.8013	22.6795		Видин	05
+Vratsa	Vratsa	state	43.4003	23.7167		Враца	06
+Yambol	Yambol	state	42.3119	26.5637		Ямбол	28

@@ -1,0 +1,64 @@
+Podgorica	Podgorica Capital City	city	42.4415	19.2621	150799
+Nikšić	Nikšić Municipality	city	42.7739	18.9488	56970
+Pljevlja	Pljevlja Municipality	city	43.3562	19.3579	19136
+Bar	Bar Municipality	city	42.0980	19.0955	17727
+Cetinje	Old Royal Capital Cetinje	city	42.3896	18.9246	13918
+Budva	Budva Municipality	city	42.2886	18.8419	13338
+Bijelo Polje	Bijelo Polje Municipality	city	43.0342	19.7474	13117
+Rožaje	Rožaje Municipality	town	42.8433	20.1680	22693
+Berane	Berane Municipality	town	42.8436	19.8729	11073
+Herceg Novi	Herceg Novi Municipality	town	42.4518	18.5368	11059
+Ulcinj - Ulqin	Ulcinj Municipality	town	41.9260	19.2056	10707
+Tivat	Tivat Municipality	town	42.4304	18.6988	9367
+Dobrota	Kotor Municipality	town	42.4562	18.7670	8169
+Danilovgrad	Danilovgrad Municipality	town	42.5524	19.1053	5156
+Tuzi	Tuzi Municipality	town	42.3661	19.3301	4748
+Bijela	Herceg Novi Municipality	town	42.4544	18.6542	3691
+Plav	Plav Municipality	town	42.5969	19.9442	3615
+Mojkovac	Mojkovac Municipality	town	42.9625	19.5800	3590
+Igalo	Herceg Novi Municipality	town	42.4587	18.5107	3355
+Kolašin	Kolašin Municipality	town	42.8238	19.5218	2725
+Risan	Kotor Municipality	town	42.5150	18.6956	2034
+Stari Bar	Bar Municipality	town	42.0939	19.1338	1864
+Sutomore	Bar Municipality	town	42.1427	19.0430	1827
+Žabljak	Žabljak Municipality	town	43.1551	19.1209	1723
+Gusinje	Gusinje Municipality	town	42.5638	19.8333	1704
+Spuž	Danilovgrad Municipality	town	42.5107	19.1969	1696
+Petrovac na Moru	Budva Municipality	town	42.2068	18.9428	1485
+Zelenika	Herceg Novi Municipality	town	42.4517	18.5774	1431
+Plužine	Plužine Municipality	town	43.1562	18.8452	1341
+Prčanj	Kotor Municipality	town	42.4490	18.7531	1130
+Andrijevica	Andrijevica Municipality	town	42.7340	19.7918	1073
+Kotor	Kotor Municipality	town	42.4249	18.7713	961
+Šavnik	Šavnik Municipality	town	42.9572	19.0946	570
+Petnjica	Petnjica Municipality	town	42.9091	19.9637	539
+Perast	Kotor Municipality	town	42.4863	18.6989	349
+Virpazar	Bar Municipality	town	42.2463	19.0906	337
+Sveti Stefan	Budva Municipality	town	42.2559	18.8912	324
+Gradac	Pljevlja Municipality	town	43.3946	19.1533	296
+Rijeka Crnojevića	Old Royal Capital Cetinje	town	42.3563	19.0226	175
+Bijelo Polje Municipality	Bijelo Polje Municipality	state	43.0779	19.6986	46676	Opština Bijelo Polje	04
+Herceg Novi Municipality	Herceg Novi Municipality	state	42.5043	18.5440	30864	Opština Herceg Novi	08
+Kotor Municipality	Kotor Municipality	state	42.4510	18.7872	22601	Opština Kotor	10
+Budva Municipality	Budva Municipality	state	42.2593	18.9206	19218	Opština Budva	05
+Zeta Municipality	Zeta Municipality	state	42.3196	19.2265	16231	Opština Zeta	25
+Tivat Municipality	Tivat Municipality	state	42.4202	18.7196	14031	Opština Tivat	19
+Tuzi Municipality	Tuzi Municipality	state	42.4077	19.3899	11420	Opština Tuzi	24
+Andrijevica Municipality	Andrijevica Municipality	state	42.7231	19.7782		Opština Andrijevica	01
+Bar Municipality	Bar Municipality	state	42.1365	19.1501		Opština Bar	02
+Berane Municipality	Berane Municipality	state	42.8320	19.8522		Opština Berane	03
+Danilovgrad Municipality	Danilovgrad Municipality	state	42.6164	19.1384		Opština Danilovgrad	07
+Gusinje Municipality	Gusinje Municipality	state	42.5479	19.8220		Opština Gusinje	22
+Kolašin Municipality	Kolašin Municipality	state	42.7913	19.4442		Opština Kolašin	09
+Mojkovac Municipality	Mojkovac Municipality	state	42.9844	19.4969		Opština Mojkovac	11
+Nikšić Municipality	Nikšić Municipality	state	42.8510	18.8150		Opština Nikšić	12
+Old Royal Capital Cetinje	Old Royal Capital Cetinje	state	42.4862	18.8866		Prijestolnica Cetinje	06
+Petnjica Municipality	Petnjica Municipality	state	42.9209	19.9989		Opština Petnjica	23
+Plav Municipality	Plav Municipality	state	42.6087	19.9676		Opština Plav	13
+Pljevlja Municipality	Pljevlja Municipality	state	43.3127	19.3060		Opština Pljevlja	14
+Plužine Municipality	Plužine Municipality	state	43.1476	18.8302		Opština Plužine	15
+Podgorica Capital City	Podgorica Capital City	state	42.5244	19.3764		Glavni grad Podgorica	16
+Rožaje Municipality	Rožaje Municipality	state	42.8672	20.2050		Opština Rožaje	17
+Ulcinj Municipality	Ulcinj Municipality	state	41.9652	19.3155		Opština Ulcinj - Komuna e Ulqinit	20
+Šavnik Municipality	Šavnik Municipality	state	42.9879	19.1708		Opština Šavnik	18
+Žabljak Municipality	Žabljak Municipality	state	43.1283	19.1734		Opština Žabljak	21

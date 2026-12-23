@@ -1,30 +1,58 @@
 import assert from "node:assert/strict";
 import { readFileSync } from "node:fs";
 import { test } from "node:test";
-import { type KindId, type MapPlace, matchTowns, readBusinesses, readTowns, type Town, townLabel } from "../src/lib/map-data.ts";
-import { contactSearch, firstMessage, whatsappNumber } from "../src/lib/outreach.ts";
+import {
+  inCountries,
+  inState,
+  type MapPlace,
+  matchTowns,
+  networkOf,
+  partsFor,
+  readBusinesses,
+  readTowns,
+  type Town,
+  townLabel,
+  type Wanted,
+  within,
+} from "../src/lib/map-data.ts";
+import { firstMessage, socialLookup, socialSearch, whatsappNumber } from "../src/lib/outreach.ts";
 
-const town = (name: string, state: string, size: Town["size"]): Town => ({ name, state, size, lat: 0, lon: 0 });
+const town = (name: string, state: string, size: Town["size"], more: Partial<Town> = {}): Town => ({
+  name,
+  state,
+  size,
+  lat: 0,
+  lon: 0,
+  people: 0,
+  local: "",
+  code: "",
+  country: "NG",
+  ...more,
+});
 
 test("the biggest place of a name wins, and the others are offered", () => {
   const towns = [town("Yola", "Kebbi", "village"), town("Yola", "Adamawa", "city"), town("Yola South", "Adamawa", "district")];
   assert.deepEqual(matchTowns(towns, " yola ").map(townLabel), ["Yola, Adamawa", "Yola, Kebbi", "Yola South, Adamawa"]);
   assert.deepEqual(matchTowns(towns, "Yola, kebbi").map(townLabel), ["Yola, Kebbi"]);
+  const states = [town("Benue", "Kogi", "town"), town("Benue", "Benue", "state")];
+  assert.equal(matchTowns(states, "Benue")[0].size, "state");
   assert.deepEqual(matchTowns(towns, "Yol"), []);
   assert.deepEqual(matchTowns(towns, " , "), []);
 });
 
+test("across countries the place with the most people wins", () => {
+  const towns = [town("Lagos", "Faro", "city", { people: 30_000, country: "PT" }), town("Lagos", "Lagos", "city", { people: 9_000_000 })];
+  assert.equal(matchTowns(towns, "lagos", true)[0].country, "NG");
+});
+
 test("towns people search for are in the town files", () => {
-  const nigeria = readTowns(readFileSync("data/towns/NG.tsv", "utf8"));
-  const found = ["ikeja", "Lekki", "Lagos", "Kano", "Port-Harcourt", "Wuse"].map((name) => townLabel(matchTowns(nigeria, name)[0]));
-  assert.deepEqual(found, [
-    "Ikeja, Lagos",
-    "Lekki Phase I, Lagos",
-    "Lagos",
-    "Kano",
-    "Port Harcourt, Rivers",
-    "Wuse, Federal Capital Territory",
-  ]);
+  const nigeria = readTowns(readFileSync("data/towns/NG.tsv", "utf8"), "NG");
+  const best = (name: string) => matchTowns(nigeria, name)[0];
+  for (const [typed, name] of [["ikeja", "Ikeja"], ["Lagos", "Lagos State"], ["Kano", "Kano"], ["Port-Harcourt", "Port Harcourt"], ["Wuse", "Wuse"]])
+    assert.equal(best(typed).name, name);
+  assert.equal(best("Lagos, Lagos State").size, "place");
+  assert.match(best("Lekki").state, /^Lagos/);
+  assert.equal(matchTowns(nigeria, "Lagos").find((t) => t.size === "state")?.code, "LA");
 });
 
 const place = (id: string, more: Partial<MapPlace> = {}): MapPlace => ({
@@ -42,37 +70,92 @@ const place = (id: string, more: Partial<MapPlace> = {}): MapPlace => ({
   bbox: { xmin: 3.35, ymin: 6.6 },
   ...more,
 });
-const search = (places: MapPlace[], kind: KindId = "shops") => readBusinesses(places, kind, { lat: 6.6, lon: 3.35 }, 5);
+const near = within({ lat: 6.6, lon: 3.35 }, 5);
+const search = (places: MapPlace[], more: Partial<Wanted> = {}) =>
+  readBusinesses(places, { kind: "shops", contact: "any", withWebsite: false, word: "", isInside: near, ...more });
+const names = (places: MapPlace[], more?: Partial<Wanted>) => search(places, more).map((b) => b.name);
+const phones = ["+234 803 123 4567"];
 
-test("businesses with no website and a contact come first", () => {
-  const found = search([
-    place("Has Site", { websites: ["https://example.com"], phones: ["1"] }),
+test("only businesses with a contact are shown, those with most contacts first", () => {
+  const places = [
+    place("Has Site", { websites: ["https://example.com"], phones, emails: ["a@b.c"] }),
     place("No Contact"),
-    place("Best", { phones: ["+234 1"] }),
+    place("Phone", { phones }),
     place("Only Facebook", { websites: ["https://www.facebook.com/shop"], emails: ["a@b.c"], confidence: 0.7 }),
-  ]);
-  assert.deepEqual(found.businesses.map((b) => b.name), ["Best", "Only Facebook", "No Contact", "Has Site"]);
-  assert.equal(found.businesses[1].social, "https://www.facebook.com/shop");
-  assert.deepEqual([found.total, found.withoutWebsite, found.reachable], [4, 3, 2]);
-  assert.equal(found.businesses[0].ref, "overture/Best");
+    place("Both", { phones, emails: ["a@b.c"], confidence: 0.6 }),
+  ];
+  assert.deepEqual(names(places), ["Both", "Phone", "Only Facebook"]);
+  assert.deepEqual(names(places, { withWebsite: true }).at(-1), "Has Site");
+  assert.deepEqual(names(places, { contact: "phone" }), ["Both", "Phone"]);
+  assert.deepEqual(names(places, { contact: "email" }), ["Both", "Only Facebook"]);
+  assert.deepEqual(names(places, { contact: "both" }), ["Both"]);
+  assert.deepEqual(search(places)[2].socials, ["https://www.facebook.com/shop"]);
+  assert.equal(search(places)[0].ref, "overture/Both");
 });
 
 test("a site whose name only ends like a social one is still a website", () => {
-  assert.equal(search([place("A", { websites: ["https://notfacebook.com"] })]).withoutWebsite, 0);
+  assert.equal(networkOf("https://notfacebook.com"), null);
+  assert.equal(networkOf("m.facebook.com/shop"), "Facebook");
+  assert.equal(networkOf("https://ng.linkedin.com/company/x"), "LinkedIn");
 });
 
 test("brands, closed, doubtful, distant, unnamed and repeated places are left out", () => {
-  const found = search([
-    place("Keep"),
-    place("Chain", { brand: { wikidata: null, names: { primary: "Chain" } } }),
-    place("Closed", { operating_status: "permanently_closed" }),
-    place("Doubtful", { confidence: 0.3 }),
-    place("Far", { bbox: { xmin: 3.35, ymin: 6.7 } }),
-    place("Unnamed", { names: null }),
-    place("Other kind", { taxonomy: { primary: "hotel", hierarchy: ["lodging", "hotel"] } }),
-    place("Again", { names: { primary: "KEEP" } }),
+  const found = names(
+    [
+      place("Keep"),
+      place("Chain", { brand: { wikidata: null, names: { primary: "Chain" } } }),
+      place("Closed", { operating_status: "permanently_closed" }),
+      place("Doubtful", { confidence: 0.3 }),
+      place("Far", { bbox: { xmin: 3.35, ymin: 6.7 } }),
+      place("Unnamed", { names: null }),
+      place("Other kind", { taxonomy: { primary: "hotel", hierarchy: ["lodging", "hotel"] } }),
+      place("Again", { names: { primary: "KEEP" } }),
+    ].map((p) => ({ ...p, phones })),
+  );
+  assert.deepEqual(found, ["Keep"]);
+});
+
+test("every kind leaves out government places, and a word looks in names and categories", () => {
+  const places = [
+    place("Ade Shoes", { phones }),
+    place("Town Hall", { phones, taxonomy: { primary: "town_hall", hierarchy: ["community_and_government", "town_hall"] } }),
+    place("Grand", { phones, taxonomy: { primary: "hotel", hierarchy: ["lodging", "hotel"] } }),
+  ];
+  assert.deepEqual(names(places, { kind: null }), ["Ade Shoes", "Grand"]);
+  assert.deepEqual(names(places, { kind: null, word: "Hotel" }), ["Grand"]);
+});
+
+const address = (region: string | null, country: string) => [{ freeform: null, locality: null, region, country }];
+
+test("a state holds the places that name it, and otherwise those nearest to its towns", () => {
+  const lagos = town("Lagos State", "Lagos State", "state", { code: "LA" });
+  const isInside = inState(lagos, [
+    lagos,
+    town("Ogun State", "Ogun State", "state", { code: "OG" }),
+    town("Ikeja", "Lagos State", "town", { lat: 6.6, lon: 3.35 }),
+    town("Ota", "Ogun State", "town", { lat: 6.7, lon: 3.23 }),
   ]);
-  assert.deepEqual(found.businesses.map((b) => b.name), ["Keep"]);
+  assert.equal(isInside(place("a", { addresses: address("NG-OG", "NG") })), false);
+  assert.equal(isInside(place("b", { addresses: address("LA", "NG") })), true);
+  assert.equal(isInside(place("c", { addresses: address(null, "NG") })), true);
+  assert.equal(isInside(place("d", { bbox: { xmin: 3.23, ymin: 6.7 } })), false);
+  assert.equal(isInside(place("e", { addresses: address(null, "BJ") })), false);
+});
+
+test("a country holds only its own places", () => {
+  assert.equal(inCountries(["NG", "GH"])(place("a", { addresses: address(null, "GH") })), true);
+  assert.equal(inCountries(["NG"])(place("b", { addresses: address(null, "BJ") })), false);
+});
+
+test("the parts with the biggest towns are read first, and each only once", () => {
+  const box = (west: number) => ({ west, east: west + 1, south: 0, north: 1 });
+  const [a, b, c] = [box(0), box(5), box(9)];
+  const chosen = partsFor([a, b, c], [
+    town("Small", "", "town", { lat: 0.5, lon: 0.5, people: 10 }),
+    town("Big", "", "city", { lat: 0.5, lon: 5.5, people: 1000 }),
+    town("Next to big", "", "town", { lat: 0.6, lon: 5.6, people: 5 }),
+  ]);
+  assert.deepEqual(chosen, [b, a]);
 });
 
 test("phone numbers become WhatsApp numbers", () => {
@@ -82,7 +165,9 @@ test("phone numbers become WhatsApp numbers", () => {
   assert.match(firstMessage({ name: "A", business: "Shop A", source: "Outreach" }, "Justtechhub"), /Shop A/);
 });
 
-test("a contact search names the business and its town", () => {
-  const query = new URL(contactSearch('Mama "K" & Sons', "Ikeja")).searchParams.get("q");
-  assert.equal(query, '"Mama K & Sons" Ikeja phone number');
+test("social searches stay on one network", () => {
+  const asked = (link: string) => new URL(link).searchParams.get("q");
+  assert.equal(asked(socialLookup("LinkedIn", 'Mama "K" & Sons', "Ikeja")), 'site:linkedin.com/company "Mama K & Sons" Ikeja');
+  assert.equal(asked(socialSearch("Instagram", "salon", "Lagos")), 'site:instagram.com salon "Lagos" (whatsapp OR call OR email)');
+  assert.equal(asked(socialSearch("X", "salon", "")), "site:x.com salon (whatsapp OR call OR email)");
 });

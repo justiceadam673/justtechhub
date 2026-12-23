@@ -1,0 +1,1516 @@
+Seoul	Seoul	city	37.5667	126.9783	9635445	서울특별시
+Busan	Busan	city	35.1799	129.0752	3455611	부산광역시
+Incheon	Incheon	city	37.4560	126.7052	2953883	인천광역시
+Daegu	Daegu	city	35.8713	128.6018	2468222	대구광역시
+Gwangju	Jeonnam-Gwangju Special Metropolitan City	city	35.1595	126.8515	1460745	광주
+Daejeon	Daejeon	city	36.3497	127.3849	1440558	대전광역시
+Suwon	Gyeonggi	city	37.2633	127.0287	1203000	수원시
+Ulsan	Ulsan	city	35.5392	129.3119	1166000	울산광역시
+Changwon	South Gyeongsang	city	35.2280	128.6819	1055839	창원시
+Goyang	Gyeonggi	city	37.6582	126.8319	1045497	고양시
+Yongin	Gyeonggi	city	37.2406	127.1785	1004081	용인시
+Seongnam	Gyeonggi	city	37.4202	127.1262	967510	성남시
+Bucheon	Gyeonggi	city	37.5014	126.7660	849361	부천시
+Cheongju	North Chungcheong	city	36.6421	127.4892	835669	청주시
+Namyangju	Gyeonggi	city	37.6359	127.2165	723215	남양주시
+Hwaseong	Gyeonggi	city	37.1995	126.8313	696587	화성시
+Ansan	Gyeonggi	city	37.3217	126.8308	677710	안산시
+Cheonan	South Chungcheong	city	36.8150	127.1141	658486	천안시
+Jeonju	Jeonbuk-do	city	35.8238	127.1473	653387	전주시
+Anyang	Gyeonggi	city	37.3939	126.9570	587764	안양시
+Gimhae	South Gyeongsang	city	35.2279	128.8895	532132	김해시
+Pohang	North Gyeongsang	city	36.0177	129.3607	514127	포항시
+Pyeongtaek	Gyeonggi	city	36.9921	127.1128	489081	평택시
+Jeju	Jeju	city	33.4998	126.5314	469279	제주시
+Uijeongbu	Gyeonggi	city	37.7381	127.0340	463077	의정부시
+Paju	Gyeonggi	city	37.7599	126.7801	427668	파주시
+Gumi	North Gyeongsang	city	36.1195	128.3445	421799	구미시
+Siheung	Gyeonggi	city	37.3799	126.8032	398389	시흥시
+Gimpo	Gyeonggi	city	37.6156	126.7158	392092	김포시
+Gwangju	Gyeonggi	city	37.4291	127.2552	385141	광주시
+Sejong	Sejong	city	36.4800	127.2890	350854	세종특별자치시
+Jinju	South Gyeongsang	city	35.1803	128.1080	340548	진주시
+Wonju	Gangwon State	city	37.3513	127.9476	340196	원주시
+Yangsan	South Gyeongsang	city	35.3350	129.0370	335474	양산시
+Hanam	Gyeonggi	city	37.5392	127.2149	327389	하남시
+Asan	South Chungcheong	city	36.7899	127.0027	324580	아산시
+Iksan	Jeonbuk-do	city	35.9479	126.9578	307000	익산시
+Gwangmyeong	Gyeonggi	city	37.4785	126.8644	298116	광명시
+Yeosu	Jeonnam-Gwangju Special Metropolitan City	city	34.7546	127.6599	288988	여수시
+Suncheon	Jeonnam-Gwangju Special Metropolitan City	city	34.9505	127.4873	281071	순천시
+Chuncheon	Gangwon State	city	37.8811	127.7298	280061	춘천시
+Gunpo	Gyeonggi	city	37.3615	126.9349	275571	군포시
+Gunsan	Jeonbuk-do	city	35.9680	126.7369	274997	군산시
+Yangju	Gyeonggi	city	37.7849	127.0458	272378	양주시
+Gyeongju	North Gyeongsang	city	35.8557	129.2249	258156	경주시
+Gyeongsan	North Gyeongsang	city	35.8251	128.7413	257592	경산시
+Geoje	South Gyeongsang	city	34.8805	128.6212	254073	거제시
+Mokpo	Jeonnam-Gwangju Special Metropolitan City	city	34.7903	126.3847	237739	목포시
+Gangneung	Gangwon State	city	37.7564	128.8988	213952	강릉시
+Icheon	Gyeonggi	city	37.2809	127.4429	213059	이천시
+Chungju	North Chungcheong	city	36.9907	127.9260	208529	충주시
+Osan	Gyeonggi	city	37.1499	127.0775	193892	오산시
+Guri	Gyeonggi	city	37.5936	127.1298	192051	구리시
+Anseong	Gyeonggi	city	37.0078	127.2800	181319	안성시
+Seosan	South Chungcheong	city	36.7845	126.4503	175769	서산시
+Dangjin	South Chungcheong	city	36.8904	126.6462	166630	당진시
+Andong	North Gyeongsang	city	36.5635	128.7261	166274	안동시
+Uiwang	Gyeonggi	city	37.3449	126.9690	156763	의왕시
+Seogwipo	Jeju	city	33.2528	126.5610	155641	서귀포시
+Pocheon	Gyeonggi	city	37.8948	127.2007	152925	포천시
+Gwangyang	Jeonnam-Gwangju Special Metropolitan City	city	34.9406	127.6959	151834	광양시
+Gimcheon	North Gyeongsang	city	36.1398	128.1140	143056	김천시
+Tongyeong	South Gyeongsang	city	34.8542	128.4332	139719	통영시
+Jecheon	North Chungcheong	city	37.1396	128.2106	136432	제천시
+Nonsan	South Chungcheong	city	36.1868	127.0987	122630	논산시
+Sacheon	South Gyeongsang	city	35.0035	128.0646	117500	사천시
+Yeoju	Gyeonggi	city	37.2983	127.6370	115504	여주시
+Gongju	South Chungcheong	city	36.4726	127.0912	110428	공주시
+Miryang	South Gyeongsang	city	35.5038	128.7467	110395	밀양시
+Jeongeup	Jeonbuk-do	city	35.5698	126.8560	110194	정읍시
+Naju	Jeonnam-Gwangju Special Metropolitan City	city	35.0159	126.7108	110110	나주시
+Yeongju	North Gyeongsang	city	36.8141	128.6188	109908	영주시
+Boryeong	South Chungcheong	city	36.3340	126.6132	103620	보령시
+Sangju	North Gyeongsang	city	36.4187	128.1592	100947	상주시
+Yeongcheon	North Gyeongsang	city	35.9884	128.9420	100255	영천시
+Dongducheon	Gyeonggi	city	37.9031	127.0605	97071	동두천시
+Donghae	Gangwon State	city	37.5245	129.1146	92824	동해시
+Gimje	Jeonbuk-do	city	35.8038	126.8806	87782	김제시
+Namwon	Jeonbuk-do	city	35.4163	127.3904	84856	남원시
+Sokcho	Gangwon State	city	38.2070	128.5913	79586	속초시
+Mungyeong	North Gyeongsang	city	36.5859	128.1871	73294	문경시
+Samcheok	Gangwon State	city	37.4441	129.1679	68807	삼척시
+Gwacheon	Gyeonggi	city	37.4289	126.9882	58018	과천시
+Gyeryong	South Chungcheong	city	36.2755	127.2473	44042	계룡시
+Taebaek	Gangwon State	city	37.1638	128.9857	43488	태백시
+Baebang-eup	South Chungcheong	town	36.7656	127.0663	81661	배방읍
+Ochang-eup	North Chungcheong	town	36.7314	127.4354	60882	오창읍
+Namak New City	Jeonnam-Gwangju Special Metropolitan City	town	34.8092	126.4631	57997	남악신도시
+Anjung	Gyeonggi	town	36.9871	126.9272	42253	안중읍
+Baekseok-eup	Gyeonggi	town	37.7948	126.9855	26330	백석읍
+Yeonggwang	Jeonnam-Gwangju Special Metropolitan City	town	35.2764	126.5100	21737	영광읍
+Gapyeong-eup	Gyeonggi	town	37.8253	127.5166	21307	가평읍
+Gwangjeok-myeon	Gyeonggi	town	37.8245	126.9839	11869	광적면
+Yeonseo-myeon	Sejong	town	36.5813	127.2458	7800	연서면
+Hongnong	Jeonnam-Gwangju Special Metropolitan City	town	35.3956	126.4455	6597	홍농읍
+Daegwannyeong-myeon	Gangwon State	town	37.6755	128.7077	6141	대관령면
+Janggun-myeon	Sejong	town	36.5014	127.2092	5419	장군면
+Baeksu	Jeonnam-Gwangju Special Metropolitan City	town	35.2831	126.4206	4543	백수읍
+Yeondong-myeon	Sejong	town	36.5595	127.3274	3949	연동면
+Buk-myeon	Gyeonggi	town	37.9266	127.5109	3525	북면
+Imja	Jeonnam-Gwangju Special Metropolitan City	town	35.0921	126.0897	3300	임자면
+Jijeong-myeon	Gangwon State	town	37.3655	127.8384	3028	지정면
+Yeongi-myeon	Sejong	town	36.5428	127.2773	2831	연기면
+Gasamunhak	Jeonnam-Gwangju Special Metropolitan City	town	35.1773	127.0278	1468	가사문학면
+Yul	Gyeonggi	town	37.0937	127.5483	582	율면
+-Jinseong-myeon	South Gyeongsang	town	35.1765	128.2291		진성면
+Aewol	Jeju	town	33.4508	126.3752		애월읍
+Amnyang-eup	North Gyeongsang	town	35.8421	128.7826		압량읍
+Amtae	Jeonnam-Gwangju Special Metropolitan City	town	34.8454	126.1118		암태면
+Ancheon	Jeonbuk-do	town	35.8978	127.5486		안천면
+Andeok	Jeju	town	33.2769	126.3492		안덕면
+Andeok-myeon	North Gyeongsang	town	36.3077	128.9795		안덕면
+Angang-eup	North Gyeongsang	town	35.9911	129.2205		안강읍
+Angseong-myeon	North Chungcheong	town	37.1252	127.7583		앙성면
+Angye-myeon	North Gyeongsang	town	36.3910	128.4618		안계면
+Anheung-myeon	Gangwon State	town	37.4290	128.1628		안흥면
+Anjeong-myeon	North Gyeongsang	town	36.8475	128.5588		안정면
+Anjwa	Jeonnam-Gwangju Special Metropolitan City	town	34.7359	126.1346		안좌면
+Anmyeon-eup	South Chungcheong	town	36.5227	126.3586		안면읍
+Annae-myeon	North Chungcheong	town	36.4023	127.6519		안내면
+Annam-myeon	North Chungcheong	town	36.3551	127.6788		안남면
+Anpyeong-myeon	North Gyeongsang	town	36.3785	128.5892		안평면
+Ansa-myeon	North Gyeongsang	town	36.4563	128.4543		안사면
+Anseong-myeon	Jeonbuk-do	town	35.8524	127.6715		안성면
+Anui-myeon	South Gyeongsang	town	35.6419	127.8175		안의면
+Anyang-myeon	Jeonnam-Gwangju Special Metropolitan City	town	34.6515	126.9922		안양면
+Aphae	Jeonnam-Gwangju Special Metropolitan City	town	34.8747	126.3068		압해읍
+Apo-eup	North Gyeongsang	town	36.1615	128.2433		아포읍
+Asan-myeon	Jeonbuk-do	town	35.4506	126.6221		아산면
+Ayeong-myeon	Jeonbuk-do	town	35.5079	127.5946		아영면
+Baega-myeon	Jeonnam-Gwangju Special Metropolitan City	town	35.1639	127.1314		백아면
+Baegam	Gyeonggi	town	37.1614	127.3743		백암면
+Baegun-myeon	Jeonbuk-do	town	35.6928	127.3968		백운면
+Baegun-myeon	North Chungcheong	town	37.1622	128.0088		백운면
+Baekgok-myeon	North Chungcheong	town	36.8941	127.3519		백곡면
+Baekgu-myeon	Jeonbuk-do	town	35.8919	126.9662		백구면
+Baekhak-myeon	Gyeonggi	town	38.0246	126.8988		백학면
+Baekjeon-myeon	South Gyeongsang	town	35.5589	127.6350		백전면
+Baeksa	Gyeonggi	town	37.3244	127.4863		백사면
+Baeksan-myeon	Jeonbuk-do	town	35.7002	126.7936		백산면
+Baeksan-myeon	Jeonbuk-do	town	35.8277	126.8930		백산면
+Baengnyeong-myeon	Incheon	town	37.9486	124.6798		백령면
+Bangnim-myeon	Gangwon State	town	37.4446	128.3325		방림면
+Bangsan-myeon	Gangwon State	town	38.2239	127.9498		방산면
+Bannam-myeon	Jeonnam-Gwangju Special Metropolitan City	town	34.9094	126.6580		반남면
+Banpo-myeon	South Chungcheong	town	36.3946	127.2400		반포면
+Beobwon-eup	Gyeonggi	town	37.8656	126.8906		법원읍
+Beolgok-myeon	South Chungcheong	town	36.1936	127.2877		벌곡면
+Beolgyo-eup	Jeonnam-Gwangju Special Metropolitan City	town	34.8437	127.3398		벌교읍
+Beomseo-eup	Ulsan	town	35.5689	129.2308		범서읍
+Beonam-myeon	Jeonbuk-do	town	35.5452	127.5338		번암면
+Beopjeon-myeon	North Gyeongsang	town	36.9127	128.9089		법전면
+Beopseong	Jeonnam-Gwangju Special Metropolitan City	town	35.3545	126.4681		법성면
+Beopsu-myeon	South Gyeongsang	town	35.3276	128.3486		법수면
+Bian-myeon	North Gyeongsang	town	36.3373	128.5122		비안면
+Bibong	Gyeonggi	town	37.2348	126.8696		비봉면
+Bibong-myeon	Jeonbuk-do	town	36.0107	127.1555		비봉면
+Bibong-myeon	South Chungcheong	town	36.4997	126.7811		비봉면
+Bigeum	Jeonnam-Gwangju Special Metropolitan City	town	34.7641	125.9481		비금면
+Biin-myeon	South Chungcheong	town	36.1468	126.6173		비인면
+Boan-myeon	Jeonbuk-do	town	35.6216	126.6740		보안면
+Boeun-eup	North Chungcheong	town	36.4833	127.7171		보은읍
+Bogae	Gyeonggi	town	37.0452	127.3096		보개면
+Bogil-myeon	Jeonnam-Gwangju Special Metropolitan City	town	34.1526	126.5516		보길면
+Bojeol-myeon	Jeonbuk-do	town	35.5156	127.4161		보절면
+Bokheung-myeon	Jeonbuk-do	town	35.4426	126.9377		복흥면
+Boksu-myeon	South Chungcheong	town	36.1908	127.3997		복수면
+Bomun-myeon	North Gyeongsang	town	36.6816	128.5442		보문면
+Bongdam	Gyeonggi	town	37.1948	126.9429		봉담읍
+Bongdong-eup	Jeonbuk-do	town	35.9509	127.1440		봉동읍
+Bonggang-myeon	Jeonnam-Gwangju Special Metropolitan City	town	35.0267	127.5706		봉강면
+Bonghwa-eup	North Gyeongsang	town	36.8901	128.7110		봉화읍
+Bonghwang-myeon	Jeonnam-Gwangju Special Metropolitan City	town	34.9543	126.7834		봉황면
+Bonghyeon-myeon	North Gyeongsang	town	36.8269	128.4986		봉현면
+Bongnae-myeon	Jeonnam-Gwangju Special Metropolitan City	town	34.4518	127.4795		봉래면
+Bongnae-myeon	Jeonnam-Gwangju Special Metropolitan City	town	34.8952	127.1274		복내면
+Bongnam-myeon	Jeonbuk-do	town	35.7536	126.9624		봉남면
+Bongpyeong-myeon	Gangwon State	town	37.6047	128.3545		봉평면
+Bongsan-myeon	Jeonnam-Gwangju Special Metropolitan City	town	35.2756	126.9539		봉산면
+Bongsan-myeon	South Gyeongsang	town	35.6098	128.0297		봉산면
+Bongsan-myeon	North Gyeongsang	town	36.1605	128.0363		봉산면
+Bongsan-myeon	South Chungcheong	town	36.7494	126.6822		봉산면
+Bongseong-myeon	North Gyeongsang	town	36.9076	128.8085		봉성면
+Bongsu-myeon	South Gyeongsang	town	35.4768	128.2685		봉수면
+Bongyang-eup	North Chungcheong	town	37.1393	128.1152		봉양읍
+Bongyang-myeon	North Gyeongsang	town	36.3045	128.6066		봉양면
+Boseong-eup	Jeonnam-Gwangju Special Metropolitan City	town	34.7687	127.0798		보성읍
+Buan-eup	Jeonbuk-do	town	35.7264	126.7322		부안읍
+Buan-myeon	Jeonbuk-do	town	35.5241	126.6508		부안면
+Bubal	Gyeonggi	town	37.2834	127.4873		부발읍
+Bubuk-myeon	South Gyeongsang	town	35.5167	128.7187		부북면
+Bugan-myeon	North Gyeongsang	town	35.9044	129.0085		북안면
+Bugang-myeon	Sejong	town	36.5287	127.3790		부강면
+Bugi-myeon	Jeonnam-Gwangju Special Metropolitan City	town	35.4274	126.7985		북이면
+Bugi-myeon	North Chungcheong	town	36.7482	127.5483		북이면
+Bugil-myeon	Jeonnam-Gwangju Special Metropolitan City	town	34.4566	126.6816		북일면
+Bugil-myeon	Jeonnam-Gwangju Special Metropolitan City	town	35.3836	126.7833		북일면
+Bugok-myeon	South Gyeongsang	town	35.4166	128.6146		부곡면
+Bugwi-myeon	Jeonbuk-do	town	35.8383	127.3595		부귀면
+Bugye-myeon	Daegu	town	36.0707	128.6574		부계면
+Buhang-myeon	North Gyeongsang	town	35.9953	127.9478		부항면
+Bujeok-myeon	South Chungcheong	town	36.2094	127.1466		부적면
+Buk	South Gyeongsang	town	35.3256	128.6075		북면
+Buk	South Chungcheong	town	36.8242	127.2689		북면
+Buk	North Gyeongsang	town	37.5406	130.8745		북면
+Buk-myeon	Jeonbuk-do	town	35.5966	126.9024		북면
+Buk-myeon	North Gyeongsang	town	37.0796	129.3313		북면
+Buk-myeon	Gangwon State	town	37.2694	128.4347		북면
+Buk-myeon	Gangwon State	town	38.1547	128.2741		북면
+Bukbang-myeon	Gangwon State	town	37.7056	127.8532		북방면
+Bukcheon-myeon	South Gyeongsang	town	35.1180	127.8722		북천면
+Bukdo-myeon	Incheon	town	37.5312	126.4067		북도면
+Bukha-myeon	Jeonnam-Gwangju Special Metropolitan City	town	35.4081	126.8794		북하면
+Bukhu-myeon	North Gyeongsang	town	36.6737	128.6902		북후면
+Bukpyeong	Jeonnam-Gwangju Special Metropolitan City	town	34.3960	126.6169		북평면
+Bukpyeong-myeon	Gangwon State	town	37.4605	128.6523		북평면
+Buksam-eup	North Gyeongsang	town	36.0573	128.3365		북삼읍
+Buksan-myeon	Gangwon State	town	37.9747	127.9069		북산면
+Buksang	South Gyeongsang	town	35.7901	127.7779		북상면
+Bulgap	Jeonnam-Gwangju Special Metropolitan City	town	35.2111	126.5125		불갑면
+Buljeong-myeon	North Chungcheong	town	36.8943	127.8219		불정면
+Bunam-myeon	Jeonbuk-do	town	35.9740	127.5599		부남면
+Bunam-myeon	North Gyeongsang	town	36.3057	129.1152		부남면
+Bungnae	Gyeonggi	town	37.3279	127.6808		북내면
+Bureun-myeon	Incheon	town	37.6783	126.4927		불은면
+Buri-myeon	South Chungcheong	town	36.0587	127.5771		부리면
+Burim-myeon	South Gyeongsang	town	35.4675	128.3211		부림면
+Buron-myeon	Gangwon State	town	37.2081	127.7565		부론면
+Buryang-myeon	Jeonbuk-do	town	35.7337	126.8438		부량면
+Busan-myeon	Jeonnam-Gwangju Special Metropolitan City	town	34.7301	126.9063		부산면
+Buseok-myeon	South Chungcheong	town	36.6917	126.3908		부석면
+Buseok-myeon	North Gyeongsang	town	36.9728	128.6535		부석면
+Buyeo-eup	South Chungcheong	town	36.2757	126.9111		부여읍
+Byeokjin-myeon	North Gyeongsang	town	35.9616	128.2096		벽진면
+Byeollae	Gyeonggi	town	37.7094	127.1224		별내면
+Byeollyang-myeon	Jeonnam-Gwangju Special Metropolitan City	town	34.8660	127.4428		별량면
+Byeongcheon-myeon	South Chungcheong	town	36.7827	127.3109		병천면
+Byeonggok-myeon	North Gyeongsang	town	36.5917	129.3923		병곡면
+Byeonggong-myeon	South Gyeongsang	town	35.5483	127.6882		병곡면
+Byeongyeong-myeon	Jeonnam-Gwangju Special Metropolitan City	town	34.7170	126.8179		병영면
+Byeonsan-myeon	Jeonbuk-do	town	35.6453	126.5233		변산면
+Chaeun-myeon	South Chungcheong	town	36.1608	127.0551		채운면
+Chahwang-myeon	South Gyeongsang	town	35.4697	127.9418		차황면
+Changnyeong-eup	South Gyeongsang	town	35.5299	128.4961		창녕읍
+Changpyeong-myeon	Jeonnam-Gwangju Special Metropolitan City	town	35.2393	127.0075		창평면
+Changseon-myeon	South Gyeongsang	town	34.8576	128.0122		창선면
+Changsu	Gyeonggi	town	38.0202	127.1756		창수면
+Changsu-myeon	North Gyeongsang	town	36.6048	129.2999		창수면
+Cheolma-myeon	Busan	town	35.2749	129.1498		철마면
+Cheonbuk-myeon	North Gyeongsang	town	35.9037	129.2713		천북면
+Cheonbuk-myeon	South Chungcheong	town	36.4786	126.5272		천북면
+Cheoncheon-myeon	Jeonbuk-do	town	35.7283	127.5237		천천면
+Cheongam-myeon	South Gyeongsang	town	35.1802	127.7679		청암면
+Cheongan-myeon	North Chungcheong	town	36.7583	127.6669		청안면
+Cheongbuk	Gyeonggi	town	37.0393	126.9330		청북읍
+Cheongcheon-myeon	North Chungcheong	town	36.6842	127.8077		청천면
+Cheongdeok-myeon	South Gyeongsang	town	35.5663	128.3292		청덕면
+Cheongdo-eup	North Gyeongsang	town	35.6448	128.7414		청도읍
+Cheongdo-myeon	South Gyeongsang	town	35.5546	128.6291		청도면
+Cheonggi-myeon	North Gyeongsang	town	36.6611	129.0621		청기면
+Cheonggye	Jeonnam-Gwangju Special Metropolitan City	town	34.9320	126.4275		청계면
+Cheongha-myeon	Jeonbuk-do	town	35.9065	126.8398		청하면
+Cheongha-myeon	North Gyeongsang	town	36.2011	129.3403		청하면
+Cheongil-myeon	Gangwon State	town	37.5983	128.1689		청일면
+Cheongna-myeon	South Chungcheong	town	36.4042	126.6633		청라면
+Cheongnam-myeon	South Chungcheong	town	36.3483	126.9466		청남면
+Cheongni-myeon	North Gyeongsang	town	36.3364	128.1276		청리면
+Cheongnyang-eup	Ulsan	town	35.4931	129.3061		청량읍
+Cheongpung-myeon	Jeonnam-Gwangju Special Metropolitan City	town	34.8854	126.9565		청풍면
+Cheongpung-myeon	North Chungcheong	town	37.0077	128.1398		청풍면
+Cheongpyeong	Gyeonggi	town	37.7303	127.4357		청평면
+Cheongsan-myeon	Jeonnam-Gwangju Special Metropolitan City	town	34.1888	126.8664		청산면
+Cheongsan-myeon	North Chungcheong	town	36.3385	127.8153		청산면
+Cheongsan-myeon	Gyeonggi	town	38.0148	127.1058		청산면
+Cheongseong-myeon	North Chungcheong	town	36.3246	127.7346		청성면
+Cheongso-myeon	South Chungcheong	town	36.4501	126.6019		청소면
+Cheongsong-eup	North Gyeongsang	town	36.4199	129.0920		청송읍
+Cheongtong-myeon	North Gyeongsang	town	35.9924	128.8262		청통면
+Cheongun	Gyeonggi	town	37.5547	127.7093		청운면
+Cheongung-myeon	Jeonbuk-do	town	35.5673	127.2103		청웅면
+Cheongyang-eup	South Chungcheong	town	36.4532	126.8067		청양읍
+Cheorwon-eup	Gangwon State	town	38.2115	127.2164		철원읍
+Chilbo-myeon	Jeonbuk-do	town	35.5838	126.9700		칠보면
+Chilbuk-myeon	South Gyeongsang	town	35.3522	128.5384		칠북면
+Chilgok-myeon	South Gyeongsang	town	35.3468	128.1855		칠곡면
+Chillyang-myeon	Jeonnam-Gwangju Special Metropolitan City	town	34.5710	126.8200		칠량면
+Chilseo-myeon	South Gyeongsang	town	35.3265	128.5006		칠서면
+Chilseong-myeon	North Chungcheong	town	36.7648	127.8734		칠성면
+Chirwon-eup	South Gyeongsang	town	35.2956	128.5219		칠원읍
+Chochon-myeon	South Chungcheong	town	36.2719	127.0260		초촌면
+Chodong-myeon	South Gyeongsang	town	35.4112	128.6806		초동면
+Chogye-myeon	South Gyeongsang	town	35.5475	128.2513		초계면
+Chojeon-myeon	North Gyeongsang	town	35.9915	128.2521		초전면
+Chopyeong-myeon	North Chungcheong	town	36.8423	127.5371		초평면
+Chowol-eup	Gyeonggi	town	37.3960	127.3101		초월읍
+Chubu-myeon	South Chungcheong	town	36.2065	127.4924		추부면
+Chuja	Jeju	town	33.9636	126.2944		추자면
+Chuksan-myeon	North Gyeongsang	town	36.4967	129.3842		축산면
+Chunghwa-myeon	South Chungcheong	town	36.1731	126.8253		충화면
+Chunkdong-myeon	South Gyeongsang	town	35.1047	128.0621		축동면
+Chunpo-myeon	Jeonbuk-do	town	35.9273	127.0239		춘포면
+Chunsan-myeon	North Gyeongsang	town	36.2399	128.8155		춘산면
+Chunyang-myeon	Jeonnam-Gwangju Special Metropolitan City	town	34.9410	126.9516		춘양면
+Chunyang-myeon	North Gyeongsang	town	36.9831	128.8749		춘양면
+Chupungnyeong-myeon	North Chungcheong	town	36.2225	128.0023		추풍령면
+Daap	Jeonnam-Gwangju Special Metropolitan City	town	35.1165	127.6684		다압면
+Dado	Jeonnam-Gwangju Special Metropolitan City	town	34.9417	126.8335		다도면
+Daebyeong	South Gyeongsang	town	35.5280	128.0175		대병면
+Daechang-myeon	North Gyeongsang	town	35.8670	128.9204		대창면
+Daecheong-myeon	Incheon	town	37.8330	124.7036		대청면
+Daechi-myeon	South Chungcheong	town	36.4477	126.8582		대치면
+Daedeok	Gyeonggi	town	37.0355	127.2396		대덕면
+Daedeok-eup	Jeonnam-Gwangju Special Metropolitan City	town	34.4815	126.8802		대덕읍
+Daedeok-myeon	Jeonnam-Gwangju Special Metropolitan City	town	35.2367	127.0538		대덕면
+Daedeok-myeon	North Gyeongsang	town	35.9129	127.9460		대덕면
+Daedong	Jeonnam-Gwangju Special Metropolitan City	town	35.0962	126.5439		대동면
+Daedong	South Gyeongsang	town	35.2426	128.9803		대동면
+Daega-myeon	South Gyeongsang	town	35.0257	128.2814		대가면
+Daega-myeon	North Gyeongsang	town	35.9035	128.2161		대가면
+Daegang-myeon	Jeonbuk-do	town	35.3643	127.2290		대강면
+Daegang-myeon	North Chungcheong	town	36.8673	128.3746		대강면
+Daegaya-eup	North Gyeongsang	town	35.7321	128.2574		대가야읍
+Daegok-myeon	South Gyeongsang	town	35.2637	128.1727		대곡면
+Daegot	Gyeonggi	town	37.6521	126.5717		대곶면
+Daegu-myeon	Jeonnam-Gwangju Special Metropolitan City	town	34.5106	126.8134		대구면
+Daehang-myeon	North Gyeongsang	town	36.1075	128.0179		대항면
+Daehap-myeon	South Gyeongsang	town	35.5936	128.4463		대합면
+Daeheung-myeon	South Chungcheong	town	36.6268	126.8170		대흥면
+Daehoji-myeon	South Chungcheong	town	36.9025	126.5155		대호지면
+Daehwa-myeon	Gangwon State	town	37.4956	128.4393		대화면
+Daejeon	Jeonnam-Gwangju Special Metropolitan City	town	35.2763	126.8941		대전면
+Daejeong	Jeju	town	33.2330	126.2496		대정읍
+Daeji	South Gyeongsang	town	35.5446	128.4616		대지면
+Daema	Jeonnam-Gwangju Special Metropolitan City	town	35.3003	126.5888		대마면
+Daepyeong-myeon	South Gyeongsang	town	35.1992	127.9789		대평면
+Daesan	South Gyeongsang	town	35.3358	128.7076		대산면
+Daesan	Jeonbuk-do	town	35.3361	126.5722		대산면
+Daesan	South Gyeongsang	town	35.3460	128.4337		대산면
+Daesan	Jeonbuk-do	town	35.4270	127.3207		대산면
+Daesan	South Chungcheong	town	36.9611	126.4091		대산읍
+Daeseo	Jeonnam-Gwangju Special Metropolitan City	town	34.7599	127.2868		대서면
+Daesin	Gyeonggi	town	37.3743	127.5865		대신면
+Daeso	North Chungcheong	town	36.9617	127.4898		대소읍
+Daesong-myeon	North Gyeongsang	town	35.9682	129.3628		대송면
+Daesowon	North Chungcheong	town	36.9541	127.8479		대소원면
+Daesul	South Chungcheong	town	36.6602	126.8985		대술면
+Daeui	South Gyeongsang	town	35.3671	128.1389		대의면
+Daewol	Gyeonggi	town	37.2144	127.5004		대월면
+Daeya-myeon	Jeonbuk-do	town	35.9460	126.8133		대야면
+Daeyang	South Gyeongsang	town	35.5117	128.1853		대양면
+Dain	North Gyeongsang	town	36.4615	128.3678		다인면
+Dalsan-myeon	North Gyeongsang	town	36.3740	129.2731		달산면
+Damyang	Jeonnam-Gwangju Special Metropolitan City	town	35.3182	126.9823		담양읍
+Danbuk	North Gyeongsang	town	36.3962	128.3992		단북면
+Danchon	North Gyeongsang	town	36.4222	128.6931		단촌면
+Danjang	South Gyeongsang	town	35.4974	128.8847		단장면
+Danmil	North Gyeongsang	town	36.3702	128.3609		단밀면
+Dansan	North Gyeongsang	town	36.9453	128.6034		단산면
+Danseong	North Chungcheong	town	36.9370	128.3237		단성면
+Danseong-myeon	South Gyeongsang	town	35.2807	127.9248		단성면
+Danwol	Gyeonggi	town	37.5385	127.6733		단월면
+Danyang	North Chungcheong	town	36.9864	128.3682		단양읍
+Dasa-eup	Daegu	town	35.8623	128.4620		다사읍
+Dasan-myeon	North Gyeongsang	town	35.8215	128.4245		다산면
+Dasi	Jeonnam-Gwangju Special Metropolitan City	town	35.0089	126.6370		다시면
+Deokcheon-myeon	Jeonbuk-do	town	35.6284	126.8283		덕천면
+Deokchi-myeon	Jeonbuk-do	town	35.4985	127.1722		덕치면
+Deokgeok-myeon	North Gyeongsang	town	35.7800	128.2114		덕곡면
+Deokgok-myeon	South Gyeongsang	town	35.6272	128.3285		덕곡면
+Deokgwa-myeon	Jeonbuk-do	town	35.5243	127.3704		덕과면
+Deokjeok-myeon	Incheon	town	37.2318	126.1155		덕적면
+Deokjin-myeon	Jeonnam-Gwangju Special Metropolitan City	town	34.8289	126.7045		덕진면
+Deoksan-eup	North Chungcheong	town	36.8969	127.5060		덕산읍
+Deoksan-myeon	South Chungcheong	town	36.6903	126.6536		덕산면
+Deoksan-myeon	North Chungcheong	town	36.8921	128.1658		덕산면
+Deungnyang	Jeonnam-Gwangju Special Metropolitan City	town	34.7525	127.1665		득량면
+Doam-myeon	Jeonnam-Gwangju Special Metropolitan City	town	34.5669	126.7237		도암면
+Doam-myeon	Jeonnam-Gwangju Special Metropolitan City	town	34.9209	126.8851		도암면
+Doan-myeon	North Chungcheong	town	36.8266	127.6127		도안면
+Docheok	Gyeonggi	town	37.3062	127.3181		도척면
+Docheon-myeon	South Gyeongsang	town	35.4199	128.5273		도천면
+Docho	Jeonnam-Gwangju Special Metropolitan City	town	34.6876	125.9495		도초면
+Dodeok-myeon	Jeonnam-Gwangju Special Metropolitan City	town	34.5766	127.1841		도덕면
+Dogae-myeon	North Gyeongsang	town	36.3095	128.3395		도개면
+Dogo-myeon	South Chungcheong	town	36.7574	126.8896		도고면
+Dogok-myeon	Jeonnam-Gwangju Special Metropolitan City	town	35.0075	126.9094		도곡면
+Dogye-eup	Gangwon State	town	37.2363	129.0450		도계읍
+Dohwa-myeon	Jeonnam-Gwangju Special Metropolitan City	town	34.4926	127.3264		도화면
+Dolsan-eup	Jeonnam-Gwangju Special Metropolitan City	town	34.6377	127.7620		돌산읍
+Dong	Jeonnam-Gwangju Special Metropolitan City	town	35.0451	127.0459		동면
+Dong	South Gyeongsang	town	35.3033	128.6739		동읍
+Dong	South Chungcheong	town	36.7835	127.3638		동면
+Dong-myeon	South Gyeongsang	town	35.3231	129.0614		동면
+Dong-myeon	Gangwon State	town	37.9105	127.7818		동면
+Dong-myeon	Gangwon State	town	38.2191	128.0474		동면
+Dongbok	Jeonnam-Gwangju Special Metropolitan City	town	35.0747	127.1405		동복면
+Dongbu-myeon	South Gyeongsang	town	34.8061	128.6185		동부면
+Donggang-myeon	Jeonnam-Gwangju Special Metropolitan City	town	34.7956	127.3463		동강면
+Donggang-myeon	Jeonnam-Gwangju Special Metropolitan City	town	34.9365	126.5553		동강면
+Donggye-myeon	Jeonbuk-do	town	35.4514	127.2511		동계면
+Donghae	South Gyeongsang	town	35.0294	128.4420		동해면
+Donghae-myeon	North Gyeongsang	town	35.9929	129.4845		동해면
+Donghwa	Jeonnam-Gwangju Special Metropolitan City	town	35.2696	126.7192		동화면
+Donghyang	Jeonbuk-do	town	35.8359	127.5749		동향면
+Dongi	North Chungcheong	town	36.2983	127.6428		동이면
+Dongil	Jeonnam-Gwangju Special Metropolitan City	town	34.5086	127.4652		동일면
+Dongjin	Jeonbuk-do	town	35.7548	126.7432		동진면
+Dongmyeong-myeon	North Gyeongsang	town	36.0038	128.5666		동명면
+Dongnae-myeon	Gangwon State	town	37.8480	127.7631		동내면
+Dongno-myeon	North Gyeongsang	town	36.7568	128.3065		동로면
+Dongnyang-myeon	North Chungcheong	town	37.0024	128.0288		동량면
+Dongsan-myeon	Gangwon State	town	37.7529	127.7961		동산면
+Dongsang	Jeonbuk-do	town	35.9333	127.3021		동상면
+Dongsong	Gangwon State	town	38.2431	127.2512		동송읍
+Dopo-myeon	Jeonnam-Gwangju Special Metropolitan City	town	34.8434	126.6403		도포면
+Dosan-myeon	South Gyeongsang	town	34.9060	128.3503		도산면
+Dosan-myeon	North Gyeongsang	town	36.7369	128.8414		도산면
+Doyang-eup	Jeonnam-Gwangju Special Metropolitan City	town	34.5265	127.1378		도양읍
+Duchon-myeon	Gangwon State	town	37.8666	128.0287		두촌면
+Dudong	Ulsan	town	35.6544	129.2016		두동면
+Duma	South Chungcheong	town	36.2543	127.2608		두마면
+Dundeok-myeon	South Gyeongsang	town	34.8387	128.5072		둔덕면
+Dunnae-myeon	Gangwon State	town	37.5135	128.2173		둔내면
+Dunpo	South Chungcheong	town	36.9159	127.0384		둔포면
+Duseo	Ulsan	town	35.6476	129.1621		두서면
+Duwon	Jeonnam-Gwangju Special Metropolitan City	town	34.6685	127.2718		두원면
+Eomda	Jeonnam-Gwangju Special Metropolitan City	town	35.0154	126.5134		엄다면
+Eomjeong-myeon	North Chungcheong	town	37.1123	127.9196		엄정면
+Eomo-myeon	North Gyeongsang	town	36.1953	128.1067		어모면
+Eomsa-myeon	South Chungcheong	town	36.2811	127.2257		엄사면
+Eonyang-eup	Ulsan	town	35.5695	129.1252		언양읍
+Eosangcheon-myeon	North Chungcheong	town	37.0975	128.3515		어상천면
+Eumam-myeon	South Chungcheong	town	36.7931	126.5141		음암면
+Eumbong-myeon	South Chungcheong	town	36.8595	127.0495		음봉면
+Eumseong-eup	North Chungcheong	town	36.9307	127.6797		음성읍
+Euncheok-myeon	North Gyeongsang	town	36.5455	128.0614		은척면
+Eungbong-myeon	South Chungcheong	town	36.6471	126.7767		응봉면
+Eunha-myeon	South Chungcheong	town	36.5297	126.5880		은하면
+Eunhyeon-myeon	Gyeonggi	town	37.8750	127.0245		은현면
+Eunjin-myeon	South Chungcheong	town	36.1648	127.1104		은진면
+Eunpung-myeon	North Gyeongsang	town	36.7448	128.4440		은풍면
+Eunsan-myeon	South Chungcheong	town	36.3254	126.8273		은산면
+Gabuk	South Gyeongsang	town	35.7888	128.0050		가북면
+Gachang-myeon	Daegu	town	35.7778	128.6477		가창면
+Gacheon-myeon	North Gyeongsang	town	35.8673	128.1397		가천면
+Gadeok	North Chungcheong	town	36.5579	127.5611		가덕면
+Gaecheon-myeon	South Gyeongsang	town	35.1002	128.2884		개천면
+Gaegun	Gyeonggi	town	37.4270	127.5377		개군면
+Gaejeong-myeon	Jeonbuk-do	town	35.9630	126.7856		개정면
+Gaejin-myeon	North Gyeongsang	town	35.7130	128.3634		개진면
+Gaepo-myeon	North Gyeongsang	town	36.6143	128.3644		개포면
+Gaeryeong-myeon	North Gyeongsang	town	36.1698	128.1805		개령면
+Gaeum	North Gyeongsang	town	36.2259	128.7349		가음면
+Gaeun	North Gyeongsang	town	36.6407	128.0375		가은읍
+Gagok	North Chungcheong	town	37.0211	128.4153		가곡면
+Gagok-myeon	Gangwon State	town	37.1504	129.2058		가곡면
+Gahoe	South Gyeongsang	town	35.4542	128.0358		가회면
+Gajo	South Gyeongsang	town	35.7029	128.0229		가조면
+Gakbuk-myeon	North Gyeongsang	town	35.6936	128.5901		각북면
+Gaknam-myeon	North Gyeongsang	town	35.6223	128.6604		각남면
+Galmal	Gangwon State	town	38.1455	127.3083		갈말읍
+Galsan	South Chungcheong	town	36.6090	126.5505		갈산면
+Gamcheon	North Gyeongsang	town	36.0637	128.1377		감천면
+Gamcheon	North Gyeongsang	town	36.7341	128.5164		감천면
+Gamgok	North Chungcheong	town	37.0989	127.6580		감곡면
+Gamgok-myeon	Jeonbuk-do	town	35.7204	126.9249		감곡면
+Gammul-myeon	North Chungcheong	town	36.8424	127.8764		감물면
+Gammun	North Gyeongsang	town	36.2144	128.1744		감문면
+Gampo-eup	North Gyeongsang	town	35.8059	129.5017		감포읍
+Ganam	Gyeonggi	town	37.2031	127.5465		가남읍
+Gandong	Gangwon State	town	38.0552	127.7898		간동면
+Gangcheon	Gyeonggi	town	37.2714	127.7149		강천면
+Gangdong	Gangwon State	town	37.7238	128.9633		강동면
+Gangdong-myeon	North Gyeongsang	town	35.9973	129.2682		강동면
+Ganggu-myeon	North Gyeongsang	town	36.3756	129.3740		강구면
+Ganggyeong	South Chungcheong	town	36.1581	127.0180		강경읍
+Gangha	Gyeonggi	town	37.4961	127.4115		강하면
+Ganghwa-eup	Incheon	town	37.7482	126.4835		강화읍
+Ganghyeon	Gangwon State	town	38.1493	128.6071		강현면
+Gangjin-eup	Jeonnam-Gwangju Special Metropolitan City	town	34.6327	126.7538		강진읍
+Gangjin-myeon	Jeonbuk-do	town	35.5473	127.1415		강진면
+Gangnae-myeon	North Chungcheong	town	36.6105	127.3639		강내면
+Gangnim-myeon	Gangwon State	town	37.3503	128.1221		강림면
+Gangsang	Gyeonggi	town	37.4769	127.4862		강상면
+Ganjeon-myeon	Jeonnam-Gwangju Special Metropolitan City	town	35.1818	127.5450		간전면
+Ganseong-eup	Gangwon State	town	38.3784	128.4671		간성읍
+Gapcheon-myeon	Gangwon State	town	37.5562	128.0896		갑천면
+Garye	South Gyeongsang	town	35.3527	128.2278		가례면
+Gasan	Gyeonggi	town	37.8360	127.1919		가산면
+Gasan-myeon	North Gyeongsang	town	36.0722	128.5383		가산면
+Gaya	South Gyeongsang	town	35.2712	128.3956		가야읍
+Gaya	South Gyeongsang	town	35.7482	128.1107		가야면
+Gayagok	South Chungcheong	town	36.1453	127.1683		가야곡면
+Geochang-eup	South Gyeongsang	town	35.6863	127.9100		거창읍
+Geoje-myeon	South Gyeongsang	town	34.8505	128.5769		거제면
+Geojin-eup	Gangwon State	town	38.4294	128.4270		거진읍
+Geoncheon-eup	North Gyeongsang	town	35.8480	129.1032		건천읍
+Georyu-myeon	South Gyeongsang	town	34.9845	128.3842		거류면
+Geumcheon-myeon	Jeonnam-Gwangju Special Metropolitan City	town	35.0347	126.7526		금천면
+Geumcheon-myeon	North Gyeongsang	town	35.7017	128.8948		금천면
+Geumdang-myeon	Jeonnam-Gwangju Special Metropolitan City	town	34.4393	127.0541		금당면
+Geumga-myeon	North Chungcheong	town	37.0300	127.8943		금가면
+Geumgangsong-myeon	North Gyeongsang	town	36.9350	129.2469		금강송면
+Geumgok-myeon	South Gyeongsang	town	35.1062	128.1891		금곡면
+Geumgu-myeon	Jeonbuk-do	town	35.7743	127.0111		금구면
+Geumgwa-myeon	Jeonbuk-do	town	35.3319	127.0868		금과면
+Geumgwang	Gyeonggi	town	36.9814	127.3328		금광면
+Geumho-eup	North Gyeongsang	town	35.9236	128.8964		금호읍
+Geumil-eup	Jeonnam-Gwangju Special Metropolitan City	town	34.3317	127.0586		금일읍
+Geumjeong-myeon	Jeonnam-Gwangju Special Metropolitan City	town	34.8551	126.7739		금정면
+Geumji-myeon	Jeonbuk-do	town	35.3340	127.2886		금지면
+Geumma	Jeonbuk-do	town	36.0066	127.0393		금마면
+Geumma	South Chungcheong	town	36.6096	126.7294		금마면
+Geumnam-myeon	South Gyeongsang	town	34.9714	127.8533		금남면
+Geumnam-myeon	Sejong	town	36.4607	127.3029		금남면
+Geumsa	Gyeonggi	town	37.3946	127.5356		금사면
+Geumsan	Jeonnam-Gwangju Special Metropolitan City	town	34.4592	127.1539		금산면
+Geumsan	Jeonbuk-do	town	35.7165	126.9959		금산면
+Geumsan	South Chungcheong	town	36.1071	127.4906		금산읍
+Geumsan-myeon	South Gyeongsang	town	35.2059	128.1538		금산면
+Geumseo	South Gyeongsang	town	35.4221	127.8140		금서면
+Geumseong	South Gyeongsang	town	34.9635	127.7929		금성면
+Geumseong	Jeonnam-Gwangju Special Metropolitan City	town	35.3440	127.0343		금성면
+Geumseong	South Chungcheong	town	36.1308	127.4539		금성면
+Geumseong	North Gyeongsang	town	36.2641	128.6895		금성면
+Geumseong	North Chungcheong	town	37.0655	128.1799		금성면
+Geumsugangsan-myeon	North Gyeongsang	town	35.9261	128.1422		금수강산면
+Geumwang-eup	North Chungcheong	town	36.9862	127.5716		금왕읍
+Geunbuk-myeon	Gangwon State	town	38.3146	127.3968		근북면
+Geundeok-myeon	Gangwon State	town	37.3789	129.2258		근덕면
+Geundong-myeon	Gangwon State	town	38.2999	127.5255		근동면
+Geunheung-myeon	South Chungcheong	town	36.7160	126.2314		근흥면
+Geunnam-myeon	North Gyeongsang	town	36.9499	129.3791		근남면
+Geunnam-myeon	Gangwon State	town	38.2434	127.4934		근남면
+Gibuk-myeon	North Gyeongsang	town	36.1435	129.1793		기북면
+Gigye-myeon	North Gyeongsang	town	36.0840	129.1828		기계면
+Gijang-eup	Busan	town	35.2386	129.2158		기장읍
+Gilgok-myeon	South Gyeongsang	town	35.4009	128.5665		길곡면
+Gilsang-myeon	Incheon	town	37.6265	126.4988		길상면
+Gimhwa	Gangwon State	town	38.2533	127.4200		김화읍
+Gimsatgat-myeon	Gangwon State	town	37.1163	128.5997		김삿갓면
+Giran-myeon	North Gyeongsang	town	36.4241	128.9194		길안면
+Girin-myeon	Gangwon State	town	37.9664	128.3476		기린면
+Gisan-myeon	North Gyeongsang	town	35.9828	128.3599		기산면
+Gisan-myeon	South Chungcheong	town	36.0838	126.7638		기산면
+Giseong-myeon	North Gyeongsang	town	36.8048	129.4249		기성면
+Goa-eup	North Gyeongsang	town	36.2109	128.3290		고아읍
+Goam-myeon	South Gyeongsang	town	35.5756	128.5153		고암면
+Gobu-myeon	Jeonbuk-do	town	35.6080	126.7641		고부면
+Gobuk-myeon	South Chungcheong	town	36.6667	126.5252		고북면
+Gochang-eup	Jeonbuk-do	town	35.4339	126.7037		고창읍
+Gochon	Gyeonggi	town	37.6060	126.7619		고촌읍
+Godae-myeon	South Chungcheong	town	36.9360	126.5856		고대면
+Godal-myeon	Jeonnam-Gwangju Special Metropolitan City	town	35.3014	127.3387		고달면
+Godeok	Gyeonggi	town	37.0335	127.0132		고덕면
+Godeok-myeon	South Chungcheong	town	36.7555	126.7246		고덕면
+Goesan-eup	North Chungcheong	town	36.8128	127.7979		괴산읍
+Gogeum-myeon	Jeonnam-Gwangju Special Metropolitan City	town	34.3991	126.8067		고금면
+Gogun-myeon	Jeonnam-Gwangju Special Metropolitan City	town	34.4929	126.3400		고군면
+Gogyeong-myeon	North Gyeongsang	town	35.9838	129.0596		고경면
+Gohan-eup	Gangwon State	town	37.2040	128.8516		고한읍
+Goheung-eup	Jeonnam-Gwangju Special Metropolitan City	town	34.6074	127.2705		고흥읍
+Gohyeon-myeon	South Gyeongsang	town	34.8955	127.8741		고현면
+Goje-myeon	South Gyeongsang	town	35.8484	127.8645		고제면
+Gojeon-myeon	South Gyeongsang	town	35.0226	127.8190		고전면
+Gokseong-eup	Jeonnam-Gwangju Special Metropolitan City	town	35.2801	127.2844		곡성읍
+Gonam-myeon	South Chungcheong	town	36.4243	126.4081		고남면
+Gongdeok-myeon	Jeonbuk-do	town	35.8923	126.9128		공덕면
+Gongdo	Gyeonggi	town	36.9915	127.1721		공도읍
+Gongeum-myeon	Jeonbuk-do	town	35.3794	126.5284		공음면
+Gonggeom-myeon	North Gyeongsang	town	36.5172	128.1354		공검면
+Gonggeun-myeon	Gangwon State	town	37.5584	127.9680		공근면
+Gongsan-myeon	Jeonnam-Gwangju Special Metropolitan City	town	34.9498	126.6031		공산면
+Gongseong-myeon	North Gyeongsang	town	36.2897	128.0791		공성면
+Gonjiam-eup	Gyeonggi	town	37.3500	127.3619		곤지암읍
+Gonmyeong-myeon	South Gyeongsang	town	35.1205	127.9450		곤명면
+Gonyang-myeon	South Gyeongsang	town	35.0677	127.9812		곤양면
+Gosam	Gyeonggi	town	37.0871	127.2705		고삼면
+Gosan-myeon	Jeonbuk-do	town	35.9728	127.2281		고산면
+Goseo-myeon	Jeonnam-Gwangju Special Metropolitan City	town	35.2208	126.9763		고서면
+Goseong-eup	South Gyeongsang	town	34.9776	128.3202		고성읍
+Gosu-myeon	Jeonbuk-do	town	35.3962	126.6775		고수면
+Gucheon-myeon	North Gyeongsang	town	36.3367	128.4243		구천면
+Guhang-myeon	South Chungcheong	town	36.5728	126.6172		구항면
+Gui-myeon	Jeonbuk-do	town	35.7153	127.1211		구이면
+Gujeong	Gangwon State	town	37.7178	128.8793		구정면
+Guji-eup	Daegu	town	35.6520	128.4108		구지읍
+Gujwa	Jeju	town	33.5166	126.8105		구좌읍
+Guktojeongjungang-myeon	Gangwon State	town	38.1084	128.0343		국토정중앙면
+Guman-myeon	South Gyeongsang	town	35.0928	128.3357		구만면
+Gunbuk	South Gyeongsang	town	35.2583	128.3327		군북면
+Gunbuk	South Chungcheong	town	36.1782	127.5338		군북면
+Gunbuk	North Chungcheong	town	36.3567	127.5629		군북면
+Gundong-myeon	Jeonnam-Gwangju Special Metropolitan City	town	34.6431	126.8204		군동면
+Gungnyu-myeon	South Gyeongsang	town	35.4375	128.2398		궁류면
+Gunnae	Gyeonggi	town	37.8772	127.2220		군내면
+Gunnae-myeon	Jeonnam-Gwangju Special Metropolitan City	town	34.5361	126.2975		군내면
+Gunnam	Jeonnam-Gwangju Special Metropolitan City	town	35.2313	126.4402		군남면
+Gunnam-myeon	Gyeonggi	town	38.0727	127.0363		군남면
+Gunoe-myeon	Jeonnam-Gwangju Special Metropolitan City	town	34.3748	126.6712		군외면
+Gunseo	Jeonnam-Gwangju Special Metropolitan City	town	34.7858	126.6330		군서면
+Gunseo	Jeonnam-Gwangju Special Metropolitan City	town	35.2627	126.4680		군서면
+Gunseo	North Chungcheong	town	36.2715	127.5244		군서면
+Gunwi-eup	Daegu	town	36.2399	128.5688		군위읍
+Gurim-myeon	Jeonbuk-do	town	35.4550	127.0905		구림면
+Gurye-eup	Jeonnam-Gwangju Special Metropolitan City	town	35.2085	127.4633		구례읍
+Guryong-myeon	South Chungcheong	town	36.2513	126.8156		구룡면
+Guryongpo-eup	North Gyeongsang	town	35.9914	129.5609		구룡포읍
+Gusan-myeon	South Gyeongsang	town	35.0980	128.5768		구산면
+Guseong-myeon	North Gyeongsang	town	36.0389	128.0297		구성면
+Gwanchon-myeon	Jeonbuk-do	town	35.6887	127.2821		관촌면
+Gwangcheon-eup	South Chungcheong	town	36.5078	126.6291		광천읍
+Gwangdeok-myeon	South Chungcheong	town	36.6809	127.1072		광덕면
+Gwangdo-myeon	South Gyeongsang	town	34.9165	128.4065		광도면
+Gwanghwal-myeon	Jeonbuk-do	town	35.8333	126.7412		광활면
+Gwanghyewon-myeon	North Chungcheong	town	36.9766	127.4297		광혜원면
+Gwangseok-myeon	South Chungcheong	town	36.2431	127.0838		광석면
+Gwangsi-myeon	South Chungcheong	town	36.5624	126.7887		광시면
+Gwangtan-myeon	Gyeonggi	town	37.7797	126.8821		광탄면
+Gwangui-myeon	Jeonnam-Gwangju Special Metropolitan City	town	35.2638	127.4668		광의면
+Gwangyang-eup	Jeonnam-Gwangju Special Metropolitan City	town	34.9732	127.5810		광양읍
+Gwanin	Gyeonggi	town	38.1371	127.2398		관인면
+Gwansan-eup	Jeonnam-Gwangju Special Metropolitan City	town	34.5578	126.9415		관산읍
+Gwayeok-myeon	Jeonnam-Gwangju Special Metropolitan City	town	34.6901	127.3844		과역면
+Gwirae-myeon	Gangwon State	town	37.1876	127.8841		귀래면
+Gyebuk-myeon	Jeonbuk-do	town	35.7854	127.6196		계북면
+Gyegok-myeon	Jeonnam-Gwangju Special Metropolitan City	town	34.6536	126.6433		계곡면
+Gyehwa-myeon	Jeonbuk-do	town	35.7618	126.6983		계화면
+Gyenam-myeon	Jeonbuk-do	town	35.6937	127.5801		계남면
+Gyeolseong-myeon	South Chungcheong	town	36.5490	126.5471		결성면
+Gyeom-myeon	Jeonnam-Gwangju Special Metropolitan City	town	35.2511	127.1762		겸면
+Gyeombaek-myeon	Jeonnam-Gwangju Special Metropolitan City	town	34.8267	127.1515		겸백면
+Gyeongcheon-myeon	Jeonbuk-do	town	36.0417	127.2677		경천면
+Gyeryong-myeon	South Chungcheong	town	36.3694	127.1539		계룡면
+Gyeseong-myeon	South Gyeongsang	town	35.4776	128.5125		계성면
+Gyodong-myeon	Incheon	town	37.7884	126.2696		교동면
+Gyuam	South Chungcheong	town	36.2847	126.8770		규암면
+Habin-myeon	Daegu	town	35.8955	128.4246		하빈면
+Habuk-myeon	South Gyeongsang	town	35.4895	129.0871		하북면
+Hacheong-myeon	South Gyeongsang	town	34.9694	128.6330		하청면
+Hadong-eup	South Gyeongsang	town	35.0763	127.7457		하동읍
+Haean-myeon	Gangwon State	town	38.2838	128.1351		해안면
+Haebo	Jeonnam-Gwangju Special Metropolitan City	town	35.1707	126.5825		해보면
+Haeje	Jeonnam-Gwangju Special Metropolitan City	town	35.1115	126.2930		해제면
+Haemi	South Chungcheong	town	36.7139	126.5450		해미면
+Haenam	Jeonnam-Gwangju Special Metropolitan City	town	34.5721	126.5984		해남읍
+Haengan-myeon	Jeonbuk-do	town	35.7208	126.7077		행안면
+Haepyeong	North Gyeongsang	town	36.2148	128.3884		해평면
+Haeri	Jeonbuk-do	town	35.4752	126.5161		해리면
+Haeryong-myeon	Jeonnam-Gwangju Special Metropolitan City	town	34.9137	127.5375		해룡면
+Hai	South Gyeongsang	town	34.9384	128.1427		하이면
+Hail	South Gyeongsang	town	34.9313	128.1942		하일면
+Hajang-myeon	Gangwon State	town	37.3484	128.9438		하장면
+Hajeom-myeon	Incheon	town	37.7684	126.4049		하점면
+Hakgyo	Jeonnam-Gwangju Special Metropolitan City	town	35.0219	126.5631		학교면
+Haksan	Jeonnam-Gwangju Special Metropolitan City	town	34.7317	126.5956		학산면
+Haksan	North Chungcheong	town	36.0876	127.6852		학산면
+Hallim	Jeju	town	33.3934	126.2668		한림읍
+Hallim-myeon	South Gyeongsang	town	35.3205	128.8024		한림면
+Haman	South Gyeongsang	town	35.2351	128.4252		함안면
+Hamchang	North Gyeongsang	town	36.5571	128.1904		함창읍
+Hamna	Jeonbuk-do	town	36.0383	126.9037		함라면
+Hampyeong	Jeonnam-Gwangju Special Metropolitan City	town	35.0664	126.4924		함평읍
+Hamyang	South Gyeongsang	town	35.5144	127.7199		함양읍
+Hamyeol	Jeonbuk-do	town	36.0621	126.9639		함열읍
+Hanam	South Gyeongsang	town	35.3836	128.7350		하남읍
+Hanam	Gangwon State	town	38.0587	127.6676		하남면
+Hanbando-myeon	Gangwon State	town	37.2189	128.3416		한반도면
+Hancheon	Jeonnam-Gwangju Special Metropolitan City	town	34.9733	127.0290		한천면
+Hangyeong	Jeju	town	33.3305	126.2106		한경면
+Hansan-myeon	South Gyeongsang	town	34.7634	128.4918		한산면
+Hansan-myeon	South Chungcheong	town	36.0836	126.8224		한산면
+Hansu-myeon	North Chungcheong	town	36.9209	128.0819		한수면
+Hapcheon-eup	South Gyeongsang	town	35.6079	128.1446		합천읍
+Hapdeok-eup	South Chungcheong	town	36.7978	126.7692		합덕읍
+Haseo-myeon	Jeonbuk-do	town	35.7179	126.6383		하서면
+Haseong	Gyeonggi	town	37.7297	126.6361		하성면
+Haui	Jeonnam-Gwangju Special Metropolitan City	town	34.6069	126.0343		하의면
+Hayang-eup	North Gyeongsang	town	35.9166	128.8067		하양읍
+Heuksan	Jeonnam-Gwangju Special Metropolitan City	town	34.6941	125.4226		흑산면
+Heungcheon	Gyeonggi	town	37.3326	127.5426		흥천면
+Heungdeok	Jeonbuk-do	town	35.5329	126.7010		흥덕면
+Heungeop-myeon	Gangwon State	town	37.2896	127.9165		흥업면
+Heunghae-eup	North Gyeongsang	town	36.1126	129.3540		흥해읍
+Hobeop	Gyeonggi	town	37.2170	127.4184		호법면
+Hoecheon-myeon	Jeonnam-Gwangju Special Metropolitan City	town	34.6886	127.0955		회천면
+Hoehwa-myeon	South Gyeongsang	town	35.0705	128.3840		회화면
+Hoehyeon-myeon	Jeonbuk-do	town	35.9136	126.7573		회현면
+Hoein-myeon	North Chungcheong	town	36.4980	127.6007		회인면
+Hoejin-myeon	Jeonnam-Gwangju Special Metropolitan City	town	34.4801	126.9471		회진면
+Hoenam-myeon	North Chungcheong	town	36.4341	127.5739		회남면
+Hoengcheon-myeon	South Gyeongsang	town	35.1164	127.8141		횡천면
+Hoengseong-eup	Gangwon State	town	37.4923	127.9926		횡성읍
+Hogye-myeon	North Gyeongsang	town	36.6569	128.2048		호계면
+Hojeo-myeon	Gangwon State	town	37.4174	127.9233		호저면
+Homigot-myeon	North Gyeongsang	town	36.0557	129.5534		호미곶면
+Homyeong	North Gyeongsang	town	36.5999	128.4632		호명읍
+Hongbuk	South Chungcheong	town	36.6565	126.6787		홍북읍
+Hongcheon-eup	Gangwon State	town	37.6894	127.8843		홍천읍
+Hongdong	South Chungcheong	town	36.5554	126.7018		홍동면
+Hongsan	South Chungcheong	town	36.2257	126.7655		홍산면
+Hongseong	South Chungcheong	town	36.5969	126.6629		홍성읍
+Hupo-myeon	North Gyeongsang	town	36.6825	129.4303		후포면
+Hwaam-myeon	Gangwon State	town	37.3234	128.8135		화암면
+Hwabuk-myeon	North Gyeongsang	town	36.1311	128.9383		화북면
+Hwabuk-myeon	North Gyeongsang	town	36.5815	127.8796		화북면
+Hwacheon	Gangwon State	town	38.1042	127.7074		화천읍
+Hwachon-myeon	Gangwon State	town	37.7669	127.9772		화촌면
+Hwado	Gyeonggi	town	37.6538	127.3197		화도읍
+Hwado-myeon	Incheon	town	37.6165	126.4189		화도면
+Hwadong-myeon	North Gyeongsang	town	36.3855	127.9502		화동면
+Hwagae-myeon	South Gyeongsang	town	35.1622	127.7094		악양면
+Hwagae-myeon	South Gyeongsang	town	35.1939	127.6270		화개면
+Hwahyeon	Gyeonggi	town	37.8972	127.2817		화현면
+Hwajeong-myeon	Jeonnam-Gwangju Special Metropolitan City	town	34.6162	127.6013		화정면
+Hwajeong-myeon	South Gyeongsang	town	35.2808	128.2227		화정면
+Hwanam-myeon	North Gyeongsang	town	36.0775	128.8968		화남면
+Hwanam-myeon	North Gyeongsang	town	36.4435	127.8959		화남면
+Hwangdeung-myeon	Jeonbuk-do	town	36.0155	126.9406		황등면
+Hwanggan-myeon	North Chungcheong	town	36.2361	127.8970		황간면
+Hwangjeon-myeon	Jeonnam-Gwangju Special Metropolitan City	town	35.1173	127.4560		황전면
+Hwangnyong-myeon	Jeonnam-Gwangju Special Metropolitan City	town	35.3034	126.7380		황룡면
+Hwangsan-myeon	Jeonnam-Gwangju Special Metropolitan City	town	34.5706	126.4398		황산면
+Hwangsan-myeon	Jeonbuk-do	town	35.7944	126.9425		황산면
+Hwasan-myeon	Jeonnam-Gwangju Special Metropolitan City	town	34.4857	126.4916		화산면
+Hwasan-myeon	North Gyeongsang	town	36.0286	128.8578		화산면
+Hwasan-myeon	Jeonbuk-do	town	36.0429	127.2009		화산면
+Hwaseo-myeon	North Gyeongsang	town	36.4406	127.9464		화서면
+Hwaseong-myeon	South Chungcheong	town	36.4430	126.7153		화성면
+Hwasun-eup	Jeonnam-Gwangju Special Metropolitan City	town	35.0594	126.9731		화순읍
+Hwawon-eup	Daegu	town	35.8024	128.4964		화원읍
+Hwawon-myeon	Jeonnam-Gwangju Special Metropolitan City	town	34.6893	126.3074		화원면
+Hwayang-eup	North Gyeongsang	town	35.6491	128.7064		화양읍
+Hwayang-myeon	Jeonnam-Gwangju Special Metropolitan City	town	34.6946	127.5972		화양면
+Hwayang-myeon	South Chungcheong	town	36.0508	126.7861		화양면
+Hyangnam	Gyeonggi	town	37.1294	126.9325		향남읍
+Hyeonbuk	Gangwon State	town	38.0192	128.7235		현북면
+Hyeondeok	Gyeonggi	town	36.9484	126.9237		현덕면
+Hyeondo-myeon	North Chungcheong	town	36.4905	127.4370		현도면
+Hyeondong-myeon	North Gyeongsang	town	36.2677	129.0292		현동면
+Hyeongok-myeon	North Gyeongsang	town	35.8936	129.1741		현곡면
+Hyeongyeong	Jeonnam-Gwangju Special Metropolitan City	town	35.0407	126.4016		현경면
+Hyeonnae-myeon	Gangwon State	town	38.5302	128.3881		현내면
+Hyeonnam	Gangwon State	town	37.9687	128.7606		현남면
+Hyeonpung-eup	Daegu	town	35.6975	128.4475		현풍읍
+Hyeonsan-myeon	Jeonnam-Gwangju Special Metropolitan City	town	34.4525	126.5696		현산면
+Hyeonseo-myeon	North Gyeongsang	town	36.2342	128.9173		현서면
+Hyoja-myeon	North Gyeongsang	town	36.7920	128.4264		효자면
+Hyoryeong-myeon	Daegu	town	36.1466	128.5954		효령면
+Hyucheon-myeon	South Gyeongsang	town	35.4512	127.7384		휴천면
+Ian-myeon	North Gyeongsang	town	36.5645	128.1311		이안면
+Ibaek-myeon	Jeonbuk-do	town	35.4295	127.4517		이백면
+Ibam-myeon	Jeonbuk-do	town	35.5071	126.7977		입암면
+Ibam-myeon	North Gyeongsang	town	36.5932	129.0902		입암면
+Ibang-myeon	South Gyeongsang	town	35.5685	128.3813		이방면
+Ibanseong-myeon	South Gyeongsang	town	35.1633	128.3309		이반성면
+Idong	Gyeonggi	town	37.1411	127.1959		이동읍
+Idong	Gyeonggi	town	38.0388	127.3659		이동면
+Idong-myeon	South Gyeongsang	town	34.7997	127.9547		이동면
+Iin	South Chungcheong	town	36.3731	127.0714		이인면
+Ilbanseong-myeon	South Gyeongsang	town	35.1612	128.2852		일반성면
+Ildong	Gyeonggi	town	37.9600	127.3215		일동면
+Ilgwang-eup	Busan	town	35.2640	129.2324		일광읍
+Iljik-myeon	North Gyeongsang	town	36.4649	128.6459		일직면
+Iljuk	Gyeonggi	town	37.0914	127.4709		일죽면
+Illo	Jeonnam-Gwangju Special Metropolitan City	town	34.8444	126.5058		일로읍
+Ilwol-myeon	North Gyeongsang	town	36.7022	129.1287		일월면
+Imcheon-myeon	South Chungcheong	town	36.1734	126.8872		임천면
+Imdong-myeon	North Gyeongsang	town	36.5728	128.9359		임동면
+Imgo-myeon	North Gyeongsang	town	36.0358	129.0065		임고면
+Imgye-myeon	Gangwon State	town	37.4720	128.8681		임계면
+Imha-myeon	North Gyeongsang	town	36.5128	128.8481		임하면
+Imhoe-myeon	Jeonnam-Gwangju Special Metropolitan City	town	34.4043	126.2071		임회면
+Imnam-myeon	Gangwon State	town	38.2961	127.8485		임남면
+Impi-myeon	Jeonbuk-do	town	35.9688	126.8603		임피면
+Imsil-eup	Jeonbuk-do	town	35.6079	127.2828		임실읍
+Ingye-myeon	Jeonbuk-do	town	35.4206	127.1613		인계면
+Inje-eup	Gangwon State	town	38.0703	128.1723		인제읍
+Inji-myeon	South Chungcheong	town	36.7527	126.4176		인지면
+Inju-myeon	South Chungcheong	town	36.8637	126.8923		인주면
+Inwol-myeon	Jeonbuk-do	town	35.4710	127.6162		인월면
+Ip-myeon	Jeonnam-Gwangju Special Metropolitan City	town	35.2967	127.2066		입면
+Ipjang-myeon	South Chungcheong	town	36.9078	127.2231		입장면
+Ipyeong-myeon	Jeonbuk-do	town	35.6682	126.8310		이평면
+Irun-myeon	South Gyeongsang	town	34.8214	128.6942		일운면
+Isan	North Gyeongsang	town	36.8168	128.6876		이산면
+Iseo	Jeonnam-Gwangju Special Metropolitan City	town	35.1102	127.0787		이서면
+Iseo-myeon	North Gyeongsang	town	35.6816	128.6645		이서면
+Iseo-myeon	Jeonbuk-do	town	35.8205	127.0223		이서면
+Iwol	North Chungcheong	town	36.9196	127.4400		이월면
+Iwon	North Chungcheong	town	36.2316	127.6275		이원면
+Iwon	South Chungcheong	town	36.8836	126.2879		이원면
+Iyang-myeon	Jeonnam-Gwangju Special Metropolitan City	town	34.8904	127.0265		이양면
+Jaesan-myeon	North Gyeongsang	town	36.8166	128.9835		재산면
+Jaeun	Jeonnam-Gwangju Special Metropolitan City	town	34.8886	126.0485		자은면
+Jain-myeon	North Gyeongsang	town	35.8216	128.8235		자인면
+Jakcheon-myeon	Jeonnam-Gwangju Special Metropolitan City	town	34.7067	126.7770		작천면
+Jangam-myeon	South Chungcheong	town	36.2288	126.9056		장암면
+Jangan	Gyeonggi	town	37.0787	126.8348		장안면
+Jangan-eup	Busan	town	35.3137	129.2442		장안읍
+Jangan-myeon	North Chungcheong	town	36.4765	127.7982		장안면
+Jangcheon-myeon	North Gyeongsang	town	36.1412	128.5131		장천면
+Jangcheondong	Jeonnam-Gwangju Special Metropolitan City	town	34.9520	127.4810		옥천동
+Jangdong-myeon	Jeonnam-Gwangju Special Metropolitan City	town	34.7470	126.9822		장동면
+Janggi-myeon	North Gyeongsang	town	35.9066	129.4929		장기면
+Janggok-myeon	South Chungcheong	town	36.5037	126.6968		장곡면
+Janggye-myeon	Jeonbuk-do	town	35.7312	127.6032		장계면
+Janghang-eup	South Chungcheong	town	36.0240	126.6916		장항읍
+Jangheung-eup	Jeonnam-Gwangju Special Metropolitan City	town	34.6791	126.9031		장흥읍
+Jangheung-myeon	Gyeonggi	town	37.7178	126.9412		장흥면
+Janghowon	Gyeonggi	town	37.1318	127.5970		장호원읍
+Jangma-myeon	South Gyeongsang	town	35.4652	128.4689		장마면
+Jangmok-myeon	South Gyeongsang	town	34.9694	128.6330		장목면
+Jangnam-myeon	Gyeonggi	town	37.9910	126.8469		장남면
+Jangpyeong-myeon	Jeonnam-Gwangju Special Metropolitan City	town	34.8021	126.9676		장평면
+Jangpyeong-myeon	South Chungcheong	town	36.3635	126.8918		장평면
+Jangsan	Jeonnam-Gwangju Special Metropolitan City	town	34.6385	126.1632		장산면
+Jangseong-eup	Jeonnam-Gwangju Special Metropolitan City	town	35.3341	126.8124		장성읍
+Jangsu-eup	Jeonbuk-do	town	35.6291	127.5136		장수읍
+Jangsu-myeon	North Gyeongsang	town	36.7764	128.5682		장수면
+Jangyeon-myeon	North Chungcheong	town	36.8353	127.9545		장연면
+Jangyu	South Gyeongsang	town	35.2091	128.7981		장유
+Jawol-myeon	Incheon	town	37.2505	126.3084		자월면
+Jayang-myeon	North Gyeongsang	town	36.0935	129.0461		자양면
+Jeokjung-myeon	South Gyeongsang	town	35.5396	128.2832		적중면
+Jeoksang-myeon	Jeonbuk-do	town	35.9352	127.6671		적상면
+Jeokseong-myeon	Jeonbuk-do	town	35.4178	127.2056		적성면
+Jeokseong-myeon	North Chungcheong	town	36.9950	128.2721		적성면
+Jeokseong-myeon	Gyeonggi	town	37.9661	126.9245		적성면
+Jeomam-myeon	Jeonnam-Gwangju Special Metropolitan City	town	34.6467	127.3956		점암면
+Jeomdong	Gyeonggi	town	37.2065	127.6624		점동면
+Jeomgok-myeon	North Gyeongsang	town	36.4062	128.7631		점곡면
+Jeondong-myeon	Sejong	town	36.6562	127.2441		전동면
+Jeongan-myeon	South Chungcheong	town	36.5964	127.1026		정안면
+Jeongcheon-myeon	Jeonbuk-do	town	35.8910	127.4552		정천면
+Jeongchon-myeon	South Gyeongsang	town	35.1240	128.1108		정촌면
+Jeongdong-myeon	South Gyeongsang	town	35.0566	128.1257		정동면
+Jeonggok-myeon	South Gyeongsang	town	35.3759	128.3409		정곡면
+Jeonggwan-eup	Busan	town	35.3253	129.1805		정관읍
+Jeongmi-myeon	South Chungcheong	town	36.8591	126.5630		정미면
+Jeongnam	Gyeonggi	town	37.1604	126.9714		정남면
+Jeongnyang-myeon	South Gyeongsang	town	35.0966	127.7696		적량면
+Jeongok-eup	Gyeonggi	town	37.9950	127.0374		전곡읍
+Jeongsan-myeon	South Chungcheong	town	36.4191	126.9430		정산면
+Jeongseon-eup	Gangwon State	town	37.3796	128.6618		정선읍
+Jeongu-myeon	Jeonbuk-do	town	35.6455	126.8837		정우면
+Jeonui-myeon	Sejong	town	36.6814	127.1957		전의면
+Jeungdo	Jeonnam-Gwangju Special Metropolitan City	town	34.9855	126.1539		증도면
+Jeungpyeong-eup	North Chungcheong	town	36.7850	127.5812		증평읍
+Jeungsan-myeon	North Gyeongsang	town	35.8910	128.0335		증산면
+Jewon-myeon	South Chungcheong	town	36.1311	127.5528		제원면
+Jibo-myeon	North Gyeongsang	town	36.5522	128.3956		지보면
+Jicheon-myeon	North Gyeongsang	town	35.9565	128.4878		지천면
+Jido-eup	Jeonnam-Gwangju Special Metropolitan City	town	35.0669	126.2048		지도읍
+Jigok-myeon	South Gyeongsang	town	35.5743	127.7652		지곡면
+Jigok-myeon	South Chungcheong	town	36.8727	126.4226		지곡면
+Jijeong-myeon	South Gyeongsang	town	35.3892	128.3895		지정면
+Jiksan-eup	South Chungcheong	town	36.8781	127.1490		직산읍
+Jillyang-eup	North Gyeongsang	town	35.8709	128.8330		진량읍
+Jillye-Myeon	South Gyeongsang	town	35.2490	128.7480		진례면
+Jinan-eup	Jeonbuk-do	town	35.7770	127.4446		진안읍
+Jinbo-myeon	North Gyeongsang	town	36.5293	129.0501		진보면
+Jinbong-myeon	Jeonbuk-do	town	35.8589	126.7663		진봉면
+Jinbu-myeon	Gangwon State	town	37.6230	128.5556		진부면
+Jinbuk-myeon	South Gyeongsang	town	35.1434	128.4644		진북면
+Jincheon-eup	North Chungcheong	town	36.8548	127.4414		진천읍
+Jindo-eup	Jeonnam-Gwangju Special Metropolitan City	town	34.4826	126.2650		진도읍
+Jindong-myeon	South Gyeongsang	town	35.1235	128.5005		진동면
+Jingeon	Gyeonggi	town	37.6575	127.1788		진건읍
+Jingyo-myeon	South Gyeongsang	town	35.0303	127.8930		진교면
+Jinjeon-myeon	South Gyeongsang	town	35.1205	128.4116		진전면
+Jinjeop	Gyeonggi	town	37.7228	127.1976		진접읍
+Jinsan-myeon	South Chungcheong	town	36.1443	127.3704		진산면
+Jinsang-myeon	Jeonnam-Gwangju Special Metropolitan City	town	35.0330	127.7056		진상면
+Jinseo-myeon	Jeonbuk-do	town	35.6039	126.5758		진서면
+Jinwi	Gyeonggi	town	37.1089	127.0841		진위면
+Jinwol-myeon	Jeonnam-Gwangju Special Metropolitan City	town	35.0009	127.7533		진월면
+Jinwon-myeon	Jeonnam-Gwangju Special Metropolitan City	town	35.2660	126.8399		진원면
+Jinyeong-myeon	South Gyeongsang	town	35.3043	128.7331		진영읍
+Jiphyeon-myeon	South Gyeongsang	town	35.2511	128.0924		집현면
+Jipum-myeon	North Gyeongsang	town	36.4586	129.2521		지품면
+Jipyeong	Gyeonggi	town	37.4751	127.6368		지평면
+Jirye-myeon	North Gyeongsang	town	35.9678	128.0487		지례면
+Jisa-myeon	Jeonbuk-do	town	35.5787	127.3555		지사면
+Jisan-myeon	Jeonnam-Gwangju Special Metropolitan City	town	34.4466	126.1574		지산면
+Jisu-myeon	South Gyeongsang	town	35.2325	128.2609		지수면
+Joan	Gyeonggi	town	37.5688	127.2977		조안면
+Jocheon	Jeju	town	33.5089	126.6630		조천읍
+Jochiwon-eup	Sejong	town	36.6018	127.2945		조치원읍
+Jodo-myeon	Jeonnam-Gwangju Special Metropolitan City	town	34.3091	126.0072		조도면
+Jojong-myeon	Gyeonggi	town	37.8486	127.3625		조종면
+Joma-myeon	North Gyeongsang	town	36.0236	128.1154		조마면
+Jongcheon-myeon	South Chungcheong	town	36.1076	126.6592		종천면
+Jori-eup	Gyeonggi	town	37.7532	126.8141		조리읍
+Joseong-myeon	Jeonnam-Gwangju Special Metropolitan City	town	34.8044	127.2390		조성면
+Juam-myeon	Jeonnam-Gwangju Special Metropolitan City	town	35.0737	127.2524		주암면
+Jucheon-myeon	Jeonbuk-do	town	35.3859	127.4462		주천면
+Jucheon-myeon	Jeonbuk-do	town	35.9706	127.4025		주천면
+Jucheon-myeon	Gangwon State	town	37.2681	128.2678		주천면
+Juchon-myeon	South Gyeongsang	town	35.2323	128.8414		주촌면
+Judeok-eup	North Chungcheong	town	36.9873	127.7819		주덕읍
+Jugwang-myeon	Gangwon State	town	38.3287	128.5017		죽왕면
+Jugyo-myeon	South Chungcheong	town	36.3828	126.5472		주교면
+Jukbyeon-myeon	North Gyeongsang	town	37.0530	129.4051		죽변면
+Jukgok-myeon	Jeonnam-Gwangju Special Metropolitan City	town	35.1594	127.3288		죽곡면
+Jukjang-myeon	North Gyeongsang	town	36.1930	129.1098		죽장면
+Juksan	Gyeonggi	town	37.0677	127.4183		죽산면
+Juksan-myeon	Jeonbuk-do	town	35.7722	126.8139		죽산면
+Julpo-myeon	Jeonbuk-do	town	35.5913	126.6958		줄포면
+Jumunjin	Gangwon State	town	37.8954	128.8314		주문진읍
+Jung-myeon	Gyeonggi	town	38.1588	127.0174		중면
+Jungangtap-myeon	North Chungcheong	town	37.0319	127.8531		중앙탑면
+Jungdong-myeon	North Gyeongsang	town	36.4283	128.2879		중동면
+Jupo-myeon	South Chungcheong	town	36.4099	126.5768		주포면
+Jusaeng-myeon	Jeonbuk-do	town	35.3861	127.3148		주생면
+Jusan-myeon	Jeonbuk-do	town	35.6611	126.7104		주산면
+Jusan-myeon	South Chungcheong	town	36.1984	126.6331		주산면
+Jusang-myeon	South Gyeongsang	town	35.7491	127.9134		주상면
+Juwangsan-myeon	North Gyeongsang	town	36.3567	129.1506		주왕산면
+Maam-myeon	South Gyeongsang	town	35.0473	128.3333		마암면
+Macheon-myeon	South Gyeongsang	town	35.3875	127.6735		마천면
+Mado	Gyeonggi	town	37.1914	126.7590		마도면
+Maegok-myeon	North Chungcheong	town	36.1716	127.9507		매곡면
+Maehwa-myeon	North Gyeongsang	town	36.8833	129.3719		매화면
+Maejeon-myeon	North Gyeongsang	town	35.6630	128.8307		매전면
+Maengdong-myeon	North Chungcheong	town	36.9227	127.5566		맹동면
+Maepo	North Chungcheong	town	37.0467	128.2979		매포읍
+Maesong	Gyeonggi	town	37.2554	126.9087		매송면
+Majang	Gyeonggi	town	37.2497	127.3634		마장면
+Mangseong-myeon	Jeonbuk-do	town	36.1190	127.0362		望城面
+Mangun	Jeonnam-Gwangju Special Metropolitan City	town	35.0055	126.3665		망운면
+Mangyeong-eup	Jeonbuk-do	town	35.8542	126.8199		만경읍
+Mari	South Gyeongsang	town	35.7002	127.8485		마리면
+Maro	North Chungcheong	town	36.4166	127.8400		마로면
+Maryang	Jeonnam-Gwangju Special Metropolitan City	town	34.4707	126.8278		마량면
+Maryeong	Jeonbuk-do	town	35.7412	127.3671		마령면
+Masan	Jeonnam-Gwangju Special Metropolitan City	town	34.6157	126.5687		마산면
+Masan	South Chungcheong	town	36.1337	126.7919		마산면
+Masan-myeon	Jeonnam-Gwangju Special Metropolitan City	town	35.2179	127.4839		마산면
+Maseo-myeon	South Chungcheong	town	36.0466	126.7049		마서면
+Maseong-myeon	North Gyeongsang	town	36.6832	128.1130		마성면
+Miam-myeon	Jeonnam-Gwangju Special Metropolitan City	town	34.7027	126.5668		미암면
+Micheon-myeon	South Gyeongsang	town	35.3052	128.1127		미천면
+Mijo-myeon	South Gyeongsang	town	34.7119	128.0462		미조면
+Miro-myeon	Gangwon State	town	37.4171	129.1127		미로면
+Miryeok	Jeonnam-Gwangju Special Metropolitan City	town	34.8035	127.1045		미력면
+Misan-myeon	Gyeonggi	town	38.0341	126.9782		미산면
+Mitan-myeon	Gangwon State	town	37.3283	128.5236		미탄면
+Miwon-myeon	North Chungcheong	town	36.6539	127.6727		미원면
+Miyang	Gyeonggi	town	36.9715	127.2216		미양면
+Modong-myeon	North Gyeongsang	town	36.3009	127.9705		모동면
+Moga	Gyeonggi	town	37.1730	127.4663		모가면
+Mohyeon	Gyeonggi	town	37.3297	127.2170		모현읍
+Mok-myeon	South Chungcheong	town	36.4137	126.9929		목면
+Mokcheon-eup	South Chungcheong	town	36.7843	127.2149		목천읍
+Moksadong-myeon	Jeonnam-Gwangju Special Metropolitan City	town	35.1112	127.2974		목사동면
+Mongtan	Jeonnam-Gwangju Special Metropolitan City	town	34.9231	126.5031		몽탄면
+Moseo-myeon	North Gyeongsang	town	36.3427	127.9345		모서면
+Muan	Jeonnam-Gwangju Special Metropolitan City	town	34.9915	126.4700		무안읍
+Muan	South Gyeongsang	town	35.4871	128.6445		무안면
+Mueul-myeon	North Gyeongsang	town	36.2658	128.1918		무을면
+Mujang-myeon	Jeonbuk-do	town	35.4144	126.5709		무장면
+Mujeong-myeon	Jeonnam-Gwangju Special Metropolitan City	town	35.2864	127.0423		무정면
+Muju-eup	Jeonbuk-do	town	36.0121	127.6692		무주읍
+Mulgeum-eup	South Gyeongsang	town	35.3102	128.9865		물금읍
+Munbaek-myeon	North Chungcheong	town	36.8019	127.4576		문백면
+Muncheok-myeon	Jeonnam-Gwangju Special Metropolitan City	town	35.1924	127.4837		문척면
+Mundeok-myeon	Jeonnam-Gwangju Special Metropolitan City	town	34.9352	127.1844		문덕면
+Mungwang-myeon	North Chungcheong	town	36.7894	127.7862		문광면
+Mungyeong-eup	North Gyeongsang	town	36.7361	128.1074		문경읍
+Munmak-eup	Gangwon State	town	37.3126	127.8172		문막읍
+Munmudaewang-myeon	North Gyeongsang	town	35.7916	129.4416		문무대왕면
+Munnae-myeon	Jeonnam-Gwangju Special Metropolitan City	town	34.6068	126.3215		문내면
+Munpyeong-myeon	Jeonnam-Gwangju Special Metropolitan City	town	35.0628	126.6237		문평면
+Munsan-eup	South Gyeongsang	town	35.1614	128.1808		문산읍
+Munsan-eup	Gyeonggi	town	37.8637	126.7820		문산읍
+Munsan-myeon	South Chungcheong	town	36.1506	126.7383		문산면
+Munsu-myeon	North Gyeongsang	town	36.7457	128.6219		문수면
+Munui-myeon	North Chungcheong	town	36.4932	127.5087		문의면
+Mupung-myeon	Jeonbuk-do	town	35.9328	127.8471		무풍면
+Mureungdowon-myeon	Gangwon State	town	37.3301	128.2248		무릉도원면
+Murya-myeon	North Gyeongsang	town	36.9664	128.7281		물야면
+Myeoncheon-myeon	South Chungcheong	town	36.8141	126.6607		면천면
+Myeongho-myeon	North Gyeongsang	town	36.8459	128.8847		명호면
+Myeongseok-myeon	South Gyeongsang	town	35.2552	128.0264		명석면
+Myoryang	Jeonnam-Gwangju Special Metropolitan City	town	35.2487	126.5554		묘량면
+Myosan-myeon	South Gyeongsang	town	35.6582	128.1161		묘산면
+Nae-myeon	Gangwon State	town	37.7932	128.4017		내면
+Naebuk-myeon	North Chungcheong	town	36.5534	127.6591		내북면
+Naechon	Gyeonggi	town	37.7982	127.2341		내촌면
+Naechon-myeon	Gangwon State	town	37.8081	128.1049		내촌면
+Naedong-myeon	South Gyeongsang	town	35.1452	128.0433		내동면
+Naega-myeon	Incheon	town	37.7191	126.3859		내가면
+Naenam-myeon	North Gyeongsang	town	35.7509	129.1966		내남면
+Naesan-myeon	South Chungcheong	town	36.2780	126.7644		내산면
+Naeseo-eup	South Gyeongsang	town	35.2401	128.5162		내서읍
+Naeseo-myeon	North Gyeongsang	town	36.4132	128.0501		내서면
+Naesu-eup	North Chungcheong	town	36.7021	127.5570		내수읍
+Nagan-myeon	Jeonnam-Gwangju Special Metropolitan City	town	34.9118	127.3429		낙안면
+Nagwol	Jeonnam-Gwangju Special Metropolitan City	town	35.3413	126.0364		낙월면
+Nakdong-myeon	North Gyeongsang	town	36.3680	128.2427		낙동면
+Nakseo-myeon	South Gyeongsang	town	35.4859	128.3919		낙서면
+Nam	Jeonnam-Gwangju Special Metropolitan City	town	34.5242	127.7571		남면
+Nam	South Gyeongsang	town	34.7714	127.8867		남면
+Nam	Jeonnam-Gwangju Special Metropolitan City	town	35.2431	126.7964		남면
+Nam	North Gyeongsang	town	36.1044	128.2215		남면
+Nam	South Chungcheong	town	36.2107	126.7974		남면
+Nam	South Chungcheong	town	36.6704	126.2998		남면
+Nam-myeon	Gangwon State	town	37.1594	128.4104		남면
+Nam-myeon	Gangwon State	town	37.2835	128.7297		남면
+Nam-myeon	Gangwon State	town	37.6182	127.7677		남면
+Nam-myeon	Gangwon State	town	37.7318	127.6003		남면
+Nam-myeon	Gyeonggi	town	37.8979	126.9766		남면
+Nam-myeon	Gangwon State	town	37.9811	128.0995		남면
+Nambu-myeon	South Gyeongsang	town	34.7385	128.6154		남부면
+Namcheon-myeon	North Gyeongsang	town	35.7611	128.7377		남천면
+Namha-myeon	South Gyeongsang	town	35.6753	127.9719		남하면
+Namhae-eup	South Gyeongsang	town	34.8385	127.8937		남해읍
+Namhansanseong-myeon	Gyeonggi	town	37.4611	127.2324		남한산성면
+Namhu-myeon	North Gyeongsang	town	36.5284	128.6335		남후면
+Nami-myeon	South Chungcheong	town	36.0476	127.4296		남이면
+Nami-myeon	North Chungcheong	town	36.5606	127.4335		남이면
+Namil-myeon	South Chungcheong	town	36.0342	127.5056		남일면
+Namil-myeon	North Chungcheong	town	36.5773	127.5185		남일면
+Namjeong-myeon	North Gyeongsang	town	36.3115	129.3477		남정면
+Namji-eup	South Gyeongsang	town	35.4280	128.4314		남지읍
+Namjong-myeon	Gyeonggi	town	37.5005	127.3175		남종면
+Nampo-myeon	South Chungcheong	town	36.2955	126.5827		남포면
+Nampyeong-eup	Jeonnam-Gwangju Special Metropolitan City	town	35.0453	126.8440		남평읍
+Namsa	Gyeonggi	town	37.1271	127.1550		남사읍
+Namsan-myeon	North Gyeongsang	town	35.7939	128.8365		남산면
+Namsan-myeon	Gangwon State	town	37.7877	127.6477		남산면
+Namsang-myeon	South Gyeongsang	town	35.6201	127.9098		남상면
+Namseon-myeon	North Gyeongsang	town	36.5113	128.7534		남선면
+Namwon	Jeju	town	33.3077	126.6907		남원읍
+Namyang	Gyeonggi	town	37.2099	126.8219		남양읍
+Namyang-myeon	Jeonnam-Gwangju Special Metropolitan City	town	34.7388	127.3547		남양면
+Namyang-myeon	South Chungcheong	town	36.3954	126.7679		남양면
+Nangsan-myeon	Jeonbuk-do	town	36.0606	127.0183		낭산면
+Nangseong-myeon	North Chungcheong	town	36.6288	127.6006		낭성면
+Napo	Jeonbuk-do	town	36.0297	126.8317		나포면
+Nasan	Jeonnam-Gwangju Special Metropolitan City	town	35.1222	126.6092		나산면
+Neungju	Jeonnam-Gwangju Special Metropolitan City	town	35.0030	126.9584		능주면
+Noan	Jeonnam-Gwangju Special Metropolitan City	town	35.0805	126.7174		노안면
+Nodong	Jeonnam-Gwangju Special Metropolitan City	town	34.8114	127.0507		노동면
+Noeun	North Chungcheong	town	37.0526	127.7478		노은면
+Nogok-myeon	Gangwon State	town	37.3483	129.1634		노곡면
+Nohwa	Jeonnam-Gwangju Special Metropolitan City	town	34.2007	126.5621		노화읍
+Nokjeon	North Gyeongsang	town	36.7501	128.7671		녹전면
+Nongam	North Gyeongsang	town	36.5822	128.0039		농암면
+Nongong-eup	Daegu	town	35.7310	128.4516		논공읍
+Nongso	North Gyeongsang	town	36.0857	128.1841		농소면
+Noseong	South Chungcheong	town	36.2905	127.1063		노성면
+Obu-myeon	South Gyeongsang	town	35.4894	127.8918		오부면
+Ocheon-eup	North Gyeongsang	town	35.9367	129.4073		오천읍
+Ocheon-myeon	South Chungcheong	town	36.4371	126.5233		오천면
+Oedong-eup	North Gyeongsang	town	35.7123	129.3248		외동읍
+Oenam-myeon	North Gyeongsang	town	36.3595	128.0864		외남면
+Oesan-myeon	South Chungcheong	town	36.3238	126.7204		외산면
+Oeseo-myeon	Jeonnam-Gwangju Special Metropolitan City	town	34.9162	127.2734		외서면
+Oeseo-myeon	North Gyeongsang	town	36.4820	128.0948		외서면
+Oga-myeon	South Chungcheong	town	36.6930	126.7877		오가면
+Ogok-myeon	Jeonnam-Gwangju Special Metropolitan City	town	35.2699	127.3153		오곡면
+Okcheon	Gyeonggi	town	37.5180	127.4561		옥천면
+Okcheon-eup	North Chungcheong	town	36.3070	127.5748		옥천읍
+Okcheon-myeon	Jeonnam-Gwangju Special Metropolitan City	town	34.5734	126.6595		옥천면
+Okdo-myeon	Jeonbuk-do	town	35.8419	126.4265		옥도면
+Okgok-myeon	Jeonnam-Gwangju Special Metropolitan City	town	34.9940	127.6791		옥곡면
+Okgu-eup	Jeonbuk-do	town	35.9233	126.6855		옥구읍
+Okgwa-myeon	Jeonnam-Gwangju Special Metropolitan City	town	35.2884	127.1406		옥과면
+Okgye	Gangwon State	town	37.6108	129.0370		옥계면
+Okjong-myeon	South Gyeongsang	town	35.1912	127.8692		옥종면
+Okpo-eup	Daegu	town	35.7872	128.4612		옥포읍
+Oksan-myeon	Jeonbuk-do	town	35.9418	126.7481		옥산면
+Oksan-myeon	South Chungcheong	town	36.1929	126.7302		옥산면
+Oksan-myeon	North Gyeongsang	town	36.3664	128.8279		옥산면
+Oksan-myeon	North Chungcheong	town	36.6864	127.3618		옥산면
+Okseo-myeon	Jeonbuk-do	town	35.9248	126.6450		옥서면
+Okseong-myeon	North Gyeongsang	town	36.3050	128.2559		옥성면
+Omcheon-myeon	Jeonnam-Gwangju Special Metropolitan City	town	34.7543	126.7885		옴천면
+Onam	Gyeonggi	town	37.6939	127.2230		오남읍
+Ongdong-myeon	Jeonbuk-do	town	35.6503	126.9797		옹동면
+Ongnyong-myeon	Jeonnam-Gwangju Special Metropolitan City	town	35.0282	127.6148		옥룡면
+Onjeong-myeon	North Gyeongsang	town	36.7169	129.3451		온정면
+Onsan-eup	Ulsan	town	35.4346	129.3143		온산읍
+Onyang-eup	Ulsan	town	35.4189	129.2807		온양읍
+Osan-myeon	Jeonnam-Gwangju Special Metropolitan City	town	35.2340	127.1216		오산면
+Osan-myeon	Jeonbuk-do	town	35.9373	126.8986		오산면
+Oseong	Gyeonggi	town	37.0102	126.9842		오성면
+Osong-eup	North Chungcheong	town	36.6287	127.3243		오송읍
+Osu-myeon	Jeonbuk-do	town	35.5348	127.3213		오수면
+Pacheon-myeon	North Gyeongsang	town	36.4599	129.0218		파천면
+Paengseong	Gyeonggi	town	36.9613	127.0439		팽성읍
+Paju-eup	Gyeonggi	town	37.8293	126.8165		파주읍
+Palbong-myeon	South Chungcheong	town	36.8199	126.3699		팔봉면
+Paldeok-myeon	Jeonbuk-do	town	35.3876	127.0906		팔덕면
+Palgeum	Jeonnam-Gwangju Special Metropolitan City	town	34.7825	126.1393		팔금면
+Paltan	Gyeonggi	town	37.1505	126.8857		팔탄면
+Panbu-myeon	Gangwon State	town	37.2855	127.9748		판부면
+Pangyo-myeon	South Chungcheong	town	36.1524	126.6797		판교면
+Podu-myeon	Jeonnam-Gwangju Special Metropolitan City	town	34.5695	127.3526		포두면
+Pogok	Gyeonggi	town	37.2878	127.2149		포곡읍
+Poseung	Gyeonggi	town	36.9808	126.8653		포승읍
+Pungcheon-myeon	North Gyeongsang	town	36.5558	128.5066		풍천면
+Punggak-myeon	North Gyeongsang	town	35.6369	128.5859		풍각면
+Punggi-eup	North Gyeongsang	town	36.8914	128.5093		풍기읍
+Pungsan-eup	North Gyeongsang	town	36.5887	128.5862		풍산읍
+Pungsan-myeon	Jeonbuk-do	town	35.3362	127.1500		풍산면
+Pungse-myeon	South Chungcheong	town	36.7385	127.1250		풍세면
+Pungyang-myeon	Jeonnam-Gwangju Special Metropolitan City	town	34.5631	127.2383		풍양면
+Pungyang-myeon	North Gyeongsang	town	36.5102	128.2999		풍양면
+Pyeongchang-eup	Gangwon State	town	37.3688	128.3973		평창읍
+Pyeongeun-myeon	North Gyeongsang	town	36.7433	128.6947		평은면
+Pyeonghae-eup	North Gyeongsang	town	36.7270	129.4406		평해읍
+Pyoseon	Jeju	town	33.3505	126.7940		표선면
+Sabeolguk-myeon	North Gyeongsang	town	36.4799	128.2230		사벌국면
+Sabong-myeon	South Gyeongsang	town	35.1976	128.2699		사봉면
+Sabuk-eup	Gangwon State	town	37.2399	128.8267		사북읍
+Sabuk-myeon	Gangwon State	town	38.0264	127.6411		사북면
+Sacheon	Gangwon State	town	37.8237	128.8492		사천면
+Sacheon-eup	South Gyeongsang	town	35.0874	128.1029		사천읍
+Sadeung-myeon	South Gyeongsang	town	34.9100	128.5310		사등면
+Saengbiryang-myeon	South Gyeongsang	town	35.3509	128.0616		생비량면
+Saengcho-myeon	South Gyeongsang	town	35.4977	127.8438		생초면
+Saenggeuk-myeon	North Chungcheong	town	37.0399	127.6204		생극면
+Saengil-myeon	Jeonnam-Gwangju Special Metropolitan City	town	34.3211	126.9778		생일면
+Saengnim-myeon	South Gyeongsang	town	35.3279	128.8491		생림면
+Sagok-myeon	North Gyeongsang	town	36.3018	128.7822		사곡면
+Sagok-myeon	South Chungcheong	town	36.5360	127.0324		사곡면
+Salmi-myeon	North Chungcheong	town	36.9116	127.9931		살미면
+Samae-myeon	Jeonbuk-do	town	35.4783	127.3524		사매면
+Samcheonpo	South Gyeongsang	town	34.9355	128.0825		삼천포
+Samdong-myeon	South Gyeongsang	town	34.8313	128.0011		삼동면
+Samdong-myeon	Ulsan	town	35.5231	129.1579		삼동면
+Samga-myeon	South Gyeongsang	town	35.4116	128.1134		삼가면
+Samgi-myeon	Jeonnam-Gwangju Special Metropolitan City	town	35.2120	127.2300		삼기면
+Samgi-myeon	Jeonbuk-do	town	36.0200	126.9913		삼기면
+Samgukyusa-myeon	Daegu	town	36.1523	128.8206		삼국유사면
+Samgye-myeon	Jeonnam-Gwangju Special Metropolitan City	town	35.2790	126.6662		삼계면
+Samgye-myeon	Jeonbuk-do	town	35.5084	127.2729		삼계면
+Samho-eup	Jeonnam-Gwangju Special Metropolitan City	town	34.7458	126.4694		삼호읍
+Samhyang	Jeonnam-Gwangju Special Metropolitan City	town	34.8229	126.4417		삼향읍
+Samjang-myeon	South Gyeongsang	town	35.3313	127.8198		삼장면
+Samjuk	Gyeonggi	town	37.0680	127.3676		삼죽면
+Samnam-eup	Ulsan	town	35.5403	129.1087		삼남읍
+Samnangjin-eup	South Gyeongsang	town	35.4260	128.8368		삼랑진읍
+Samnye-eup	Jeonbuk-do	town	35.9101	127.0894		삼례읍
+Samsan-myeon	Jeonnam-Gwangju Special Metropolitan City	town	34.1085	127.3034		삼산면
+Samsan-myeon	Jeonnam-Gwangju Special Metropolitan City	town	34.5235	126.5943		삼산면
+Samsan-myeon	South Gyeongsang	town	34.9396	128.2712		삼산면
+Samsan-myeon	Incheon	town	37.7083	126.3038		삼산면
+Samseo-myeon	Jeonnam-Gwangju Special Metropolitan City	town	35.2284	126.6501		삼서면
+Samseong-myeon	North Chungcheong	town	37.0236	127.4958		삼성면
+Samseung-myeon	North Chungcheong	town	36.4198	127.7341		삼승면
+Sanae-myeon	Gangwon State	town	38.0703	127.5233		사내면
+Sanam-myeon	South Gyeongsang	town	35.0338	128.0953		사남면
+Sanbuk	Gyeonggi	town	37.4017	127.4433		산북면
+Sanbuk-myeon	North Gyeongsang	town	36.7001	128.2674		산북면
+Sancheok-myeon	North Chungcheong	town	37.0866	128.0052		산척면
+Sancheong-eup	South Gyeongsang	town	35.4135	127.9027		산청읍
+Sandong-eup	North Gyeongsang	town	36.1719	128.4492		산동읍
+Sandong-myeon	Jeonnam-Gwangju Special Metropolitan City	town	35.3127	127.4349		산동면
+Sandong-myeon	Jeonbuk-do	town	35.4931	127.4732		산동면
+Sang-myeon	Gyeonggi	town	37.7938	127.3394		상면
+Sangbuk-dong	South Gyeongsang	town	35.4194	129.0641		상북면
+Sangbuk-myeon	Ulsan	town	35.5911	129.0892		상북면
+Sangchon-myeon	North Chungcheong	town	36.1077	127.8950		상촌면
+Sangdong	South Gyeongsang	town	35.3080	128.9304		상동면
+Sangdong	South Gyeongsang	town	35.5582	128.7891		상동면
+Sangdong-eup	Gangwon State	town	37.1136	128.8116		상동읍
+Sanggwan-myeon	Jeonbuk-do	town	35.7623	127.2292		상관면
+Sangha-myeon	Jeonbuk-do	town	35.4430	126.4801		상하면
+Sangjeon-myeon	Jeonbuk-do	town	35.8502	127.4954		상전면
+Sangju-myeon	South Gyeongsang	town	34.7237	127.9859		상주면
+Sangnam-myeon	South Gyeongsang	town	35.4196	128.7636		상남면
+Sangnam-myeon	Gangwon State	town	37.8872	128.2691		상남면
+Sangni-myeon	South Gyeongsang	town	34.9979	128.2040		상리면
+Sangsa-myeon	Jeonnam-Gwangju Special Metropolitan City	town	34.9347	127.4271		상사면
+Sangseo	Jeonbuk-do	town	35.6837	126.6645		상서면
+Sangseo	Gangwon State	town	38.1578	127.6541		상서면
+Sangun-myeon	North Gyeongsang	town	36.8341	128.7727		상운면
+Sangwol-myeon	South Chungcheong	town	36.2926	127.1628		상월면
+Sani-myeon	Jeonnam-Gwangju Special Metropolitan City	town	34.6553	126.4373		산이면
+Sanin-myeon	South Gyeongsang	town	35.2811	128.4492		산인면
+Sannae-myeon	Jeonbuk-do	town	35.4005	127.6164		산내면
+Sannae-myeon	Jeonbuk-do	town	35.5519	127.0550		산내면
+Sannae-myeon	South Gyeongsang	town	35.5898	128.9114		산내면
+Sannae-myeon	North Gyeongsang	town	35.7567	129.0445		산내면
+Sanoe-myeon	South Gyeongsang	town	35.5183	128.8148		산외면
+Sanoe-myeon	Jeonbuk-do	town	35.6258	127.0588		산외면
+Sanoe-myeon	North Chungcheong	town	36.5672	127.7367		산외면
+Sanpo-myeon	Jeonnam-Gwangju Special Metropolitan City	town	35.0284	126.8087		산포면
+Sanseo-myeon	Jeonbuk-do	town	35.5801	127.4057		산서면
+Sanseong-myeon	Daegu	town	36.1016	128.7100		산성면
+Sansol-myeon	Gangwon State	town	37.1749	128.6645		산솔면
+Sanyang-eup	South Gyeongsang	town	34.7824	128.3882		산양읍
+Sanyang-myeon	North Gyeongsang	town	36.6215	128.2608		산양면
+Sapgyo-eup	South Chungcheong	town	36.6880	126.7394		삽교읍
+Sapyeong-myeon	Jeonnam-Gwangju Special Metropolitan City	town	35.0008	127.1250		사평면
+Sari-myeon	North Chungcheong	town	36.8138	127.6720		사리면
+Saryang-myeon	South Gyeongsang	town	34.8301	128.2120		사량면
+Sedo-myeon	South Chungcheong	town	36.1802	126.9607		세도면
+Seji-myeon	Jeonnam-Gwangju Special Metropolitan City	town	34.9297	126.7334		세지면
+Sejongdaewang	Gyeonggi	town	37.2990	127.5729		세종대왕면
+Seo	South Gyeongsang	town	34.8098	127.8388		서면
+Seo	Jeonnam-Gwangju Special Metropolitan City	town	35.0185	127.4912		서면
+Seo	South Chungcheong	town	36.1563	126.5558		서면
+Seo	North Gyeongsang	town	37.4676	130.8382		서면
+Seo	Gangwon State	town	38.0716	128.5866		서면
+Seo-myeon	North Gyeongsang	town	35.8928	129.0498		서면
+Seo-myeon	Gangwon State	town	37.6716	127.6364		서면
+Seo-myeon	Gangwon State	town	37.8993	127.6938		서면
+Seo-myeon	Gangwon State	town	38.2004	127.4265		서면
+Seobu-myeon	South Chungcheong	town	36.5630	126.4911		서부면
+Seocheon-eup	South Chungcheong	town	36.0777	126.6898		서천읍
+Seodo-myeon	Incheon	town	37.6531	126.2238		서도면
+Seoha-myeon	South Gyeongsang	town	35.6322	127.7224		서하면
+Seoho-myeon	Jeonnam-Gwangju Special Metropolitan City	town	34.7669	126.5790		서호면
+Seohu-myeon	North Gyeongsang	town	36.6235	128.6601		서후면
+Seohwa-myeon	Gangwon State	town	38.2362	128.2092		서화면
+Seojong	Gyeonggi	town	37.6055	127.3494		서종면
+Seokbo-myeon	North Gyeongsang	town	36.5579	129.1247		석보면
+Seokgok-myeon	Jeonnam-Gwangju Special Metropolitan City	town	35.1329	127.2543		석곡면
+Seokjeok-eup	North Gyeongsang	town	36.0491	128.4297		석적읍
+Seokpo-myeon	North Gyeongsang	town	37.0419	129.0504		석포면
+Seokseong-myeon	South Chungcheong	town	36.2362	126.9977		석성면
+Seolcheon-myeon	South Gyeongsang	town	34.9250	127.9142		설천면
+Seolcheon-myeon	Jeonbuk-do	town	35.9772	127.7849		설천면
+Seolseong	Gyeonggi	town	37.1401	127.5247		설성면
+Seongdang-myeon	Jeonbuk-do	town	36.0993	126.9265		성당면
+Seongdeok-myeon	Jeonbuk-do	town	35.8205	126.8055		성덕면
+Seongdong-myeon	South Chungcheong	town	36.2038	127.0332		성동면
+Seonggeo-eup	South Chungcheong	town	36.8781	127.1976		성거읍
+Seonghwan-eup	South Chungcheong	town	36.9159	127.1251		성환읍
+Seongjeon-myeon	Jeonnam-Gwangju Special Metropolitan City	town	34.6986	126.7162		성전면
+Seongju-eup	North Gyeongsang	town	35.9252	128.2803		성주읍
+Seongju-myeon	South Chungcheong	town	36.3263	126.6594		성주면
+Seongmun-myeon	South Chungcheong	town	37.0083	126.5352		석문면
+Seongnae-myeon	Jeonbuk-do	town	35.5351	126.7453		성내면
+Seongnam-myeon	South Chungcheong	town	36.7356	127.2358		성남면
+Seongsan	Jeju	town	33.4180	126.8815		성산읍
+Seongsan	South Gyeongsang	town	35.6230	128.5101		성산면
+Seongsan	Jeonbuk-do	town	36.0005	126.7961		성산면
+Seongsan	Gangwon State	town	37.7167	128.8304		성산면
+Seongsan-myeon	North Gyeongsang	town	35.7557	128.3593		성산면
+Seongsong-myeon	Jeonbuk-do	town	35.3660	126.6376		성송면
+Seongsu-myeon	Jeonbuk-do	town	35.6246	127.3464		성수면
+Seongsu-myeon	Jeonbuk-do	town	35.7136	127.3255		성수면
+Seongyeon-myeon	South Chungcheong	town	36.8349	126.4619		성연면
+Seonjang-myeon	South Chungcheong	town	36.7945	126.8694		선장면
+Seonnam-myeon	North Gyeongsang	town	35.8975	128.3496		선남면
+Seonsan-eup	North Gyeongsang	town	36.2406	128.2985		선산읍
+Seonwon-myeon	Incheon	town	37.7166	126.4894		선원면
+Seopo-myeon	South Gyeongsang	town	35.0098	127.9691		서포면
+Seorak-myeon	Gyeonggi	town	37.6575	127.5031		설악면
+Seosaeng-myeon	Ulsan	town	35.3498	129.3261		서생면
+Seosam-myeon	Jeonnam-Gwangju Special Metropolitan City	town	35.3464	126.7524		서삼면
+Seosang-myeon	South Gyeongsang	town	35.6830	127.6865		서상면
+Seoseok-myeon	Gangwon State	town	37.7112	128.2088		서석면
+Seosin	Gyeonggi	town	37.1690	126.7114		서신면
+Seosu-myeon	Jeonbuk-do	town	35.9984	126.8817		서수면
+Seotan	Gyeonggi	town	37.1088	127.0277		서탄면
+Seoun-myeon	Gyeonggi	town	36.9428	127.2553		서운면
+Seowon-myeon	Gangwon State	town	37.4903	127.8529		서원면
+Seungju-eup	Jeonnam-Gwangju Special Metropolitan City	town	35.0200	127.3660		승주읍
+Shinbuk-eup	Gangwon State	town	37.9254	127.7464		신북읍
+Shindong-myeon	Gangwon State	town	37.8168	127.7149		신동면
+Sicheon-myeon	South Gyeongsang	town	35.2678	127.8004		시천면
+Sicho-myeon	South Chungcheong	town	36.1205	126.7568		시초면
+Sijong-myeon	Jeonnam-Gwangju Special Metropolitan City	town	34.8759	126.6007		시종면
+Sillim-myeon	Jeonbuk-do	town	35.4786	126.7181		신림면
+Sillim-myeon	Gangwon State	town	37.2296	128.0835		신림면
+Simcheon-myeon	North Chungcheong	town	36.2164	127.7103		심천면
+Simwon-myeon	Jeonbuk-do	town	35.5150	126.5444		심원면
+Sinam-myeon	South Chungcheong	town	36.7429	126.8076		신암면
+Sinan-myeon	South Gyeongsang	town	35.3389	127.9854		신안면
+Sinbuk	Jeonnam-Gwangju Special Metropolitan City	town	34.8938	126.6898		신북면
+Sinbuk	Gyeonggi	town	37.9456	127.1784		신북면
+Sinchang-myeon	South Chungcheong	town	36.7909	126.9341		신창면
+Sindeok-myeon	Jeonbuk-do	town	35.6939	127.1821		신덕면
+Sindeung-myeon	South Gyeongsang	town	35.4024	128.0090		신등면
+Sindoan-myeon	South Chungcheong	town	36.3106	127.2335		신도안면
+Sindong-eup	Gangwon State	town	37.2363	128.6417		신동읍
+Sindun	Gyeonggi	town	37.3105	127.4073		신둔면
+Singi-myeon	Gangwon State	town	37.3477	129.0840		신기면
+Singwang	Jeonnam-Gwangju Special Metropolitan City	town	35.1597	126.4859		신광면
+Singwang-myeon	North Gyeongsang	town	36.1398	129.2610		신광면
+Sinjeon-myeon	Jeonnam-Gwangju Special Metropolitan City	town	34.4940	126.7182		신전면
+Sinji-myeon	Jeonnam-Gwangju Special Metropolitan City	town	34.3344	126.8428		신지면
+Sinni-myeon	North Chungcheong	town	36.9968	127.7122		신니면
+Sinnyeong-myeon	North Gyeongsang	town	36.0529	128.7724		신녕면
+Sinpung-myeon	South Chungcheong	town	36.5070	126.9455		신풍면
+Sinpyeong-myeon	Jeonbuk-do	town	35.6490	127.2344		신평면
+Sinpyeong-myeon	North Gyeongsang	town	36.4692	128.5191		신평면
+Sinpyeong-myeon	South Chungcheong	town	36.8852	126.7733		신평면
+Sinseo-myeon	Gyeonggi	town	38.1956	127.1023		신서면
+Sintaein-eup	Jeonbuk-do	town	35.6999	126.8721		신태인읍
+Sinui	Jeonnam-Gwangju Special Metropolitan City	town	34.5771	126.0909		신의면
+Sinwon-myeon	South Gyeongsang	town	35.5660	127.9282		신원면
+Sinyang-myeon	South Chungcheong	town	36.6035	126.8738		신양면
+Soan-myeon	Jeonnam-Gwangju Special Metropolitan City	town	34.1620	126.6409		소안면
+Sobo-myeon	Daegu	town	36.2623	128.4803		소보면
+Socheon-myeon	North Gyeongsang	town	36.9021	128.9971		소천면
+Socho-myeon	Gangwon State	town	37.4176	128.0037		소초면
+Soheul	Gyeonggi	town	37.8039	127.1496		소흘읍
+Soi-myeon	North Chungcheong	town	36.9103	127.7552		소이면
+Sojeong-myeon	Sejong	town	36.7222	127.1582		소정면
+Sonbul	Jeonnam-Gwangju Special Metropolitan City	town	35.1416	126.4393		손불면
+Songak-eup	South Chungcheong	town	36.9161	126.7365		송악읍
+Songak-myeon	South Chungcheong	town	36.7306	127.0098		송악면
+Songdong-myeon	Jeonbuk-do	town	35.3504	127.3376		송동면
+Songgwang-myeon	Jeonnam-Gwangju Special Metropolitan City	town	34.9905	127.2458		송광면
+Songhae-myeon	Incheon	town	37.7759	126.4624		송해면
+Songhak-myeon	North Chungcheong	town	37.1999	128.2558		송학면
+Songji-myeon	Jeonnam-Gwangju Special Metropolitan City	town	34.3766	126.5273		송지면
+Songnisan-myeon	North Chungcheong	town	36.5238	127.8293		속리산면
+Songra-myeon	North Gyeongsang	town	36.2370	129.3493		송라면
+Songsan	South Chungcheong	town	36.9430	126.6782		송산면
+Songsan	Gyeonggi	town	37.2212	126.7292		송산면
+Sonyang	Gangwon State	town	38.0600	128.6418		손양면
+Sora-myeon	Jeonnam-Gwangju Special Metropolitan City	town	34.7831	127.6082		소라면
+Soseong-myeon	Jeonbuk-do	town	35.5572	126.7789		소성면
+Sosu-myeon	North Chungcheong	town	36.8506	127.7266		소수면
+Sotae-myeon	North Chungcheong	town	37.1178	127.8590		소태면
+Sowon-myeon	South Chungcheong	town	36.7726	126.1791		소원면
+Soyang-myeon	Jeonbuk-do	town	35.8574	127.2487		소양면
+Ssangbaek-myeon	South Gyeongsang	town	35.4547	128.1548		쌍백면
+Ssangchaek-myeon	South Gyeongsang	town	35.6009	128.2736		쌍책면
+Ssangchi-myeon	Jeonbuk-do	town	35.5023	126.9866		쌍치면
+Ssangrim-myeon	North Gyeongsang	town	35.6834	128.2286		쌍림면
+Suanbo-myeon	North Chungcheong	town	36.8478	128.0166		수안보면
+Subi-myeon	North Gyeongsang	town	36.7650	129.2026		수비면
+Subuk-myeon	Jeonnam-Gwangju Special Metropolitan City	town	35.2967	126.9312		수북면
+Sudong	South Gyeongsang	town	35.5613	127.8120		수동면
+Sudong	Gyeonggi	town	37.7222	127.3104		수동면
+Sudong-myeon	Gangwon State	town	38.3806	128.2977		수동면
+Sugok-myeon	South Gyeongsang	town	35.2019	127.9300		수곡면
+Suhan-myeon	North Chungcheong	town	36.4630	127.6736		수한면
+Suji-myeon	Jeonbuk-do	town	35.3328	127.3708		수지면
+Sunchang-eup	Jeonbuk-do	town	35.3708	127.1378		순창읍
+Sunheung-myeon	North Gyeongsang	town	36.9267	128.5620		순흥면
+Sunseong-myeon	South Chungcheong	town	36.8423	126.7095		순성면
+Suryun-myeon	North Gyeongsang	town	35.8290	128.2066		수륜면
+Susan-myeon	North Chungcheong	town	36.9439	128.2018		수산면
+Susin-myeon	South Chungcheong	town	36.7256	127.2837		수신면
+Taean-eup	South Chungcheong	town	36.7579	126.2965		태안읍
+Taein-myeon	Jeonbuk-do	town	35.6517	126.9365		태인면
+Tanbu-myeon	North Chungcheong	town	36.4402	127.7818		탄부면
+Tancheon-myeon	South Chungcheong	town	36.3190	127.0303		탄천면
+Tangjeong-myeon	South Chungcheong	town	36.8094	127.0686		탕정면
+Tanhyeon-myeon	Gyeonggi	town	37.8092	126.7101		탄현면
+Toechon-myeon	Gyeonggi	town	37.4588	127.3256		퇴촌면
+Toegyewon	Gyeonggi	town	37.6487	127.1433		퇴계원읍
+Toji-myeon	Jeonnam-Gwangju Special Metropolitan City	town	35.1981	127.5229		토지면
+Tongjin	Gyeonggi	town	37.6948	126.6031		통진읍
+Toseong-myeon	Gangwon State	town	38.2598	128.5205		토성면
+Ubo-myeon	Daegu	town	36.1737	128.6626		우보면
+Ucheon-myeon	Gangwon State	town	37.4706	128.0770		우천면
+Udo	Jeju	town	33.5067	126.9557		우도면
+Ugang-myeon	South Chungcheong	town	36.8226	126.7976		우강면
+Ugok-myeon	North Gyeongsang	town	35.6575	128.3481		우곡면
+Uidang-myeon	South Chungcheong	town	36.5538	127.1559		의당면
+Uiheung-myeon	Daegu	town	36.1686	128.7358		의흥면
+Uiryeong-eup	South Gyeongsang	town	35.3076	128.2682		의령읍
+Uiseong-eup	North Gyeongsang	town	36.3439	128.7015		의성읍
+Uisin-myeon	Jeonnam-Gwangju Special Metropolitan City	town	34.4192	126.2923		의신면
+Ujeong	Gyeonggi	town	37.0893	126.8164		우정읍
+Uljin-eup	North Gyeongsang	town	37.0061	129.3711		울진읍
+Ulleung-eup	North Gyeongsang	town	37.4845	130.9040		울릉읍
+Unam-myeon	Jeonbuk-do	town	35.6141	127.1476		운암면
+Unbong-eup	Jeonbuk-do	town	35.4371	127.5329		운봉읍
+Ungchi-myeon	Jeonnam-Gwangju Special Metropolitan City	town	34.7078	127.0247		웅치면
+Ungchon-myeon	Ulsan	town	35.4615	129.2080		웅촌면
+Ungok-myeon	South Chungcheong	town	36.5308	126.8542		운곡면
+Ungpo-myeon	Jeonbuk-do	town	36.0966	126.8908		웅포면
+Ungyang-myeon	South Gyeongsang	town	35.8059	127.9190		웅양면
+Unju-myeon	Jeonbuk-do	town	36.0778	127.3123		운주면
+Unmun-myeon	North Gyeongsang	town	35.7483	128.9602		운문면
+Unnam	Jeonnam-Gwangju Special Metropolitan City	town	34.9519	126.3403		운남면
+Unsan-myeon	South Chungcheong	town	36.8060	126.5819		운산면
+Unsu-myeon	North Gyeongsang	town	35.7742	128.3011		운수면
+Useong-myeon	South Chungcheong	town	36.4696	127.0506		우성면
+Wabu	Gyeonggi	town	37.5947	127.2374		와부읍
+Wachon-myeon	North Gyeongsang	town	35.9502	128.8152		와촌면
+Waegwan-eup	North Gyeongsang	town	35.9752	128.4234		왜관읍
+Wando-eup	Jeonnam-Gwangju Special Metropolitan City	town	34.3256	126.7152		완도읍
+Wanggok-myeon	Jeonnam-Gwangju Special Metropolitan City	town	34.9609	126.6746		왕곡면
+Wanggung-myeon	Jeonbuk-do	town	35.9746	127.0841		왕궁면
+Wangjing-myeon	Gyeonggi	town	38.0958	126.9338		왕징면
+Wangsan	Gangwon State	town	37.6717	128.8381		왕산면
+Waryong-myeon	North Gyeongsang	town	36.6298	128.7850		와룡면
+Weolhang-myeon	North Gyeongsang	town	35.9712	128.3058		월항면
+Wicheon-myeon	South Gyeongsang	town	35.7509	127.8327		위천면
+Wido-myeon	Jeonbuk-do	town	35.6065	126.2530		위도면
+Woldeung-myeon	Jeonnam-Gwangju Special Metropolitan City	town	35.0853	127.3849		월등면
+Wolgot	Gyeonggi	town	37.7182	126.5501		월곶면
+Wollong-myeon	Gyeonggi	town	37.7978	126.7909		월롱면
+Wolsan-myeon	Jeonnam-Gwangju Special Metropolitan City	town	35.3562	126.9422		월산면
+Wonbuk-myeon	South Chungcheong	town	36.8263	126.2382		원북면
+Wondeok-eup	Gangwon State	town	37.1758	129.3352		원덕읍
+Wondong-myeon	South Gyeongsang	town	35.3645	128.9193		원동면
+Wondong-myeon	Gangwon State	town	38.3058	127.7538		원동면
+Wongok	Gyeonggi	town	37.0499	127.1376		원곡면
+Wonnam-myeon	North Chungcheong	town	36.8833	127.6504		원남면
+Wonnam-myeon	Gangwon State	town	38.2842	127.6573		원남면
+Wonsam	Gyeonggi	town	37.1684	127.3121		원삼면
+Worya	Jeonnam-Gwangju Special Metropolitan City	town	35.1925	126.6271		월야면
+Yakmok-myeon	North Gyeongsang	town	36.0307	128.3703		약목면
+Yaksan-myeon	Jeonnam-Gwangju Special Metropolitan City	town	34.3834	126.9027		약산면
+Yangbo-myeon	South Gyeongsang	town	35.0662	127.8488		양보면
+Yangchon	Gyeonggi	town	37.6571	126.6254		양촌읍
+Yangchon-myeon	South Chungcheong	town	36.1420	127.2346		양촌면
+Yangdo-myeon	Incheon	town	37.6677	126.4284		양도면
+Yangdong	Gyeonggi	town	37.4199	127.7535		양동면
+Yanggam	Gyeonggi	town	37.0890	126.9627		양감면
+Yanggang-myeon	North Chungcheong	town	36.1298	127.7550		양강면
+Yanggu-eup	Gangwon State	town	38.1080	127.9905		양구읍
+Yanghwa-myeon	South Chungcheong	town	36.1208	126.8566		양화면
+Yangji	Gyeonggi	town	37.2445	127.2906		양지읍
+Yangnam-myeon	North Gyeongsang	town	35.6751	129.4625		양남면
+Yangpyeong	Gyeonggi	town	37.4913	127.4886		양평읍
+Yangsa-myeon	Incheon	town	37.8027	126.4060		양사면
+Yangsan-myeon	North Chungcheong	town	36.1440	127.6422		양산면
+Yangseo	Gyeonggi	town	37.5434	127.3232		양서면
+Yangseong	Gyeonggi	town	37.0716	127.2149		양성면
+Yangyang	Gangwon State	town	38.0806	128.6241		양양읍
+Yaro-myeon	South Gyeongsang	town	35.7145	128.1689		야로면
+Yean-myeon	North Gyeongsang	town	36.6752	128.9033		예안면
+Yecheon-eup	North Gyeongsang	town	36.6547	128.4521		예천읍
+Yeohang-myeon	South Gyeongsang	town	35.1948	128.4425		여항면
+Yeomchi-eup	South Chungcheong	town	36.8200	126.9863		염치읍
+Yeomsan	Jeonnam-Gwangju Special Metropolitan City	town	35.2218	126.3609		염산면
+Yeoncheon-eup	Gyeonggi	town	38.1039	127.0756		연천읍
+Yeoncho-myeon	South Gyeongsang	town	34.9233	128.6510		연초면
+Yeongam-eup	Jeonnam-Gwangju Special Metropolitan City	town	34.7944	126.7128		영암읍
+Yeongbuk	Gyeonggi	town	38.0770	127.2746		영북면
+Yeongchun-myeon	North Chungcheong	town	37.0834	128.4711		영춘면
+Yeongdeok-eup	North Gyeongsang	town	36.4296	129.3917		영덕읍
+Yeongdong-eup	North Chungcheong	town	36.1710	127.7758		영동읍
+Yeonggwimi-myeon	Gangwon State	town	37.6777	127.9392		영귀미면
+Yeonghae-myeon	North Gyeongsang	town	36.5397	129.4091		영해면
+Yeongheung-myeon	Incheon	town	37.2533	126.4642		영흥면
+Yeonghyeon-myeon	South Gyeongsang	town	35.0487	128.2181		영현면
+Yeongin-myeon	South Chungcheong	town	36.8808	126.9578		영인면
+Yeongjung	Gyeonggi	town	38.0061	127.2445		영중면
+Yeongnam-myeon	Jeonnam-Gwangju Special Metropolitan City	town	34.5995	127.4606		영남면
+Yeongo-myeon	South Gyeongsang	town	35.1037	128.2316		영오면
+Yeongok	Gangwon State	town	37.8601	128.8369		연곡면
+Yeongsan-myeon	South Gyeongsang	town	35.4469	128.5231		영산면
+Yeongsun-myeon	North Gyeongsang	town	36.5705	128.2542		영순면
+Yeongwol-eup	Gangwon State	town	37.1873	128.4660		영월읍
+Yeongwon-myeon	Jeonbuk-do	town	35.6499	126.7675		영원면
+Yeongyang-eup	North Gyeongsang	town	36.6658	129.1144		영양읍
+Yeonil-eup	North Gyeongsang	town	35.9982	129.3269		연일읍
+Yeonmu-eup	South Chungcheong	town	36.1168	127.0971		연무읍
+Yeonpung-myeon	North Chungcheong	town	36.7693	127.9945		연풍면
+Yeonpyeong-myeon	Incheon	town	37.6688	125.6947		연평면
+Yeonsan-myeon	South Chungcheong	town	36.2312	127.1994		연산면
+Yeoryang-myeon	Gangwon State	town	37.4789	128.7384		여량면
+Yeosan-myeon	Jeonbuk-do	town	36.0476	127.0909		여산면
+Yesan-eup	South Chungcheong	town	36.6786	126.8463		예산읍
+Yokji-myeon	South Gyeongsang	town	34.6370	128.2648		욕지면
+Yong-myeon	Jeonnam-Gwangju Special Metropolitan City	town	35.3894	126.9950		용면
+Yongam-myeon	North Gyeongsang	town	35.8458	128.3182		용암면
+Yongan-myeon	Jeonbuk-do	town	36.1233	126.9542		용안면
+Yongbang-myeon	Jeonnam-Gwangju Special Metropolitan City	town	35.2581	127.4248		용방면
+Yongdam-myeon	Jeonbuk-do	town	35.9477	127.4885		용담면
+Yongdeok-myeon	South Gyeongsang	town	35.3519	128.2815		용덕면
+Yongdong-myeon	Jeonbuk-do	town	36.1056	126.9972		용동면
+Yonggung-myeon	North Gyeongsang	town	36.6078	128.2995		용궁면
+Yonghwa-myeon	North Chungcheong	town	36.0442	127.7761		용화면
+Yonghyun-myeon	South Gyeongsang	town	35.0206	128.0626		용현면
+Yongji-myeon	Jeonbuk-do	town	35.8537	126.9558		용지면
+Yongjin-eup	Jeonbuk-do	town	35.8987	127.1773		용진읍
+Yongju-myeon	South Gyeongsang	town	35.5410	128.1004		용주면
+Yongmun	Gyeonggi	town	37.4842	127.5931		용문면
+Yongmun-myeon	North Gyeongsang	town	36.6985	128.3990		용문면
+Yongnam-myeon	South Gyeongsang	town	34.8935	128.4567		용남면
+Yongpyeong-myeon	Gangwon State	town	37.6134	128.4432		용평면
+Yongsan-myeon	Jeonnam-Gwangju Special Metropolitan City	town	34.6149	126.9337		용산면
+Yongsan-myeon	North Chungcheong	town	36.2629	127.8032		용산면
+Yongseong-myeon	North Gyeongsang	town	35.7907	128.8909		용성면
+Yucheon-myeon	North Gyeongsang	town	36.6500	128.3663		유천면
+Yuchi-myeon	Jeonnam-Gwangju Special Metropolitan City	town	34.7922	126.8575		유치면
+Yudeung-myeon	Jeonbuk-do	town	35.3704	127.1851		유등면
+Yueo-myeon	South Gyeongsang	town	35.5144	128.4176		유어면
+Yuga-eup	Daegu	town	35.6940	128.4597		유가읍
+Yugok-myeon	South Gyeongsang	town	35.4204	128.2952		유곡면
+Yugu-eup	South Chungcheong	town	36.5853	126.9689		유구읍
+Yulchon-myeon	Jeonnam-Gwangju Special Metropolitan City	town	34.8493	127.5721		율촌면
+Yulgok-myeon	South Gyeongsang	town	35.5934	128.2106		율곡면
+Yureo-myeon	Jeonnam-Gwangju Special Metropolitan City	town	34.8682	127.2011		율어면
+Yurim-myeon	South Gyeongsang	town	35.4833	127.7861		유림면
+미산면	South Chungcheong	town	36.2439	126.6802
+선인장마을	Jeju	town	33.3540	126.2526
+옥도면	Jeonbuk-do	town	35.8419	126.4265
+웅상	South Gyeongsang	town	35.3949	129.1553
+웅천읍	South Chungcheong	town	36.2340	126.5999
+월봉	Jeonnam-Gwangju Special Metropolitan City	town	35.2007	126.8481
+칠량면	Jeonnam-Gwangju Special Metropolitan City	town	34.5725	126.7989
+Gyeonggi	Gyeonggi	state	37.2885	127.0535	13639616	경기도	41
+Seoul	Seoul	state	37.5650	126.9392	9509458	서울특별시	11
+Busan	Busan	state	35.0641	128.9894	3586079	부산광역시	26
+Incheon	Incheon	state	37.3517	126.2421	2870545	인천광역시	28
+Daegu	Daegu	state	35.9669	128.6507	2528933	대구광역시	27
+Daejeon	Daejeon	state	36.3418	127.3881	1537324	대전광역시	30
+Ulsan	Ulsan	state	35.4550	129.4108	1129827	울산광역시	31
+Sejong	Sejong	state	36.5700	127.2700	333217	세종특별자치시	50
+Gangwon State	Gangwon State	state	37.7725	128.3821		강원특별자치도	42
+Jeju	Jeju	state	33.4888	126.4987		제주특별자치도	49
+Jeonbuk-do	Jeonbuk-do	state	35.8199	127.1090		전북특별자치도	45
+Jeonnam-Gwangju Special Metropolitan City	Jeonnam-Gwangju Special Metropolitan City	state	34.6430	126.4014		전남광주통합특별시
+North Chungcheong	North Chungcheong	state	36.8527	127.7153		충청북도	43
+North Gyeongsang	North Gyeongsang	state	36.5754	128.5058		경상북도	47
+South Chungcheong	South Chungcheong	state	36.6593	126.6729		충청남도	44
+South Gyeongsang	South Gyeongsang	state	35.3878	128.3662		경상남도	48

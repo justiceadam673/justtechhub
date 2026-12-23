@@ -1,0 +1,59 @@
+Yerevan	Yerevan	city	40.1777	44.5126	1106300	Երևան
+Gyumri	Shirak Province	city	40.7852	43.8416	111138	Գյումրի
+Vanadzor	Lori Province	city	40.8112	44.4852	76220	Վանաձոր
+Abovyan	Kotayk Province	town	40.2715	44.6334	60000	Աբովյան
+Vagharshapat	Armavir Province	town	40.1628	44.2932	46356	Վաղարշապատ
+Kapan	Syunik Province	town	39.2076	46.4049	41512	Կապան
+Hrazdan	Kotayk Province	town	40.5197	44.7501	39957	Հրազդան
+Armavir	Armavir Province	town	40.1555	44.0387	33800	Արմավիր
+Sevan	Gegharkunik Province	town	40.5485	44.9572	23200	Սևան
+Masis	Ararat Province	town	40.0617	44.4428	21000	Մասիս
+Ijevan	Tavush Province	town	40.8780	45.1438	20500	Իջևան
+Ararat	Ararat Province	town	39.8553	44.6944	20385	Արարատ
+Charentsavan	Kotayk Province	town	40.4030	44.6469	20368	Չարենցավան
+Dilijan	Tavush Province	town	40.7417	44.8722	20000	Դիլիջան
+Goris	Syunik Province	town	39.5052	46.3442	19664	Գորիս
+Artashat	Ararat Province	town	39.9567	44.5471	19083	Արտաշատ
+Gavar	Gegharkunik Province	town	40.3514	45.1273	17830	Գավառ
+Artik	Shirak Province	town	40.6198	43.9708	17601	Արթիկ
+Ashtarak	Aragatsotn Province	town	40.2887	44.3613	16630	Աշտարակ
+Sisian	Syunik Province	town	39.5235	46.0236	14297	Սիսիան
+Spitak	Lori Province	town	40.8343	44.2648	12662	Սպիտակ
+Vardenis	Gegharkunik Province	town	40.1846	45.7270	12322	Վարդենիս
+Alaverdi	Lori Province	town	41.0981	44.6461	12238	Ալավերդի
+Stepanavan	Lori Province	town	41.0112	44.3845	12151	Ստեփանավան
+Yeghvard	Kotayk Province	town	40.3214	44.4814	12106	Եղվարդ
+Vedi	Ararat Province	town	39.9138	44.7225	11809	Վեդի
+Martuni	Gegharkunik Province	town	40.1390	45.3055	11399	Մարտունի
+Nor Hachin	Kotayk Province	town	40.3007	44.5803	9197	Նոր Հաճն
+Byureghavan	Kotayk Province	town	40.3128	44.5978	9142	Բյուրեղավան
+Metsamor	Armavir Province	town	40.1444	44.1192	8453	Մեծամոր
+Yeghegnadzor	Vayots Dzor Province	town	39.7601	45.3302	7944	Եղեգնաձոր
+Tashir	Lori Province	town	41.1214	44.2842	7232	Տաշիր
+Berd	Tavush Province	town	40.8838	45.3923	6990	Բերդ
+Kajaran	Syunik Province	town	39.1510	46.1554	6810	Քաջարան
+Aragatsavan	Aragatsotn Province	town	40.3191	43.6634	6220	Արագածավան
+Aparan	Aragatsotn Province	town	40.5908	44.3571	5873	Ապարան
+Vayk	Vayots Dzor Province	town	39.6954	45.4551	5349	Վայք
+Maralik	Shirak Province	town	40.5797	43.8698	5335	Մարալիկ
+Noyemberyan	Tavush Province	town	41.1720	44.9965	4373	Նոյեմբերյան
+Meghri	Syunik Province	town	38.9013	46.2459	4193	Մեղրի
+Talin	Aragatsotn Province	town	40.3837	43.8736	4042	Թալին
+Agarak	Syunik Province	town	38.8654	46.1957	3952	Ագարակ
+Jermuk	Vayots Dzor Province	town	39.8388	45.6713	3902	Ջերմուկ
+Akhtala	Lori Province	town	41.1482	44.7698	1931	Ախթալա
+Ayrum	Tavush Province	town	41.1881	44.9020	1746	Այրում
+Tsakhkadzor	Kotayk Province	town	40.5335	44.7201	1620	Ծաղկա‎ձոր
+Tumanyan	Lori Province	town	41.0016	44.6509	1300	Թումանյան
+Chambarak	Gegharkunik Province	town	40.5973	45.3549	1115	Ճամբարակ
+Aragatsotn Province	Aragatsotn Province	state	40.4619	44.2926		Արագածոտնի մարզ	AG
+Ararat Province	Ararat Province	state	39.9526	44.7937		Արարատի մարզ	AR
+Armavir Province	Armavir Province	state	40.1556	44.0388		Արմավիրի մարզ	AV
+Gegharkunik Province	Gegharkunik Province	state	40.3068	45.4017		Գեղարքունիքի մարզ	GR
+Kotayk Province	Kotayk Province	state	40.4033	44.6960		Կոտայքի մարզ	KT
+Lori Province	Lori Province	state	40.9579	44.4758		Լոռու մարզ	LO
+Shirak Province	Shirak Province	state	40.8060	43.8624		Շիրակի մարզ	SH
+Syunik Province	Syunik Province	state	39.3513	46.1536		Սյունիքի մարզ	SU
+Tavush Province	Tavush Province	state	40.9718	45.1139		Տավուշի մարզ	TV
+Vayots Dzor Province	Vayots Dzor Province	state	39.7538	45.4236		Վայոց ձորի մարզ	VD
+Yerevan	Yerevan	state	40.1539	44.5050		Երևան	ER

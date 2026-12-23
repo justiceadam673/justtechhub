@@ -1,0 +1,629 @@
+Kinshasa	Kinshasa	city	-4.3217	15.3123	17032322
+Goma	North Kivu	city	-1.6666	29.2256	2000000
+Mbuji-Mayi	Kasaï-Oriental	city	-6.1259	23.5998	1680991
+Lubumbashi	Haut-Katanga	city	-11.6642	27.4826	1139064
+Kolwezi	Lualaba	city	-10.7170	25.4670	453147
+Bunia	Ituri	city	1.5621	30.2479	366126
+Kalemie	Tanganyika	city	-5.9460	29.1967	355126
+Kindu	Maniema	city	-2.9494	25.9184	170000
+Uvira	South Kivu	city	-3.4056	29.1376	170000
+Boma	Kongo Central	city	-5.8500	13.0500	162521
+Kipushi	Haut-Katanga	city	-11.7602	27.2365	132861
+Fungurume	Lualaba	city	-10.6166	26.3166	125000
+Bolobo	Mai-Ndombe	city	-2.1667	16.2333	31366
+Sakania	Haut-Katanga	city	-12.7490	28.5562	10158
+Ankoro	Tanganyika	city	-6.7550	26.9436
+Bambesa	Lower Uele	city	3.4491	25.6944
+Bandundu	Kwilu	city	-3.3202	17.3775
+Baraka	South Kivu	city	-4.1056	29.0951
+Basankusu	Équateur	city	1.2192	19.8014
+Basoko	Tshopo	city	1.2325	23.6057
+Baye Centre	Lower Uele	city	4.3064	23.5967
+Beni	North Kivu	city	0.4939	29.4653
+Boende	Tshuapa	city	-0.2837	20.8826
+Bukama	Haut-Lomami	city	-9.2020	25.8525
+Bukavu	South Kivu	city	-2.5056	28.8595
+Bumba	Mongala	city	2.1837	22.4665
+Buta	Lower Uele	city	2.7933	24.7287
+Butembo	North Kivu	city	0.1250	29.2920
+Dilolo	Lualaba	city	-10.6866	22.3435
+Dugbia	Lower Uele	city	3.9719	24.1847
+Gemena	Sud-Ubangi	city	3.2549	19.7751
+Idiofa	Kwilu	city	-4.9699	19.5885
+Ilebo	Kasai	city	-4.3316	20.5882
+Isiro	Upper Uele	city	2.7743	27.6208
+Kambove	Haut-Katanga	city	-10.8761	26.5960
+Kamina	Haut-Lomami	city	-8.7352	25.0032
+Kananga	Central Kasai	city	-5.8952	22.4086
+Kanyama	Haut-Lomami	city	-7.5095	24.1716
+Kenge	Kwango	city	-4.8060	17.0387
+Kikwit	Kwilu	city	-5.0383	18.8178
+Kirumba	North Kivu	city	-0.5597	29.1886
+Kisangani	Tshopo	city	0.5184	25.2057
+Kongolo	Tanganyika	city	-5.3856	26.9992
+Libenge	Sud-Ubangi	city	3.6529	18.6357
+Likasi	Haut-Katanga	city	-10.9892	26.7397
+Likati	Lower Uele	city	3.3624	23.8885
+Lisala	Mongala	city	2.1474	21.5157
+Lodja	Sankuru	city	-3.5242	23.5995
+Manono	Tanganyika	city	-7.2981	27.3965
+Masi Manimba	Kwilu	city	-4.7749	17.8870
+Matadi	Kongo Central	city	-5.8257	13.4609
+Mbandaka	Équateur	city	0.0471	18.2565
+Mbanza-Ngungu	Kongo Central	city	-5.2500	14.8667
+Musumba	Lualaba	city	-8.3614	22.6415
+Ngandajika	Lomami	city	-6.7343	23.9514
+Pweto	Haut-Katanga	city	-8.4741	28.8987
+Tshela	Kongo Central	city	-4.9899	12.9393
+Tshikapa	Kasai	city	-6.4231	20.7888
+Yakoma	Nord-Ubangi	city	4.1061	22.4450
+Gbadolite	Nord-Ubangi	town	4.2812	20.9999	113807
+Tenke	Lualaba	town	-10.6053	26.1183	50000
+Inongo	Mai-Ndombe	town	-1.9253	18.2864	46657
+Malemba-Nkulu	Haut-Lomami	town	-8.0413	26.7909	29970
+Lusambo	Sankuru	town	-4.9736	23.4433	28520
+Nia-Nia	Ituri	town	1.4073	27.6074	25000
+Sake	North Kivu	town	-1.5713	29.0536	17151
+Mbankana	Kinshasa	town	-4.4492	16.1994	15200
+Kazimia	South Kivu	town	-4.5468	29.1536	14432
+Lubutu	Maniema	town	-0.7403	26.5815	7822
+Kilwa	Haut-Katanga	town	-9.2774	28.3332	6000
+Matari	Kwango	town	-6.1630	17.6437	5000
+Mbelo	Kasai	town	-4.2900	21.8140	4260
+Lweki	Maniema	town	-3.3972	25.8396	3466
+Lokenie	Maniema	town	-4.0787	25.9133	3080
+Katenga	South Kivu	town	-4.3141	29.1574	2991
+Ingongo	Kasai	town	-4.5510	21.5510	2673
+Alungu	Maniema	town	-4.0120	25.9018	2322
+Pianga-Makeshi	Kasai	town	-4.4888	21.5783	2070
+Yungu	South Kivu	town	-4.8474	29.1068	2066
+Bokila	Kasai	town	-4.0130	21.7710	2021
+Bukila	Kasai	town	-4.0850	21.5630	2003
+Bulumwanda	Kasai	town	-4.3910	21.6150	1949
+19 km	Mai-Ndombe	town	-1.8174	18.3858
+19 km	Mai-Ndombe	town	-1.8162	18.3868
+19 km	Mai-Ndombe	town	-1.8151	18.3881
+Aba	Upper Uele	town	3.8627	30.2356
+Abumumbazi	Nord-Ubangi	town	3.6891	22.1529
+Aketi	Lower Uele	town	2.7359	23.7791
+Akula	Sud-Ubangi	town	2.3754	20.1842
+Aloya	North Kivu	town	0.5096	29.1404
+Amadi	Lower Uele	town	3.6336	26.7652
+Andoma	Lower Uele	town	3.0600	25.5196
+Andudu	Upper Uele	town	2.5258	28.7016
+Ango	Lower Uele	town	4.0385	25.8401
+Ariwara	Ituri	town	3.1340	30.6980
+Aru	Ituri	town	2.8594	30.8242
+Babonde	Upper Uele	town	2.2595	27.5866
+Bafwabango	Ituri	town	1.7496	27.8229
+Bafwambaya	Ituri	town	1.7193	27.8156
+Bafwapada	Tshopo	town	0.8772	26.7978
+Bafwasende	Tshopo	town	0.9989	27.1573
+Bagata	Kwilu	town	-3.7264	17.9521
+Bakwa-Koshi	Kasai	town	-4.8620	21.6938
+Bakwa-Mwanza	Kasai	town	-4.8717	21.6747
+Bamba	Sud-Ubangi	town	2.5453	19.6781
+Bambili	Lower Uele	town	3.6534	26.1280
+Bambu	North Kivu	town	-1.0826	29.2272
+Banalia	Tshopo	town	1.5564	25.3201
+Bangabula	Sud-Ubangi	town	2.4817	19.2001
+Baringa	Tshuapa	town	0.7306	20.7348
+Bayombe	Kasaï-Oriental	town	-6.2715	23.3296
+Bediki	Mai-Ndombe	town	-2.8366	17.7760
+Befale	Tshuapa	town	0.3924	20.8431
+Befori	Tshuapa	town	0.1684	22.4000
+Bena Mungendi	Kasaï-Oriental	town	-6.1563	23.6886
+Bena-Dibele	Sankuru	town	-4.0982	22.8313
+Bena-Leka	Central Kasai	town	-5.1272	22.1712
+Bendela	Mai-Ndombe	town	-3.3057	17.5937
+Bengamisa	Tshopo	town	0.9259	25.2137
+Benze	Tanganyika	town	-5.9528	28.2106
+Beya-Bwanga	Central Kasai	town	-5.0482	22.1644
+Bibanga	Kasaï-Oriental	town	-6.2637	23.9301
+Bikoro	Équateur	town	-0.7367	18.1339
+Bili	Nord-Ubangi	town	4.5631	19.9369
+Bilundu	Maniema	town	-3.2530	25.8481
+Binga	Mongala	town	2.3745	20.5219
+Bingi	North Kivu	town	-0.4079	29.0786
+Bingo	North Kivu	town	0.5220	29.3199
+Boanga	Tshopo	town	1.0384	23.8430
+Bobala	Mai-Ndombe	town	-2.5564	17.5065
+Boikene	North Kivu	town	0.5172	29.4919
+Bokala	Sud-Ubangi	town	2.1842	19.5465
+Bokata	Mongala	town	2.2709	23.0598
+Bokondji Mission	Sud-Ubangi	town	2.4136	18.6442
+Bokoro	Mai-Ndombe	town	-2.8642	18.3635
+Bokote	Équateur	town	-0.2125	20.2083
+Bokungu	Tshuapa	town	-0.6096	22.3122
+Bolia	Mai-Ndombe	town	-1.5887	18.3796
+Bolomba	Équateur	town	0.3483	19.2289
+Bombakabo	Sud-Ubangi	town	3.0643	19.6986
+Bomboma	Sud-Ubangi	town	2.4232	18.8973
+Bomili	Tshopo	town	1.6572	27.0033
+Bomongo	Équateur	town	1.3802	18.3513
+Bondangania	Sud-Ubangi	town	2.8603	19.6144
+Bondo	Tshuapa	town	-1.3548	24.0837
+Bondo	Lower Uele	town	3.8130	23.6887
+Bongamo	Mai-Ndombe	town	-2.8882	17.6961
+Bongandanga	Mongala	town	1.5048	21.0741
+Bongo	Kasai	town	-4.7087	21.3266
+Bongo	Sud-Ubangi	town	3.0128	20.0947
+Bongolu	Mongala	town	2.8055	22.4890
+Bopaka-Pentana	Mai-Ndombe	town	-2.4952	17.3688
+Boso-Modjebo	Mongala	town	3.0879	20.7786
+Bosobolo	Nord-Ubangi	town	4.1881	19.8849
+Botangere	Mai-Ndombe	town	-1.5807	18.3935
+Bozene	Sud-Ubangi	town	2.9273	19.2097
+Buburu I	Équateur	town	1.4417	18.0434
+Budjala	Sud-Ubangi	town	2.6472	19.7024
+Bugarula	South Kivu	town	-2.0647	29.0568
+Bulambo	North Kivu	town	0.2038	29.4179
+Bulape	Kasai	town	-4.6370	21.5480
+Bulongo	Kasai	town	-4.7572	21.4761
+Bulungu	Kwilu	town	-4.5359	18.6005
+Bumva	Upper Uele	town	3.4718	29.3814
+Bunduki	Lower Uele	town	2.4923	23.3057
+Bunkeya	Lualaba	town	-10.3965	26.9685
+Bunzenzele	Ituri	town	1.6950	30.0494
+Businga	Nord-Ubangi	town	3.3412	20.8882
+Butusande	North Kivu	town	-1.1481	29.4305
+Camp Mindonga	Mongala	town	2.2880	22.9045
+Cinq ans	Lualaba	town	-10.7390	25.4855
+Cité Kapata	Lualaba	town	-10.7589	25.3944
+Dekese	Kasai	town	-3.4926	21.3772
+Demba	Central Kasai	town	-5.4986	22.2709
+Demba	Central Kasai	town	-5.4690	22.2733
+Dende	Kongo Central	town	-4.7892	13.8177
+Diadia	Lower Uele	town	4.4032	23.6461
+Dibataye	Central Kasai	town	-6.0864	22.9006
+Dibaya	Central Kasai	town	-6.4873	22.9439
+Dibaya-Lubwe	Kwilu	town	-4.1568	19.8625
+Difuma II	Maniema	town	-3.4411	25.7840
+Dima	Kwilu	town	-3.2743	17.4816
+Dimbelenge	Central Kasai	town	-5.5583	23.1146
+Dingila	Lower Uele	town	3.6506	26.0562
+Diur	Lualaba	town	-10.7307	25.5034
+Divuma	Lualaba	town	-10.5970	22.9963
+Djolu	Tshuapa	town	0.6779	22.4604
+Djombo	Équateur	town	1.3486	20.3829
+Djugu	Ituri	town	1.9152	30.5038
+Doko	Upper Uele	town	3.1163	29.5831
+Domiongo	Kasai	town	-4.6124	21.2220
+Dongo	Sud-Ubangi	town	2.7213	18.4060
+Dongo-Moke	Sud-Ubangi	town	2.4538	20.1302
+Doruma	Upper Uele	town	4.7175	27.6810
+Dua-Gombe	Mai-Ndombe	town	-2.8413	17.5375
+Dubulu	Nord-Ubangi	town	4.3059	20.2663
+Duguru	Nord-Ubangi	town	4.9140	19.8508
+Dulia	Lower Uele	town	2.9613	24.1400
+Dungu	Upper Uele	town	3.6195	28.5699
+Durba	Upper Uele	town	3.1273	29.5619
+Ebonda	Mongala	town	2.2094	22.3586
+Egbita	Upper Uele	town	2.7104	27.3990
+Ekumakoko	Sankuru	town	-2.5249	23.9865
+Elila	South Kivu	town	-3.2815	28.1173
+Elinga-Mpango	Sankuru	town	-1.9897	24.2205
+Eringeti	North Kivu	town	0.8519	29.6124
+Faradje	Upper Uele	town	3.7319	29.7065
+Fatundu	Kwilu	town	-4.1168	17.2193
+Feshi	Kwango	town	-6.1312	18.1496
+Fizi	South Kivu	town	-4.3003	28.9429
+Gangara	Sud-Ubangi	town	2.9518	19.4243
+Gombari	Upper Uele	town	2.7152	29.0485
+Gongo	Kwango	town	-4.3997	17.6989
+Gumba-Gumba	Mai-Ndombe	town	-2.5254	17.4380
+Gungu	Kwilu	town	-5.7382	19.3078
+Gwaka	Sud-Ubangi	town	2.4719	20.0787
+Iba	Mai-Ndombe	town	-2.7948	17.8441
+Ibambi	Upper Uele	town	2.3528	27.6290
+Idumbe	Kasai	town	-3.9340	21.5530
+Ikela	Tshuapa	town	-1.0534	23.3588
+Ingbea	Upper Uele	town	2.4121	28.2928
+Ingende	Équateur	town	-0.3093	18.9662
+Inké	Nord-Ubangi	town	4.0909	20.7659
+Inunu	Mai-Ndombe	town	-2.7266	17.6097
+Irebu	Équateur	town	-0.6054	17.7779
+Irumu	Ituri	town	1.4528	29.8748
+Isaka	Mai-Ndombe	town	-2.8131	17.7244
+Isangi	Tshopo	town	0.7795	24.2691
+Ishasha	North Kivu	town	-0.7369	29.6237
+Izono I	Mai-Ndombe	town	-2.5810	17.5265
+Izono II	Mai-Ndombe	town	-2.5878	17.5473
+Kabalo	Tanganyika	town	-6.0501	26.9161
+Kabambare	Maniema	town	-4.6910	27.6919
+Kabimba	Tanganyika	town	-5.5635	29.3433
+Kabinda	Lomami	town	-6.1368	24.4862
+Kabizo	North Kivu	town	-1.1640	29.2319
+Kabondo-Dianda	Haut-Lomami	town	-8.9097	25.6684
+Kabundji	Haut-Lomami	town	-9.0660	25.1678
+Kadindwe	Tanganyika	town	-7.6017	26.8141
+Kafankumba	Lualaba	town	-9.6773	23.7594
+Kahemba	Kwango	town	-7.2919	18.9582
+Kahinda	Lomami	town	-7.7977	23.3777
+Kakanda	Lualaba	town	-10.7485	26.4116
+Kakenge	Kasai	town	-4.8683	21.9113
+Kakinda	Lomami	town	-7.3482	23.8335
+Kakobola	Kwilu	town	-5.6450	19.0741
+Kalehe	South Kivu	town	-2.1065	28.9186
+Kalembe	North Kivu	town	-1.0252	28.9383
+Kalima	Maniema	town	-2.5650	26.6242
+Kalo	Kwilu	town	-4.1217	19.2582
+Kalungu	South Kivu	town	-1.7582	28.9857
+Kama	Maniema	town	-3.5191	27.1206
+Kama	Maniema	town	-2.9557	25.9361
+Kamango	North Kivu	town	0.6659	29.8801
+Kamanyola	South Kivu	town	-2.7398	29.0024
+Kambaja	Kasaï-Oriental	town	-6.1474	23.6670
+Kamituga	South Kivu	town	-3.0649	28.1870
+Kamonia	Kasai	town	-6.8792	20.9296
+Kampene	Maniema	town	-3.5943	26.6683
+Kamuesha	Kasai	town	-6.2080	21.4191
+Kanina	Lualaba	town	-10.7341	25.4699
+Kanomno	Central Kasai	town	-5.5106	22.2759
+Kanunkina	Lomami	town	-7.8510	23.2229
+Kanyabayonga	North Kivu	town	-0.7005	29.1703
+Kanzamba	Central Kasai	town	-7.3038	22.0427
+Kapabamba	Lomami	town	-7.9514	23.2515
+Kapanga	Lualaba	town	-8.3905	22.5649
+Kapata	Lualaba	town	-10.7548	25.3829
+Kapeya	Maniema	town	-4.3409	28.2815
+Karawa	Nord-Ubangi	town	3.3333	20.3000
+Karuba	North Kivu	town	-1.5829	28.9916
+Kasaji	Lualaba	town	-10.3834	23.4499
+Kasangulu	Kongo Central	town	-4.5900	15.1677
+Kasenga	Haut-Katanga	town	-10.3848	28.6146
+Kasenga	Haut-Lomami	town	-8.4893	26.7444
+Kasenyi	Ituri	town	1.3903	30.4382
+Kashuga	North Kivu	town	-1.0557	28.9900
+Kasomeno	Haut-Katanga	town	-10.7547	28.2802
+Kasongo	Maniema	town	-4.4284	26.6700
+Kasongo Lunda	Kwango	town	-6.4803	16.8219
+Kasongo-Lunda	Kwango	town	-6.4786	16.8168
+Kasumbalesa	Haut-Katanga	town	-12.2026	27.7963
+Kasungeshi	Haut-Katanga	town	-8.9385	27.3802
+Katako-Kombe	Sankuru	town	-3.3982	24.4214
+Katalaie	Kasai	town	-6.1835	21.3346
+Katana centre	South Kivu	town	-2.2250	28.8320
+Katanda	Kasaï-Oriental	town	-6.3333	23.9012
+Katanga	South Kivu	town	-4.1913	29.0516
+Katchungu	South Kivu	town	-2.4408	27.3896
+Katongola	Haut-Lomami	town	-8.3924	24.6630
+Katwa	North Kivu	town	0.0933	29.3092
+Kayembe-Mukulu	Lualaba	town	-9.0525	23.9492
+Kazemba	Kwango	town	-6.8157	17.4596
+Kazumba	Central Kasai	town	-6.4164	22.0344
+Kebilankale	Mai-Ndombe	town	-2.9044	17.7087
+Kenge II	Kwango	town	-4.8534	16.9642
+Kibirizi	North Kivu	town	-0.9081	29.2030
+Kibombo	Maniema	town	-3.9225	25.9282
+Kibula	Haut-Lomami	town	-8.8904	25.4526
+Kikoka	Tanganyika	town	-7.1516	26.8923
+Kikombo	Kwilu	town	-5.6516	18.7753
+Kikonde	South Kivu	town	-4.4766	28.9987
+Kikondja	Haut-Lomami	town	-8.2044	26.4228
+Kiliba	South Kivu	town	-3.2617	29.2011
+Kilobwe	South Kivu	town	-4.7155	28.6697
+Kimanda	Haut-Lomami	town	-7.7322	24.2823
+Kimbanseke	Kinshasa	town	-4.4232	15.3905
+Kimbau	Kwango	town	-5.5088	17.4621
+Kimpese	Kongo Central	town	-5.5618	14.4288
+Kimvula	Kongo Central	town	-5.7151	15.9595
+Kimwenza	Kinshasa	town	-4.4600	15.2890
+Kinda	Haut-Lomami	town	-9.3056	25.0582
+Kingamyambo	Lualaba	town	-10.6552	25.3993
+Kingandu MC	Kwilu	town	-5.5051	18.4112
+Kinganga	Kongo Central	town	-5.2964	13.7396
+Kingombe	Maniema	town	-2.5935	26.6493
+Kintata	Kongo Central	town	-5.6000	13.4497
+Kinzao	Kongo Central	town	-5.4937	13.2960
+Kipanga	Haut-Katanga	town	-9.3543	27.4331
+Kipese	North Kivu	town	-0.2383	29.2919
+Kipuku	Kwilu	town	-4.9174	19.9082
+Kiri	Mai-Ndombe	town	-1.4956	18.9284
+Kirundu	Tshopo	town	-0.7940	25.5172
+Kisantu	Kongo Central	town	-5.1367	15.0592
+Kisenda	Lualaba	town	-10.7826	25.7344
+Kisenge	Lualaba	town	-10.6795	23.1782
+Kisumbu	Kwilu	town	-5.3829	18.3724
+Kitanda	Tanganyika	town	-6.5880	26.4547
+Kitchanga	North Kivu	town	-1.2504	29.0607
+Kitenge	Haut-Lomami	town	-6.8960	25.9770
+Kitoi	Kwilu	town	-4.4058	17.8189
+Kizanga	Haut-Lomami	town	-8.8576	25.9593
+Kizulu	Kongo Central	town	-5.6076	13.4485
+Kole	Sankuru	town	-3.4634	22.4456
+Kole	Tshopo	town	2.1366	25.3477
+Kolokoso	Kwango	town	-4.4628	17.4161
+Kolula	South Kivu	town	-2.9760	27.8704
+Konzenge	Lualaba	town	-10.5153	25.2133
+Konzo	Kongo Central	town	-5.4165	13.8258
+Kotili	Lower Uele	town	2.8577	24.5470
+Kpengbe	Mongala	town	2.6425	22.8422
+Kulindji	Kwango	town	-7.6582	18.5046
+Kulu	Lower Uele	town	3.4709	23.6856
+Kumakan	Mai-Ndombe	town	-2.8841	17.6530
+Kungu	Sud-Ubangi	town	2.7807	19.2041
+Kunzulu	Mai-Ndombe	town	-3.4832	16.1303
+Kurkwata	Upper Uele	town	3.8218	30.0520
+Kutu	Mai-Ndombe	town	-2.7250	18.1477
+Kwamouth	Mai-Ndombe	town	-3.1821	16.2045
+Kwilu-Ngongo	Kongo Central	town	-5.5011	14.6879
+Kyavinyonge	North Kivu	town	-0.1516	29.5538
+Kyolo	Haut-Lomami	town	-8.0260	27.1242
+Kyondo	North Kivu	town	-0.0006	29.3965
+Lediba	Mai-Ndombe	town	-3.0536	16.5463
+Libokora	North Kivu	town	0.3491	29.6421
+Lida	Sud-Ubangi	town	2.4661	19.5884
+Likeri	Maniema	town	-4.2730	26.0111
+Likimi	Sud-Ubangi	town	2.8292	20.7503
+Limpoko	Sud-Ubangi	town	2.4386	19.1894
+Lokandu	Maniema	town	-2.5370	25.7474
+Lomela	Sankuru	town	-2.2799	23.3657
+Lowe	Maniema	town	-3.7713	25.9343
+Luali	Kongo Central	town	-5.1070	12.4887
+Luanza	Haut-Lomami	town	-9.2797	25.0766
+Lubao	Lomami	town	-5.3848	25.7417
+Lubefu	Sankuru	town	-4.7379	24.4367
+Lubero	North Kivu	town	-0.1587	29.2386
+Lubondja	South Kivu	town	-4.6613	28.7660
+Lubudi	Lualaba	town	-9.9500	25.9667
+Luena	Haut-Lomami	town	-9.4314	25.7894
+Lufu	Kongo Central	town	-5.6801	13.9147
+Lufu-Toto	Kongo Central	town	-5.4465	14.7610
+Luilu	Lualaba	town	-10.6631	25.3904
+Luiza	Central Kasai	town	-7.1965	22.3972
+Luizi	Tanganyika	town	-6.0430	27.4585
+Lukala	Kongo Central	town	-5.5074	14.5237
+Lukalaba	Kasaï-Oriental	town	-6.4912	23.6502
+Lukanga	Mai-Ndombe	town	-1.6217	18.1340
+Lukolela	Équateur	town	-1.0647	17.1709
+Lukula	Kongo Central	town	-5.3983	12.9452
+Lulimba	South Kivu	town	-4.6811	28.6522
+Luofu	North Kivu	town	-0.6168	29.1130
+Luozi	Kongo Central	town	-4.9474	14.1312
+Luputa	Lomami	town	-7.1645	23.7164
+Lusanga	Kwilu	town	-4.8364	18.7278
+Lusangi	Maniema	town	-4.6406	27.1249
+Lusuku	Lomami	town	-7.3347	23.8894
+Lwamba	Haut-Lomami	town	-7.7151	26.5994
+Lwambo	Haut-Katanga	town	-10.8134	26.7424
+Lwebo	Kasai	town	-5.3536	21.4197
+Lwila	Kongo Central	town	-4.8277	15.1819
+Lwishia	Haut-Katanga	town	-11.1727	27.0175
+Mabuku	North Kivu	town	0.3215	29.3001
+Madimba	Kongo Central	town	-4.9875	15.1505
+Madja	Mai-Ndombe	town	-2.8966	17.4852
+Mahagi	Ituri	town	2.3003	30.9917
+Makanza	Équateur	town	1.6085	19.1035
+Makongo	Lower Uele	town	3.2467	26.3578
+Makoro	Upper Uele	town	3.1381	29.8860
+Makungu	Maniema	town	-3.1421	26.0105
+Malambo	North Kivu	town	0.3322	29.6774
+Malangwa	Mai-Ndombe	town	-2.8394	17.5741
+Maluku	Kinshasa	town	-4.0549	15.5612
+Mambasa	Ituri	town	1.3603	29.0354
+Mamfwe	Lualaba	town	-10.6562	25.7027
+Mandumbi	North Kivu	town	0.7298	29.3679
+Mangai	Kwilu	town	-4.0731	19.5888
+Mangi 1	Haut-Lomami	town	-8.1588	26.5083
+Mangina	North Kivu	town	0.6038	29.3073
+Manguredjipa	North Kivu	town	0.3534	28.7655
+Manzasay	Kwilu	town	-3.9227	17.6613
+Manzasay	Kwilu	town	-3.9219	17.6623
+Marabo	Ituri	town	1.4381	30.0004
+Masia Mbio	Mai-Ndombe	town	-3.7409	16.6516
+Masia-Kwa	Mai-Ndombe	town	-3.0786	16.5295
+Masina	Kinshasa	town	-4.3813	15.3966
+Masisi	North Kivu	town	-1.3972	28.8171
+Matili	South Kivu	town	-2.8648	27.1841
+Matundu	Lower Uele	town	4.3291	23.6564
+Mavivi	North Kivu	town	0.5861	29.4856
+Mawangu	Kwango	town	-7.9151	17.4678
+Mawuya	Sud-Ubangi	town	3.2273	18.6750
+Mayka	Upper Uele	town	3.1014	29.9387
+Mbali-Iboma	Mai-Ndombe	town	-2.3832	17.2870
+Mbanza-Mboma	Kongo Central	town	-4.9554	15.1655
+Mbari	Sud-Ubangi	town	3.3208	19.3899
+Mbau	North Kivu	town	0.6529	29.4987
+Mbaya	Sud-Ubangi	town	2.5248	20.2263
+Mboko	South Kivu	town	-3.7867	29.0935
+Mbulungu	Central Kasai	town	-6.0556	21.9022
+Mbunia	North Kivu	town	0.4509	28.8993
+Miabi	Kasaï-Oriental	town	-6.2146	23.3926
+Minova	South Kivu	town	-1.7078	29.0243
+Miriki	North Kivu	town	-0.7125	29.0563
+Mirindi	Ituri	town	1.3606	29.0320
+Misumba	Kasai	town	-4.2707	21.9495
+Misumba	Kasai	town	-4.2620	21.9170
+Mitwaba	Haut-Katanga	town	-8.6265	27.3415
+Moanda	Kongo Central	town	-5.9282	12.3780
+Moba	Tanganyika	town	-7.0427	29.7737
+Mogalo	Sud-Ubangi	town	3.1655	19.0591
+Mokambo	Haut-Katanga	town	-12.4267	28.3449
+Mokandayeka	Équateur	town	-1.1132	17.1145
+Mokoli	Mai-Ndombe	town	-2.6270	17.5729
+Moma	Tshuapa	town	-1.5728	24.1529
+Mombongo	Tshopo	town	1.6428	23.1589
+Mompono	Tshuapa	town	0.1464	21.7011
+Mondombe	Tshuapa	town	-0.7784	22.7547
+Monga	Lower Uele	town	4.2003	22.8113
+Mongama	Mai-Ndombe	town	-2.0795	16.3610
+Mongbwalu	Ituri	town	1.9367	30.0460
+Mongobele	Mai-Ndombe	town	-2.7910	17.8577
+Monkoto	Tshuapa	town	-1.7439	20.6870
+Monzamboli	Mongala	town	2.4742	22.1027
+Mopangu	Kasai	town	-5.2310	21.4199
+Mpanya Mutombo	Sankuru	town	-5.1893	23.8534
+Mukabe Kasari	Lualaba	town	-9.9661	26.2698
+Mukanga	Haut-Lomami	town	-8.2212	26.9172
+Mukedi	Kwilu	town	-5.6416	19.7796
+Mukoso	Kwango	town	-6.2470	19.1605
+Mukubu	Haut-Lomami	town	-8.1070	27.0527
+Muleba	Haut-Lomami	town	-8.2072	24.6066
+Mulongo	Haut-Lomami	town	-7.8333	26.9976
+Mungindu	Kwilu	town	-5.4546	19.0266
+Musekono	Mai-Ndombe	town	-2.5197	17.4189
+Mushaki	North Kivu	town	-1.5301	28.9800
+Mushenge	Kasai	town	-4.5210	21.3116
+Mushie	Mai-Ndombe	town	-3.0155	16.9233
+Musonoie	Lualaba	town	-10.7236	25.4295
+Mutabi	Haut-Katanga	town	-8.5886	28.5245
+Mutombo-Lamata	Kasai	town	-5.4789	21.0022
+Mutoshi	Lualaba	town	-10.6887	25.5302
+Mutshatsha	Lualaba	town	-10.6433	24.4610
+Mwadi Kayembe	Haut-Lomami	town	-7.4454	24.1051
+Mwadingusha	Haut-Katanga	town	-10.7494	27.2300
+Mwala-Kinsende	Kongo Central	town	-5.2715	14.9681
+Mweka	Kasai	town	-4.8476	21.5613
+Mwene-Banda	Lualaba	town	-9.0724	23.9016
+Mwenga	South Kivu	town	-3.0408	28.4315
+Mweso	North Kivu	town	-1.1274	29.0411
+Mweso	North Kivu	town	-1.1084	29.0171
+N'djili	Kinshasa	town	-4.4048	15.3738
+Nangazizi	Upper Uele	town	3.0445	27.7674
+Napeo	Lower Uele	town	2.9385	27.4475
+Ndalya	Ituri	town	0.9670	29.6073
+Ndambo	Kasai	town	-4.7240	21.7420
+Ndjoko-Punda	Kasai	town	-5.4509	20.9694
+Ndu	Lower Uele	town	4.7216	22.8112
+Nebobongo	Upper Uele	town	2.4503	27.6294
+Neisu	Upper Uele	town	2.7310	27.4040
+Ngele	Sud-Ubangi	town	2.7001	19.2395
+Ngoma	Lomami	town	-7.8759	23.3474
+Ngongo-Basengele	Mai-Ndombe	town	-1.8799	17.9492
+Ngungu	North Kivu	town	-1.6574	28.8767
+Niangara	Upper Uele	town	3.6906	27.8974
+Nioka	Ituri	town	2.1639	30.6522
+Nioki	Mai-Ndombe	town	-2.7204	17.6854
+Nkondi	Équateur	town	-1.6003	17.0413
+Nobili	North Kivu	town	0.6293	29.9412
+Nsambi	Équateur	town	-1.3979	17.4363
+Ntandembelo	Mai-Ndombe	town	-2.1881	17.1705
+Numbi	South Kivu	town	-1.7877	28.8938
+Nungba	Lower Uele	town	4.4310	23.7491
+Nyabiondo	North Kivu	town	-1.3124	28.7311
+Nyamilima	North Kivu	town	-0.8831	29.5665
+Nyamukubi	South Kivu	town	-1.9795	28.9109
+Nyanzale	North Kivu	town	-1.0242	29.1120
+Nyemba	Tanganyika	town	-5.9591	28.4268
+Nyunzu	Tanganyika	town	-5.9577	28.0118
+Nzilo	Lualaba	town	-10.5113	25.4688
+Obokote	Maniema	town	-0.8361	26.2708
+Oicha	North Kivu	town	0.6968	29.5172
+Okita-Tenga	Sankuru	town	-4.0764	24.0050
+Onalua	Sankuru	town	-4.0764	24.5509
+Opala	Tshopo	town	-0.5097	24.2298
+Oshwe	Mai-Ndombe	town	-3.4184	19.4336
+Panga	Tshopo	town	1.8453	26.3979
+Pangi	Maniema	town	-3.1698	26.6370
+Panu	Kwilu	town	-3.7986	19.1178
+Patambamba	Kasai	town	-4.6750	21.5830
+Patu	Kongo Central	town	-5.4992	13.0062
+Pawa	Upper Uele	town	2.5307	27.7013
+Pay Kongila	Kwilu	town	-5.4520	18.3438
+Pinga	North Kivu	town	-0.9840	28.7020
+Poko	Lower Uele	town	3.1381	26.8946
+Pombo-Bulombo	Kasai	town	-4.3720	21.7370
+Popokabaka	Kwango	town	-5.6932	16.5841
+Punia	Maniema	town	-1.4603	26.4413
+Rubaya	North Kivu	town	-1.5472	28.8743
+Rungu	Upper Uele	town	3.1862	27.8738
+Rutshuru	North Kivu	town	-1.1869	29.4461
+Samba	Maniema	town	-4.6415	26.3610
+Sambili	Lower Uele	town	4.4605	23.7173
+Sandoa	Lualaba	town	-9.6953	22.8727
+Sangila	Kongo Central	town	-5.2886	13.6011
+Sebele	South Kivu	town	-4.3132	29.0404
+Seke-Banza	Kongo Central	town	-5.3363	13.2754
+Seletin	Mai-Ndombe	town	-2.8763	17.7103
+Semendwa	Mai-Ndombe	town	-3.2335	18.1151
+Seridi	Lower Uele	town	4.3105	23.6888
+Shabunda	South Kivu	town	-2.6934	27.3439
+Shamba	Kasai	town	-4.8706	21.6448
+Shamuyaya	Kasai	town	-6.9833	21.2500
+Shamwana	Tanganyika	town	-8.1531	27.9898
+Shashizo	Kasai	town	-7.0285	20.8139
+Sokele	Haut-Lomami	town	-9.9154	24.6033
+Sona Pangu	Kongo Central	town	-5.5183	13.9089
+Sona-Bata	Kongo Central	town	-4.9054	15.1616
+Songololo	Kongo Central	town	-5.7013	14.0370
+Swa Bangu	Kwango	town	-4.9126	17.2708
+Tadu	Upper Uele	town	3.4634	29.7017
+Talama	South Kivu	town	-4.9750	29.1136
+Tapili	Upper Uele	town	3.4441	27.6368
+Tchomia	Ituri	town	1.4419	30.4834
+Teli	Lower Uele	town	3.2205	27.2325
+Tembo	Kwango	town	-7.6809	17.3326
+Tenke	Haut-Katanga	town	-11.3478	26.7627
+Titulé	Lower Uele	town	3.2748	25.5218
+Tolo	Mai-Ndombe	town	-2.9635	18.5687
+Tondo	Lualaba	town	-10.3326	27.0589
+Tshela	Kongo Central	town	-5.0093	12.9602
+Tshilenge	Kasaï-Oriental	town	-6.2339	23.7538
+Tshimbalanga	Lualaba	town	-9.7343	23.0759
+Tshimbulu	Central Kasai	town	-6.4795	22.8610
+Tshinsenda	Haut-Katanga	town	-12.2588	27.9694
+Tshipasa	Haut-Lomami	town	-8.0564	24.5208
+Tshofa	Lomami	town	-5.2508	25.2304
+Tshowelo	Lualaba	town	-10.6443	25.5561
+Tshumbiri	Mai-Ndombe	town	-2.6388	16.2445
+UZK	Lualaba	town	-10.6843	25.4464
+Ubundu	Tshopo	town	-0.3577	25.4321
+Vanga	Kwilu	town	-4.4205	18.4319
+Viadana	Upper Uele	town	2.8664	27.1944
+Village 49,Masabe	Lower Uele	town	4.2656	23.5974
+Waka	Équateur	town	1.0026	20.2100
+Walikale	North Kivu	town	-1.4301	28.0764
+Walungu	South Kivu	town	-2.6236	28.6734
+Wamba	Upper Uele	town	2.1435	27.9939
+Wanie-Rukula	Tshopo	town	0.1937	25.5279
+Watsa	Upper Uele	town	3.0399	29.5328
+Wema	Tshuapa	town	-0.4874	21.6274
+Wembo Nyama	Sankuru	town	-4.1323	24.5101
+Wikong	Lomami	town	-7.8023	23.3756
+Yahuma	Tshopo	town	0.9555	23.5719
+Yalemba	Tshopo	town	1.1079	23.8065
+Yalingimba	Mongala	town	2.2244	22.9296
+Yalusaka	Tshuapa	town	-0.9613	22.9720
+Yambata	Mongala	town	2.4296	21.9637
+Yandjombo	Mongala	town	2.2015	22.7581
+Yandongi	Mongala	town	2.8477	22.2724
+Yangambi	Tshopo	town	0.7658	24.4734
+Yanonge	Tshopo	town	0.5929	24.7195
+Yata	Tshopo	town	1.1474	23.6106
+Yindi	Upper Uele	town	1.5911	27.6955
+Yolombo	Tshuapa	town	-1.6302	23.4064
+Yolonga	Tshuapa	town	-1.2781	22.5930
+Yoseki	Tshuapa	town	0.6704	22.7984
+Yuki	Kwilu	town	-3.9415	19.4462
+Yumbi	Mai-Ndombe	town	-1.9032	16.5561
+Zacharia	North Kivu	town	0.3208	28.8865
+Zanza	Tanganyika	town	-5.7404	26.9422
+Zobia	Lower Uele	town	2.9646	25.9343
+Zongo	Sud-Ubangi	town	4.3437	18.5946
+Central Kasai	Central Kasai	state	-6.3267	22.3402		Kasaï-Central	KC
+Haut-Katanga	Haut-Katanga	state	-10.6465	27.6307			HK
+Haut-Lomami	Haut-Lomami	state	-8.1233	25.4397			HL
+Ituri	Ituri	state	2.1016	29.0560			IT
+Kasai	Kasai	state	-4.7574	21.1008		Kasaï	KS
+Kasaï-Oriental	Kasaï-Oriental	state	-6.1536	23.5960			KE
+Kinshasa	Kinshasa	state	-4.3197	15.3424			KN
+Kongo Central	Kongo Central	state	-5.3102	14.2972		Kongo-Central	BC
+Kwango	Kwango	state	-6.1822	17.7712			KG
+Kwilu	Kwilu	state	-4.8109	18.8055			KL
+Lomami	Lomami	state	-6.4044	24.6476			LO
+Lower Uele	Lower Uele	state	3.6970	25.1914		Bas-Uele	BU
+Lualaba	Lualaba	state	-9.6969	23.0225			LU
+Mai-Ndombe	Mai-Ndombe	state	-2.5407	18.6066			MN
+Maniema	Maniema	state	-2.4957	25.9520			MA
+Mongala	Mongala	state	2.0295	21.1758			MO
+Nord-Ubangi	Nord-Ubangi	state	3.6864	21.3653			NU
+North Kivu	North Kivu	state	-0.5646	28.7062		Nord-Kivu	NK
+Sankuru	Sankuru	state	-3.7736	23.4488			SA
+South Kivu	South Kivu	state	-3.2800	27.8771		Sud-Kivu	SK
+Sud-Ubangi	Sud-Ubangi	state	3.0277	19.3658			SU
+Tanganyika	Tanganyika	state	-6.7106	27.9880			TA
+Tshopo	Tshopo	state	0.2077	25.6324			TO
+Tshuapa	Tshuapa	state	-0.4531	21.6907			TU
+Upper Uele	Upper Uele	state	3.3424	28.7373		Haut-Uele	HU
+Équateur	Équateur	state	0.0620	19.1408			EQ

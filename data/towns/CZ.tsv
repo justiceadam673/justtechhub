@@ -1,0 +1,545 @@
+Prague	Prague	city	50.0875	14.4213	1275406	Praha
+Brno	South Moravian Region	city	49.1922	16.6113	379466
+Ostrava	Moravian-Silesian Region	city	49.8354	18.2930	279791
+Pilsen	Plzeň Region	city	49.7477	13.3775	185599	Plzeň
+Liberec	Liberec Region	city	50.7703	15.0584	102951
+Olomouc	Olomouc Region	city	49.5941	17.2511	99496
+České Budějovice	South Bohemian Region	city	48.9747	14.4743	93426
+Hradec Králové	Hradec Králové Region	city	50.2092	15.8327	90596
+Ústí nad Labem	Ústí nad Labem Region	city	50.6603	14.0381	90378
+Pardubice	Pardubice Region	city	50.0386	15.7791	88520
+Zlín	Zlín Region	city	49.2268	17.6667	72973
+Jihlava	Vysočina Region	city	49.3961	15.5903	50108
+Karlovy Vary	Karlovy Vary Region	city	50.2306	12.8701	49353
+Havířov	Moravian-Silesian Region	town	49.7801	18.4368	69084
+Kladno	Central Bohemian Region	town	50.1466	14.1026	66903
+Most	Ústí nad Labem Region	town	50.5033	13.6361	62866
+Opava	Moravian-Silesian Region	town	49.9389	17.9024	54840
+Frýdek-Místek	Moravian-Silesian Region	town	49.6856	18.3483	53899
+Karviná	Moravian-Silesian Region	town	49.8543	18.5417	49881
+Teplice	Ústí nad Labem Region	town	50.6407	13.8244	48766
+Děčín	Ústí nad Labem Region	town	50.7824	14.2147	47029
+Chomutov	Ústí nad Labem Region	town	50.4606	13.4178	46263
+Jablonec nad Nisou	Liberec Region	town	50.7241	15.1711	44588
+Prostějov	Olomouc Region	town	49.4721	17.1118	43055
+Mladá Boleslav	Central Bohemian Region	town	50.4116	14.9031	41868
+Přerov	Olomouc Region	town	49.4554	17.4509	41404
+Česká Lípa	Liberec Region	town	50.6865	14.5373	36740
+Třebíč	Vysočina Region	town	49.2159	15.8811	34415
+Třinec	Moravian-Silesian Region	town	49.6779	18.6712	34222
+Tábor	South Bohemian Region	town	49.4141	14.6587	33410
+Znojmo	South Moravian Region	town	48.8554	16.0489	33370
+Kolín	Central Bohemian Region	town	50.0289	15.2012	32046
+Příbram	Central Bohemian Region	town	49.6901	14.0104	31651
+Cheb	Karlovy Vary Region	town	50.0793	12.3704	30420
+Písek	South Bohemian Region	town	49.3088	14.1477	29814
+Šumperk	Olomouc Region	town	49.9655	16.9706	29490
+Vsetín	Zlín Region	town	49.3390	17.9962	28785
+Orlová	Moravian-Silesian Region	town	49.8459	18.4309	28206
+Hodonín	South Moravian Region	town	48.8564	17.1235	27361
+Kroměříž	Zlín Region	town	49.2984	17.3930	26954
+Valašské Meziříčí	Zlín Region	town	49.4716	17.9716	25413
+Krnov	Moravian-Silesian Region	town	50.0899	17.7041	25211
+Sokolov	Karlovy Vary Region	town	50.1809	12.6395	24916
+Litoměřice	Ústí nad Labem Region	town	50.5341	14.1318	24879
+Havlíčkův Brod	Vysočina Region	town	49.6069	15.5796	23101
+Chrudim	Pardubice Region	town	49.9511	15.7948	23002
+Strakonice	South Bohemian Region	town	49.2613	13.9025	22888
+Český Těšín	Moravian-Silesian Region	town	49.7464	18.6261	22347
+Klatovy	Plzeň Region	town	49.3951	13.2936	22288
+Uherské Hradiště	Zlín Region	town	49.0681	17.4664	21737
+Jindřichův Hradec	South Bohemian Region	town	49.1443	15.0034	21460
+Kopřivnice	Moravian-Silesian Region	town	49.5989	18.1452	21160
+Žďár nad Sázavou	Vysočina Region	town	49.5629	15.9392	20994
+Nový Jičín	Moravian-Silesian Region	town	49.5949	18.0103	20644
+Kutná Hora	Central Bohemian Region	town	49.9487	15.2681	20536
+Mělník	Central Bohemian Region	town	50.3521	14.4748	20350
+Brandýs nad Labem-Stará Boleslav	Central Bohemian Region	town	50.1912	14.6650	20313
+Jirkov	Ústí nad Labem Region	town	50.5001	13.4476	20239
+Náchod	Hradec Králové Region	town	50.4167	16.1623	20011
+Břeclav	South Moravian Region	town	48.7594	16.8813	19502
+Louny	Ústí nad Labem Region	town	50.3573	13.7969	19453
+Beroun	Central Bohemian Region	town	49.9640	14.0734	19439
+Žatec	Ústí nad Labem Region	town	50.3274	13.5460	19266
+Otrokovice	Zlín Region	town	49.2088	17.5354	19261
+Bohumín	Moravian-Silesian Region	town	49.9042	18.3574	18914
+Trutnov	Hradec Králové Region	town	50.5608	15.9129	18588
+Litvínov	Ústí nad Labem Region	town	50.6010	13.6110	18224
+Kralupy nad Vltavou	Central Bohemian Region	town	50.2416	14.3106	18100
+Říčany	Central Bohemian Region	town	49.9919	14.6542	18000
+Blansko	South Moravian Region	town	49.3636	16.6442	17920
+Rožnov pod Radhoštěm	Zlín Region	town	49.4588	18.1430	17845
+Bruntál	Moravian-Silesian Region	town	49.9885	17.4653	17453
+Hranice	Olomouc Region	town	49.5482	17.7347	17125
+Kadaň	Ústí nad Labem Region	town	50.3762	13.2710	16975
+Ostrov	Karlovy Vary Region	town	50.3062	12.9390	16885
+Rakovník	Central Bohemian Region	town	50.1041	13.7310	16695
+Svitavy	Pardubice Region	town	49.7562	16.4689	16610
+Benešov	Central Bohemian Region	town	49.7829	14.6876	16522
+Pelhřimov	Vysočina Region	town	49.4309	15.2232	16105
+Bílina	Ústí nad Labem Region	town	50.5486	13.7747	15886
+Neratovice	Central Bohemian Region	town	50.2598	14.5175	15865
+Varnsdorf	Ústí nad Labem Region	town	50.9124	14.6194	15808
+Slaný	Central Bohemian Region	town	50.2307	14.0868	15613
+Jičín	Hradec Králové Region	town	50.4370	15.3517	15485
+Klášterec nad Ohří	Ústí nad Labem Region	town	50.3843	13.1710	15398
+Dvůr Králové nad Labem	Hradec Králové Region	town	50.4319	15.8140	14938
+Uherský Brod	Zlín Region	town	49.0253	17.6464	14597
+Mariánské Lázně	Karlovy Vary Region	town	49.9739	12.7033	14527
+Chodov	Karlovy Vary Region	town	50.2391	12.7489	14485
+Česká Třebová	Pardubice Region	town	49.9022	16.4472	14464
+Turnov	Liberec Region	town	50.5874	15.1574	14334
+Poděbrady	Central Bohemian Region	town	50.1430	15.1191	14142
+Rokycany	Plzeň Region	town	49.7429	13.5948	14074
+Zábřeh	Olomouc Region	town	49.8829	16.8725	14043
+Hlučín	Moravian-Silesian Region	town	49.8967	18.1870	13988
+Nymburk	Central Bohemian Region	town	50.1853	15.0415	13965
+Vyškov	South Moravian Region	town	49.2778	16.9994	13758
+Šternberk	Olomouc Region	town	49.7307	17.2988	13579
+Český Krumlov	South Bohemian Region	town	48.8106	14.3151	13028
+Vrchlabí	Hradec Králové Region	town	50.6271	15.6096	12599
+Čelákovice	Central Bohemian Region	town	50.1608	14.7500	12273
+Roudnice nad Labem	Ústí nad Labem Region	town	50.4244	14.2604	12253
+Tachov	Plzeň Region	town	49.7955	12.6331	12156
+Kyjov	South Moravian Region	town	49.0104	17.1225	11774
+Vysoké Mýto	Pardubice Region	town	49.9535	16.1616	11711
+Nový Bor	Liberec Region	town	50.7579	14.5555	11693
+Aš	Karlovy Vary Region	town	50.2216	12.1896	11632
+Vlašim	Central Bohemian Region	town	49.7066	14.8987	11594
+Velké Meziříčí	Vysočina Region	town	49.3555	16.0121	11536
+Humpolec	Vysočina Region	town	49.5419	15.3587	11522
+Sušice	Plzeň Region	town	49.2314	13.5204	11146
+Ústí nad Orlicí	Pardubice Region	town	49.9738	16.3942	11081
+Uničov	Olomouc Region	town	49.7712	17.1214	11077
+Kuřim	South Moravian Region	town	49.2988	16.5314	10981
+Prachatice	South Bohemian Region	town	49.0129	13.9978	10917
+Domažlice	Plzeň Region	town	49.4404	12.9297	10897
+Frenštát pod Radhoštěm	Moravian-Silesian Region	town	49.5474	18.2117	10850
+Jeseník	Olomouc Region	town	50.2296	17.2046	10838
+Boskovice	South Moravian Region	town	49.4878	16.6602	10679
+Holešov	Zlín Region	town	49.3337	17.5787	10669
+Veselí nad Moravou	South Moravian Region	town	48.9541	17.3790	10410
+Čáslav	Central Bohemian Region	town	49.9109	15.3913	10397
+Rychnov nad Kněžnou	Hradec Králové Region	town	50.1632	16.2748	10393
+Moravská Třebová	Pardubice Region	town	49.7581	16.6641	10196
+Rumburk	Ústí nad Labem Region	town	50.9518	14.5569	10193
+Nové Město na Moravě	Vysočina Region	town	49.5617	16.0744	10063
+Králův Dvůr	Central Bohemian Region	town	49.9475	14.0395	9995
+Lanškroun	Pardubice Region	town	49.9124	16.6119	9990
+Hlinsko	Pardubice Region	town	49.7626	15.9073	9955
+Ivančice	South Moravian Region	town	49.1016	16.3776	9697
+Jaroměř	Hradec Králové Region	town	50.3555	15.9189	9546
+Nové Město nad Metují	Hradec Králové Region	town	50.3442	16.1513	9378
+Litomyšl	Pardubice Region	town	49.8725	16.3101	9317
+Lovosice	Ústí nad Labem Region	town	50.5150	14.0518	9312
+Chotěboř	Vysočina Region	town	49.7202	15.6704	9290
+Tišnov	South Moravian Region	town	49.3488	16.4245	9214
+Roztoky	Central Bohemian Region	town	50.1608	14.3824	9034
+Semily	Liberec Region	town	50.6022	15.3353	8826
+Frýdlant nad Ostravicí	Moravian-Silesian Region	town	49.5931	18.3596	8781
+Duchcov	Ústí nad Labem Region	town	50.6040	13.7461	8780
+Hořice	Hradec Králové Region	town	50.3682	15.6323	8753
+Polička	Pardubice Region	town	49.7149	16.2654	8669
+Choceň	Pardubice Region	town	50.0011	16.2240	8584
+Mohelnice	Olomouc Region	town	49.7769	16.9196	8513
+Milevsko	South Bohemian Region	town	49.4503	14.3595	8380
+Přelouč	Pardubice Region	town	50.0394	15.5607	8199
+Štětí	Ústí nad Labem Region	town	50.4529	14.3747	8194
+Příbor	Moravian-Silesian Region	town	49.6401	18.1438	8142
+Rýmařov	Moravian-Silesian Region	town	49.9320	17.2715	8064
+Týn nad Vltavou	South Bohemian Region	town	49.2234	14.4211	8006
+Lipník nad Bečvou	Olomouc Region	town	49.5273	17.5861	8000
+Nová Paka	Hradec Králové Region	town	50.4948	15.5150	7969
+Hořovice	Central Bohemian Region	town	49.8363	13.9029	7842
+Dobříš	Central Bohemian Region	town	49.7814	14.1704	7794
+Bystřice nad Pernštejnem	Vysočina Region	town	49.5230	16.2611	7793
+Napajedla	Zlín Region	town	49.1716	17.5114	7607
+Nejdek	Karlovy Vary Region	town	50.3248	12.7333	7550
+Litovel	Olomouc Region	town	49.7013	17.0759	7516
+Šlapanice	South Moravian Region	town	49.1689	16.7273	7486
+Stříbro	Plzeň Region	town	49.7530	13.0049	7410
+Moravské Budějovice	Vysočina Region	town	49.0526	15.8093	7397
+Mikulov	South Moravian Region	town	48.8069	16.6384	7387
+Vimperk	South Bohemian Region	town	49.0527	13.7742	7383
+Dačice	South Bohemian Region	town	49.0818	15.4372	7351
+Třeboň	South Bohemian Region	town	49.0040	14.7714	7317
+Sezimovo Ústí	South Bohemian Region	town	49.3854	14.6844	7233
+Hulín	Zlín Region	town	49.3170	17.4635	7151
+Sedlčany	Central Bohemian Region	town	49.6582	14.4255	7147
+Přeštice	Plzeň Region	town	49.5726	13.3296	7113
+Kaplice	South Bohemian Region	town	48.7389	14.4937	7078
+Mnichovo Hradiště	Central Bohemian Region	town	50.5230	14.9741	7011
+Nýřany	Plzeň Region	town	49.7131	13.2075	7002
+Český Brod	Central Bohemian Region	town	50.0740	14.8606	6992
+Soběslav	South Bohemian Region	town	49.2594	14.7193	6990
+Bystřice pod Hostýnem	Zlín Region	town	49.3994	17.6738	6971
+Úvaly	Central Bohemian Region	town	50.0740	14.7305	6884
+Vodňany	South Bohemian Region	town	49.1479	14.1755	6876
+Broumov	Hradec Králové Region	town	50.5854	16.3323	6824
+Červený Kostelec	Hradec Králové Region	town	50.4765	16.0926	6817
+Petřvald	Moravian-Silesian Region	town	49.8311	18.3898	6811
+Frýdlant	Liberec Region	town	50.9217	15.0795	6789
+Rychvald	Moravian-Silesian Region	town	49.8663	18.3764	6769
+Tanvald	Liberec Region	town	50.7380	15.3038	6768
+Staré Město	Zlín Region	town	49.0757	17.4392	6691
+Dobruška	Hradec Králové Region	town	50.2921	16.1605	6675
+Dubňany	South Moravian Region	town	48.9175	17.0955	6661
+Mimoň	Liberec Region	town	50.6589	14.7244	6647
+Blatná	South Bohemian Region	town	49.4240	13.8841	6634
+Lysá nad Labem	Central Bohemian Region	town	50.2017	14.8328	6581
+Veselí nad Lužnicí	South Bohemian Region	town	49.1867	14.6989	6397
+Nový Bydžov	Hradec Králové Region	town	50.2418	15.4908	6380
+Podbořany	Ústí nad Labem Region	town	50.2292	13.4114	6317
+Dobřany	Plzeň Region	town	49.6554	13.2908	6175
+Odolena Voda	Central Bohemian Region	town	50.2334	14.4108	6163
+Žamberk	Pardubice Region	town	50.0871	16.4651	6153
+Hrádek nad Nisou	Liberec Region	town	50.8522	14.8437	6146
+Rosice	South Moravian Region	town	49.1826	16.3878	6144
+Světlá nad Sázavou	Vysočina Region	town	49.6680	15.4039	6138
+Kojetín	Olomouc Region	town	49.3523	17.3026	6078
+Strážnice	South Moravian Region	town	48.9019	17.3144	5983
+Horní Slavkov	Karlovy Vary Region	town	50.1391	12.8078	5972
+Benátky nad Jizerou	Central Bohemian Region	town	50.2918	14.8260	5914
+Hustopeče	South Moravian Region	town	48.9400	16.7370	5881
+Slavkov u Brna	South Moravian Region	town	49.1536	16.8764	5881
+Bílovec	Moravian-Silesian Region	town	49.7568	18.0162	5857
+Kostelec nad Orlicí	Hradec Králové Region	town	50.1228	16.2122	5836
+Třešť	Vysočina Region	town	49.2912	15.4830	5770
+Moravský Krumlov	South Moravian Region	town	49.0493	16.3115	5758
+Ledeč nad Sázavou	Vysočina Region	town	49.6950	15.2778	5741
+Odry	Moravian-Silesian Region	town	49.6622	17.8303	5720
+Lomnice nad Popelkou	Liberec Region	town	50.5311	15.3729	5711
+Týnec nad Sázavou	Central Bohemian Region	town	49.8335	14.5900	5681
+Jilemnice	Liberec Region	town	50.6092	15.5065	5616
+Úpice	Hradec Králové Region	town	50.5125	16.0154	5556
+Slavičín	Zlín Region	town	49.0890	17.8748	5473
+Stochov	Central Bohemian Region	town	50.1481	13.9629	5468
+Týniště nad Orlicí	Hradec Králové Region	town	50.1514	16.0777	5456
+Planá	Plzeň Region	town	49.8684	12.7382	5410
+Vratimov	Moravian-Silesian Region	town	49.7698	18.3102	5407
+Šenov	Moravian-Silesian Region	town	49.7932	18.3756	5406
+Vítkov	Moravian-Silesian Region	town	49.7758	17.7518	5391
+Zubří	Zlín Region	town	49.4661	18.0923	5365
+Horažďovice	Plzeň Region	town	49.3210	13.7004	5344
+Telč	Vysočina Region	town	49.1848	15.4525	5337
+Železný Brod	Liberec Region	town	50.6431	15.2540	5331
+Hluboká nad Vltavou	South Bohemian Region	town	49.0522	14.4343	5305
+Unhošť	Central Bohemian Region	town	50.0850	14.1319	5292
+Jablunkov	Moravian-Silesian Region	town	49.5767	18.7646	5257
+Modřice	South Moravian Region	town	49.1289	16.6137	5246
+Velká Bíteš	Vysočina Region	town	49.2884	16.2271	5171
+Kunovice	Zlín Region	town	49.0419	17.4662	5152
+Polná	Vysočina Region	town	49.4873	15.7189	5149
+Hronov	Hradec Králové Region	town	50.4800	16.1820	5147
+Trhové Sviny	South Bohemian Region	town	48.8426	14.6392	5132
+Bechyně	South Bohemian Region	town	49.2954	14.4688	5125
+Kravaře	Moravian-Silesian Region	town	49.9321	18.0044	5124
+Nové Strašecí	Central Bohemian Region	town	50.1533	13.8998	5054
+Horšovský Týn	Plzeň Region	town	49.5299	12.9437	5046
+Holýšov	Plzeň Region	town	49.5936	13.1013	5036
+Osek	Ústí nad Labem Region	town	50.6231	13.6861	5022
+Chropyně	Zlín Region	town	49.3567	17.3645	5020
+Česká Skalice	Hradec Králové Region	town	50.3946	16.0436	5008
+Třemošná	Plzeň Region	town	49.8167	13.3952	4977
+Adamov	South Moravian Region	town	49.3009	16.6545	4970
+Meziboří	Ústí nad Labem Region	town	50.6203	13.6071	4969
+Pohořelice	South Moravian Region	town	48.9817	16.5242	4961
+Kynšperk nad Ohří	Karlovy Vary Region	town	50.1183	12.5311	4936
+Nýrsko	Plzeň Region	town	49.2936	13.1435	4930
+Chrastava	Liberec Region	town	50.8173	14.9689	4894
+Náměšť nad Oslavou	Vysočina Region	town	49.2074	16.1578	4887
+Hostinné	Hradec Králové Region	town	50.5409	15.7233	4886
+Luhačovice	Zlín Region	town	49.0997	17.7577	4877
+Protivín	South Bohemian Region	town	49.1982	14.2175	4870
+Vrbno pod Pradědem	Moravian-Silesian Region	town	50.1209	17.3832	4856
+Pacov	Vysočina Region	town	49.4707	15.0036	4823
+Chlumec nad Cidlinou	Hradec Králové Region	town	50.1544	15.4603	4779
+Zruč nad Sázavou	Central Bohemian Region	town	49.7403	15.1061	4758
+Pečky	Central Bohemian Region	town	50.0898	15.0292	4751
+Oslavany	South Moravian Region	town	49.1236	16.3365	4701
+Třebechovice pod Orebem	Hradec Králové Region	town	50.2008	15.9931	4667
+Votice	Central Bohemian Region	town	49.6404	14.6380	4638
+Černošice	Central Bohemian Region	town	49.9570	14.3193	4631
+Habartov	Karlovy Vary Region	town	50.1826	12.5502	4619
+Valašské Klobouky	Zlín Region	town	49.1409	18.0076	4576
+Holice	Pardubice Region	town	50.0663	15.9859	4550
+Vracov	South Moravian Region	town	48.9739	17.2121	4531
+Heřmanův Městec	Pardubice Region	town	49.9470	15.6647	4463
+Hostivice	Central Bohemian Region	town	50.0815	14.2586	4458
+Bučovice	South Moravian Region	town	49.1492	17.0019	4453
+Šluknov	Ústí nad Labem Region	town	51.0032	14.4530	4442
+Bělá pod Bezdězem	Central Bohemian Region	town	50.5015	14.8041	4416
+Rožmitál pod Třemšínem	Central Bohemian Region	town	49.6022	13.8640	4381
+Bystřice	Central Bohemian Region	town	49.7321	14.6674	4370
+Hluk	Zlín Region	town	48.9883	17.5269	4360
+Letovice	South Moravian Region	town	49.5467	16.5739	4359
+Vizovice	Zlín Region	town	49.2231	17.8545	4352
+Česká Kamenice	Ústí nad Labem Region	town	50.7994	14.4166	4315
+Chýně	Central Bohemian Region	town	50.0606	14.2273	4309
+Bor	Plzeň Region	town	49.7117	12.7752	4304
+Horní Bříza	Plzeň Region	town	49.8412	13.3574	4237
+Kdyně	Plzeň Region	town	49.3910	13.0393	4227
+Bzenec	South Moravian Region	town	48.9736	17.2668	4200
+Kostelec nad Labem	Central Bohemian Region	town	50.2265	14.5855	4189
+Jaroměřice nad Rokytnou	Vysočina Region	town	49.0943	15.8933	4175
+Blovice	Plzeň Region	town	49.5822	13.5404	4170
+Zdice	Central Bohemian Region	town	49.9120	13.9780	4162
+Františkovy Lázně	Karlovy Vary Region	town	50.1224	12.3489	4155
+Borovany	South Bohemian Region	town	48.8999	14.6420	4147
+Vamberk	Hradec Králové Region	town	50.1179	16.2904	4123
+Mníšek pod Brdy	Central Bohemian Region	town	49.8664	14.2609	4082
+Doksy	Liberec Region	town	50.5643	14.6553	4076
+Zlaté Hory	Olomouc Region	town	50.2638	17.3954	4070
+Planá nad Lužnicí	South Bohemian Region	town	49.3511	14.7047	4041
+Jemnice	Vysočina Region	town	49.0192	15.5699	4034
+Stráž pod Ralskem	Liberec Region	town	50.7030	14.8010	4028
+Přibyslav	Vysočina Region	town	49.5768	15.7385	4015
+Benešov nad Ploučnicí	Ústí nad Labem Region	town	50.7413	14.3112	3991
+Fulnek	Moravian-Silesian Region	town	49.7126	17.9032	3982
+Milovice	Central Bohemian Region	town	50.2260	14.8886	3981
+Uherský Ostroh	Zlín Region	town	48.9856	17.3898	3959
+Bojkovice	Zlín Region	town	49.0389	17.8148	3949
+Letohrad	Pardubice Region	town	50.0361	16.4986	3934
+Skuteč	Pardubice Region	town	49.8434	15.9962	3911
+Chlumec	Ústí nad Labem Region	town	50.7000	13.9398	3899
+Police nad Metují	Hradec Králové Region	town	50.5369	16.2335	3875
+Velešín	South Bohemian Region	town	48.8293	14.4635	3869
+Cvikov	Liberec Region	town	50.7767	14.6330	3867
+Velké Bílovice	South Moravian Region	town	48.8494	16.8921	3854
+Králíky	Pardubice Region	town	50.0843	16.7604	3837
+Velké Opatovice	South Moravian Region	town	49.6126	16.6794	3837
+Postoloprty	Ústí nad Labem Region	town	50.3601	13.7028	3835
+Rajhrad	South Moravian Region	town	49.0891	16.6031	3833
+Židlochovice	South Moravian Region	town	49.0380	16.6172	3796
+Volary	South Bohemian Region	town	48.9096	13.8884	3792
+Zbýšov	South Moravian Region	town	49.1552	16.3495	3786
+Brtnice	Vysočina Region	town	49.3068	15.6767	3745
+Kamenice nad Lipou	Vysočina Region	town	49.3031	15.0755	3735
+Jílové	Ústí nad Labem Region	town	50.7611	14.1042	3705
+Nepomuk	Plzeň Region	town	49.4859	13.5821	3696
+Dolní Benešov	Moravian-Silesian Region	town	49.9210	18.1084	3675
+Dubí	Ústí nad Labem Region	town	50.6813	13.7888	3675
+Rousínov	South Moravian Region	town	49.2015	16.8821	3673
+Starý Plzenec	Plzeň Region	town	49.6978	13.4736	3660
+Dobřichovice	Central Bohemian Region	town	49.9275	14.2743	3651
+Nová Role	Karlovy Vary Region	town	50.2709	12.7842	3651
+Kamenický Šenov	Liberec Region	town	50.7736	14.4729	3649
+Lanžhot	South Moravian Region	town	48.7245	16.9667	3627
+Nové Město pod Smrkem	Liberec Region	town	50.9255	15.2300	3624
+Kosmonosy	Central Bohemian Region	town	50.4390	14.9305	3620
+Větřní	South Bohemian Region	town	48.7742	14.2862	3619
+Stod	Plzeň Region	town	49.6391	13.1647	3613
+Klecany	Central Bohemian Region	town	50.1757	14.4117	3608
+Brušperk	Moravian-Silesian Region	town	49.7004	18.2216	3587
+Sázava	Central Bohemian Region	town	49.8717	14.8967	3568
+Suchdol nad Lužnicí	South Bohemian Region	town	48.8881	14.8747	3559
+Březnice	Central Bohemian Region	town	49.5573	13.9508	3539
+Valtice	South Moravian Region	town	48.7413	16.7558	3538
+Bakov nad Jizerou	Central Bohemian Region	town	50.4801	14.9388	3517
+Břidličná	Moravian-Silesian Region	town	49.9117	17.3711	3517
+Zliv	South Bohemian Region	town	49.0663	14.3661	3517
+Libochovice	Ústí nad Labem Region	town	50.4061	14.0422	3506
+Paskov	Moravian-Silesian Region	town	49.7318	18.2904	3506
+Kralovice	Plzeň Region	town	49.9821	13.4867	3497
+Jiříkov	Ústí nad Labem Region	town	50.9951	14.5691	3473
+Smržovka	Liberec Region	town	50.7385	15.2463	3430
+Brumov-Bylnice	Zlín Region	town	49.0915	18.0227	3429
+Štramberk	Moravian-Silesian Region	town	49.5912	18.1170	3408
+Buštěhrad	Central Bohemian Region	town	50.1558	14.1888	3407
+Žacléř	Hradec Králové Region	town	50.6586	15.9078	3400
+Rotava	Karlovy Vary Region	town	50.3059	12.5611	3381
+Hanušovice	Olomouc Region	town	50.0784	16.9347	3347
+Slatiňany	Pardubice Region	town	49.9212	15.8133	3342
+Staňkov	Plzeň Region	town	49.5537	13.0697	3338
+Hrušovany nad Jevišovkou	South Moravian Region	town	48.8299	16.4022	3314
+Nová Bystřice	South Bohemian Region	town	49.0193	15.1029	3309
+Libčice nad Vltavou	Central Bohemian Region	town	50.1989	14.3624	3302
+Újezd u Brna	South Moravian Region	town	49.1043	16.7574	3302
+Krupka	Ústí nad Labem Region	town	50.6847	13.8577	3288
+Krásná Lípa	Ústí nad Labem Region	town	50.9146	14.5063	3288
+Vejprty	Ústí nad Labem Region	town	50.4923	13.0321	3268
+Libušín	Central Bohemian Region	town	50.1682	14.0546	3255
+Velká nad Veličkou	South Moravian Region	town	48.8809	17.5204	3228
+Veverská Bítýška	South Moravian Region	town	49.2756	16.4370	3198
+Chvaletice	Pardubice Region	town	50.0349	15.4184	3190
+Fryšták	Zlín Region	town	49.2852	17.6835	3140
+Klimkovice	Moravian-Silesian Region	town	49.7884	18.1254	3131
+Ždírec nad Doubravou	Vysočina Region	town	49.6964	15.8133	3126
+Jablonné nad Orlicí	Pardubice Region	town	50.0296	16.6002	3119
+Uhlířské Janovice	Central Bohemian Region	town	49.8808	15.0645	3118
+Velké Pavlovice	South Moravian Region	town	48.9044	16.8165	3117
+Velká Bystřice	Olomouc Region	town	49.5947	17.3654	3099
+Lázně Bohdaneč	Pardubice Region	town	50.0764	15.6798	3096
+Studénka	Moravian-Silesian Region	town	49.7137	18.0611	3091
+Toužim	Karlovy Vary Region	town	50.0608	12.9850	3090
+Kostelec nad Černými lesy	Central Bohemian Region	town	49.9919	14.8558	3087
+Kaznějov	Plzeň Region	town	49.8931	13.3829	3075
+Rudná	Central Bohemian Region	town	50.0338	14.2312	3075
+Sadská	Central Bohemian Region	town	50.1361	14.9860	3059
+Rtyně v Podkrkonoší	Hradec Králové Region	town	50.5055	16.0712	3053
+Volyně	South Bohemian Region	town	49.1665	13.8867	3044
+Velvary	Central Bohemian Region	town	50.2819	14.2362	3031
+Loket	Karlovy Vary Region	town	50.1860	12.7540	3026
+Loštice	Olomouc Region	town	49.7449	16.9281	3025
+Košťany	Ústí nad Labem Region	town	50.6550	13.7546	3000
+Smiřice	Hradec Králové Region	town	50.2996	15.8646	2957
+Třemošnice	Pardubice Region	town	49.8693	15.5804	2957
+Řevnice	Central Bohemian Region	town	49.9143	14.2361	2956
+Žirovnice	Vysočina Region	town	49.2532	15.1882	2937
+Miroslav	South Moravian Region	town	48.9473	16.3135	2930
+Lišov	South Bohemian Region	town	49.0159	14.6083	2894
+Jablonné v Podještědí	Liberec Region	town	50.7658	14.7614	2857
+Kunštát	South Moravian Region	town	49.5072	16.5185	2854
+Hrádek	Plzeň Region	town	49.7099	13.6541	2850
+Sedlec-Prčice	Central Bohemian Region	town	49.5726	14.5327	2837
+Opočno	Hradec Králové Region	town	50.2677	16.1145	2836
+Dolní Bousov	Central Bohemian Region	town	50.4384	15.1277	2814
+Terezín	Ústí nad Labem Region	town	50.5107	14.1497	2812
+Moravský Beroun	Olomouc Region	town	49.7939	17.4427	2804
+Jevíčko	Pardubice Region	town	49.6325	16.7118	2797
+Budišov nad Budišovkou	Moravian-Silesian Region	town	49.7950	17.6289	2778
+Spálené Poříčí	Plzeň Region	town	49.6145	13.6043	2760
+Hejnice	Liberec Region	town	50.8781	15.1820	2751
+Lázně Bělohrad	Hradec Králové Region	town	50.4290	15.5828	2744
+Ždánice	South Moravian Region	town	49.0673	17.0275	2742
+Kostelec na Hané	Olomouc Region	town	49.5140	17.0582	2724
+Město Albrechtice	Moravian-Silesian Region	town	50.1631	17.5750	2700
+Mladá Vožice	South Bohemian Region	town	49.5332	14.8089	2690
+Hradec nad Moravicí	Moravian-Silesian Region	town	49.8709	17.8755	2672
+Plasy	Plzeň Region	town	49.9341	13.3890	2671
+Lom	Ústí nad Labem Region	town	50.5933	13.6573	2641
+Golčův Jeníkov	Vysočina Region	town	49.8160	15.4773	2640
+Březová	Karlovy Vary Region	town	50.1473	12.6468	2638
+Neveklov	Central Bohemian Region	town	49.7535	14.5334	2622
+Chrast	Pardubice Region	town	49.9019	15.9340	2618
+Rudolfov	South Bohemian Region	town	48.9936	14.5412	2575
+Vyšší Brod	South Bohemian Region	town	48.6154	14.3120	2569
+Počátky	Vysočina Region	town	49.2603	15.2404	2563
+Dolní Kounice	South Moravian Region	town	49.0703	16.4650	2560
+Štěpánov	Olomouc Region	town	49.6850	17.2169	2559
+Červená Voda	Pardubice Region	town	50.0403	16.7429	2542
+Rokytnice nad Jizerou	Liberec Region	town	50.7272	15.4639	2537
+Tovačov	Olomouc Region	town	49.4305	17.2881	2530
+Netolice	South Bohemian Region	town	49.0494	14.1960	2527
+Zbiroh	Plzeň Region	town	49.8592	13.7711	2526
+Nové Hrady	South Bohemian Region	town	48.7897	14.7784	2524
+Javorník	Olomouc Region	town	50.3923	17.0052	2479
+Chýnov	South Bohemian Region	town	49.4068	14.8112	2471
+Klobouky u Brna	South Moravian Region	town	48.9952	16.8597	2447
+Rokytnice v Orlických horách	Hradec Králové Region	town	50.1647	16.4657	2431
+Rájec-Jestřebí	South Moravian Region	town	49.4091	16.6270	2396
+Jílové u Prahy	Central Bohemian Region	town	49.8953	14.4934	2370
+Hodkovice nad Mohelkou	Liberec Region	town	50.6656	15.0901	2346
+Sezemice	Pardubice Region	town	50.0663	15.8526	2317
+Konice	Olomouc Region	town	49.5905	16.8894	2277
+Nová Včelnice	South Bohemian Region	town	49.2393	15.0726	2272
+Slavonice	South Bohemian Region	town	48.9975	15.3515	2268
+Svoboda nad Úpou	Hradec Králové Region	town	50.6262	15.8164	2259
+Teplá	Karlovy Vary Region	town	49.9821	12.8633	2255
+Kardašova Řečice	South Bohemian Region	town	49.1848	14.8532	2242
+Mirošov	Plzeň Region	town	49.6879	13.6581	2234
+Janovice nad Úhlavou	Plzeň Region	town	49.3453	13.2176	2227
+Město Touškov	Plzeň Region	town	49.7758	13.2509	2176
+Budyně nad Ohří	Ústí nad Labem Region	town	50.4043	14.1259	2159
+Ralsko	Liberec Region	town	50.5858	14.8041	2137
+Týnec nad Labem	Central Bohemian Region	town	50.0419	15.3581	2127
+Veltrusy	Central Bohemian Region	town	50.2711	14.3277	2111
+Pyšely	Central Bohemian Region	town	49.8768	14.6770	2108
+Horní Planá	South Bohemian Region	town	48.7673	14.0322	2098
+Borohrádek	Hradec Králové Region	town	50.0978	16.0933	2081
+Český Dub	Liberec Region	town	50.6607	14.9958	2037
+Nový Knín	Central Bohemian Region	town	49.7871	14.2908	2011
+Jistebnice	South Bohemian Region	town	49.4856	14.5277	2010
+Meziměstí	Hradec Králové Region	town	50.6257	16.2395	1988
+Plesná	Karlovy Vary Region	town	50.2208	12.3467	1969
+Smečno	Central Bohemian Region	town	50.1884	14.0404	1965
+Dobrovice	Central Bohemian Region	town	50.3693	14.9623	1961
+Zásmuky	Central Bohemian Region	town	49.9545	15.0302	1947
+Kouřim	Central Bohemian Region	town	50.0034	14.9770	1909
+Hrob	Ústí nad Labem Region	town	50.6591	13.7255	1869
+Horní Cerekev	Vysočina Region	town	49.3193	15.3292	1837
+Lomnice nad Lužnicí	South Bohemian Region	town	49.0815	14.7181	1802
+Solnice	Hradec Králové Region	town	50.2030	16.2383	1801
+Radnice	Plzeň Region	town	49.8571	13.6063	1798
+Hrotovice	Vysočina Region	town	49.1077	16.0607	1796
+Staré Město	Olomouc Region	town	50.1617	16.9473	1775
+Olešnice	South Moravian Region	town	49.5577	16.4223	1768
+Černovice	Vysočina Region	town	49.3726	14.9600	1731
+Vlachovo Březí	South Bohemian Region	town	49.0818	13.9588	1710
+Švihov	Plzeň Region	town	49.4814	13.2838	1689
+Ronov nad Doubravou	Pardubice Region	town	49.8882	15.5315	1686
+Plumlov	Olomouc Region	town	49.4661	17.0149	1659
+Plánice	Plzeň Region	town	49.3899	13.4711	1651
+Železná Ruda	Plzeň Region	town	49.1374	13.2350	1630
+Proseč	Pardubice Region	town	49.8059	16.1165	1628
+Bavorov	South Bohemian Region	town	49.1215	14.0786	1597
+Mirovice	South Bohemian Region	town	49.5158	14.0366	1595
+Kladruby	Plzeň Region	town	49.7153	12.9800	1587
+Přimda	Plzeň Region	town	49.6746	12.6763	1582
+Teplice nad Metují	Hradec Králové Region	town	50.5939	16.1708	1580
+Mýto	Plzeň Region	town	49.7890	13.7347	1565
+Poběžovice	Plzeň Region	town	49.5107	12.8028	1562
+Úštěk	Ústí nad Labem Region	town	50.5847	14.3433	1558
+Nechanice	Hradec Králové Region	town	50.2374	15.6328	1535
+Luže	Pardubice Region	town	49.8934	16.0284	1517
+Jesenice	Central Bohemian Region	town	49.9688	14.5158	1469
+Jablonec nad Jizerou	Liberec Region	town	50.7034	15.4296	1467
+Kašperské Hory	Plzeň Region	town	49.1435	13.5561	1462
+Všeruby	Plzeň Region	town	49.8418	13.2292	1454
+Brandýs nad Orlicí	Pardubice Region	town	50.0019	16.2853	1438
+Husinec	South Bohemian Region	town	49.0550	13.9870	1436
+Kožlany	Plzeň Region	town	49.9939	13.5411	1432
+Mšeno	Central Bohemian Region	town	50.4382	14.6326	1430
+Vidnava	Olomouc Region	town	50.3724	17.1861	1424
+Strmilov	South Bohemian Region	town	49.1591	15.2015	1417
+Bělá nad Radbuzou	Plzeň Region	town	49.5913	12.7175	1392
+Svratka	Vysočina Region	town	49.7111	16.0316	1385
+Březová nad Svitavou	Pardubice Region	town	49.6448	16.5174	1379
+Trhový Štěpánov	Central Bohemian Region	town	49.7117	15.0135	1345
+Třebenice	Ústí nad Labem Region	town	50.4763	13.9900	1333
+Harrachov	Liberec Region	town	50.7720	15.4315	1301
+Kasejovice	Plzeň Region	town	49.4625	13.7407	1282
+Sedlice	South Bohemian Region	town	49.3772	13.9395	1254
+Hostomice	Central Bohemian Region	town	49.8253	14.0456	1250
+Mirotice	South Bohemian Region	town	49.4290	14.0369	1231
+Jevišovice	South Moravian Region	town	48.9875	15.9897	1172
+Nalžovské Hory	Plzeň Region	town	49.3336	13.5496	1163
+Černošín	Plzeň Region	town	49.8163	12.8838	1161
+Špindlerův Mlýn	Hradec Králové Region	town	50.7256	15.6068	1156
+Měčín	Plzeň Region	town	49.4795	13.4049	1153
+Desná	Liberec Region	town	50.7601	15.3028	1146
+Novosedly	South Moravian Region	town	48.8369	16.4934	1145
+Manětín	Plzeň Region	town	49.9917	13.2322	1125
+Žulová	Olomouc Region	town	50.3093	17.0982	1124
+Úsov	Olomouc Region	town	49.7983	17.0105	1122
+Krásná Hora nad Vltavou	Central Bohemian Region	town	49.6046	14.2774	1116
+Liběchov	Central Bohemian Region	town	50.4078	14.4467	1073
+Červená Řečice	Vysočina Region	town	49.5116	15.1792	1008
+Seč	Pardubice Region	town	49.8473	15.6571	977
+Bezdružice	Plzeň Region	town	49.9072	12.9711	938
+Hartmanice	Plzeň Region	town	49.1703	13.4548	929
+Vysoké nad Jizerou	Liberec Region	town	50.6858	15.4015	927
+Stráž nad Nežárkou	South Bohemian Region	town	49.0697	14.9055	842
+Strážov	Plzeň Region	town	49.3035	13.2483	836
+Deštná	South Bohemian Region	town	49.2652	14.9238	758
+Janské Lázně	Hradec Králové Region	town	50.6306	15.7807	675
+Rabí	Plzeň Region	town	49.2809	13.6189	497
+Úterý	Plzeň Region	town	49.9400	13.0038	463
+Rožmberk nad Vltavou	South Bohemian Region	town	48.6547	14.3666	353
+Pec pod Sněžkou	Hradec Králové Region	town	50.6936	15.7336	293
+Rejštejn	Plzeň Region	town	49.1405	13.5152	254
+Kraslice	Karlovy Vary Region	town	50.3288	12.5086
+Prague	Prague	state	50.0596	14.4465	1397880	Praha	10
+Central Bohemian Region	Central Bohemian Region	state	50.0602	13.8307	1268704	Středočeský kraj	20
+Moravian-Silesian Region	Moravian-Silesian Region	state	49.8603	18.0387	1243315	Moravskoslezský kraj	80
+South Moravian Region	South Moravian Region	state	49.1249	16.6828	1161832	Jihomoravský kraj	64
+Ústí nad Labem Region	Ústí nad Labem Region	state	50.5663	13.8207	836540	Ústecký kraj	42
+Olomouc Region	Olomouc Region	state	49.8591	16.9561	639073	Olomoucký kraj	71
+South Bohemian Region	South Bohemian Region	state	49.0864	14.6002	629424	Jihočeský kraj	31
+Zlín Region	Zlín Region	state	49.1969	17.6461	588680	Zlínský kraj	72
+Plzeň Region	Plzeň Region	state	49.5228	13.2063	572346	Plzeňský kraj	32
+Hradec Králové Region	Hradec Králové Region	state	50.4094	15.6850	548969	Královéhradecký kraj	52
+Pardubice Region	Pardubice Region	state	49.8898	16.1283	512041	Pardubický kraj	53
+Vysočina Region	Vysočina Region	state	49.3994	15.5705	507192	Kraj Vysočina	63
+Liberec Region	Liberec Region	state	50.7476	14.9903	441317	Liberecký kraj	51
+Karlovy Vary Region	Karlovy Vary Region	state	50.1753	12.8061	307945	Karlovarský kraj	41

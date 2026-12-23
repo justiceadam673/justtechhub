@@ -1,0 +1,1189 @@
+Paris	Ile-de-France	city	48.8535	2.3484	2133111
+Marseille	Provence-Alpes-Côte d'Azur	city	43.2964	5.3778	873076
+Lyon	Auvergne-Rhône-Alpes	city	45.7578	4.8320	522250
+Toulouse	Occitania	city	43.6045	1.4442	504078
+Nice	Provence-Alpes-Côte d'Azur	city	43.7009	7.2684	348085
+Nantes	Pays de la Loire	city	47.2186	-1.5541	327734
+Montpellier	Occitania	city	43.6112	3.8767	302454
+Strasbourg	Great East	city	48.5846	7.7507	291313
+Bordeaux	Nouvelle-Aquitaine	city	44.8412	-0.5800	261804
+Lille	Hauts-de-France	city	50.6366	3.0635	236710
+Rennes	Brittany	city	48.1113	-1.6800	225081
+Toulon	Provence-Alpes-Côte d'Azur	city	43.1257	5.9305	180452
+Reims	Great East	city	49.2578	4.0319	179380
+Saint-Étienne	Auvergne-Rhône-Alpes	city	45.4401	4.3873	172718
+Le Havre	Normandy	city	49.4939	0.1080	166058
+Dijon	Bourgogne – Franche-Comté	city	47.3216	5.0415	159346
+Grenoble	Auvergne-Rhône-Alpes	city	45.1876	5.7358	157477
+Angers	Pays de la Loire	city	47.4740	-0.5516	157175
+Saint-Denis	Ile-de-France	city	48.9358	2.3580	149077
+Nîmes	Occitania	city	43.8374	4.3601	148104
+Aix-en-Provence	Provence-Alpes-Côte d'Azur	city	43.5298	5.4475	147478
+Clermont-Ferrand	Auvergne-Rhône-Alpes	city	45.7775	3.0819	147327
+Le Mans	Pays de la Loire	city	48.0074	0.1968	145004
+Brest	Brittany	city	48.3912	-4.4851	139619
+Tours	Centre-Val de Loire	city	47.3900	0.6889	137658
+Amiens	Hauts-de-France	city	49.8942	2.2957	133625
+Annecy	Auvergne-Rhône-Alpes	city	45.8992	6.1289	131715
+Limoges	Nouvelle-Aquitaine	city	45.8354	1.2645	129760
+Metz	Great East	city	49.1197	6.1764	120874
+Boulogne-Billancourt	Ile-de-France	city	48.8357	2.2402	119808
+Perpignan	Occitania	city	42.6985	2.8953	119656
+Besançon	Bourgogne – Franche-Comté	city	47.2380	6.0244	119198
+Orléans	Centre-Val de Loire	city	47.9027	1.9086	116617
+Rouen	Normandy	city	49.4405	1.0940	114083
+Montreuil	Ile-de-France	city	48.8623	2.4412	111455
+Caen	Normandy	city	49.1813	-0.3636	108200
+Argenteuil	Ile-de-France	city	48.9479	2.2482	107221
+Mulhouse	Great East	city	47.7467	7.3390	106341
+Nancy	Great East	city	48.6937	6.1834	104260
+Avignon	Provence-Alpes-Côte d'Azur	city	43.9492	4.8059	90330
+Poitiers	Nouvelle-Aquitaine	city	46.5803	0.3402	90240
+Dunkirk	Hauts-de-France	city	51.0348	2.3773	86788	Dunkerque
+La Rochelle	Nouvelle-Aquitaine	city	46.1597	-1.1516	78535
+Pau	Nouvelle-Aquitaine	city	43.2958	-0.3686	77066
+Ajaccio	Corsica	city	41.9264	8.7376	73822
+Calais	Hauts-de-France	city	50.9525	1.8538	67380
+Valence	Auvergne-Rhône-Alpes	city	44.9332	4.8921	64483
+Troyes	Great East	city	48.2972	4.0746	62782
+Niort	Nouvelle-Aquitaine	city	46.3239	-0.4646	59309
+Beauvais	Hauts-de-France	city	49.4301	2.0823	56677
+Saint-Quentin	Hauts-de-France	city	49.8465	3.2877	52958
+Charleville-Mézières	Great East	city	49.7736	4.7207	46398
+Belfort	Bourgogne – Franche-Comté	city	47.6380	6.8629	45155
+Châlons-en-Champagne	Great East	city	48.9566	4.3629	43877
+Valenciennes	Hauts-de-France	city	50.3579	3.5235	42991
+Arras	Hauts-de-France	city	50.2910	2.7772	42600
+Angoulême	Nouvelle-Aquitaine	city	45.6484	0.1562	41086
+Boulogne-sur-Mer	Hauts-de-France	city	50.7260	1.6119	40910
+Douai	Hauts-de-France	city	50.3676	3.0805	39648
+Creil	Hauts-de-France	city	49.2608	2.4734	36106
+Lens	Hauts-de-France	city	50.4292	2.8320	32618
+Cambrai	Hauts-de-France	city	50.1756	3.2344	31425
+Maubeuge	Hauts-de-France	city	50.2786	3.9743	29066
+Béthune	Hauts-de-France	city	50.5309	2.6389	24992
+Laon	Hauts-de-France	city	49.5647	3.6207	24021
+Fougères	Brittany	city	48.3503	-1.1959	20653
+Villeurbanne	Auvergne-Rhône-Alpes	town	45.7661	4.8796	156928
+Tourcoing	Hauts-de-France	town	50.7235	3.1606	99011
+Roubaix	Hauts-de-France	town	50.6916	3.1742	98892
+Nanterre	Ile-de-France	town	48.8924	2.2071	97351
+Vitry-sur-Seine	Ile-de-France	town	48.7876	2.3916	96205
+Créteil	Ile-de-France	town	48.7771	2.4531	92989
+Aubervilliers	Ile-de-France	town	48.9146	2.3822	90071
+Asnières-sur-Seine	Ile-de-France	town	48.9106	2.2890	89662
+Colombes	Ile-de-France	town	48.9227	2.2544	88870
+Aulnay-sous-Bois	Ile-de-France	town	48.9342	2.4998	86135
+Versailles	Ile-de-France	town	48.8035	2.1267	83587
+Courbevoie	Ile-de-France	town	48.8953	2.2562	81516
+Béziers	Occitania	town	43.3427	3.2131	80341
+Rueil-Malmaison	Ile-de-France	town	48.8778	2.1803	78186
+Cherbourg-en-Cotentin	Normandy	town	49.6425	-1.6250	77808
+Champigny-sur-Marne	Ile-de-France	town	48.8138	2.5106	77724
+Mérignac	Nouvelle-Aquitaine	town	44.8422	-0.6469	75729
+Saint-Maur-des-Fossés	Ile-de-France	town	48.8033	2.4853	75441
+Antibes	Provence-Alpes-Côte d'Azur	town	43.5814	7.1237	75130
+Saint-Nazaire	Pays de la Loire	town	47.2733	-2.2139	74568
+Cannes	Provence-Alpes-Côte d'Azur	town	43.5515	7.0134	73255
+Drancy	Ile-de-France	town	48.9230	2.4455	71363
+Noisy-le-Grand	Ile-de-France	town	48.8492	2.5525	70374
+Issy-les-Moulineaux	Ile-de-France	town	48.8251	2.2735	68580
+Cergy	Ile-de-France	town	49.0527	2.0389	68348
+Levallois-Perret	Ile-de-France	town	48.8930	2.2882	68009
+Colmar	Great East	town	48.0778	7.3580	67730
+Pessac	Nouvelle-Aquitaine	town	44.8056	-0.6308	66760
+Vénissieux	Auvergne-Rhône-Alpes	town	45.6977	4.8856	66363
+Évry	Ile-de-France	town	48.6242	2.4290	66177
+Évry-Courcouronnes	Ile-de-France	town	48.6242	2.4290	66177
+Clichy	Ile-de-France	town	48.9026	2.3055	64849
+Ivry-sur-Seine	Ile-de-France	town	48.8122	2.3873	64001
+Bourges	Centre-Val de Loire	town	47.0812	2.3991	63702
+Quimper	Brittany	town	47.9960	-4.1025	63642
+Antony	Ile-de-France	town	48.7536	2.2958	63232
+La Seyne-sur-Mer	Provence-Alpes-Côte d'Azur	town	43.1008	5.8789	62763
+Villeneuve-d'Ascq	Hauts-de-France	town	50.6193	3.1314	62067
+Montauban	Occitania	town	44.0176	1.3550	61919
+Pantin	Ile-de-France	town	48.8965	2.4020	60800
+Chambéry	Auvergne-Rhône-Alpes	town	45.5663	5.9204	59856
+Neuilly-sur-Seine	Ile-de-France	town	48.8847	2.2696	59267
+Sarcelles	Ile-de-France	town	48.9961	2.3796	58424
+Le Blanc-Mesnil	Ile-de-France	town	48.9385	2.4631	58257
+Maisons-Alfort	Ile-de-France	town	48.8012	2.4310	58068
+Lorient	Brittany	town	47.7477	-3.3661	57846
+Villejuif	Ile-de-France	town	48.7921	2.3633	57753
+Fréjus	Provence-Alpes-Côte d'Azur	town	43.4330	6.7360	57082
+Narbonne	Occitania	town	43.1838	3.0042	56395
+Meaux	Ile-de-France	town	48.9583	2.8774	55616
+Hyères	Provence-Alpes-Côte d'Azur	town	43.1203	6.1302	55103
+Bobigny	Ile-de-France	town	48.9064	2.4452	55056
+La Roche-sur-Yon	Pays de la Loire	town	46.6706	-1.4270	54952
+Clamart	Ile-de-France	town	48.8004	2.2630	54491
+Vannes	Brittany	town	47.6587	-2.7599	54420
+Chelles	Ile-de-France	town	48.8784	2.5905	54309
+Cholet	Pays de la Loire	town	47.0617	-0.8801	53936
+Épinay-sur-Seine	Ile-de-France	town	48.9525	2.3145	53489
+Saint-Ouen-sur-Seine	Ile-de-France	town	48.9117	2.3343	53207
+Bondy	Ile-de-France	town	48.9031	2.4829	52905
+Bayonne	Nouvelle-Aquitaine	town	43.4945	-1.4737	52749
+Corbeil-Essonnes	Ile-de-France	town	48.6138	2.4818	52683
+Cagnes-sur-Mer	Provence-Alpes-Côte d'Azur	town	43.6612	7.1514	52580
+Vaulx-en-Velin	Auvergne-Rhône-Alpes	town	45.7784	4.9206	52139
+Sevran	Ile-de-France	town	48.9376	2.5298	51845
+Fontenay-sous-Bois	Ile-de-France	town	48.8491	2.4749	51812
+Sartrouville	Ile-de-France	town	48.9409	2.1585	51220
+Saint-Herblain	Pays de la Loire	town	47.2233	-1.6347	50973
+Massy	Ile-de-France	town	48.7302	2.2767	50962
+Arles	Provence-Alpes-Côte d'Azur	town	43.6776	4.6310	50415
+Albi	Occitania	town	43.9278	2.1479	49714
+Laval	Pays de la Loire	town	48.0707	-0.7734	49657
+Gennevilliers	Ile-de-France	town	48.9254	2.2940	49410
+Suresnes	Ile-de-France	town	48.8709	2.2256	49104
+Saint-Priest	Auvergne-Rhône-Alpes	town	45.6965	4.9442	48822
+Vincennes	Ile-de-France	town	48.8475	2.4397	48798
+Bastia	Corsica	town	42.6975	9.4498	48768
+Martigues	Provence-Alpes-Côte d'Azur	town	43.4057	5.0548	48568
+Les Sables-d'Olonne	Pays de la Loire	town	46.4991	-1.7768	48402
+Grasse	Provence-Alpes-Côte d'Azur	town	43.6589	6.9239	48323
+Montrouge	Ile-de-France	town	48.8188	2.3194	47657
+Aubagne	Provence-Alpes-Côte d'Azur	town	43.2924	5.5703	47342
+Saint-Malo	Brittany	town	48.6495	-2.0260	47323
+Évreux	Normandy	town	49.0269	1.1510	47289
+La Courneuve	Ile-de-France	town	48.9267	2.3896	47160
+Blois	Centre-Val de Loire	town	47.5877	1.3338	46813
+Brive-la-Gaillarde	Nouvelle-Aquitaine	town	45.1585	1.5332	46599
+Meudon	Ile-de-France	town	48.8127	2.2385	46342
+Carcassonne	Occitania	town	43.2130	2.3491	46218
+Choisy-le-Roi	Ile-de-France	town	48.7630	2.4094	46129
+Noisy-le-Sec	Ile-de-France	town	48.8898	2.4516	46094
+Livry-Gargan	Ile-de-France	town	48.9173	2.5299	46028
+Rosny-sous-Bois	Ile-de-France	town	48.8717	2.4875	45655
+Talence	Nouvelle-Aquitaine	town	44.8088	-0.5880	45225
+Alfortville	Ile-de-France	town	48.8052	2.4197	45046
+Chalon-sur-Saône	Bourgogne – Franche-Comté	town	46.7831	4.8534	45031
+Salon de Provence	Provence-Alpes-Côte d'Azur	town	43.6405	5.0980	44731	Salon-de-Provence
+Sète	Occitania	town	43.4014	3.6960	44712
+Istres	Provence-Alpes-Côte d'Azur	town	43.5139	4.9884	44577
+Mantes-la-Jolie	Ile-de-France	town	48.9892	1.7141	44539
+Saint-Germain-en-Laye	Ile-de-France	town	48.8990	2.0943	44380
+Saint-Brieuc	Brittany	town	48.5141	-2.7603	44224
+Tarbes	Occitania	town	43.2329	0.0781	43955
+Alès	Occitania	town	44.1254	4.0853	43892
+Bagneux	Ile-de-France	town	48.7951	2.3027	43699
+Puteaux	Ile-de-France	town	48.8842	2.2369	43672
+Caluire-et-Cuire	Auvergne-Rhône-Alpes	town	45.7970	4.8423	43572
+Rezé	Pays de la Loire	town	47.1905	-1.5695	43556
+Bron	Auvergne-Rhône-Alpes	town	45.7337	4.9092	43049
+Châteauroux	Centre-Val de Loire	town	46.8047	1.6957	42968
+Garges-lès-Gonesse	Ile-de-France	town	48.9704	2.3990	42841
+Castres	Occitania	town	43.6054	2.2411	42672
+Melun	Ile-de-France	town	48.5399	2.6608	42367
+Thionville	Great East	town	49.3579	6.1676	42163
+Le Cannet	Provence-Alpes-Côte d'Azur	town	43.5761	7.0192	41597
+Bourg-en-Bresse	Auvergne-Rhône-Alpes	town	46.2051	5.2250	41525
+Anglet	Nouvelle-Aquitaine	town	43.4814	-1.5150	41153
+Wattrelos	Hauts-de-France	town	50.7016	3.2154	40836
+Gap	Provence-Alpes-Côte d'Azur	town	44.5612	6.0821	40500
+Villenave-d'Ornon	Nouvelle-Aquitaine	town	44.7738	-0.5595	40500
+Montélimar	Auvergne-Rhône-Alpes	town	44.5579	4.7503	40399
+Compiègne	Hauts-de-France	town	49.4179	2.8263	40394
+Stains	Ile-de-France	town	48.9566	2.3825	40359
+Gagny	Ile-de-France	town	48.8854	2.5358	40189
+Colomiers	Occitania	town	43.6112	1.3367	40159
+Poissy	Ile-de-France	town	48.9274	2.0426	40016
+Draguignan	Provence-Alpes-Côte d'Azur	town	43.5375	6.4627	39745
+Bagnolet	Ile-de-France	town	48.8688	2.4174	39366
+Marcq-en-Barœul	Hauts-de-France	town	50.6767	3.1043	39356
+Villepinte	Ile-de-France	town	48.9636	2.5348	38725
+Saint-Martin-d'Hères	Auvergne-Rhône-Alpes	town	45.1837	5.7545	38454
+Chartres	Centre-Val de Loire	town	48.4439	1.4881	38447
+Pontault-Combault	Ile-de-France	town	48.8009	2.6068	38258
+Joué-lès-Tours	Centre-Val de Loire	town	47.3511	0.6622	38183
+Annemasse	Auvergne-Rhône-Alpes	town	46.1934	6.2341	37918
+Neuilly-sur-Marne	Ile-de-France	town	48.8565	2.5290	37531
+Franconville-la-Garenne	Ile-de-France	town	48.9860	2.2303	37520
+Savigny-sur-Orge	Ile-de-France	town	48.6795	2.3458	37371
+Tremblay-en-France	Ile-de-France	town	48.9802	2.5590	37271
+Thonon-les-Bains	Auvergne-Rhône-Alpes	town	46.3731	6.4779	37027
+La Ciotat	Provence-Alpes-Côte d'Azur	town	43.1759	5.6062	36987
+Échirolles	Auvergne-Rhône-Alpes	town	45.1482	5.7187	36849
+Châtillon	Ile-de-France	town	48.7998	2.2897	36777
+Athis-Mons	Ile-de-France	town	48.7080	2.3888	36222
+Six-Fours-les-Plages	Provence-Alpes-Côte d'Azur	town	43.0935	5.8394	36203
+Saint-Raphaël	Provence-Alpes-Côte d'Azur	town	43.4255	6.7694	35950
+Conflans-Sainte-Honorine	Ile-de-France	town	48.9939	2.0950	35926
+Villefranche-sur-Saône	Auvergne-Rhône-Alpes	town	45.9865	4.7266	35913
+Meyzieu	Auvergne-Rhône-Alpes	town	45.7765	5.0045	35882
+Sainte-Geneviève-des-Bois	Ile-de-France	town	48.6408	2.3259	35846
+Haguenau	Great East	town	48.8172	7.7886	35715
+Vitrolles	Provence-Alpes-Côte d'Azur	town	43.4594	5.2483	35532
+Villeneuve-Saint-Georges	Ile-de-France	town	48.7305	2.4478	35492
+Saint-Chamond	Auvergne-Rhône-Alpes	town	45.4748	4.5098	35068
+Châtenay-Malabry	Ile-de-France	town	48.7670	2.2775	34898
+Palaiseau	Ile-de-France	town	48.7145	2.2454	34893
+Auxerre	Bourgogne – Franche-Comté	town	47.7961	3.5706	34778
+Roanne	Auvergne-Rhône-Alpes	town	46.0346	4.0729	34762
+Mâcon	Bourgogne – Franche-Comté	town	46.3037	4.8322	34448
+Le Perreux-sur-Marne	Ile-de-France	town	48.8406	2.5077	34213
+Schiltigheim	Great East	town	48.6047	7.7484	34129
+Les Mureaux	Ile-de-France	town	48.9932	1.9099	33977
+Trappes	Ile-de-France	town	48.7761	1.9988	33717
+Nogent-sur-Marne	Ile-de-France	town	48.8388	2.4917	33472
+Houilles	Ile-de-France	town	48.9229	2.1869	33449
+Montluçon	Auvergne-Rhône-Alpes	town	46.3400	2.6074	33342
+Romainville	Ile-de-France	town	48.8853	2.4358	33266
+Marignane	Provence-Alpes-Côte d'Azur	town	43.4162	5.2145	33003
+Romans-sur-Isère	Auvergne-Rhône-Alpes	town	45.0459	5.0529	32911
+Nevers	Bourgogne – Franche-Comté	town	46.9877	3.1577	32830
+Saint-Médard-en-Jalles	Nouvelle-Aquitaine	town	44.8959	-0.7171	32538
+Agen	Nouvelle-Aquitaine	town	44.2016	0.6176	32485
+Épinal	Great East	town	48.1748	6.4504	32285
+Bezons	Ile-de-France	town	48.9250	2.2105	32017
+Aix-les-Bains	Auvergne-Rhône-Alpes	town	45.6886	5.9146	31874
+Montigny-le-Bretonneux	Ile-de-France	town	48.7699	2.0381	31777
+Herblay-sur-Seine	Ile-de-France	town	48.9899	2.1662	31605
+L'Haÿ-les-Roses	Ile-de-France	town	48.7790	2.3373	31392
+Plaisir	Ile-de-France	town	48.8174	1.9476	31375
+Pontoise	Ile-de-France	town	49.0509	2.1008	31327
+Châtellerault	Nouvelle-Aquitaine	town	46.8180	0.5458	31284
+Rillieux-la-Pape	Auvergne-Rhône-Alpes	town	45.8235	4.8994	31247
+Thiais	Ile-de-France	town	48.7644	2.3910	31097
+Vienne	Auvergne-Rhône-Alpes	town	45.5252	4.8748	31051
+Vigneux-sur-Seine	Ile-de-France	town	48.6998	2.4172	31050
+Viry-Châtillon	Ile-de-France	town	48.6709	2.3750	31045
+Saint-Laurent-du-Var	Provence-Alpes-Côte d'Azur	town	43.6690	7.1907	30941
+Dreux	Centre-Val de Loire	town	48.7359	1.3684	30879
+Bègles	Nouvelle-Aquitaine	town	44.8074	-0.5489	30813
+Carpentras	Provence-Alpes-Côte d'Azur	town	44.0554	5.0488	30769
+Goussainville	Ile-de-France	town	49.0323	2.4734	30693
+Le Chesnay-Rocquencourt	Ile-de-France	town	48.8298	2.1218	30689
+Mont-de-Marsan	Nouvelle-Aquitaine	town	43.8911	-0.5010	30674
+Villiers-sur-Marne	Ile-de-France	town	48.8262	2.5407	30669
+Cachan	Ile-de-France	town	48.7945	2.3341	30592
+Savigny-le-Temple	Ile-de-France	town	48.5959	2.5799	30510
+Menton	Provence-Alpes-Côte d'Azur	town	43.7753	7.5029	30412
+Villemomble	Ile-de-France	town	48.8819	2.5076	30332
+Malakoff	Ile-de-France	town	48.8212	2.3020	30292
+Liévin	Hauts-de-France	town	50.4245	2.7738	30149
+La Garenne-Colombes	Ile-de-France	town	48.9069	2.2466	29932
+Ris-Orangis	Ile-de-France	town	48.6539	2.4151	29825
+Bois-Colombes	Ile-de-France	town	48.9148	2.2675	29765
+Clichy-sous-Bois	Ile-de-France	town	48.9109	2.5461	29735
+Décines-Charpieu	Auvergne-Rhône-Alpes	town	45.7736	4.9633	29731
+Saint-Cloud	Ile-de-France	town	48.8437	2.2193	29727
+Chatou	Ile-de-France	town	48.8897	2.1574	29649
+Bourgoin-Jallieu	Auvergne-Rhône-Alpes	town	45.5860	5.2772	29577
+Vandœuvre-lès-Nancy	Great East	town	48.6600	6.1725	29537
+Périgueux	Nouvelle-Aquitaine	town	45.1840	0.7160	29516
+Charenton-le-Pont	Ile-de-France	town	48.8198	2.4160	29445
+Tournefeuille	Occitania	town	43.5832	1.3460	29439
+Guyancourt	Ile-de-France	town	48.7709	2.0706	29406
+Le Plessis-Robinson	Ile-de-France	town	48.7811	2.2620	29228
+Draveil	Ile-de-France	town	48.6852	2.4084	29173
+Agde	Occitania	town	43.3125	3.4708	29103
+Ermont	Ile-de-France	town	48.9918	2.2586	28987
+Sotteville-lès-Rouen	Normandy	town	49.4152	1.0897	28965
+Orange	Provence-Alpes-Côte d'Azur	town	44.1371	4.8079	28949
+Villiers-le-Bel	Ile-de-France	town	49.0075	2.3881	28836
+Fresnes	Ile-de-France	town	48.7547	2.3228	28780
+Soissons	Hauts-de-France	town	49.3838	3.3276	28705
+Yerres	Ile-de-France	town	48.7168	2.4880	28699
+Saint-Sébastien-sur-Loire	Pays de la Loire	town	47.2035	-1.4992	28596
+Orvault	Pays de la Loire	town	47.2711	-1.6232	28534
+Saint-Étienne-du-Rouvray	Normandy	town	49.3831	1.0916	28508
+Dieppe	Normandy	town	49.9246	1.0791	28358
+Vallauris	Provence-Alpes-Côte d'Azur	town	43.5761	7.0586	28025
+Vanves	Ile-de-France	town	48.8212	2.2893	28014
+Limeil-Brévannes	Ile-de-France	town	48.7490	2.4809	27999
+Montfermeil	Ile-de-France	town	48.8993	2.5660	27980
+Sucy-en-Brie	Ile-de-France	town	48.7711	2.5221	27622
+Grigny	Ile-de-France	town	48.6559	2.3860	27257
+Lambersart	Hauts-de-France	town	50.6478	3.0224	27121
+Illkirch-Graffenstaden	Great East	town	48.5299	7.7113	27118
+Brétigny-sur-Orge	Ile-de-France	town	48.6100	2.3075	27106
+Sens	Bourgogne – Franche-Comté	town	48.1978	3.2826	27034
+Taverny	Ile-de-France	town	49.0266	2.2235	27025
+Villeparisis	Ile-de-France	town	48.9393	2.6176	26822
+Rambouillet	Ile-de-France	town	48.6453	1.8192	26816
+Cenon	Nouvelle-Aquitaine	town	44.8553	-0.5240	26778
+Sannois	Ile-de-France	town	48.9717	2.2568	26768
+Cormeilles-en-Parisis	Ile-de-France	town	48.9760	2.1999	26741
+Bussy-Saint-Georges	Ile-de-France	town	48.8390	2.7171	26571
+La Teste-de-Buch	Nouvelle-Aquitaine	town	44.6317	-1.1491	26556
+Étampes	Ile-de-France	town	48.4345	2.1614	26529
+Oullins	Auvergne-Rhône-Alpes	town	45.7153	4.8039	26512
+Lomme	Hauts-de-France	town	50.6457	2.9871	26500
+Blagnac	Occitania	town	43.6343	1.3986	26466
+Miramas	Provence-Alpes-Côte d'Azur	town	43.5827	5.0026	26405
+Bergerac	Nouvelle-Aquitaine	town	44.8535	0.4875	26323
+Vertou	Pays de la Loire	town	47.1685	-1.4722	26227
+Saumur	Pays de la Loire	town	47.2596	-0.0785	26215
+Lunel	Occitania	town	43.6745	4.1348	26185
+Élancourt	Ile-de-France	town	48.7681	1.9494	26082
+Hénin-Beaumont	Hauts-de-France	town	50.4192	2.9469	26035
+Le Grand-Quevilly	Normandy	town	49.4069	1.0508	25975
+Gonesse	Ile-de-France	town	48.9864	2.4501	25963
+Cavaillon	Provence-Alpes-Côte d'Azur	town	43.8357	5.0384	25923
+La Garde	Provence-Alpes-Côte d'Azur	town	43.1249	6.0129	25912
+Gradignan	Nouvelle-Aquitaine	town	44.7740	-0.6139	25835
+Aurillac	Auvergne-Rhône-Alpes	town	44.9285	2.4433	25815
+Vichy	Auvergne-Rhône-Alpes	town	46.1240	3.4204	25789
+Biarritz	Nouvelle-Aquitaine	town	43.4832	-1.5593	25764
+Champs-sur-Marne	Ile-de-France	town	48.8527	2.6027	25695
+Armentières	Hauts-de-France	town	50.6867	2.8822	25581
+Montbéliard	Bourgogne – Franche-Comté	town	47.5102	6.7978	25573
+Alençon	Normandy	town	48.4312	0.0911	25555
+Saintes	Nouvelle-Aquitaine	town	45.7461	-0.6301	25518
+Brunoy	Ile-de-France	town	48.6979	2.5045	25423
+Eaubonne	Ile-de-France	town	48.9911	2.2792	25373
+Villeneuve-la-Garenne	Ile-de-France	town	48.9350	2.3325	25371
+Vierzon	Centre-Val de Loire	town	47.2217	2.0691	25348
+Les Ulis	Ile-de-France	town	48.6817	2.1702	25253
+Muret	Occitania	town	43.4606	1.3258	25060
+Saint-Ouen-l'Aumône	Ile-de-France	town	49.0448	2.1060	25023
+Castelnau-le-Lez	Occitania	town	43.6393	3.9133	24888
+Fontenay-aux-Roses	Ile-de-France	town	48.7911	2.2870	24772
+Libourne	Nouvelle-Aquitaine	town	44.9134	-0.2427	24557
+Vernon	Normandy	town	49.0932	1.4857	24543
+Orly	Ile-de-France	town	48.7432	2.4024	24482
+Le Kremlin-Bicêtre	Ile-de-France	town	48.8126	2.3570	24380
+Eysines	Nouvelle-Aquitaine	town	44.8855	-0.6487	24374
+Le Bouscat	Nouvelle-Aquitaine	town	44.8662	-0.5992	24339
+Rodez	Occitania	town	44.3511	2.5728	24207
+Les Pavillons-sous-Bois	Ile-de-France	town	48.9083	2.5035	24165
+Couëron	Pays de la Loire	town	47.2115	-1.7271	24103
+La Valette-du-Var	Provence-Alpes-Côte d'Azur	town	43.1378	5.9835	23955
+Frontignan	Occitania	town	43.4489	3.7531	23808
+Montgeron	Ile-de-France	town	48.7039	2.4605	23800
+Dole	Bourgogne – Franche-Comté	town	47.0921	5.4925	23775
+Les Lilas	Ile-de-France	town	48.8796	2.4158	23469
+Lormont	Nouvelle-Aquitaine	town	44.8792	-0.5217	23291
+Rochefort	Nouvelle-Aquitaine	town	45.9367	-0.9616	23092
+Maisons-Laffitte	Ile-de-France	town	48.9461	2.1451	23080
+Saint-Dizier	Great East	town	48.6371	4.9474	23068
+Roissy-en-Brie	Ile-de-France	town	48.7904	2.6545	23061
+Auch	Occitania	town	43.6464	0.5851	23041
+Lanester	Brittany	town	47.7640	-3.3444	23026
+Loos	Hauts-de-France	town	50.6092	3.0163	23013
+Manosque	Provence-Alpes-Côte d'Azur	town	43.8338	5.7827	22926
+Fontaine	Auvergne-Rhône-Alpes	town	45.1950	5.6870	22891
+Olivet	Centre-Val de Loire	town	47.8651	1.9016	22855
+Dammarie-les-Lys	Ile-de-France	town	48.5151	2.6347	22845
+Vélizy-Villacoublay	Ile-de-France	town	48.7809	2.1900	22713
+Saint-Louis	Great East	town	47.5860	7.5616	22698
+Tassin-la-Demi-Lune	Auvergne-Rhône-Alpes	town	45.7598	4.7658	22676
+Sèvres	Ile-de-France	town	48.8247	2.2127	22618
+Montigny-lès-Cormeilles	Ile-de-France	town	48.9959	2.1989	22603
+Abbeville	Hauts-de-France	town	50.1061	1.8337	22595
+Deuil-la-Barre	Ile-de-France	town	48.9756	2.3275	22510
+Challans	Pays de la Loire	town	46.8478	-1.8774	22494
+La Madeleine	Hauts-de-France	town	50.6544	3.0733	22488
+Torcy	Ile-de-France	town	48.8515	2.6526	22444
+Gujan-Mestras	Nouvelle-Aquitaine	town	44.6361	-1.0714	22399
+Gif-sur-Yvette	Ile-de-France	town	48.7019	2.1345	22352
+Oyonnax	Auvergne-Rhône-Alpes	town	46.2575	5.6556	22277
+Montereau-Fault-Yonne	Ile-de-France	town	48.3850	2.9557	22259
+Combs-la-Ville	Ile-de-France	town	48.6647	2.5649	22240
+Hérouville-Saint-Clair	Normandy	town	49.2031	-0.3354	22227
+Les Pennes-Mirabeau	Provence-Alpes-Côte d'Azur	town	43.4099	5.3090	22161
+Épernay	Great East	town	49.0426	3.9529	22001
+Montmorency	Ile-de-France	town	48.9892	2.3197	21870
+Millau	Occitania	town	44.1007	3.0778	21859
+Sainte-Foy-lès-Lyon	Auvergne-Rhône-Alpes	town	45.7362	4.7935	21858
+Montigny-lès-Metz	Great East	town	49.1000	6.1530	21854
+Bruay-la-Buissière	Hauts-de-France	town	50.4822	2.5462	21827
+Le Petit-Quevilly	Normandy	town	49.4238	1.0621	21782
+Saint-Jean-de-Braye	Centre-Val de Loire	town	47.9200	1.9737	21700
+Chaumont	Great East	town	48.1111	5.1396	21699
+Villeneuve-sur-Lot	Nouvelle-Aquitaine	town	44.4057	0.7046	21629
+Mandelieu-la-Napoule	Provence-Alpes-Côte d'Azur	town	43.5439	6.9359	21561
+Arcueil	Ile-de-France	town	48.8065	2.3367	21557
+Hazebrouck	Hauts-de-France	town	50.7226	2.5360	21498
+Allauch	Provence-Alpes-Côte d'Azur	town	43.3359	5.4822	21490
+Mons-en-Barœul	Hauts-de-France	town	50.6428	3.1094	21467
+Fleury-les-Aubrais	Centre-Val de Loire	town	47.9309	1.9209	21438
+Saint-Michel-sur-Orge	Ile-de-France	town	48.6303	2.3027	21437
+Neuilly-Plaisance	Ile-de-France	town	48.8609	2.5060	21415
+Nogent-sur-Oise	Hauts-de-France	town	49.2721	2.4696	21382
+Mantes-la-Ville	Ile-de-France	town	48.9749	1.7109	21376
+Achères	Ile-de-France	town	48.9606	2.0698	21368
+Dax	Nouvelle-Aquitaine	town	43.7084	-1.0519	21347
+Saint-Mandé	Ile-de-France	town	48.8432	2.4160	21195
+Lagny-sur-Marne	Ile-de-France	town	48.8773	2.7056	21191
+Gardanne	Provence-Alpes-Côte d'Azur	town	43.4556	5.4711	21174
+Forbach	Great East	town	49.1863	6.8959	21130
+Villeneuve-le-Roi	Ile-de-France	town	48.7350	2.4077	21129
+Saint-Cyr-l'École	Ile-de-France	town	48.7997	2.0672	20971
+Saint-Genis-Laval	Auvergne-Rhône-Alpes	town	45.6950	4.7929	20929
+Carquefou	Pays de la Loire	town	47.2972	-1.4921	20921
+Voiron	Auvergne-Rhône-Alpes	town	45.3631	5.5911	20891
+Saint-Gratien	Ile-de-France	town	48.9704	2.2841	20866
+Wasquehal	Hauts-de-France	town	50.6692	3.1312	20836
+Halluin	Hauts-de-France	town	50.7827	3.1249	20829
+Bourg-la-Reine	Ile-de-France	town	48.7795	2.3161	20810
+Morsang-sur-Orge	Ile-de-France	town	48.6641	2.3528	20785
+Croix	Hauts-de-France	town	50.6802	3.1564	20778
+Coudekerque-Branche	Hauts-de-France	town	51.0209	2.3894	20765
+Le Creusot	Bourgogne – Franche-Comté	town	46.8054	4.4286	20731
+Ozoir-la-Ferrière	Ile-de-France	town	48.7621	2.6719	20692
+La Chapelle-sur-Erdre	Pays de la Loire	town	47.2997	-1.5519	20690
+Givors	Auvergne-Rhône-Alpes	town	45.5844	4.7697	20654
+Denain	Hauts-de-France	town	50.3271	3.3944	20640
+Mitry-Mory	Ile-de-France	town	48.9840	2.6184	20627
+Sarreguemines	Great East	town	49.1095	7.0709	20624
+Longjumeau	Ile-de-France	town	48.6944	2.2953	20620
+Concarneau	Brittany	town	47.8757	-3.9224	20607
+Montaigu	Pays de la Loire	town	46.9762	-1.3122	20605
+Bouguenais	Pays de la Loire	town	47.1793	-1.6234	20530
+Sceaux	Ile-de-France	town	48.7791	2.2887	20488
+La Celle-Saint-Cloud	Ile-de-France	town	48.8479	2.1361	20476
+Joinville-le-Pont	Ile-de-France	town	48.8184	2.4668	20413
+Lannion	Brittany	town	48.7322	-3.4588	20344
+Cugnaux	Occitania	town	43.5365	1.3454	20341
+Grande-Synthe	Hauts-de-France	town	51.0135	2.3030	20331
+Chevilly-Larue	Ile-de-France	town	48.7714	2.3469	20326
+Lingolsheim	Great East	town	48.5560	7.6818	20266
+Le Plessis-Trévise	Ile-de-France	town	48.8091	2.5733	20218
+Bruges	Nouvelle-Aquitaine	town	44.8842	-0.6111	20215
+Le Mée-sur-Seine	Ile-de-France	town	48.5382	2.6336	20207
+Cournon-d'Auvergne	Auvergne-Rhône-Alpes	town	45.7392	3.1963	20193
+Cahors	Occitania	town	44.4495	1.4365	20141
+Mont-Saint-Aignan	Normandy	town	49.4679	1.0813	20066
+Beaune	Bourgogne – Franche-Comté	town	47.0239	4.8380	20032
+Pertuis	Provence-Alpes-Côte d'Azur	town	43.6951	5.5033	20012
+Chaville	Ile-de-France	town	48.8086	2.1883	19991
+L'Isle-sur-la-Sorgue	Provence-Alpes-Côte d'Azur	town	43.9185	5.0515	19965
+Plaisance-du-Touch	Occitania	town	43.5651	1.2957	19944
+Chilly-Mazarin	Ile-de-France	town	48.7026	2.3124	19938
+Bressuire	Nouvelle-Aquitaine	town	46.8426	-0.4929	19906
+Albertville	Auvergne-Rhône-Alpes	town	45.6755	6.3925	19812
+Lisieux	Normandy	town	49.1461	0.2255	19807
+Mougins	Provence-Alpes-Côte d'Azur	town	43.6009	6.9964	19677
+Bruz	Brittany	town	48.0246	-1.7472	19651
+Bourg-lès-Valence	Auvergne-Rhône-Alpes	town	44.9528	4.8954	19581
+Ronchin	Hauts-de-France	town	50.6057	3.0779	19437
+Vence	Provence-Alpes-Côte d'Azur	town	43.7224	7.1117	19415
+Saint-Lô	Normandy	town	49.1158	-1.0909	19373
+Saint-Fons	Auvergne-Rhône-Alpes	town	45.7085	4.8533	19360
+Moulins	Auvergne-Rhône-Alpes	town	46.5661	3.3332	19343
+Saint-Dié-des-Vosges	Great East	town	48.2872	6.9474	19319
+Sélestat	Great East	town	48.2594	7.4542	19300
+Brie-Comte-Robert	Ile-de-France	town	48.6904	2.6167	19213
+La Crau	Provence-Alpes-Côte d'Azur	town	43.1497	6.0737	19179
+Sorgues	Provence-Alpes-Côte d'Azur	town	44.0066	4.8725	19117
+Villefontaine	Auvergne-Rhône-Alpes	town	45.6140	5.1581	19083
+Gentilly	Ile-de-France	town	48.8154	2.3484	19048
+Royan	Nouvelle-Aquitaine	town	45.6245	-1.0288	19029
+Vitré	Brittany	town	48.1244	-1.2143	18998
+Bonneuil-sur-Marne	Ile-de-France	town	48.7743	2.4875	18750
+Pornic	Pays de la Loire	town	47.1153	-2.1040	18745
+Riom	Auvergne-Rhône-Alpes	town	45.8930	3.1141	18736
+Hem	Hauts-de-France	town	50.6541	3.1839	18713
+Le Puy-en-Velay	Auvergne-Rhône-Alpes	town	45.0460	3.8856	18629
+Maurepas	Ile-de-France	town	48.7619	1.9451	18611
+Plœmeur	Brittany	town	47.7355	-3.4271	18591
+Meylan	Auvergne-Rhône-Alpes	town	45.2097	5.7784	18573
+Hellemmes	Hauts-de-France	town	50.6274	3.1092	18492
+Éragny-sur-Oise	Ile-de-France	town	49.0192	2.0911	18468
+Cognac	Nouvelle-Aquitaine	town	45.6932	-0.3250	18448
+Juvisy-sur-Orge	Ile-de-France	town	48.6904	2.3738	18424
+Chennevières-sur-Marne	Ile-de-France	town	48.7965	2.5304	18367
+Écully	Auvergne-Rhône-Alpes	town	45.7754	4.7786	18361
+Louviers	Normandy	town	49.2157	1.1646	18350
+Carrières-sous-Poissy	Ile-de-France	town	48.9438	2.0342	18316
+Bagnols-sur-Cèze	Occitania	town	44.1605	4.6236	18248
+Moissy-Cramayel	Ile-de-France	town	48.6272	2.5937	18248
+Romorantin-Lanthenay	Centre-Val de Loire	town	47.3592	1.7435	18115
+Faches-Thumesnil	Hauts-de-France	town	50.6026	3.0698	18110
+Fécamp	Normandy	town	49.7571	0.3764	18016
+Soisy-sous-Montmorency	Ile-de-France	town	48.9875	2.3003	18008
+Bischheim	Great East	town	48.6148	7.7524	17939
+Châteauneuf-les-Martigues	Provence-Alpes-Côte d'Azur	town	43.3804	5.1646	17909
+Garches	Ile-de-France	town	48.8437	2.1854	17898
+Carvin	Hauts-de-France	town	50.4934	2.9578	17852
+Pontarlier	Bourgogne – Franche-Comté	town	46.9040	6.3546	17849
+Hendaye	Nouvelle-Aquitaine	town	43.3642	-1.7617	17796
+Lunéville	Great East	town	48.5916	6.4920	17755
+Floirac	Nouvelle-Aquitaine	town	44.8327	-0.5208	17749
+Cesson-Sévigné	Brittany	town	48.1198	-1.6039	17716
+Segré-en-Anjou Bleu	Pays de la Loire	town	47.6811	-0.8716	17699
+Avion	Hauts-de-France	town	50.4126	2.8344	17672
+Brignoles	Provence-Alpes-Côte d'Azur	town	43.4056	6.0619	17664
+Saint-Maximin-la-Sainte-Baume	Provence-Alpes-Côte d'Azur	town	43.4522	5.8623	17631
+Limay	Ile-de-France	town	48.9921	1.7354	17626
+Boissy-Saint-Léger	Ile-de-France	town	48.7479	2.5125	17570
+Le Pontet	Provence-Alpes-Côte d'Azur	town	43.9622	4.8603	17551
+Lattes	Occitania	town	43.5654	3.9017	17544
+Chamalières	Auvergne-Rhône-Alpes	town	45.7760	3.0681	17454
+Yutz	Great East	town	49.3615	6.1919	17401
+Bry-sur-Marne	Ile-de-France	town	48.8353	2.5193	17400
+Balma	Occitania	town	43.6097	1.4980	17385
+Osny	Ile-de-France	town	49.0660	2.0615	17277
+Sanary-sur-Mer	Provence-Alpes-Côte d'Azur	town	43.1177	5.8009	17268
+Marmande	Nouvelle-Aquitaine	town	44.5008	0.1643	17239
+Les Clayes-sous-Bois	Ile-de-France	town	48.8214	1.9872	17237
+L'Isle-d'Abeau	Auvergne-Rhône-Alpes	town	45.6230	5.2298	17206
+Digne-les-Bains	Provence-Alpes-Côte d'Azur	town	44.0918	6.2346	17192
+Jouy-le-Moutier	Ile-de-France	town	49.0116	2.0319	17175
+Cluses	Auvergne-Rhône-Alpes	town	46.0603	6.5804	17164
+Firminy	Auvergne-Rhône-Alpes	town	45.3870	4.2859	17137
+Vire Normandie	Normandy	town	48.8385	-0.8893	17135
+Sallanches	Auvergne-Rhône-Alpes	town	45.9361	6.6303	17133
+Lons-le-Saunier	Bourgogne – Franche-Comté	town	46.6727	5.5590	17043
+Saint-Cyr-sur-Loire	Centre-Val de Loire	town	47.4052	0.6658	17004
+Saint-Égrève	Auvergne-Rhône-Alpes	town	45.2325	5.6818	16995
+Viroflay	Ile-de-France	town	48.7996	2.1731	16960
+La Baule-Escoublac	Pays de la Loire	town	47.2844	-2.3952	16912
+Annonay	Auvergne-Rhône-Alpes	town	45.2400	4.6675	16873
+Le Pré-Saint-Gervais	Ile-de-France	town	48.8830	2.4040	16865
+Lamballe	Brittany	town	48.4688	-2.5174	16845
+Montceau-les-Mines	Bourgogne – Franche-Comté	town	46.6740	4.3632	16831
+Guérande	Pays de la Loire	town	47.3278	-2.4294	16804
+Ambarès-et-Lagrave	Nouvelle-Aquitaine	town	44.9259	-0.4882	16798
+Cestas	Nouvelle-Aquitaine	town	44.7412	-0.6841	16789
+Villeneuve-Loubet	Provence-Alpes-Côte d'Azur	town	43.6580	7.1218	16779
+Château-Gontier-sur-Mayenne	Pays de la Loire	town	47.8263	-0.7067	16710
+Verdun	Great East	town	49.1589	5.3867	16689
+Saran	Centre-Val de Loire	town	47.9515	1.8750	16679
+Châteaurenard	Provence-Alpes-Côte d'Azur	town	43.8820	4.8557	16669
+Sedan	Great East	town	49.7034	4.9433	16608
+Mauguio	Occitania	town	43.6155	4.0098	16596
+Saint-Jean-de-la-Ruelle	Centre-Val de Loire	town	47.9098	1.8717	16594
+Marly-le-Roi	Ile-de-France	town	48.8682	2.0966	16531
+Les Herbiers	Pays de la Loire	town	46.8714	-1.0151	16453
+Sainte-Luce-sur-Loire	Pays de la Loire	town	47.2494	-1.4865	16400
+Pamiers	Occitania	town	43.1147	1.6082	16394
+Valserhône	Auvergne-Rhône-Alpes	town	46.1098	5.8213	16295
+Landerneau	Brittany	town	48.4515	-4.2558	16206
+Port-de-Bouc	Provence-Alpes-Côte d'Azur	town	43.4031	4.9807	16136
+Domont	Ile-de-France	town	49.0286	2.3278	16078
+Montbrison	Auvergne-Rhône-Alpes	town	45.6073	4.0627	16064
+Vauréal	Ile-de-France	town	49.0301	2.0206	16034
+Orsay	Ile-de-France	town	48.6992	2.1875	16007
+Blanquefort	Nouvelle-Aquitaine	town	44.9089	-0.6300	16004
+Rumilly	Auvergne-Rhône-Alpes	town	45.8672	5.9426	15998
+Saint-Amand-les-Eaux	Hauts-de-France	town	50.4492	3.4281	15980
+Saint-Leu-la-Forêt	Ile-de-France	town	49.0212	2.2481	15979
+Hayange	Great East	town	49.3304	6.0637	15968
+Elbeuf	Normandy	town	49.2871	1.0109	15951
+Fontainebleau	Ile-de-France	town	48.4049	2.7016	15945
+Verneuil-sur-Seine	Ile-de-France	town	48.9792	1.9756	15914
+Saint-Pierre-des-Corps	Centre-Val de Loire	town	47.3898	0.7190	15909
+Toul	Great East	town	48.6763	5.8942	15849
+Saint-Julien-en-Genevois	Auvergne-Rhône-Alpes	town	46.1445	6.0812	15840
+Le Pecq	Ile-de-France	town	48.8972	2.1066	15832
+Vendôme	Centre-Val de Loire	town	47.7934	1.0662	15747
+Hennebont	Brittany	town	47.8058	-3.2751	15746
+Mennecy	Ile-de-France	town	48.5667	2.4347	15711
+Beaucaire	Occitania	town	43.8085	4.6393	15680
+Gaillac	Occitania	town	43.9017	1.8968	15663
+Le Vésinet	Ile-de-France	town	48.8943	2.1347	15646
+Sin-le-Noble	Hauts-de-France	town	50.3644	3.1117	15603
+Lucé	Centre-Val de Loire	town	48.4365	1.4629	15602
+Wattignies	Hauts-de-France	town	50.5879	3.0512	15531
+Montivilliers	Normandy	town	49.5458	0.1921	15478
+Fos-sur-Mer	Provence-Alpes-Côte d'Azur	town	43.4381	4.9456	15469
+Noisiel	Ile-de-France	town	48.8457	2.6200	15461
+Guipavas	Brittany	town	48.4346	-4.4010	15460
+Bois-d'Arcy	Ile-de-France	town	48.7999	2.0236	15435
+Tarascon	Provence-Alpes-Côte d'Azur	town	43.8054	4.6585	15423
+Saint-Just-Saint-Rambert	Auvergne-Rhône-Alpes	town	45.4995	4.2424	15419
+Trélazé	Pays de la Loire	town	47.4461	-0.4652	15358
+Wittenheim	Great East	town	47.8081	7.3374	15262
+Senlis	Hauts-de-France	town	49.2065	2.5847	15255
+Coulommiers	Ile-de-France	town	48.8121	3.0844	15250
+Bouc-Bel-Air	Provence-Alpes-Côte d'Azur	town	43.4512	5.4128	15248
+Rive-de-Gier	Auvergne-Rhône-Alpes	town	45.5288	4.6187	15214
+Saint-Brice-sous-Forêt	Ile-de-France	town	48.9974	2.3569	15209
+Château-Thierry	Hauts-de-France	town	49.0457	3.4027	15204
+Francheville	Auvergne-Rhône-Alpes	town	45.7357	4.7647	15204
+Longwy	Great East	town	49.5145	5.7679	15191
+Vesoul	Bourgogne – Franche-Comté	town	47.6197	6.1545	15130
+Montargis	Centre-Val de Loire	town	47.9979	2.7310	15061
+Saint-Avold	Great East	town	49.1043	6.7072	15045
+Carrières-sur-Seine	Ile-de-France	town	48.9134	2.1779	15038
+Issoire	Auvergne-Rhône-Alpes	town	45.5433	3.2502	15014
+Saint-Avertin	Centre-Val de Loire	town	47.3577	0.7399	15000
+Ramonville-Saint-Agne	Occitania	town	43.5460	1.4749	14949
+Avrillé	Pays de la Loire	town	47.5046	-0.5957	14938
+La Flèche	Pays de la Loire	town	47.6968	-0.0746	14937
+Castanet-Tolosan	Occitania	town	43.5172	1.4981	14903
+Morlaix	Brittany	town	48.5825	-3.8332	14903
+Le Raincy	Ile-de-France	town	48.8987	2.5156	14877
+Bailleul	Hauts-de-France	town	50.7397	2.7349	14869
+Ambérieu-en-Bugey	Auvergne-Rhône-Alpes	town	45.9584	5.3595	14854
+Le Bourget	Ile-de-France	town	48.9351	2.4258	14832
+Illzach	Great East	town	47.7816	7.3472	14829
+Fameck	Great East	town	49.3043	6.1041	14798
+Montmagny	Ile-de-France	town	48.9729	2.3436	14775
+Pontivy	Brittany	town	48.0648	-2.9676	14774
+Romilly-sur-Seine	Great East	town	48.5197	3.7264	14766
+Villers-lès-Nancy	Great East	town	48.6731	6.1536	14761
+Haubourdin	Hauts-de-France	town	50.6093	2.9864	14757
+Plérin	Brittany	town	48.5349	-2.7696	14704
+Dinan	Brittany	town	48.4540	-2.0477	14675
+Laxou	Great East	town	48.6849	6.1522	14671
+Bar-le-Duc	Great East	town	48.7713	5.1624	14668
+Saint-Omer	Hauts-de-France	town	50.7516	2.2534	14661
+Lognes	Ile-de-France	town	48.8384	2.6327	14650
+Saint-Maurice	Ile-de-France	town	48.8176	2.4421	14603
+Saint-Jean-de-Luz	Nouvelle-Aquitaine	town	43.3872	-1.6637	14601
+Verrières-le-Buisson	Ile-de-France	town	48.7468	2.2654	14597
+Arnouville	Ile-de-France	town	48.9892	2.4203	14585
+Saint-Genis-Pouilly	Auvergne-Rhône-Alpes	town	46.2432	6.0208	14558
+Saint-Brevin-les-Pins	Pays de la Loire	town	47.2473	-2.1677	14541
+Saint-Fargeau-Ponthierry	Ile-de-France	town	48.5361	2.5273	14516
+Montesson	Ile-de-France	town	48.9076	2.1491	14511
+Flers	Normandy	town	48.7484	-0.5697	14482
+Valenton	Ile-de-France	town	48.7443	2.4700	14482
+Roquebrune-sur-Argens	Provence-Alpes-Côte d'Azur	town	43.4434	6.6364	14448
+Chenôve	Bourgogne – Franche-Comté	town	47.2932	5.0031	14445
+Sainte-Maxime	Provence-Alpes-Côte d'Azur	town	43.3087	6.6377	14433
+Pont-à-Mousson	Great East	town	48.9026	6.0548	14338
+Méru	Hauts-de-France	town	49.2362	2.1355	14320
+Saint-Paul-lès-Dax	Nouvelle-Aquitaine	town	43.7253	-1.0515	14317
+Woippy	Great East	town	49.1516	6.1519	14302
+Saint-Gilles	Occitania	town	43.6770	4.4318	14264
+Bois-Guillaume	Normandy	town	49.4705	1.1199	14262
+Auray	Brittany	town	47.6664	-2.9834	14222
+Crépy-en-Valois	Hauts-de-France	town	49.2358	2.8901	14217
+Hautmont	Hauts-de-France	town	50.2514	3.9201	14182
+Castelsarrasin	Occitania	town	44.0395	1.1073	14178
+Douarnenez	Brittany	town	48.0944	-4.3311	14163
+Caudry	Hauts-de-France	town	50.1244	3.4104	14070
+Ollioules	Provence-Alpes-Côte d'Azur	town	43.1397	5.8484	14011
+Thouars	Nouvelle-Aquitaine	town	46.9790	-0.2154	14000
+Persan	Ile-de-France	town	49.1512	2.2766	13996
+Tulle	Nouvelle-Aquitaine	town	45.2678	1.7707	13992
+Canteleu	Normandy	town	49.4508	1.0352	13966
+Audincourt	Bourgogne – Franche-Comté	town	47.4820	6.8414	13944
+Montévrain	Ile-de-France	town	48.8741	2.7483	13934
+Lons	Nouvelle-Aquitaine	town	43.3154	-0.4098	13915
+Berre-l'Étang	Provence-Alpes-Côte d'Azur	town	43.4757	5.1676	13912
+Billère	Nouvelle-Aquitaine	town	43.3030	-0.3906	13866
+Lieusaint	Ile-de-France	town	48.6317	2.5515	13808
+Pierrelatte	Auvergne-Rhône-Alpes	town	44.3778	4.6977	13799
+Rixheim	Great East	town	47.7442	7.3969	13795
+Lys-lez-Lannoy	Hauts-de-France	town	50.6713	3.2162	13793
+Roncq	Hauts-de-France	town	50.7531	3.1209	13784
+Saint-Orens-de-Gameville	Occitania	town	43.5520	1.5340	13766
+Moissac	Occitania	town	44.1051	1.0847	13748
+Saint-Martin-de-Crau	Provence-Alpes-Côte d'Azur	town	43.6385	4.8112	13729
+Mions	Auvergne-Rhône-Alpes	town	45.6639	4.9571	13707
+Montataire	Hauts-de-France	town	49.2561	2.4343	13701
+Avon	Ile-de-France	town	48.4049	2.7207	13660
+Saint-Jacques-de-la-Lande	Brittany	town	48.0806	-1.7135	13656
+Bollène	Provence-Alpes-Côte d'Azur	town	44.2804	4.7484	13605
+Belleville-en-Beaujolais	Auvergne-Rhône-Alpes	town	46.1090	4.7485	13542
+Vaires-sur-Marne	Ile-de-France	town	48.8734	2.6397	13518
+Lourdes	Occitania	town	43.0941	-0.0465	13509
+Genas	Auvergne-Rhône-Alpes	town	45.7331	4.9966	13483
+Plouzané	Brittany	town	48.3817	-4.6212	13473
+Fontenay-le-Comte	Pays de la Loire	town	46.4661	-0.8064	13471
+Fontenay-le-Fleury	Ile-de-France	town	48.8107	2.0462	13455
+Plougastel-Daoulas	Brittany	town	48.3742	-4.3697	13445
+Tergnier	Hauts-de-France	town	49.6558	3.2919	13431
+Anzin	Hauts-de-France	town	50.3704	3.5021	13422
+Gien	Centre-Val de Loire	town	47.6919	2.6314	13387
+Ostwald	Great East	town	48.5425	7.7102	13310
+Berck	Hauts-de-France	town	50.4053	1.5712	13298
+Argentan	Normandy	town	48.7429	-0.0223	13291
+Carros	Provence-Alpes-Côte d'Azur	town	43.7846	7.1878	13277
+Outreau	Hauts-de-France	town	50.7037	1.5846	13270
+Kingersheim	Great East	town	47.7923	7.3387	13265
+Andrésy	Ile-de-France	town	48.9821	2.0611	13230
+Morangis	Ile-de-France	town	48.7023	2.3368	13211
+Nemours	Ile-de-France	town	48.2680	2.6953	13189
+Mouvaux	Hauts-de-France	town	50.7029	3.1369	13173
+Graulhet	Occitania	town	43.7624	1.9887	13166
+Autun	Bourgogne – Franche-Comté	town	46.9510	4.2989	13145
+Monteux	Provence-Alpes-Côte d'Azur	town	44.0349	4.9969	13129
+Gex	Auvergne-Rhône-Alpes	town	46.3338	6.0577	13078
+Freyming-Merlebach	Great East	town	49.1469	6.8185	13027
+Noyon	Hauts-de-France	town	49.5806	3.0000	12987
+Saint-André-lez-Lille	Hauts-de-France	town	50.6608	3.0447	12942
+Amboise	Centre-Val de Loire	town	47.4110	0.9837	12938
+Tarnos	Nouvelle-Aquitaine	town	43.5406	-1.4612	12920
+Châteaudun	Centre-Val de Loire	town	48.0702	1.3285	12909
+Cusset	Auvergne-Rhône-Alpes	town	46.1324	3.4603	12909
+Mayenne	Pays de la Loire	town	48.3044	-0.6180	12900
+Bonneville	Auvergne-Rhône-Alpes	town	46.0776	6.4086	12895
+Guéret	Nouvelle-Aquitaine	town	46.1689	1.8716	12840
+Auriol	Provence-Alpes-Côte d'Azur	town	43.3688	5.6299	12839
+Seclin	Hauts-de-France	town	50.5452	3.0253	12834
+Pornichet	Pays de la Loire	town	47.2613	-2.3364	12800
+Juvignac	Occitania	town	43.6141	3.8102	12783
+Bayeux	Normandy	town	49.2765	-0.7025	12775
+Saint-André-les-Vergers	Great East	town	48.2787	4.0518	12775
+Valbonne	Provence-Alpes-Côte d'Azur	town	43.6411	7.0086	12754
+Chalette-sur-Loing	Centre-Val de Loire	town	48.0145	2.7320	12728
+Les Ponts-de-Cé	Pays de la Loire	town	47.4287	-0.5271	12725
+Betton	Brittany	town	48.1817	-1.6415	12695
+Saint-Hilaire-de-Riez	Pays de la Loire	town	46.7199	-1.9461	12682
+Beausoleil	Provence-Alpes-Côte d'Azur	town	43.7438	7.4259	12674
+Comines	Hauts-de-France	town	50.7653	3.0066	12671
+Mèze	Occitania	town	43.4246	3.5988	12664
+Villetaneuse	Ile-de-France	town	48.9612	2.3440	12663
+Val-de-Reuil	Normandy	town	49.2717	1.2129	12647
+Villeneuve-lès-Avignon	Occitania	town	43.9637	4.7969	12617
+Canet-en-Roussillon	Occitania	town	42.7044	3.0105	12598
+Yzeure	Auvergne-Rhône-Alpes	town	46.5676	3.3540	12598
+Granville	Normandy	town	48.8376	-1.5959	12581
+Moret-Loing-et-Orvanne	Ile-de-France	town	48.3730	2.8159	12581
+Vidauban	Provence-Alpes-Côte d'Azur	town	43.4273	6.4314	12573
+Saint-Jean-de-Védas	Occitania	town	43.5752	3.8264	12570
+Fonsorbes	Occitania	town	43.5356	1.2312	12546
+Creutzwald	Great East	town	49.2053	6.6963	12514
+Andernos-les-Bains	Nouvelle-Aquitaine	town	44.7477	-1.0925	12472
+Pont-du-Château	Auvergne-Rhône-Alpes	town	45.7971	3.2493	12459
+Vernouillet	Centre-Val de Loire	town	48.7166	1.3651	12455
+Castelnaudary	Occitania	town	43.3192	1.9533	12448
+Bischwiller	Great East	town	48.7682	7.8597	12435
+Brignais	Auvergne-Rhône-Alpes	town	45.6740	4.7541	12388
+Triel-sur-Seine	Ile-de-France	town	48.9809	2.0031	12388
+Roquebrune-Cap-Martin	Provence-Alpes-Côte d'Azur	town	43.7651	7.4599	12371
+Oissel-sur-Seine	Normandy	town	49.3424	1.0957	12367
+Aubenas	Auvergne-Rhône-Alpes	town	44.6205	4.3902	12360
+Sarrebourg	Great East	town	48.7342	7.0557	12359
+L'Union	Occitania	town	43.6577	1.4835	12358
+Aubergenville	Ile-de-France	town	48.9591	1.8554	12317
+Harnes	Hauts-de-France	town	50.4474	2.9068	12317
+Mende	Occitania	town	44.5180	3.4991	12316
+Quimperlé	Brittany	town	47.8693	-3.5506	12313
+La Chapelle-Saint-Luc	Great East	town	48.3123	4.0492	12299
+La Motte-Servolex	Auvergne-Rhône-Alpes	town	45.5984	5.8768	12299
+Pont-Sainte-Maxence	Hauts-de-France	town	49.3012	2.6046	12291
+Claye-Souilly	Ile-de-France	town	48.9461	2.6884	12282
+Châteaubriant	Pays de la Loire	town	47.7194	-1.3757	12260
+Bully-les-Mines	Hauts-de-France	town	50.4464	2.7199	12221
+Obernai	Great East	town	48.4623	7.4817	12216
+Rognac	Provence-Alpes-Côte d'Azur	town	43.4872	5.2343	12175
+Riedisheim	Great East	town	47.7492	7.3683	12163
+Barentin	Normandy	town	49.5460	0.9523	12154
+Saint-Cyr-sur-Mer	Provence-Alpes-Côte d'Azur	town	43.1810	5.7115	12103
+Sablé-sur-Sarthe	Pays de la Loire	town	47.8401	-0.3352	12096
+Louvres	Ile-de-France	town	49.0449	2.5097	12083
+La Queue-en-Brie	Ile-de-France	town	48.7903	2.5749	12081
+Le Chambon-Feugerolles	Auvergne-Rhône-Alpes	town	45.3966	4.3248	12066
+Raismes	Hauts-de-France	town	50.3916	3.4824	12055
+Marly	Hauts-de-France	town	50.3501	3.5436	12024
+Ifs	Normandy	town	49.1381	-0.3496	11981
+Provins	Ile-de-France	town	48.5603	3.2988	11958
+Guidel	Brittany	town	47.7894	-3.4915	11947
+Saint-Avé	Brittany	town	47.6904	-2.7359	11927
+Gisors	Normandy	town	49.2789	1.7778	11919
+Pacé	Brittany	town	48.1466	-1.7729	11918
+Talant	Bourgogne – Franche-Comté	town	47.3360	5.0048	11894
+Onet-le-Château	Occitania	town	44.3654	2.5924	11873
+Florange	Great East	town	49.3278	6.1228	11869
+Épinay-sous-Sénart	Ile-de-France	town	48.6953	2.5159	11869
+L'Isle-Adam	Ile-de-France	town	49.1125	2.2186	11846
+Maizières-lès-Metz	Great East	town	49.2103	6.1600	11792
+Le Relecq-Kerhuon	Brittany	town	48.4076	-4.3966	11791
+Somain	Hauts-de-France	town	50.3589	3.2811	11790
+Vauvert	Occitania	town	43.6924	4.2755	11774
+Cogolin	Provence-Alpes-Côte d'Azur	town	43.2500	6.5366	11762
+Seyssinet-Pariset	Auvergne-Rhône-Alpes	town	45.1791	5.6900	11753
+Cernay	Great East	town	47.8087	7.1788	11745
+Septèmes-les-Vallons	Provence-Alpes-Côte d'Azur	town	43.3990	5.3664	11734
+Villefranche-de-Rouergue	Occitania	town	44.3518	2.0375	11720
+Saint-Pierre-du-Perray	Ile-de-France	town	48.6138	2.5054	11680
+Sassenage	Auvergne-Rhône-Alpes	town	45.2066	5.6630	11660
+Villecresnes	Ile-de-France	town	48.7209	2.5327	11642
+Bolbec	Normandy	town	49.5739	0.4742	11635
+Thiers	Auvergne-Rhône-Alpes	town	45.8555	3.5487	11633
+Saint-Gaudens	Occitania	town	43.1078	0.7247	11613
+Ancenis-Saint-Géréon	Pays de la Loire	town	47.3682	-1.1844	11600
+Chambray-lès-Tours	Centre-Val de Loire	town	47.3391	0.7144	11589
+Le Haillan	Nouvelle-Aquitaine	town	44.8721	-0.6762	11572
+Saint-Estève	Occitania	town	42.7100	2.8457	11550
+Nœux-les-Mines	Hauts-de-France	town	50.4809	2.6621	11520
+Chauny	Hauts-de-France	town	49.6149	3.2190	11496
+Pontchâteau	Pays de la Loire	town	47.4373	-2.0880	11474
+Hoenheim	Great East	town	48.6213	7.7555	11469	Hœnheim
+Vedène	Provence-Alpes-Côte d'Azur	town	43.9787	4.9036	11457
+Fourmies	Hauts-de-France	town	50.0172	4.0458	11456
+Vitry-le-François	Great East	town	48.7262	4.5851	11454
+La Londe-les-Maures	Provence-Alpes-Côte d'Azur	town	43.1381	6.2355	11442
+Enghien-les-Bains	Ile-de-France	town	48.9700	2.3068	11440
+Méricourt	Hauts-de-France	town	50.4016	2.8664	11431
+Saint-Cyprien	Occitania	town	42.6176	3.0044	11398
+Plan-de-Cuques	Provence-Alpes-Côte d'Azur	town	43.3460	5.4618	11396
+Saverne	Great East	town	48.7420	7.3626	11390
+Saint-Junien	Nouvelle-Aquitaine	town	45.8872	0.9011	11387
+Yvetot	Normandy	town	49.6179	0.7539	11385
+Ploufragan	Brittany	town	48.4893	-2.7933	11369
+Dugny	Ile-de-France	town	48.9538	2.4147	11328
+Bellegarde-sur-Valserine	Auvergne-Rhône-Alpes	town	46.1076	5.8261	11326
+Bruay-sur-l'Escaut	Hauts-de-France	town	50.3973	3.5379	11309
+Arpajon	Ile-de-France	town	48.5903	2.2477	11281
+Dourdan	Ile-de-France	town	48.5288	2.0154	11279
+Dammartin-en-Goële	Ile-de-France	town	49.0548	2.6836	11272
+La Roche-sur-Foron	Auvergne-Rhône-Alpes	town	46.0672	6.3122	11263
+Arcachon	Nouvelle-Aquitaine	town	44.6616	-1.1700	11259
+Saint-Jean	Occitania	town	43.6648	1.5041	11243
+Porto-Vecchio	Corsica	town	41.5911	9.2794	11229
+Gravelines	Hauts-de-France	town	50.9871	2.1273	11223
+Marquette-lez-Lille	Hauts-de-France	town	50.6761	3.0647	11213
+Guilherand-Granges	Auvergne-Rhône-Alpes	town	44.9328	4.8671	11203
+Tournon-sur-Rhône	Auvergne-Rhône-Alpes	town	45.0675	4.8329	11191
+Vaux-le-Pénil	Ile-de-France	town	48.5255	2.6832	11174
+Villepreux	Ile-de-France	town	48.8323	2.0070	11150
+Cesson	Ile-de-France	town	48.5624	2.6021	11140
+Guebwiller	Great East	town	47.9095	7.2113	11137
+Saint-Saulve	Hauts-de-France	town	50.3710	3.5547	11117
+Ancenis	Pays de la Loire	town	47.3648	-1.1816	11099
+Passy	Auvergne-Rhône-Alpes	town	45.9233	6.6845	11068
+Stiring-Wendel	Great East	town	49.2011	6.9277	11067
+Panazol	Nouvelle-Aquitaine	town	45.8370	1.3059	11064
+Mainvilliers	Centre-Val de Loire	town	48.4488	1.4583	11057
+Montlouis-sur-Loire	Centre-Val de Loire	town	47.3881	0.8269	11048
+Riorges	Auvergne-Rhône-Alpes	town	46.0437	4.0337	11045
+Maromme	Normandy	town	49.4767	1.0308	11024
+Allonnes	Pays de la Loire	town	47.9693	0.1579	11013
+Thouaré-sur-Loire	Pays de la Loire	town	47.2669	-1.4411	11004
+Saint-Martin-Boulogne	Hauts-de-France	town	50.7259	1.6339	10999
+Issoudun	Centre-Val de Loire	town	46.9478	1.9883	10992
+Lézignan-Corbières	Occitania	town	43.2009	2.7575	10952
+Chevigny-Saint-Sauveur	Bourgogne – Franche-Comté	town	47.2977	5.1382	10944
+Étaples	Hauts-de-France	town	50.5140	1.6386	10930
+Ferney-Voltaire	Auvergne-Rhône-Alpes	town	46.2567	6.1096	10920
+Erstein	Great East	town	48.4227	7.6633	10887
+Castelginest	Occitania	town	43.6929	1.4282	10876
+Bondoufle	Ile-de-France	town	48.6137	2.3805	10862
+Lavaur	Occitania	town	43.6989	1.8152	10830
+Amnéville	Great East	town	49.2604	6.1421	10828
+Le Pont-de-Claix	Auvergne-Rhône-Alpes	town	45.1237	5.6978	10805
+Argelès-sur-Mer	Occitania	town	42.5477	3.0254	10792
+Valentigney	Bourgogne – Franche-Comté	town	47.4623	6.8309	10765
+Épinay-sur-Orge	Ile-de-France	town	48.6726	2.3244	10760
+Déville-lès-Rouen	Normandy	town	49.4695	1.0496	10745
+Fondettes	Centre-Val de Loire	town	47.4037	0.5961	10741
+Chanteloup-les-Vignes	Ile-de-France	town	48.9784	2.0302	10735
+Pia	Occitania	town	42.7453	2.9192	10733
+Le Pradet	Provence-Alpes-Côte d'Azur	town	43.1038	6.0224	10728
+Le Taillan-Médoc	Nouvelle-Aquitaine	town	44.9044	-0.6693	10727
+Voisins-le-Bretonneux	Ile-de-France	town	48.7587	2.0510	10721
+Léognan	Nouvelle-Aquitaine	town	44.7294	-0.5997	10708
+Ville-d'Avray	Ile-de-France	town	48.8279	2.1894	10694
+Orthez	Nouvelle-Aquitaine	town	43.4875	-0.7738	10684
+Trets	Provence-Alpes-Côte d'Azur	town	43.4469	5.6851	10678
+Chantilly	Hauts-de-France	town	49.1932	2.4637	10652
+Beaumont	Auvergne-Rhône-Alpes	town	45.7538	3.0871	10650
+Pernes-les-Fontaines	Provence-Alpes-Côte d'Azur	town	43.9985	5.0593	10636
+Oloron-Sainte-Marie	Nouvelle-Aquitaine	town	43.1922	-0.6116	10616
+Pont-Saint-Esprit	Occitania	town	44.2539	4.6457	10600
+Longuenesse	Hauts-de-France	town	50.7380	2.2448	10568
+Briançon	Provence-Alpes-Côte d'Azur	town	44.8984	6.6436	10561
+Pélissanne	Provence-Alpes-Côte d'Azur	town	43.6307	5.1497	10554
+Ormesson-sur-Marne	Ile-de-France	town	48.7856	2.5484	10540
+Saint-Gély-du-Fesc	Occitania	town	43.6914	3.8040	10537
+Apt	Provence-Alpes-Côte d'Azur	town	43.8758	5.3971	10536
+Mouans-Sartoux	Provence-Alpes-Côte d'Azur	town	43.6204	6.9704	10531
+Châteaugiron	Brittany	town	48.0487	-1.5028	10518
+Sainte-Savine	Great East	town	48.2939	4.0562	10515
+Héricourt	Bourgogne – Franche-Comté	town	47.5752	6.7625	10478
+Clermont	Hauts-de-France	town	49.3781	2.4142	10475
+Villers-Cotterêts	Hauts-de-France	town	49.2549	3.0909	10454
+Vieux-Condé	Hauts-de-France	town	50.4724	3.5676	10446
+Tarare	Auvergne-Rhône-Alpes	town	45.8942	4.4371	10428
+Portes-lès-Valence	Auvergne-Rhône-Alpes	town	44.8753	4.8775	10422
+Villeneuve-lès-Maguelone	Occitania	town	43.5328	3.8627	10405
+Blain	Pays de la Loire	town	47.4755	-1.7644	10376
+Villeneuve-Tolosane	Occitania	town	43.5236	1.3410	10369
+Jeumont	Hauts-de-France	town	50.2971	4.0997	10342
+Cabestany	Occitania	town	42.6800	2.9403	10338
+Wittelsheim	Great East	town	47.8091	7.2402	10334
+La Riche	Centre-Val de Loire	town	47.3881	0.6573	10325
+Villebon-sur-Yvette	Ile-de-France	town	48.7000	2.2276	10322
+Limoux	Occitania	town	43.0538	2.2177	10302
+La Trinité	Provence-Alpes-Côte d'Azur	town	43.7431	7.3134	10276
+Gerzat	Auvergne-Rhône-Alpes	town	45.8250	3.1435	10258
+Avranches	Normandy	town	48.6862	-1.3579	10240
+Brumath	Great East	town	48.7309	7.7081	10238
+Pfastatt	Great East	town	47.7697	7.3025	10237
+Chantepie	Brittany	town	48.0882	-1.6171	10232
+Miribel	Auvergne-Rhône-Alpes	town	45.8235	4.9529	10225
+Carentan-les-Marais	Normandy	town	49.3032	-1.2463	10220
+Dinard	Brittany	town	48.6320	-2.0580	10219
+La Chapelle-Saint-Mesmin	Centre-Val de Loire	town	47.8870	1.8398	10218
+Igny	Ile-de-France	town	48.7424	2.2258	10213
+Aubière	Auvergne-Rhône-Alpes	town	45.7513	3.1144	10211
+Oignies	Hauts-de-France	town	50.4643	2.9939	10210
+Douchy-les-Mines	Hauts-de-France	town	50.2989	3.3909	10207
+Courrières	Hauts-de-France	town	50.4558	2.9448	10199
+Gaillard	Auvergne-Rhône-Alpes	town	46.1838	6.2112	10175
+Neuville-en-Ferrain	Hauts-de-France	town	50.7503	3.1526	10160
+Parempuyre	Nouvelle-Aquitaine	town	44.9485	-0.6053	10142
+Divonne-les-Bains	Auvergne-Rhône-Alpes	town	46.3570	6.1430	10137
+Auterive	Occitania	town	43.3524	1.4775	10126
+Fuveau	Provence-Alpes-Côte d'Azur	town	43.4539	5.5608	10115
+Buxerolles	Nouvelle-Aquitaine	town	46.5984	0.3527	10105
+Fouesnant	Brittany	town	47.8945	-4.0115	10098
+Mondeville	Normandy	town	49.1771	-0.3201	10075
+Villerupt	Great East	town	49.4685	5.9327	10069
+Mazamet	Occitania	town	43.4902	2.3764	10064
+Auchel	Hauts-de-France	town	50.5037	2.4682	10062
+Parthenay	Nouvelle-Aquitaine	town	46.6481	-0.2473	10058
+Vernouillet	Ile-de-France	town	48.9725	1.9831	10025
+Saint-Laurent-de-la-Salanque	Occitania	town	42.7732	2.9892	10010
+Pierrelaye	Ile-de-France	town	49.0232	2.1557	9998
+Soyaux	Nouvelle-Aquitaine	town	45.6416	0.1926	9995
+Lillers	Hauts-de-France	town	50.5606	2.4760	9988
+Chambly	Hauts-de-France	town	49.1663	2.2445	9980
+Eybens	Auvergne-Rhône-Alpes	town	45.1524	5.7481	9974
+Marly	Great East	town	49.0600	6.1546	9971
+Fosses	Ile-de-France	town	49.0987	2.5162	9929
+Carmaux	Occitania	town	44.0496	2.1583	9898
+Ploërmel	Brittany	town	47.9324	-2.3981	9879
+Vétraz-Monthoux	Auvergne-Rhône-Alpes	town	46.1741	6.2582	9874
+Montigny-en-Gohelle	Hauts-de-France	town	50.4269	2.9299	9870
+Pont-Audemer	Normandy	town	49.3562	0.5153	9848
+Saint-Grégoire	Brittany	town	48.1524	-1.6854	9837
+Couzeix	Nouvelle-Aquitaine	town	45.8779	1.2381	9828
+Albert	Hauts-de-France	town	50.0018	2.6509	9781
+Figeac	Occitania	town	44.6092	2.0324	9770
+Loudéac	Brittany	town	48.1762	-2.7536	9762
+La Ferté-sous-Jouarre	Ile-de-France	town	48.9502	3.1297	9714
+Bondues	Hauts-de-France	town	50.7035	3.0922	9713
+Serris	Ile-de-France	town	48.8567	2.7856	9706
+Rombas	Great East	town	49.2515	6.0938	9697
+Revel	Occitania	town	43.4582	2.0056	9665
+Arques	Hauts-de-France	town	50.7343	2.2963	9655
+Sallaumines	Hauts-de-France	town	50.4205	2.8591	9650
+Bernay	Normandy	town	49.0902	0.5989	9622
+Saint-Rémy-de-Provence	Provence-Alpes-Côte d'Azur	town	43.7886	4.8317	9619
+Aire-sur-la-Lys	Hauts-de-France	town	50.6384	2.3956	9585
+Bourg-de-Péage	Auvergne-Rhône-Alpes	town	45.0354	5.0520	9578
+Saint-Sulpice-la-Pointe	Occitania	town	43.7753	1.6836	9576
+Luçon	Pays de la Loire	town	46.4556	-1.1646	9483
+Foix	Occitania	town	42.9639	1.6054	9472
+Saint-Barthélemy-d'Anjou	Pays de la Loire	town	47.4683	-0.4933	9460
+Saint-Amand-Montrond	Centre-Val de Loire	town	46.7227	2.5047	9459
+Cosne-Cours-sur-Loire	Bourgogne – Franche-Comté	town	47.4113	2.9260	9437
+Elne	Occitania	town	42.6017	2.9700	9428
+Saint-Philbert-de-Grand-Lieu	Pays de la Loire	town	47.0359	-1.6405	9400
+Condé-sur-l'Escaut	Hauts-de-France	town	50.4483	3.5929	9396
+Magny-les-Hameaux	Ile-de-France	town	48.7439	2.0616	9385
+Jarville-la-Malgrange	Great East	town	48.6735	6.2023	9374
+Molsheim	Great East	town	48.5419	7.4925	9359
+Valréas	Provence-Alpes-Côte d'Azur	town	44.3851	4.9906	9346
+Nogent-le-Rotrou	Centre-Val de Loire	town	48.3218	0.8211	9341
+Tonneins	Nouvelle-Aquitaine	town	44.3911	0.3077	9337
+Ouistreham	Normandy	town	49.2761	-0.2585	9331
+Hagondange	Great East	town	49.2540	6.1678	9321
+Redon	Brittany	town	47.6511	-2.0842	9312
+Clermont-l'Hérault	Occitania	town	43.6271	3.4303	9269
+Belley	Auvergne-Rhône-Alpes	town	45.7608	5.6861	9239
+Paray-le-Monial	Bourgogne – Franche-Comté	town	46.4506	4.1178	9239
+Joigny	Bourgogne – Franche-Comté	town	47.9812	3.3996	9218
+Évian-les-Bains	Auvergne-Rhône-Alpes	town	46.4010	6.5898	9214
+Ussel	Nouvelle-Aquitaine	town	45.5457	2.3119	9159
+Rivesaltes	Occitania	town	42.7684	2.8709	9099
+Pithiviers	Centre-Val de Loire	town	48.1738	2.2545	9094
+La Ravoire	Auvergne-Rhône-Alpes	town	45.5586	5.9643	9042
+Morières-lès-Avignon	Provence-Alpes-Côte d'Azur	town	43.9425	4.9048	8922
+Le Teil	Auvergne-Rhône-Alpes	town	44.5494	4.6830	8901
+Quetigny	Bourgogne – Franche-Comté	town	47.3126	5.1163	8869
+Sarlat-la-Canéda	Nouvelle-Aquitaine	town	44.8879	1.2161	8812
+La Ferté-Bernard	Pays de la Loire	town	48.1861	0.6555	8799
+Aulnoye-Aymeries	Hauts-de-France	town	50.2002	3.8336	8756
+Saint-Claude	Bourgogne – Franche-Comté	town	46.3875	5.8644	8727
+Onnaing	Hauts-de-France	town	50.3871	3.6011	8719
+Aigues-Mortes	Occitania	town	43.5662	4.1915	8685
+Coutras	Nouvelle-Aquitaine	town	45.0407	-0.1290	8669
+Hirson	Hauts-de-France	town	49.9203	4.0837	8662
+Artigues-près-Bordeaux	Nouvelle-Aquitaine	town	44.8603	-0.4935	8645
+Chamonix-Mont-Blanc	Auvergne-Rhône-Alpes	town	45.9231	6.8700	8642
+La Grande-Motte	Occitania	town	43.5603	4.0860	8573
+Privas	Auvergne-Rhône-Alpes	town	44.7353	4.5987	8541
+Saint-Vallier	Bourgogne – Franche-Comté	town	46.6414	4.3718	8503
+Les Angles	Occitania	town	43.9525	4.7650	8480
+Marguerittes	Occitania	town	43.8626	4.4532	8467
+Port-Saint-Louis-du-Rhône	Provence-Alpes-Côte d'Azur	town	43.3881	4.8034	8446
+Le Grau-du-Roi	Occitania	town	43.5360	4.1372	8438
+Châteauneuf-sur-Loire	Centre-Val de Loire	town	47.8641	2.2192	8416
+Vendin-le-Vieil	Hauts-de-France	town	50.4756	2.8672	8381
+Uzès	Occitania	town	44.0121	4.4197	8379
+Coutances	Normandy	town	49.0478	-1.4455	8353
+Feurs	Auvergne-Rhône-Alpes	town	45.7441	4.2215	8338
+Thuir	Occitania	town	42.6299	2.7554	8173
+La Tour-du-Pin	Auvergne-Rhône-Alpes	town	45.5666	5.4424	8138
+Jarny	Great East	town	49.1570	5.8822	8130
+Sérignan	Occitania	town	43.2831	3.2799	8123
+Chinon	Centre-Val de Loire	town	47.1667	0.2402	8052
+Champagnole	Bourgogne – Franche-Comté	town	46.7456	5.9084	8000
+Saint-Affrique	Occitania	town	43.9580	2.8867	7992
+Talange	Great East	town	49.2369	6.1737	7938
+Lure	Bourgogne – Franche-Comté	town	47.6863	6.4947	7918
+Le Soler	Occitania	town	42.6820	2.7989	7846
+Gérardmer	Great East	town	48.0706	6.8777	7833
+L'Aigle	Normandy	town	48.7652	0.6278	7824
+Pézenas	Occitania	town	43.4612	3.4228	7788
+Falaise	Normandy	town	48.8965	-0.1999	7782
+Saint-Étienne-de-Montluc	Pays de la Loire	town	47.2739	-1.7811	7780
+Thann	Great East	town	47.8101	7.1021	7766
+Sisteron	Provence-Alpes-Côte d'Azur	town	44.1963	5.9444	7699
+Langres	Great East	town	47.8640	5.3339	7697
+Machecoul	Pays de la Loire	town	46.9923	-1.8175	7689
+Corte	Corsica	town	42.3053	9.1512	7654
+Céret	Occitania	town	42.4857	2.7487	7648
+Remiremont	Great East	town	48.0159	6.5913	7611
+Saint-Jean-de-Maurienne	Auvergne-Rhône-Alpes	town	45.2775	6.3452	7536
+Wissembourg	Great East	town	49.0366	7.9445	7516
+Terville	Great East	town	49.3449	6.1345	7456
+Clisson	Pays de la Loire	town	47.0877	-1.2817	7452
+Rethel	Great East	town	49.5091	4.3666	7425
+Mimizan	Nouvelle-Aquitaine	town	44.2020	-1.2309	7364
+Bourg-Saint-Andéol	Auvergne-Rhône-Alpes	town	44.3708	4.6458	7352
+Langon	Nouvelle-Aquitaine	town	44.5531	-0.2449	7345
+Yssingeaux	Auvergne-Rhône-Alpes	town	45.1436	4.1244	7345
+Moyeuvre-Grande	Great East	town	49.2514	6.0454	7330
+Péronne	Hauts-de-France	town	49.9291	2.9324	7291
+Lodève	Occitania	town	43.7311	3.3189	7289
+Carhaix-Plouguer	Brittany	town	48.2765	-3.5711	7240
+Bourg-Saint-Maurice	Auvergne-Rhône-Alpes	town	45.6186	6.7695	7187
+Saint-Christol-lez-Alès	Occitania	town	44.0844	4.0742	7115
+Uckange	Great East	town	49.3008	6.1589	6976
+Trévoux	Auvergne-Rhône-Alpes	town	45.9412	4.7735	6947
+Le Cateau-Cambrésis	Hauts-de-France	town	50.1058	3.5417	6929
+Gournay-sur-Marne	Ile-de-France	town	48.8598	2.5769	6882
+Morteau	Bourgogne – Franche-Comté	town	47.0569	6.6047	6867
+Saint-Yrieix-la-Perche	Nouvelle-Aquitaine	town	45.5127	1.2033	6825
+Surgères	Nouvelle-Aquitaine	town	46.1053	-0.7511	6825
+Caussade	Occitania	town	44.1608	1.5365	6804
+Nyons	Auvergne-Rhône-Alpes	town	44.3612	5.1409	6771
+Honfleur	Normandy	town	49.4197	0.2339	6761
+Égly	Ile-de-France	town	48.5777	2.2218	6756
+Neufchâteau	Great East	town	48.3553	5.6947	6732
+Saint-Jean-d'Angély	Nouvelle-Aquitaine	town	45.9446	-0.5196	6705
+Luxeuil-les-Bains	Bourgogne – Franche-Comté	town	47.8172	6.3809	6659
+Ambert	Auvergne-Rhône-Alpes	town	45.5504	3.7426	6616
+Marange-Silvange	Great East	town	49.2161	6.1164	6527
+Brioude	Auvergne-Rhône-Alpes	town	45.2939	3.3854	6518
+Condom	Occitania	town	43.9561	0.3743	6466
+Louhans-Châteaurenaud	Bourgogne – Franche-Comté	town	46.6291	5.2232	6454
+Saint-Flour	Auvergne-Rhône-Alpes	town	45.0335	3.0931	6423
+Embrun	Provence-Alpes-Côte d'Azur	town	44.5642	6.4958	6404
+Avallon	Bourgogne – Franche-Comté	town	47.4885	3.9071	6387
+Terrasson-Lavilledieu	Nouvelle-Aquitaine	town	45.1292	1.3019	6261
+Saint-Girons	Occitania	town	42.9842	1.1464	6250
+Le Blanc	Centre-Val de Loire	town	46.6332	1.0632	6204
+Loches	Centre-Val de Loire	town	47.1282	0.9980	6180
+Prades	Occitania	town	42.6181	2.4231	6124
+Vaison-la-Romaine	Provence-Alpes-Côte d'Azur	town	44.2408	5.0757	5929
+Montmorillon	Nouvelle-Aquitaine	town	46.4250	0.8682	5919
+Noyelles-Godault	Hauts-de-France	town	50.4198	2.9965	5906
+Melle	Nouvelle-Aquitaine	town	46.2232	-0.1429	5904
+Benfeld	Great East	town	48.3707	7.5952	5870
+Lesparre-Médoc	Nouvelle-Aquitaine	town	45.3082	-0.9379	5844
+Montpon-Ménestérol	Nouvelle-Aquitaine	town	45.0096	0.1633	5834
+Nogent-sur-Seine	Great East	town	48.4924	3.4978	5809
+Château-du-Loir	Pays de la Loire	town	47.6951	0.4179	5805
+Bédarieux	Occitania	town	43.6155	3.1574	5778
+Calvi	Corsica	town	42.5677	8.7589	5746
+Mondelange	Great East	town	49.2619	6.1683	5720
+Cuges-les-Pins	Provence-Alpes-Côte d'Azur	town	43.2748	5.7015	5662
+Tournus	Bourgogne – Franche-Comté	town	46.5617	4.9122	5627
+Gray	Bourgogne – Franche-Comté	town	47.4456	5.5920	5551
+Châtillon-sur-Seine	Bourgogne – Franche-Comté	town	47.8607	4.5749	5378
+Le Boulou	Occitania	town	42.5255	2.8336	5321
+Saint-Astier	Nouvelle-Aquitaine	town	45.1446	0.5294	5320
+Commercy	Great East	town	48.7632	5.5915	5319
+Nuits-Saint-Georges	Bourgogne – Franche-Comté	town	47.1367	4.9490	5309
+Longuyon	Great East	town	49.4461	5.6007	5190
+Dives-sur-Mer	Normandy	town	49.2866	-0.1002	5174
+Souppes-sur-Loing	Ile-de-France	town	48.1819	2.7315	5114
+Decazeville	Occitania	town	44.5585	2.2542	5111
+Pauillac	Nouvelle-Aquitaine	town	45.1996	-0.7485	5098
+Châtillon-sur-Chalaronne	Auvergne-Rhône-Alpes	town	46.1194	4.9567	5059
+Sommières	Occitania	town	43.7831	4.0905	5040
+Bitche	Great East	town	49.0509	7.4255	4958
+Blaye	Nouvelle-Aquitaine	town	45.1271	-0.6636	4957
+Villars-les-Dombes	Auvergne-Rhône-Alpes	town	46.0014	5.0293	4954
+La Souterraine	Nouvelle-Aquitaine	town	46.2375	1.4857	4933
+La Grand-Combe	Occitania	town	44.2107	4.0295	4891
+Le Quesnoy	Hauts-de-France	town	50.2473	3.6365	4852
+Die	Auvergne-Rhône-Alpes	town	44.7534	5.3689	4803
+Vittel	Great East	town	48.2021	5.9419	4793
+Montbard	Bourgogne – Franche-Comté	town	47.6242	4.3373	4788
+Sézanne	Great East	town	48.7241	3.7223	4783
+Mirecourt	Great East	town	48.3005	6.1313	4782
+Bar-sur-Aube	Great East	town	48.2332	4.7058	4753
+Marvejols	Occitania	town	44.5517	3.2906	4738
+Munster	Great East	town	48.0409	7.1372	4707
+Espalion	Occitania	town	44.5207	2.7615	4624
+Charmes	Great East	town	48.3725	6.2934	4557
+La Réole	Nouvelle-Aquitaine	town	44.5811	-0.0410	4396
+Tonnerre	Bourgogne – Franche-Comté	town	47.8565	3.9733	4301
+Solesmes	Hauts-de-France	town	50.1852	3.4974	4249
+Le Touquet-Paris-Plage	Hauts-de-France	town	50.5200	1.5865	4213
+Valras-Plage	Occitania	town	43.2466	3.2921	4167
+Avesnes-sur-Helpe	Hauts-de-France	town	50.1219	3.9321	4118
+Saint-Chély-d'Apcher	Occitania	town	44.8011	3.2758	4096
+Nailloux	Occitania	town	43.3559	1.6234	4077
+La Châtre	Centre-Val de Loire	town	46.5816	1.9867	4034
+Vouziers	Great East	town	49.3981	4.7004	4016
+Poligny	Bourgogne – Franche-Comté	town	46.8348	5.7087	4011
+Ganges	Occitania	town	43.9345	3.7097	3984
+Gourdon	Occitania	town	44.7370	1.3821	3946
+Mazères	Occitania	town	43.2502	1.6776	3868
+Ribérac	Nouvelle-Aquitaine	town	45.2478	0.3398	3828
+Mortagne-au-Perche	Normandy	town	48.5205	0.5501	3815
+Propriano	Corsica	town	41.6759	8.9040	3741
+Bapaume	Hauts-de-France	town	50.1036	2.8494	3733
+Brantôme	Nouvelle-Aquitaine	town	45.3625	0.6494	3721
+Le Vigan	Occitania	town	43.9920	3.6063	3706
+Rochechouart	Nouvelle-Aquitaine	town	45.8220	0.8198	3681
+Neuvic	Nouvelle-Aquitaine	town	45.1007	0.4691	3640
+Bellac	Nouvelle-Aquitaine	town	46.1206	1.0501	3596
+Clamecy	Bourgogne – Franche-Comté	town	47.4599	3.5188	3593
+Sartène	Corsica	town	41.6209	8.9722	3570
+Mauriac	Auvergne-Rhône-Alpes	town	45.2178	2.3319	3519
+Castillon-la-Bataille	Nouvelle-Aquitaine	town	44.8533	-0.0451	3279
+Dordives	Centre-Val de Loire	town	48.1457	2.7674	3263
+Bavay	Hauts-de-France	town	50.2979	3.7949	3246
+L'Île-Rousse	Corsica	town	42.6345	8.9381	3220
+Aubusson	Nouvelle-Aquitaine	town	45.9554	2.1675	3108
+Château-Landon	Ile-de-France	town	48.1496	2.7033	3085
+Quillan	Occitania	town	42.8751	2.1835	3066
+Nontron	Nouvelle-Aquitaine	town	45.5293	0.6623	3041
+La Roche-Chalais	Nouvelle-Aquitaine	town	45.1526	0.0069	3018
+Joinville	Great East	town	48.4433	5.1378	2972
+Lalinde	Nouvelle-Aquitaine	town	44.8360	0.7381	2881
+Langogne	Occitania	town	44.7271	3.8553	2867
+Thiviers	Nouvelle-Aquitaine	town	45.4144	0.9194	2865
+Mussidan	Nouvelle-Aquitaine	town	45.0369	0.3643	2776
+Montignac-Lascaux	Nouvelle-Aquitaine	town	45.0639	1.1652	2759
+Sainte-Foy-la-Grande	Nouvelle-Aquitaine	town	44.8416	0.2150	2615
+Le Bugue	Nouvelle-Aquitaine	town	44.9181	0.9273	2613
+Vervins	Hauts-de-France	town	49.8342	3.9069	2600
+Barcelonnette	Provence-Alpes-Côte d'Azur	town	44.3862	6.6514	2539
+Eymet	Nouvelle-Aquitaine	town	44.6681	0.3985	2535
+Lacaune	Occitania	town	43.7070	2.6909	2471
+Fléville-devant-Nancy	Great East	town	48.6256	6.2058	2202
+Saintes-Maries-de-la-Mer	Provence-Alpes-Côte d'Azur	town	43.4516	4.4277	2120
+La Canourgue	Occitania	town	44.4317	3.2150	2099
+Florac Trois Rivières	Occitania	town	44.3239	3.5942	2096
+Château-Chinon (Ville)	Bourgogne – Franche-Comté	town	47.0644	3.9330	1931
+Saint-Aigulin	Nouvelle-Aquitaine	town	45.1570	-0.0101	1888
+Saint-Pons-de-Thomières	Occitania	town	43.4892	2.7595	1735
+Vergt	Nouvelle-Aquitaine	town	45.0263	0.7189	1731
+Largentière	Auvergne-Rhône-Alpes	town	44.5425	4.2931	1561
+Saint-Cyprien	Nouvelle-Aquitaine	town	44.8693	1.0462	1551
+Castellane	Provence-Alpes-Côte d'Azur	town	43.8465	6.5134	1456
+Belvès	Nouvelle-Aquitaine	town	44.7761	1.0078	1322
+Excideuil	Nouvelle-Aquitaine	town	45.3366	1.0490	1186
+Bazouges la Perouse	Brittany	town	48.4263	-1.5744
+Ile-de-France	Ile-de-France	state	48.6443	2.7538	12262544	Île-de-France	IDF
+Auvergne-Rhône-Alpes	Auvergne-Rhône-Alpes	state	45.2968	4.6605	8042936		ARA
+Nouvelle-Aquitaine	Nouvelle-Aquitaine	state	45.4039	0.3756	6010289		NAQ
+Hauts-de-France	Hauts-de-France	state	50.1025	2.7248	6004947		HDF
+Occitania	Occitania	state	43.6488	2.3436	5933185	Occitanie	OCC
+Great East	Great East	state	48.4845	6.1130	5556219	Grand Est	GES
+Provence-Alpes-Côte d'Azur	Provence-Alpes-Côte d'Azur	state	44.0581	6.0639	5081101		PAC
+Pays de la Loire	Pays de la Loire	state	47.6595	-0.8186	3806461		PDL
+Brittany	Brittany	state	48.2641	-2.9202	3354854	Bretagne	BRE
+Normandy	Normandy	state	49.0678	0.3139	3325032	Normandie	NOR
+Bourgogne – Franche-Comté	Bourgogne – Franche-Comté	state	47.1187	4.9691	2805580	Bourgogne-Franche-Comté	BFC
+Centre-Val de Loire	Centre-Val de Loire	state	47.5490	1.7324	2573180		CVL
+Corsica	Corsica	state	42.1881	9.0683	340440	Corse	20R

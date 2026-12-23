@@ -1,0 +1,1104 @@
+Istanbul	Istanbul	city	41.0064	28.9759	15701602	İstanbul
+Ankara	Ankara	city	39.9208	32.8540	5864049
+İzmir	Izmir	city	38.4193	27.1285	4493242
+Bursa	Bursa	city	40.1826	29.0675	3238618
+Antalya	Antalya	city	36.8866	30.7030	2722103
+Adana	Adana	city	36.9864	35.3253	2258718
+Gaziantep	Gaziantep	city	37.0628	37.3793	2164134
+Konya	Konya	city	37.8727	32.4924	2161303
+Şanlıurfa	Şanlıurfa	city	37.1596	38.7919	2143020
+Kocaeli	Kocaeli	city	40.7654	29.9407	2079072
+Diyarbakır	Diyarbakır	city	37.9162	40.2364	1804880
+Mersin	Mersin	city	36.7978	34.6298	1773852
+Hatay	Hatay	city	36.2025	36.1603	1544640
+Manisa	Manisa	city	38.6126	27.4334	1475353
+Kayseri	Kayseri	city	38.7219	35.4873	1389680
+Samsun	Samsun	city	41.2946	36.3321	1295927
+Balıkesir	Balıkesir	city	39.6474	27.8880	1284517
+Van	Van	city	38.5009	43.3946	1141015
+Aydin	Aydın	city	37.8484	27.8436	1119084	Aydın
+Kahramanmaraş	Kahramanmaraş	city	37.5813	36.9275	1112634
+Sakarya	Sakarya	city	40.7726	30.4039	1110735
+Denizli	Denizli	city	37.7828	29.0966	1051056
+Eskisehir	Eskişehir	city	39.7744	30.5191	888828	Eskişehir
+Trabzon	Trabzon	city	41.0055	39.7301	816684
+Malatya	Malatya	city	38.3487	38.3191	781305
+Erzurum	Erzurum	city	39.9063	41.2728	762021
+Ordu	Ordu	city	40.9852	37.8798	750588
+Afyonkarahisar	Afyonkarahisar	city	38.7569	30.5387	747555
+Batman	Batman	city	37.8836	41.1278	634491
+Adıyaman	Adıyaman	city	37.7603	38.2773	632459
+Sivas	Sivas	city	39.7504	37.0145	621224
+Sivas Belediyesi	Sivas	city	39.7504	37.0145	621224
+Elazığ	Elazığ	city	38.6747	39.2227	578789	Elâzığ
+Kütahya	Kütahya	city	39.4199	29.9858	573642
+Çorum	Çorum	city	40.5499	34.9537	527863
+Isparta	Isparta	city	37.7637	30.5551	427324
+Isparta Belediyesi	Isparta	city	37.7637	30.5551	427324
+Aksaray	Aksaray	city	38.3705	34.0269	423011
+Uşak	Uşak	city	38.6740	29.4058	374405
+Düzce	Düzce	city	40.8391	31.1595	370371
+Bitlis	Bitlis	city	38.4021	42.1085	352277
+Kırıkkale	Kırıkkale	city	39.8410	33.5059	351684
+Kırıkkale Belediyesi	Kırıkkale	city	39.8410	33.5059	351684
+Niğde	Niğde	city	37.9698	34.6764	351468
+Siirt	Siirt	city	37.9274	41.9422	331980
+Nevşehir	Nevşehir	city	38.6250	34.7151	290895
+Nevşehir İl Merkezi	Nevşehir	city	38.6250	34.7151	290895
+Kars	Kars	city	40.6071	43.0947	289786
+Kırklareli	Kırklareli	city	41.7370	27.2235	277984
+Bingöl	Bingöl	city	38.8861	40.4972	269560
+Hakkâri	Hakkâri	city	37.5767	43.7378	267813
+Burdur	Burdur	city	37.7248	30.2887	261401
+Osmaniye	Osmaniye	city	37.0734	36.2508	246720
+Karaman	Karaman	city	37.1808	33.2195	245610
+Yalova	Yalova	city	40.6583	29.2700	241665
+Kırşehir	Kırşehir	city	39.1461	34.1606	229975
+Erzincan	Erzincan	city	39.7468	39.4910	226032
+Tekirdağ	Tekirdağ	city	40.9781	27.5108	215558
+Bartın	Bartın	city	41.6350	32.3366	207634
+Iğdır	Iğdır	city	39.9219	44.0468	192785
+Çankırı	Çankırı	city	40.5972	33.6213	186074
+Bolu	Bolu	city	40.7333	31.6110	184682
+Edirne	Edirne	city	41.6759	26.5587	180002
+Gümüşhane	Gümüşhane	city	40.4618	39.4757	172034
+Tokat	Tokat	city	40.3234	36.5522	164405
+Çanakkale	Canakkale	city	40.1463	26.4029	143675
+Mardin	Mardin	city	37.3133	40.7354	133381
+Kilis	Kilis	city	36.7165	37.1146	130825
+Giresun	Giresun	city	40.9176	38.3841	125682
+Kastamonu	Kastamonu	city	41.3765	33.7770	125622
+Karabük	Karabük	city	41.1955	32.6231	123309
+Ağrı	Ağrı	city	39.7191	43.0505	120390
+Rize	Rize	city	41.0248	40.5199	119828
+Muş	Muş	city	38.7322	41.4899	116707
+Amasya	Amasya	city	40.6503	35.8329	114921
+Zonguldak	Zonguldak	city	41.4527	31.7876	103079
+Ardahan	Ardahan	city	41.1103	42.7036	96161
+Bayburt	Bayburt	city	40.2552	40.2205	90154
+Muğla	Muğla	city	37.2152	28.3637	82717
+Yozgat	Yozgat	city	39.8222	34.8081	79611
+Şırnak	Şırnak	city	37.5220	42.4570	69338
+Sinop	Sinop	city	42.0266	35.1511	56479
+Bilecik	Bilecik	city	40.1435	29.9753	51260
+Tunceli	Tunceli	city	39.1061	39.5483	34461
+Artvin	Artvin	city	41.1831	41.8287	25841
+Ceyhan	Adana	city	37.0259	35.8170
+Çankaya	Ankara	town	39.8853	32.8555	947330
+Keçiören	Ankara	town	39.9777	32.8670	931722
+Şahinbey	Gaziantep	town	37.0576	37.3794	886476
+Osmangazi	Bursa	town	40.1982	29.0612	885441
+Seyhan	Adana	town	36.9899	35.3214	797563
+Esenyurt	Istanbul	town	41.0343	28.6801	795010
+Küçükçekmece	Istanbul	town	40.9919	28.7712	766609
+Bağcılar	Istanbul	town	41.0345	28.8568	751510
+Şehitkamil	Gaziantep	town	37.0728	37.3950	749322
+Yenimahalle	Ankara	town	39.9661	32.8088	714866
+Pendik	Istanbul	town	40.8769	29.2350	698260
+Ümraniye	Istanbul	town	41.0256	29.0963	694158
+Mamak	Ankara	town	39.9330	32.9082	686777
+Yıldırım	Bursa	town	40.1866	29.1282	657176
+Etimesgut	Ankara	town	39.9489	32.6621	629112
+Selçuklu	Konya	town	37.8769	32.4874	622846
+Kepez	Antalya	town	36.9176	30.7150	591895
+Sincan	Ankara	town	39.9655	32.5794	590309
+Melikgazi	Kayseri	town	38.7199	35.5057	555671
+Üsküdar	Istanbul	town	41.0265	29.0151	524452
+Muratpaşa	Antalya	town	36.8889	30.7209	521183
+Buca	Izmir	town	38.3835	27.1686	517963
+Karabağlar	Izmir	town	38.3990	27.1269	500000
+Gaziosmanpaşa	Istanbul	town	41.0578	28.9122	499766
+Maltepe	Istanbul	town	40.9247	29.1311	490151
+Kartal	Istanbul	town	40.8885	29.1859	474514
+Esenler	Istanbul	town	41.0376	28.8824	457231
+Bornova	Izmir	town	38.4662	27.2192	452867
+Kadıköy	Istanbul	town	40.9913	29.0246	452302
+Avcılar	Istanbul	town	40.9799	28.7217	452132
+Onikişubat	Kahramanmaraş	town	37.5778	36.9237	448317
+Nilüfer	Bursa	town	40.2170	28.9848	441299
+Kâğıthane	Istanbul	town	41.0812	28.9730	439685
+Başakşehir	Istanbul	town	41.1076	28.7951	427835
+Ataşehir	Istanbul	town	40.9929	29.1135	422513
+Eyüpsultan	Istanbul	town	41.0478	28.9327	417360
+Fatih	Istanbul	town	41.0193	28.9479	417285
+Odunpazarı	Eskişehir	town	39.7656	30.5238	415230
+Altındağ	Ankara	town	39.9524	32.8662	414893
+Yüreğir	Adana	town	36.9895	35.3409	407054
+Haliliye	Şanlıurfa	town	37.1675	38.7956	392661
+Kocasinan	Kayseri	town	38.7363	35.4950	391661
+Çukurova	Adana	town	37.0469	35.2823	389319
+Eyyübiye	Şanlıurfa	town	37.1481	38.7825	386852
+Konak	Izmir	town	38.4187	27.1283	385000
+Sancaktepe	Istanbul	town	40.9905	29.2289	377047
+İzmit	Kocaeli	town	40.7721	29.9506	376056
+Tepebaşı	Eskişehir	town	39.7810	30.5141	371303
+Antakya	Hatay	town	36.2037	36.1638	365402
+Kayapınar	Diyarbakır	town	37.9438	40.1846	362407
+Alanya	Antalya	town	36.5437	32.0019	350636
+Pamukkale	Denizli	town	37.9166	29.1223	347621
+Tarsus	Mersin	town	36.9165	34.8951	347314
+Meram	Konya	town	37.8679	32.4946	346366
+Karşıyaka	Izmir	town	38.4554	27.1196	345000
+Sarıyer	Istanbul	town	41.1686	29.0573	342753
+İlkadım	Samsun	town	41.2902	36.3347	340421
+Ortahisar	Trabzon	town	41.0062	39.7258	334228
+Beylikdüzü	Istanbul	town	41.0038	28.6373	331525
+Bayraklı	Izmir	town	38.4651	27.1634	330000
+Merkezefendi	Denizli	town	37.7844	29.0842	329451
+Sultanbeyli	Istanbul	town	40.9670	29.2671	324709
+Karatay	Konya	town	37.8710	32.5030	323659
+Toroslar	Mersin	town	36.8208	34.6104	315408
+Battalgazi	Malatya	town	38.4250	38.3655	304397
+Yeşilyurt	Malatya	town	38.2955	38.2475	304397
+Efeler	Aydın	town	37.8472	27.8337	300225
+Güngören	Istanbul	town	41.0253	28.8726	298509
+İpekyolu	Van	town	38.5038	43.3955	291112
+Zeytinburnu	Istanbul	town	40.9899	28.9037	287897
+İnegöl	Bursa	town	40.0800	29.5096	281384
+Adapazarı	Sakarya	town	40.7755	30.4020	280214
+Yenişehir	Mersin	town	36.7823	34.5924	274944
+Çorlu	Tekirdağ	town	41.1591	27.8041	273362
+Şişli	Istanbul	town	41.0638	28.9832	272803
+Arnavutköy	Istanbul	town	41.1845	28.7412	270549
+Yunusemre	Manisa	town	38.6087	27.4195	269160
+Kızıltepe	Mardin	town	37.1917	40.5848	263938
+Akdeniz	Mersin	town	36.8021	34.6332	255682
+Karaköprü	Şanlıurfa	town	37.2047	38.7958	252151
+Siverek	Şanlıurfa	town	37.7541	39.3177	250100
+Beykoz	Istanbul	town	41.1343	29.0920	248595
+İskenderun	Hatay	town	36.5902	36.1710	246639
+Manavgat	Antalya	town	36.7870	31.4407	245740
+Tuzla	Istanbul	town	40.8162	29.3034	242232
+Çekmeköy	Istanbul	town	41.0352	29.1739	239611
+Beyoğlu	Istanbul	town	41.0284	28.9737	238762
+Atakum	Samsun	town	41.3323	36.2705	238702
+Büyükçekmece	Istanbul	town	41.0217	28.5798	237185
+Bakırköy	Istanbul	town	40.9783	28.8744	226685
+Dulkadiroğlu	Kahramanmaraş	town	37.5798	36.9312	223532
+Mezitli	Mersin	town	36.7495	34.5307	218816
+Çerkezköy	Tekirdağ	town	41.2862	27.9995	213243
+Silivri	Istanbul	town	41.0742	28.2482	209014
+Viranşehir	Şanlıurfa	town	37.2329	39.7620	205380
+Torbalı	Izmir	town	38.1500	27.3616	201476
+Altınordu	Ordu	town	40.9787	37.8964	200807
+Konyaaltı	Antalya	town	36.8726	30.6504	199609
+Menemen	Izmir	town	38.6114	27.0718	193229
+Yakutiye	Erzurum	town	39.9183	41.2794	191224
+Bağlar	Diyarbakır	town	37.9173	40.2083	190762
+Süleymanpaşa	Tekirdağ	town	40.9772	27.5039	187727
+Bodrum	Muğla	town	37.0344	27.4307	187284
+Marmaris	Muğla	town	36.8523	28.2743	187284
+Artuklu	Mardin	town	37.3210	40.7251	186622
+Karesi	Balıkesir	town	39.6464	27.8853	185118
+Altıeylül	Balıkesir	town	39.6446	27.8834	185038
+Çiğli	Izmir	town	38.4944	27.0616	185000
+Akhisar	Manisa	town	38.9240	27.8402	177419
+Erciş	Van	town	39.0290	43.3591	173203
+Turgutlu	Manisa	town	38.5000	27.7084	172413
+Fethiye	Muğla	town	36.6221	29.1153	170379
+Bandırma	Balıkesir	town	40.3555	27.9698	169476
+Palandöken	Erzurum	town	39.8870	41.2706	168430
+Beşiktaş	Istanbul	town	41.0428	29.0075	167264
+Serdivan	Sakarya	town	40.7604	30.3630	166321
+Şehzadeler	Manisa	town	38.6140	27.4303	166228
+Pursaklar	Ankara	town	40.0381	32.8969	165665
+Gölbaşı	Ankara	town	39.7925	32.8067	165201
+Salihli	Manisa	town	38.4861	28.1390	164710
+Tuşba	Van	town	38.5123	43.3753	163320
+Gölcük	Kocaeli	town	40.7169	29.8196	162584
+Nazilli	Aydın	town	37.9097	28.3242	160581
+Talas	Kayseri	town	38.6929	35.5495	157695
+Sarıçam	Adana	town	37.0197	35.3990	156748
+Cizre	Şırnak	town	37.3324	42.1855	155182
+Defne	Hatay	town	36.1952	36.1477	154820
+Lüleburgaz	Kırklareli	town	41.4041	27.3555	153903
+Edremit	Balıkesir	town	39.5938	27.0157	148341
+Erdemli	Mersin	town	36.6057	34.3103	147512
+Milas	Muğla	town	37.3163	27.7800	145275
+Eregli	Konya	town	37.5141	34.0473	142818	Ereğli
+Bafra	Samsun	town	41.5666	35.9025	142341
+Silopi	Şırnak	town	37.2492	42.4707	141621
+Derince	Kocaeli	town	40.7574	29.8308	140982
+Çarşamba	Samsun	town	41.1983	36.7270	140439
+Nizip	Gaziantep	town	37.0101	37.7972	139304
+Gaziemir	Izmir	town	38.3213	27.1269	135000
+Serik	Antalya	town	36.9169	31.1047	134953
+Ödemiş	Izmir	town	38.2282	27.9772	132769
+Polatlı	Ankara	town	39.5852	32.1437	130515
+Kozan	Adana	town	37.4478	35.8166	129985
+Akçaabat	Trabzon	town	41.0216	39.5707	128348
+Ünye	Ordu	town	41.1262	37.2854	128101
+Silifke	Mersin	town	36.3778	33.9260	127849
+Elbistan	Kahramanmaraş	town	38.2022	37.1903	127755
+Kadirli	Osmaniye	town	37.3740	36.0975	124053
+Kadirli İlçe Merkezi	Osmaniye	town	37.3740	36.0975	124053
+Kâhta	Adıyaman	town	37.7861	38.6217	122774
+Söke	Aydın	town	37.7520	27.4056	122708
+Patnos	Ağrı	town	39.2334	42.8612	122672
+Karadeniz Ereğli	Zonguldak	town	41.2795	31.4230	121619	Ereğli
+Kuşadası	Aydın	town	37.8632	27.2669	121493
+Edremit	Van	town	38.4258	43.2602	121437
+Dörtyol	Hatay	town	36.8353	36.2274	121423
+Samandağ	Hatay	town	36.0852	35.9799	121109
+Doğubayazıt	Ağrı	town	39.5483	44.0794	120408
+Midyat	Mardin	town	37.4153	41.3733	118625
+Menteşe	Muğla	town	37.2179	28.3646	118443
+Kartepe	Kocaeli	town	40.7454	30.0113	118066
+Fatsa	Ordu	town	41.0309	37.5002	116154
+Kırıkhan	Hatay	town	36.4990	36.3622	115196
+Nusaybin	Mardin	town	37.0667	41.2166	113728
+Yüksekova	Hakkâri	town	37.5718	44.2822	112826
+Kemalpaşa	Izmir	town	38.4276	27.4164	112049
+Soma	Manisa	town	39.1852	27.6089	111218
+Bergama	Izmir	town	39.1189	27.1774	107347
+Alaşehir	Manisa	town	38.3507	28.5166	105380
+Akçakale	Şanlıurfa	town	36.7083	38.9487	105132
+Menderes	Izmir	town	38.2552	27.1381	104147
+Aliaga	Izmir	town	38.8034	26.9714	103364	Aliağa
+Yenişehir	Diyarbakır	town	37.9200	40.2299	102522
+Suruç	Şanlıurfa	town	36.9752	38.4243	102356
+Mustafakemalpaşa	Bursa	town	40.0350	28.4133	101820
+Çubuk	Ankara	town	40.2389	33.0289	100750
+Canik	Samsun	town	41.2671	36.3556	99369
+Tatvan	Bitlis	town	38.4932	42.2878	96884
+Erbaa	Tokat	town	40.6728	36.5715	95361
+Akşehir	Konya	town	38.3588	31.4202	94232
+Didim	Aydın	town	37.3697	27.2685	93876
+Birecik	Şanlıurfa	town	37.0315	37.9800	93668
+Vezirköprü	Samsun	town	41.1434	35.4605	91978
+Reyhanlı	Hatay	town	36.2684	36.5672	91974
+Erenler	Sakarya	town	40.7564	30.4109	91602
+Gemlik	Bursa	town	40.4302	29.1571	91070
+Akyazı	Sakarya	town	40.6814	30.6246	89301
+Hendek	Sakarya	town	40.7955	30.7453	88105
+Tire	Izmir	town	38.0895	27.7318	86758
+Arsuz	Hatay	town	36.4126	35.8865	84889
+Ceylanpınar	Şanlıurfa	town	36.8433	40.0514	84727
+Harran	Şanlıurfa	town	36.8710	39.0251	83072
+Düziçi	Osmaniye	town	37.2401	36.4534	81621
+Bulanık	Muş	town	39.0924	42.2708	81330
+Afşin	Kahramanmaraş	town	38.2439	36.9153	80138
+Balçova	Izmir	town	38.3953	27.0579	80000
+Turhal	Tokat	town	40.3878	36.0834	79916
+Sorgun	Yozgat	town	39.8099	35.1854	79314
+Türkoğlu	Kahramanmaraş	town	37.3865	36.8474	78588
+İdil	Şırnak	town	37.3402	41.8924	76523
+Çatalca	Istanbul	town	41.1437	28.4605	76131
+Aksu	Antalya	town	36.9475	30.8477	75633
+Mudanya	Bursa	town	40.3753	28.8838	75344
+Besni	Adıyaman	town	37.6911	37.8623	75255
+Gönen	Balıkesir	town	40.1044	27.6564	73829
+Döşemealtı	Antalya	town	37.0230	30.6013	73809
+Kumluca	Antalya	town	36.3669	30.2858	73496
+Urla	Izmir	town	38.3228	26.7673	72741
+Beyşehir	Konya	town	37.6802	31.7228	72347
+Terme	Samsun	town	41.2090	36.9722	71366
+Karasu	Sakarya	town	41.0941	30.6917	68844
+Ayvalık	Balıkesir	town	39.3181	26.6917	68831
+Özalp	Van	town	38.6576	43.9911	68491
+Pazarcık	Kahramanmaraş	town	37.4895	37.2935	68187
+Islahiye	Gaziantep	town	37.0251	36.6331	66941	İslahiye
+Anamur	Mersin	town	36.0803	32.8312	66828
+Çumra	Konya	town	37.5713	32.7812	65836
+Develi	Kayseri	town	38.3879	35.4901	65322
+Çaldıran	Van	town	39.1355	43.9029	65059
+Narlıdere	Izmir	town	38.3954	27.0011	65000
+Seydişehir	Konya	town	37.4194	31.8483	64825
+Ergene	Tekirdağ	town	41.1877	27.7678	64820
+Ergani	Diyarbakır	town	38.2690	39.7609	64366
+Bulancak	Giresun	town	40.9389	38.2319	64176
+Niksar	Tokat	town	40.5913	36.9435	63193
+Mut	Mersin	town	36.6434	33.4373	62803
+Şemdinli	Hakkâri	town	37.3068	44.5725	62577
+Derik	Mardin	town	37.3647	40.2699	62203
+Kahramankazan	Ankara	town	40.2054	32.6813	62060
+Keşan	Edirne	town	40.8549	26.6303	61896
+Kaş	Antalya	town	36.1994	29.6413	61488
+Seydikemer	Muğla	town	36.6482	29.3622	61427
+Merzifon	Amasya	town	40.8721	35.4635	61376
+Altınözü	Hatay	town	36.1143	36.2496	61106
+Kurtalan	Siirt	town	37.9261	41.7002	60592
+Çivril	Denizli	town	38.3006	29.7374	60362
+Kozluk	Batman	town	38.1926	41.4883	60128
+Bismil	Diyarbakır	town	37.8481	40.6634	57955
+Sur	Diyarbakır	town	37.9111	40.2366	57875
+Burhaniye	Balıkesir	town	39.5030	26.9807	57800
+Ortaca	Muğla	town	36.8389	28.7654	57155
+Aziziye	Erzurum	town	39.9455	41.1060	57092
+Sandıklı	Afyonkarahisar	town	38.4648	30.2725	56182
+Korkuteli	Antalya	town	37.0666	30.1970	55883
+Zile	Tokat	town	40.3005	35.8823	55673
+Tekkeköy	Samsun	town	41.2135	36.4578	55369
+Acıpayam	Denizli	town	37.4274	29.3505	55141
+Hassa	Hatay	town	36.8001	36.5172	54837
+İncirliova	Aydın	town	37.8538	27.7235	54806
+Saruhanlı	Manisa	town	38.7349	27.5719	54660
+Bozova	Şanlıurfa	town	37.3620	38.5254	54641
+Ilgın	Konya	town	38.2818	31.9179	54622
+Başkale	Van	town	38.0449	44.0163	54204
+Yenişehir	Bursa	town	40.2626	29.6522	53704
+Safranbolu	Karabük	town	41.2457	32.6930	52709
+Malazgirt	Muş	town	39.1461	42.5409	52606
+Cihanbeyli	Konya	town	38.6590	32.9237	52525
+Seferihisar	Izmir	town	38.1950	26.8342	52507
+Malkara	Tekirdağ	town	40.8931	26.9024	52331
+Gazipaşa	Antalya	town	36.2683	32.3175	52126
+Kandıra	Kocaeli	town	41.0704	30.1523	51348
+Göksun	Kahramanmaraş	town	38.0213	36.4946	51255
+Kelkit	Gümüşhane	town	40.1255	39.4360	51132
+Geyve	Sakarya	town	40.5090	30.2903	50332
+Muradiye	Van	town	38.9903	43.7612	50247
+Gediz	Kütahya	town	38.9898	29.3940	49827
+Kulu	Konya	town	39.0903	33.0805	49796
+Karapınar	Konya	town	37.7178	33.5476	49636
+Finike	Antalya	town	36.3046	30.1445	49407
+Bigadiç	Balıkesir	town	39.3913	28.1320	49377
+Sungurlu	Çorum	town	40.1638	34.3753	49082
+Gölbaşı	Adıyaman	town	37.7844	37.6396	49077
+Güroymak	Bitlis	town	38.5742	42.0253	48536
+Beypazarı	Ankara	town	40.1656	31.9205	48445
+Araklı	Trabzon	town	40.9358	40.0580	48382
+Çeşme	Izmir	town	38.3244	26.3030	48167
+Dilovası	Kocaeli	town	40.7756	29.5261	47948
+Arifiye	Sakarya	town	40.7145	30.3621	47851
+Sapanca	Sakarya	town	40.6916	30.2674	46847
+Kemer	Antalya	town	36.6014	30.5639	46615
+Dikili	Izmir	town	39.0750	26.8892	46587
+Yomra	Trabzon	town	40.9592	39.8471	45632
+Kağızman	Kars	town	40.1407	43.1205	45555
+Elmadağ	Ankara	town	39.9173	33.2344	45133
+Yatağan	Muğla	town	37.3417	28.1395	45077
+Hilvan	Şanlıurfa	town	37.5862	38.9547	44562
+Akyurt	Ankara	town	40.1308	33.0871	44541
+Dalaman	Muğla	town	36.7672	28.8003	44386
+Of	Trabzon	town	40.9476	40.2694	44212
+Sarıkamış	Kars	town	40.3337	42.5895	44008
+Germencik	Aydın	town	37.8725	27.6047	43713
+Kiraz	Izmir	town	38.2304	28.2016	43674
+Kula	Manisa	town	38.5469	28.6474	43421
+Bolvadin	Afyonkarahisar	town	38.7116	31.0455	43398
+Osmancık	Çorum	town	40.9715	34.8010	43388
+Imamoglu	Adana	town	37.2577	35.6613	43361	İmamoğlu
+Diyadin	Ağrı	town	39.5398	43.6712	43154
+Alaplı	Zonguldak	town	41.1804	31.3862	42927
+Silvan	Diyarbakır	town	38.1411	41.0056	42565
+Tavas	Denizli	town	37.5729	29.0713	42506
+Ahlat	Bitlis	town	38.7547	42.4833	42131
+Uludere	Şırnak	town	37.4467	42.8514	41680
+Erzin	Hatay	town	36.9559	36.1991	41612
+Reşadiye	Tokat	town	40.3921	37.3383	41178
+Reşadiye Belediyesi	Tokat	town	40.3921	37.3383	41178
+Payas	Hatay	town	36.7559	36.2152	40784
+Elmalı	Antalya	town	36.7384	29.9184	40614
+Horasan	Erzurum	town	40.0400	42.1690	40143
+Bayındır	Izmir	town	38.2200	27.6484	40049
+Susurluk	Balıkesir	town	39.9184	28.1532	39673
+Kovancılar	Elazığ	town	38.7189	39.8659	39305
+Suluova	Amasya	town	40.8364	35.6456	39286
+Doğanşehir	Malatya	town	38.0934	37.8784	38972
+Havza	Samsun	town	40.9661	35.6653	38872
+Nurdağı	Gaziantep	town	37.1779	36.7409	38740
+Köyceğiz	Muğla	town	36.9585	28.6889	38425
+Halfeti	Şanlıurfa	town	37.2309	37.9457	38294
+Emirdağ	Afyonkarahisar	town	39.0195	31.1503	37817
+Kırkağaç	Manisa	town	39.1099	27.6730	37699
+Selçuk	Izmir	town	37.9480	27.3685	37689
+Şarkışla	Sivas	town	39.3505	36.4098	37683
+Şarkışla Belediyesi	Sivas	town	39.3505	36.4098	37683
+Demirci	Manisa	town	39.0474	28.6584	37021
+Mazıdağı	Mardin	town	37.4773	40.4865	36773
+Kulp	Diyarbakır	town	38.5004	41.0120	36640
+Banaz	Uşak	town	38.7400	29.7532	36373
+Yahyalı	Kayseri	town	38.1003	35.3541	36331
+Gürpınar	Van	town	38.3240	43.4092	36133
+Çınar	Diyarbakır	town	37.7237	40.4151	35984
+Sarıgöl	Manisa	town	38.2382	28.6966	35766
+Eleşkirt	Ağrı	town	39.7984	42.6755	35098
+Espiye	Giresun	town	40.9483	38.7117	34866
+Yıldızeli	Sivas	town	39.8667	36.6016	34860
+Genç	Bingöl	town	38.7495	40.5566	34311
+Şile	Istanbul	town	41.1744	29.6125	34241
+Honaz	Denizli	town	37.7524	29.2697	34103
+Çınarcık	Yalova	town	40.6434	29.1193	34076
+Erdek	Balıkesir	town	40.3974	27.7910	34000
+Sındırgı	Balıkesir	town	39.2387	28.1749	33924
+Solhan	Bingöl	town	38.9659	41.0518	33618
+Foça	Izmir	town	38.6689	26.7548	33611
+Görele	Giresun	town	41.0335	38.9986	33510
+Şereflikoçhisar	Ankara	town	38.9389	33.5439	33316
+Bozdoğan	Aydın	town	37.6739	28.3132	32963
+İvrindi	Balıkesir	town	39.5820	27.4853	32882
+Hizan	Bitlis	town	38.2250	42.4263	32586
+Karataş	Adana	town	36.5646	35.3841	32375
+Kadınhanı	Konya	town	38.2400	32.2122	32284
+Hayrabolu	Tekirdağ	town	41.2147	27.1082	32137
+Ezine	Canakkale	town	39.7857	26.3434	32003
+Araban	Gaziantep	town	37.4253	37.6894	31987
+Andırın	Kahramanmaraş	town	37.5750	36.3552	31765
+Belen	Hatay	town	36.4917	36.1944	31571
+Arsin	Trabzon	town	40.9537	39.9326	31548
+Beşiri	Batman	town	37.9162	41.2928	31465
+Kumru	Ordu	town	40.8720	37.2618	31438
+Tutak	Ağrı	town	39.5394	42.7727	31299
+Karlıova	Bingöl	town	39.2946	41.0102	31226
+Tirebolu	Giresun	town	41.0072	38.8146	31171
+Oltu	Erzurum	town	40.5459	41.9960	31056
+Mutki	Bitlis	town	38.4090	41.9219	30940
+Varto	Muş	town	39.1721	41.4547	30869
+Sarayköy	Denizli	town	37.9244	28.9231	30696
+Ardeşen	Rize	town	41.1919	40.9894	30645
+Pervari	Siirt	town	37.9325	42.5480	30276
+Sason	Batman	town	38.3339	41.4202	30182
+Oğuzeli	Gaziantep	town	36.9651	37.5085	30167
+Adilcevaz	Bitlis	town	38.8043	42.7346	30123
+Pamukova	Sakarya	town	40.5056	30.1693	30028
+Güzelbahçe	Izmir	town	38.3755	26.8755	30000
+Pasinler	Erzurum	town	39.9773	41.6745	29853
+Gölköy	Ordu	town	40.6873	37.6156	29852
+Simav	Kütahya	town	39.0887	28.9800	29590
+Tosya	Kastamonu	town	41.0165	34.0386	28963
+Ermenek	Karaman	town	36.6389	32.8889	28832
+Kızılcahamam	Ankara	town	40.4701	32.6529	28823
+Karayazı	Erzurum	town	39.7017	42.1431	28792
+Boyabat	Sinop	town	41.4690	34.7672	28693
+Yayladağı	Hatay	town	35.9030	36.0626	28687
+İhsaniye	Afyonkarahisar	town	39.0319	30.4168	28603
+Kınık	Izmir	town	39.0876	27.3805	28513
+Almus	Tokat	town	40.3750	36.9037	28413
+Çiftlik	Niğde	town	38.1750	34.4848	28168
+Köşk	Aydın	town	37.8532	28.0518	28101
+Çaycuma	Zonguldak	town	41.4269	32.0728	28060
+Karakoçan	Elazığ	town	38.9564	40.0380	27923
+Havran	Balıkesir	town	39.5576	27.1003	27662
+Ferizli	Sakarya	town	40.9402	30.4846	27652
+Gülnar	Mersin	town	36.3387	33.3990	27557
+Yerköy	Yozgat	town	39.6414	34.4684	27450
+Dargeçit	Mardin	town	37.5459	41.7206	27307
+Haymana	Ankara	town	39.4341	32.4988	27241
+Demre	Antalya	town	36.2446	29.9876	27150
+Şiran	Gümüşhane	town	40.1898	39.1252	27116
+Vakfıkebir	Trabzon	town	41.0472	39.2762	27081
+Gevaş	Van	town	38.2953	43.1083	26918
+Bozyazı	Mersin	town	36.1048	32.9743	26910
+Gördes	Manisa	town	38.9330	28.2886	26858
+Devrek	Zonguldak	town	41.2189	31.9558	26856
+Hınıs	Erzurum	town	39.3585	41.7003	26832
+Muratlı	Tekirdağ	town	41.1723	27.5015	26821
+Buldan	Denizli	town	38.0442	28.8327	26781
+Ulubey	Ordu	town	40.8730	37.7585	26737
+Eskil	Aksaray	town	38.4017	33.4128	26648
+Akçadağ	Malatya	town	38.3444	37.9711	26561
+Sarayönü	Konya	town	38.2640	32.4056	26499
+Nallıhan	Ankara	town	40.1888	31.3503	26488
+Bozkır	Konya	town	37.1899	32.2472	26437
+Kuyucak	Aydın	town	37.9149	28.4596	26393
+Ondokuzmayıs	Samsun	town	41.4937	36.0810	26366	19 Mayıs
+Ula	Muğla	town	37.1029	28.4164	26306
+Mesudiye	Ordu	town	40.4636	37.7736	26287
+Tekman	Erzurum	town	39.6467	41.5094	26248
+Hasköy	Muş	town	38.6826	41.6885	26245
+Darende	Malatya	town	38.5573	37.4926	26240
+Lice	Diyarbakır	town	38.4603	40.6477	26163
+Sürmene	Trabzon	town	40.9128	40.1135	26161
+Bünyan	Kayseri	town	38.8458	35.8577	25950
+Korkut	Muş	town	38.7388	41.7830	25845
+Göle	Ardahan	town	40.7930	42.6078	25679
+Incesu	Kayseri	town	38.6234	35.1838	25614	İncesu
+Çermik	Diyarbakır	town	38.1355	39.4497	25533
+Savur	Mardin	town	37.5368	40.8874	25496
+Suşehri	Sivas	town	40.1627	38.0856	25098
+Maçka	Trabzon	town	40.8120	39.6127	24869
+Alaçam	Samsun	town	41.6069	35.5973	24860
+Baykan	Siirt	town	38.1629	41.7857	24594
+Çayeli	Rize	town	41.0878	40.7237	24583
+Datça	Muğla	town	36.7263	27.6874	24519
+Kaynarca	Sakarya	town	41.0340	30.3055	24385
+Hopa	Artvin	town	41.3887	41.4182	23846
+Selim	Kars	town	40.4641	42.7908	23712
+Pınarbaşı	Kayseri	town	38.7214	36.3941	23658
+Beşikdüzü	Trabzon	town	41.0527	39.2280	23594
+Gerede	Bolu	town	40.7988	32.2009	23547
+Karaçoban	Erzurum	town	39.3505	42.1116	23534
+Aşkale	Erzurum	town	39.9217	40.6943	23449
+Digor	Kars	town	40.3765	43.4119	23422
+Çağlayancerit	Kahramanmaraş	town	37.7500	37.2928	23318
+Kepsut	Balıkesir	town	39.6899	28.1529	23123
+Gemerek	Sivas	town	39.1831	36.0711	23083
+Dereli	Giresun	town	40.7390	38.4491	22840
+Tomarza	Kayseri	town	38.4477	35.8009	22818
+Aybastı	Ordu	town	40.6846	37.3988	22783
+Kocaali	Sakarya	town	41.0543	30.8507	22732
+Yunak	Konya	town	38.8109	31.7380	22585
+Yumurtalık	Adana	town	36.7676	35.7916	22575
+Ulus	Bartın	town	41.5839	32.6410	22333
+Koçarlı	Aydın	town	37.7622	27.7073	22155
+Yalvaç	Isparta	town	38.3003	31.1743	22124
+Akdağmadeni	Yozgat	town	39.6612	35.8805	22009
+Balâ	Ankara	town	39.5534	33.1238	21893
+Zara	Sivas	town	39.8972	37.7591	21857
+Pozantı	Adana	town	37.4215	34.8718	21756
+Saray	Van	town	38.6494	44.1695	21712
+Bahçe	Osmaniye	town	37.2042	36.5820	21622
+Yavuzeli	Gaziantep	town	37.3179	37.5669	21591
+Kangal	Sivas	town	39.2357	37.3909	21484
+Şirvan	Siirt	town	38.0618	42.0299	21321
+Kavak	Samsun	town	41.0773	36.0431	21260
+Karaisalı	Adana	town	37.2572	35.0586	21250
+Saray	Tekirdağ	town	41.4427	27.9214	21243
+Şebinkarahisar	Giresun	town	40.2886	38.4236	21200
+Çatak	Van	town	38.0069	43.0592	20937
+Taşlıçay	Ağrı	town	39.6333	43.3777	20906
+Keşap	Giresun	town	40.9151	38.5139	20286
+Sultanhisar	Aydın	town	37.8901	28.1543	20272
+Tufanbeyli	Adana	town	38.2603	36.2221	20171
+Sivrihisar	Eskişehir	town	39.4510	31.5368	20140
+Kilimli	Zonguldak	town	41.4869	31.8384	20095
+Emet	Kütahya	town	39.3415	29.2586	19986
+Dicle	Diyarbakır	town	38.3728	40.0718	19573
+Selendi	Manisa	town	38.7434	28.8702	19505
+Ayvacık	Samsun	town	40.9891	36.6305	19436
+Salıpazarı	Samsun	town	41.0813	36.8257	19305
+Söğüt	Bilecik	town	40.0155	30.1814	19244
+Gercüş	Batman	town	37.5683	41.3852	19106
+Gürün	Sivas	town	38.7213	37.2709	18842
+Gürün Belediyesi	Sivas	town	38.7213	37.2709	18842
+Gerger	Adıyaman	town	38.0293	39.0333	18785
+Hamur	Ağrı	town	39.6093	42.9882	18724
+Palu	Elazığ	town	38.6935	39.9289	18718
+Toprakkale	Osmaniye	town	37.0673	36.1458	18605
+Havsa	Edirne	town	41.5493	26.8206	18564
+Sarıkaya	Yozgat	town	39.4936	35.3755	18551
+Boğazlıyan	Yozgat	town	39.1913	35.2463	18457
+Boğazlıyan Belediyesi	Yozgat	town	39.1913	35.2463	18457
+Gerze	Sinop	town	41.8033	35.1996	18453
+Şenkaya	Erzurum	town	40.5611	42.3452	18438
+Çal	Denizli	town	38.0813	29.3973	18107
+Eruh	Siirt	town	37.7506	42.1808	18101
+Karacasu	Aydın	town	37.7307	28.6063	18003
+Pazar	Rize	town	41.1803	40.8868	17946
+Çameli	Denizli	town	37.0761	29.3447	17749
+Arpaçay	Kars	town	40.8464	43.3290	17728
+Hekimhan	Malatya	town	38.8165	37.9307	17584
+Çat	Erzurum	town	39.6119	40.9774	17578
+Feke	Adana	town	37.8148	35.9117	17555
+Arhavi	Artvin	town	41.3521	41.3094	17526
+Sincik	Adıyaman	town	38.0291	38.6194	17414
+Tercan	Erzincan	town	39.7765	40.3830	17367
+Saimbeyli	Adana	town	37.9846	36.0888	17149
+Arıcak	Elazığ	town	38.5634	40.1345	17028
+Hazro	Diyarbakır	town	38.2538	40.7808	16935
+Taşköprü	Kastamonu	town	41.5075	34.2128	16829
+Ahmetli	Manisa	town	38.5203	27.9386	16807
+Altıntaş	Kütahya	town	39.0604	30.1076	16803
+Kocaköy	Diyarbakır	town	38.2906	40.5043	16679
+Hani	Diyarbakır	town	38.4116	40.3951	16585
+Doğanhisar	Konya	town	38.1460	31.6769	16461
+Divriği	Sivas	town	39.3712	38.1155	16377
+Divriği Belediyesi	Sivas	town	39.3712	38.1155	16377
+Köprüköy	Erzurum	town	39.9706	41.8728	16344
+Aladağ	Adana	town	37.5452	35.3944	16333
+Ladik	Samsun	town	40.9082	35.8946	16320
+Beytüşşebap	Şırnak	town	37.5709	43.1702	16291
+Asarcık	Samsun	town	41.0360	36.2348	16278
+Yağlıdere	Giresun	town	40.8605	38.6252	16219
+Yeşilhisar	Kayseri	town	38.3523	35.0887	15854
+Hüyük	Konya	town	37.9548	31.5973	15803
+Mecitözü	Çorum	town	40.5206	35.2953	15655
+Yığılca	Düzce	town	40.9600	31.4447	15573
+Çukurca	Hakkâri	town	37.2468	43.6110	15477
+Altunhisar	Niğde	town	37.9990	34.3715	15463
+Çarşıbaşı	Trabzon	town	41.0826	39.3785	15395
+Pütürge	Malatya	town	38.1973	38.8702	15217
+Gölmarmara	Manisa	town	38.7122	27.9157	15197
+İspir	Erzurum	town	40.4834	41.0000	15184
+Domaniç	Kütahya	town	39.8014	29.6119	15181
+Tortum	Erzurum	town	40.2971	41.5508	15173
+Sultandağı	Afyonkarahisar	town	38.5323	31.2290	15076
+Kürtün	Gümüşhane	town	40.7019	39.0857	15074
+Çifteler	Eskişehir	town	39.3757	31.0379	14925
+Eşme	Uşak	town	38.3999	28.9670	14700
+Koyulhisar	Sivas	town	40.3013	37.8323	14613
+Gümüşhacıköy	Amasya	town	40.8736	35.2159	14582
+Çobanlar	Afyonkarahisar	town	38.7016	30.7815	14503
+Adalar	Istanbul	town	40.8742	29.1293	14478
+Serinhisar	Denizli	town	37.5801	29.2639	14349
+Söğütlü	Sakarya	town	40.9039	30.4717	14303
+Altınekin	Konya	town	38.3073	32.8691	14141
+Yeşilli	Mardin	town	37.3396	40.8230	14095
+Ömerli	Mardin	town	37.4021	40.9539	13970
+Bahçesaray	Van	town	38.1237	42.8077	13936
+Sarıoğlan	Kayseri	town	39.0771	35.9672	13936
+Tonya	Trabzon	town	40.8863	39.2908	13754
+Alucra	Giresun	town	40.3197	38.7652	13753
+Ayaş	Ankara	town	40.0151	32.3324	13670
+Düzköy	Trabzon	town	40.8738	39.4261	13575
+Çaykara	Trabzon	town	40.7479	40.2420	13550
+Avanos İlçe Merkezi	Nevşehir	town	38.7187	34.8469	13505
+Ayancık	Sinop	town	41.9461	34.5883	13382
+Narman	Erzurum	town	40.3452	41.8711	13381
+Musabeyli	Kilis	town	36.8861	36.9156	13308
+Yazıhan	Malatya	town	38.5957	38.1801	13204
+Karapürçek	Sakarya	town	40.6422	30.5375	13181
+Kumlu	Hatay	town	36.3648	36.4541	13172
+Balya	Balıkesir	town	39.7499	27.5797	13141
+Piraziz	Giresun	town	40.9526	38.1248	13011
+Buharkent	Aydın	town	37.9655	28.7435	12951
+Gömeç	Balıkesir	town	39.3901	26.8412	12950
+Torul	Gümüşhane	town	40.5577	39.2926	12923
+Üzümlü	Erzincan	town	39.7101	39.7010	12913
+Eynesil	Giresun	town	41.0647	39.1434	12853
+Seyitgazi	Eskişehir	town	39.4443	30.6960	12844
+Köprübaşı	Manisa	town	38.7480	28.4030	12811
+Sultanhanı	Aksaray	town	38.2474	33.5490	12811
+Kalecik	Ankara	town	40.1038	33.4102	12801
+Baskil	Elazığ	town	38.5678	38.8238	12603
+Hisarcık	Kütahya	town	39.2505	29.2313	12531
+Hacılar	Kayseri	town	38.6443	35.4498	12482
+Hadim	Konya	town	36.9861	32.4558	12375
+Nurhak	Kahramanmaraş	town	37.9661	37.4422	12348
+Çayıralan	Yozgat	town	39.3048	35.6464	12294
+Beydağ	Izmir	town	38.0870	28.2107	12197
+Bozkurt	Denizli	town	37.8225	29.6073	12192
+Yenipazar	Aydın	town	37.8233	28.1957	11983
+Karaburun	Izmir	town	38.6354	26.5098	11927
+Güçlükonak	Şırnak	town	37.4712	41.9111	11915
+Ekinözü	Kahramanmaraş	town	38.0607	37.1894	11670
+Egil	Diyarbakır	town	38.2575	40.0845	11497	Eğil
+Borçka	Artvin	town	41.3602	41.6747	11409
+Aydıncık	Mersin	town	36.1452	33.3224	11314
+Taşova	Amasya	town	40.7603	36.3220	11248
+Cide	Kastamonu	town	41.8916	33.0037	11087
+Maden	Elazığ	town	38.3932	39.6702	11071
+Akyaka	Kars	town	40.7400	43.6238	10952
+Fındıklı	Rize	town	41.2712	41.1414	10886
+Susuz	Kars	town	40.7792	43.1287	10850
+Kavaklıdere	Muğla	town	37.4456	28.3649	10842
+Refahiye	Erzincan	town	39.9028	38.7682	10765
+Karpuzlu	Aydın	town	37.5590	27.8361	10755
+Demirözü	Bayburt	town	40.1630	39.8913	10745
+Cumayeri	Düzce	town	40.8747	30.9504	10695
+Alpu	Eskişehir	town	39.7658	30.9584	10614
+İnebolu	Kastamonu	town	41.9786	33.7599	10594
+Akseki	Antalya	town	37.0456	31.7897	10575
+Şalpazarı	Trabzon	town	40.9418	39.1938	10519
+Çamlıdere	Ankara	town	40.4915	32.4758	10475
+Karkamış	Gaziantep	town	36.8320	37.9994	10436
+Arapgir	Malatya	town	39.0422	38.4898	10419
+Gölyaka	Düzce	town	40.7767	30.9964	10376
+Kaynaşlı	Düzce	town	40.7721	31.3192	10099
+Çilimli	Düzce	town	40.8932	31.0466	10095
+Hafik	Sivas	town	39.8546	37.3890	10062
+Tut	Adıyaman	town	37.7944	37.9149	10027
+Delice	Kırıkkale	town	39.9455	34.0313	10017
+Çeltik	Konya	town	39.0234	31.7906	9743
+Kabadüz	Ordu	town	40.8598	37.8909	9619
+Altınyayla	Sivas	town	39.2717	36.7515	9562
+Sarız	Kayseri	town	38.4802	36.4970	9558
+Güneysınır	Konya	town	37.2981	32.7211	9546
+Çıldır	Ardahan	town	41.1269	43.1350	9539
+Güney	Denizli	town	38.1539	29.0652	9506
+Çekerek	Yozgat	town	40.0650	35.5072	9475
+Derecik	Hakkâri	town	37.0813	44.3119	9288
+Yenice	Karabük	town	41.2007	32.3279	9168
+Hanak	Ardahan	town	41.2368	42.8449	9019
+İliç	Erzincan	town	39.4564	38.5648	8922
+Çayırlı	Erzincan	town	39.8041	40.0372	8849
+Şefaatli	Yozgat	town	39.4961	34.7565	8790
+Gümüşova	Düzce	town	40.8466	30.9386	8785
+Emirgazi	Konya	town	37.9035	33.8360	8762
+Güneysu	Rize	town	40.9772	40.6136	8722
+Ulaş	Sivas	town	39.4444	37.0412	8666
+Yakakent	Samsun	town	41.6329	35.5316	8592
+Çardak	Denizli	town	37.8275	29.6734	8578
+Çelikhan	Adıyaman	town	38.0333	38.2424	8556
+Güdül	Ankara	town	40.2105	32.2432	8521
+Aydıntepe	Bayburt	town	40.3890	40.1474	8509
+Adaklı	Bingöl	town	39.2285	40.4827	8445
+Güce	Giresun	town	40.8940	38.8080	8396
+Gökçebey	Zonguldak	town	41.3056	32.1430	8303
+Çamlıyayla	Mersin	town	37.1665	34.5934	8208
+Arguvan	Malatya	town	38.7818	38.2628	8157
+Mihalıççık	Eskişehir	town	39.8666	31.4961	8011
+Samsat	Adıyaman	town	37.5785	38.4809	7992
+Gülyalı	Ordu	town	40.9662	38.0586	7975
+Sivrice	Elazığ	town	38.4474	39.3083	7879
+Bayat	Afyonkarahisar	town	38.9844	30.9256	7813
+Köse	Gümüşhane	town	40.2096	39.6530	7789
+Uzundere	Erzurum	town	40.5327	41.5483	7776
+Mahmudiye	Eskişehir	town	39.4947	30.9876	7740
+Hayrat	Trabzon	town	40.8892	40.3680	7581
+Evciler	Afyonkarahisar	town	38.0417	29.8857	7574
+Durağan	Sinop	town	41.4180	35.0558	7566
+Kozaklı	Nevşehir	town	39.2147	34.8532	7500
+Kozaklı İlçe Merkezi	Nevşehir	town	39.2147	34.8532	7500
+Kuluncak	Malatya	town	38.8849	37.6707	7462
+Hasankeyf	Batman	town	37.7305	41.4161	7319
+Yusufeli	Artvin	town	40.8108	41.5271	7306
+Gündoğmuş	Antalya	town	36.8143	31.9983	7170
+Kemah	Erzincan	town	39.6005	39.0354	7125
+İmranlı	Sivas	town	39.8760	38.1129	7115
+Kalkandere	Rize	town	40.9279	40.4425	6871
+Taraklı	Sakarya	town	40.3966	30.4922	6861
+Sarıyahşi	Aksaray	town	38.9849	33.8455	6801
+Posof	Ardahan	town	41.5084	42.7280	6790
+Termal	Yalova	town	40.6062	29.1743	6784
+Amasra	Bartın	town	41.7489	32.3867	6684
+Çanakçı	Giresun	town	40.9170	39.0093	6660
+Tuzlukçu	Konya	town	38.4729	31.6271	6610
+Derebucak	Konya	town	37.3915	31.5107	6551
+Büyükkarıştıran	Kırklareli	town	41.3003	27.5430	6545
+Türkeli	Sinop	town	41.9483	34.3396	6514
+Olur	Erzurum	town	40.8268	42.1332	6510
+Pertek	Tunceli	town	38.8656	39.3277	6465
+Araç	Kastamonu	town	41.2412	33.3249	6464
+Bekilli	Denizli	town	38.2295	29.4208	6464
+Akkışla	Kayseri	town	39.0015	36.1710	6429
+Akören	Konya	town	37.4523	32.3725	6404
+Babadağ	Denizli	town	37.8077	28.8564	6404
+Şaphane	Kütahya	town	39.0254	29.2200	6366
+Aralık	Iğdır	town	39.8737	44.5160	6360
+İnönü	Eskişehir	town	39.8160	30.1427	6355
+Alacakaya	Elazığ	town	38.4622	39.8625	6350
+Keban	Elazığ	town	38.7943	38.7444	6315
+Taşkent	Konya	town	36.9239	32.4926	6299
+Beyağaç	Denizli	town	37.2357	28.8960	6263
+Doğankent	Giresun	town	40.8099	38.9147	6239
+Beylikova	Eskişehir	town	39.6922	31.2076	6222
+Eskipazar	Karabük	town	40.9447	32.5314	6058
+Şavşat	Artvin	town	41.2525	42.3569	6048
+Çüngüş	Diyarbakır	town	38.2117	39.2882	6037
+Felahiye	Kayseri	town	39.0907	35.5675	5769
+Çamoluk	Giresun	town	40.1352	38.7340	5767
+Devrekani	Kastamonu	town	41.6026	33.8371	5763	Devrekâni
+Elbeyli	Kilis	town	36.6750	37.4669	5722
+Kemalpaşa	Artvin	town	41.4811	41.5270	5715
+Korgun	Çankırı	town	40.7348	33.5185	5666
+Mengen	Bolu	town	40.9397	32.0748	5585
+Pazarlar	Kütahya	town	38.9946	29.1231	5522
+Ardanuç	Artvin	town	41.1223	42.0682	5470
+Günyüzü	Eskişehir	town	39.3843	31.8097	5455
+Baklan	Denizli	town	37.9767	29.6070	5387
+Mudurnu	Bolu	town	40.4657	31.2112	5379
+Damal	Ardahan	town	41.3423	42.8410	5369
+İyidere	Rize	town	41.0120	40.3610	5362
+Kale	Malatya	town	38.4175	38.7687	5234
+Polateli	Kilis	town	36.8408	37.1429	5213
+Hacıbektaş	Nevşehir	town	38.9429	34.5609	5100
+Hacıbektaş İlçe Merkezi	Nevşehir	town	38.9429	34.5609	5100
+Ahırlı	Konya	town	37.2387	32.1189	5084
+Murgul	Artvin	town	41.2797	41.5641	5020
+Kiğı	Bingöl	town	39.3104	40.3496	5013
+Göynücek	Amasya	town	40.3971	35.5237	4938
+Kemaliye	Erzincan	town	39.2621	38.4965	4905
+Akıncılar	Sivas	town	40.0787	38.3468	4872
+Hozat	Tunceli	town	39.1076	39.2194	4846
+Ağlasun	Burdur	town	37.6497	30.5332	4800
+Sarıcakaya	Eskişehir	town	40.0389	30.6189	4790
+Dikmen	Sinop	town	41.6516	35.2651	4753
+Kadışehri	Yozgat	town	39.9975	35.7918	4659
+Yeniçağa	Bolu	town	40.7704	32.0336	4625
+Sumbas	Osmaniye	town	37.4536	36.0248	4477
+Doğanyol	Malatya	town	38.3099	39.0381	4420
+Göynük	Bolu	town	40.3983	30.7866	4376
+Köprübaşı	Trabzon	town	40.8072	40.1242	4371
+Derbent	Konya	town	38.0137	32.0172	4345
+Halkapınar	Konya	town	37.4335	34.1866	4302
+Tillo	Siirt	town	37.9501	42.0125	4272
+Aksu	Isparta	town	37.7989	31.0711	4233
+Hasanbeyli	Osmaniye	town	37.1309	36.5555	4158
+Erfelek	Sinop	town	41.8794	34.9081	4011
+Pazaryolu	Erzurum	town	40.4143	40.7738	3952
+Derepazarı	Rize	town	41.0243	40.4216	3913
+Dernekpazarı	Trabzon	town	40.7996	40.2479	3884
+Özvatan	Kayseri	town	39.1059	35.6992	3865
+Mazgirt	Tunceli	town	39.0195	39.6059	3645
+Pehlivanköy	Kırklareli	town	41.3470	26.9202	3565
+Çandır	Yozgat	town	39.2446	35.5139	3393
+Abana	Kastamonu	town	41.9785	34.0077	3317
+Ovacık	Tunceli	town	39.3584	39.2144	3274
+Azdavay	Kastamonu	town	41.6421	33.3009	3227
+Çatalzeytin	Kastamonu	town	41.9531	34.2227	3200
+Mihalgazi	Eskişehir	town	40.0264	30.5782	3099
+Evren	Ankara	town	39.0221	33.8079	3096
+Gölova	Sivas	town	40.0613	38.6084	3047
+Bozcaada	Canakkale	town	39.8347	26.0702	3023
+Aydıncık	Yozgat	town	40.1302	35.2852	2985
+Çemişgezek	Tunceli	town	39.0629	38.9104	2929
+Doğanşar	Sivas	town	40.2142	37.5365	2914
+Ihsangazi	Kastamonu	town	41.2040	33.5559	2891	İhsangazi
+Yedisu	Bingöl	town	39.4340	40.5451	2877
+İbradı	Antalya	town	37.0969	31.5969	2868
+Seydiler	Kastamonu	town	41.6188	33.7186	2851
+Daday	Kastamonu	town	41.4752	33.4637	2825
+Dörtdivan	Bolu	town	40.7207	32.0627	2736
+Ağın	Elazığ	town	38.9439	38.7140	2608
+Küre	Kastamonu	town	41.8059	33.7103	2522
+Pınarbaşı	Kastamonu	town	41.6036	33.1109	2477
+Kızılören	Afyonkarahisar	town	38.2578	30.1492	2463
+Otlukbeli	Erzincan	town	39.9719	40.0217	2415
+Seben	Bolu	town	40.4085	31.5713	2395
+Yenişarbademli	Isparta	town	37.7073	31.3878	2300
+Eflani	Karabük	town	41.4229	32.9582	2152
+Hanönü	Kastamonu	town	41.6256	34.4680	2111
+Ağlı	Kastamonu	town	41.6871	33.5538	2110
+Han	Eskişehir	town	39.1584	30.8634	2100
+Saraydüzü	Sinop	town	41.3295	34.8486	1884
+İkizdere	Rize	town	40.7780	40.5596	1875
+Çamlıhemşin	Rize	town	41.0456	41.0057	1763
+Yayladere	Bingöl	town	39.2275	40.0686	1741
+Hamamözü	Amasya	town	40.7832	35.0242	1629
+Şenpazar	Kastamonu	town	41.8086	33.2329	1609
+Yalıhüyük	Konya	town	37.3006	32.0854	1573
+Nazımiye	Tunceli	town	39.1794	39.8288	1530
+Hemşin	Rize	town	41.0475	40.8988	1472
+Pülümür	Tunceli	town	39.4876	39.8991	1388
+Kıbrıscık	Bolu	town	40.4088	31.8487	1229
+Doğanyurt	Kastamonu	town	42.0056	33.4605	997
+Ovacık	Karabük	town	41.0759	32.9200	528
+Acıgöl	Nevşehir	town	38.5502	34.5090
+Akkuş	Ordu	town	40.7925	37.0177
+Akpınar	Kırşehir	town	39.4480	33.9639
+Akçakent	Kırşehir	town	39.6250	34.0962
+Akçakoca	Düzce	town	41.0882	31.1240
+Alaca	Çorum	town	40.1690	34.8415
+Altınova	Yalova	town	40.6963	29.5099
+Altınyayla	Burdur	town	36.9962	29.5468
+Armutlu	Yalova	town	40.5196	28.8280
+Artova	Tokat	town	40.1175	36.2915
+Aslanapa	Kütahya	town	39.2152	29.8696
+Atabey	Isparta	town	37.9509	30.6374
+Atkaracalar	Çankırı	town	40.8161	33.0754
+Ayrancı	Karaman	town	37.3602	33.6894
+Ayvacık	Canakkale	town	39.6012	26.4031
+Ağaçören	Aksaray	town	38.8690	33.9156
+Babaeski	Kırklareli	town	41.4303	27.0918
+Bahşılı	Kırıkkale	town	39.8133	33.4718
+Bahşılı Belediyesi	Kırıkkale	town	39.8133	33.4718
+Balışeyh	Kırıkkale	town	39.9097	33.7183
+Bayat	Çorum	town	40.6446	34.2567
+Bayramiç	Canakkale	town	39.8086	26.6130
+Bayrampaşa	Istanbul	town	41.0346	28.9118
+Bayramören	Çankırı	town	40.9431	33.2040
+Başiskele	Kocaeli	town	40.7129	29.9287
+Başmakçı	Afyonkarahisar	town	37.8974	30.0098
+Başyayla	Karaman	town	36.7530	32.6798
+Başçiftlik	Tokat	town	40.5469	37.1683
+Biga	Canakkale	town	40.2270	27.2428
+Bor	Niğde	town	37.8963	34.5627
+Bozkurt	Kastamonu	town	41.9588	34.0126
+Boztepe	Kırşehir	town	39.2716	34.2640
+Bozüyük	Bilecik	town	39.9068	30.0346
+Boğazkale	Çorum	town	40.0215	34.6092
+Bucak	Burdur	town	37.4567	30.5855
+Büyükorhan	Bursa	town	39.7709	28.8854
+Darıca	Kocaeli	town	40.7575	29.3841
+Dazkırı	Afyonkarahisar	town	37.9194	29.8604
+Demirköy	Kırklareli	town	41.8242	27.7651
+Derinkuyu	Nevşehir	town	38.3744	34.7336
+Derinkuyu İlçe Merkezi	Nevşehir	town	38.3744	34.7336
+Dinar	Afyonkarahisar	town	38.0676	30.1662
+Dodurga	Çorum	town	40.8553	34.8103
+Dumlupınar	Kütahya	town	38.8544	29.9776
+Dursunbey	Balıkesir	town	39.5880	28.6254
+Eceabat	Canakkale	town	40.1852	26.3591
+Eldivan	Çankırı	town	40.5307	33.4966
+Enez	Edirne	town	40.7250	26.0846
+Eğirdir	Isparta	town	37.8744	30.8500
+Eğirdir Belediyesi	Isparta	town	37.8744	30.8500
+Eşmekaya	Aksaray	town	38.2600	33.4448
+Gebze	Kocaeli	town	40.8007	29.4318
+Gelendost	Isparta	town	38.1215	31.0137
+Gelibolu	Canakkale	town	40.4054	26.6723
+Gökçeada	Canakkale	town	40.2004	25.9085
+Gölhisar	Burdur	town	37.1511	29.5107
+Gölpazarı	Bilecik	town	40.2839	30.3165
+Gönen	Isparta	town	37.9575	30.5129
+Gülağaç	Aksaray	town	38.3941	34.3461
+Gülşehir	Nevşehir	town	38.7426	34.6193
+Gülşehir İlçe Merkezi	Nevşehir	town	38.7426	34.6193
+Gürgentepe	Ordu	town	40.7886	37.6009
+Gürsu	Bursa	town	40.2176	29.1936
+Güzelyurt	Aksaray	town	38.2779	34.3714
+Harmancık	Bursa	town	39.6772	29.1538
+Hocalar	Afyonkarahisar	town	38.5808	29.9669
+Ilgaz	Çankırı	town	40.9249	33.6253
+Iskilip	Çorum	town	40.7307	34.4710		İskilip
+Iznik	Bursa	town	40.4303	29.7224		İznik
+Işıklar Kasabası Başin Yaylası	Konya	town	37.9388	33.6800
+Kabataş	Ordu	town	40.7524	37.4499
+Kale	Denizli	town	37.4438	28.8463
+Kaman	Kırşehir	town	39.3589	33.7244
+Kapaklı	Tekirdağ	town	41.3269	27.9762
+Karacabey	Bursa	town	40.2160	28.3591
+Karahallı	Uşak	town	38.3206	29.5313
+Karakeçili	Kırıkkale	town	39.5932	33.3780
+Karakeçili Belediyesi	Kırıkkale	town	39.5932	33.3780
+Karakoyunlu	Iğdır	town	39.9711	44.1737
+Karamanlı	Burdur	town	37.3709	29.8226
+Karamürsel	Kocaeli	town	40.6912	29.6166
+Kargı	Çorum	town	41.1327	34.4912
+Kazımkarabekir Merkez	Karaman	town	37.2265	32.9583
+Keles	Bursa	town	39.9129	29.2342
+Kemer	Burdur	town	37.3539	30.0611
+Keskin	Kırıkkale	town	39.6740	33.6152
+Kestel	Bursa	town	40.2007	29.2129
+Keçiborlu	Isparta	town	37.9449	30.3004
+Kofçaz	Kırklareli	town	41.9450	27.1579
+Korgan	Ordu	town	40.8296	37.3441
+Kozlu	Zonguldak	town	41.4339	31.7473
+Kurucaşile	Bartın	town	41.8439	32.7208
+Kurşunlu	Çankırı	town	40.8407	33.2613
+Körfez	Kocaeli	town	40.7607	29.7839
+Kızılırmak	Çankırı	town	40.3460	33.9872
+Lalapaşa	Edirne	town	41.8390	26.7361
+Lapseki	Canakkale	town	40.3444	26.6846
+Laçin	Çorum	town	40.7738	34.8843
+Manyas	Balıkesir	town	40.0477	27.9680
+Marmara	Balıkesir	town	40.5861	27.5568
+Marmaraereğlisi	Tekirdağ	town	40.9694	27.9550
+Meriç	Edirne	town	41.1913	26.4201
+Mucur	Kırşehir	town	39.0599	34.3800
+Orhaneli	Bursa	town	39.9027	28.9867
+Orhangazi	Bursa	town	40.4955	29.3108
+Orta	Çankırı	town	40.6270	33.1077
+Ortaköy	Aksaray	town	38.7366	34.0412
+Ortaköy	Çorum	town	40.2728	35.2504
+Osmaneli	Bilecik	town	40.3591	30.0166
+Oğuzlar	Çorum	town	40.7534	34.7043
+Pazar	Tokat	town	40.2758	36.2823
+Pazaryeri	Bilecik	town	39.9954	29.9031
+Perşembe	Ordu	town	41.0669	37.7736
+Pınarhisar	Kırklareli	town	41.6255	27.5158
+Saraykent	Yozgat	town	39.6932	35.5108
+Sarıveliler	Karaman	town	36.6985	32.6182
+Savaştepe	Balıkesir	town	39.3856	27.6560
+Senirkent	Isparta	town	38.1078	30.5503
+Sinanpaşa	Afyonkarahisar	town	38.7452	30.2452
+Sivaslı	Uşak	town	38.5000	29.6839
+Sulakyurt	Kırıkkale	town	40.1577	33.7157
+Sultangazi	Istanbul	town	41.1043	28.8614
+Sulusaray	Tokat	town	39.9975	36.0836
+Süloğlu	Edirne	town	41.7657	26.9080
+Sütçüler	Isparta	town	37.4950	30.9806
+Tavşanlı	Kütahya	town	39.5451	29.4955
+Tefenni	Burdur	town	37.3132	29.7760
+Tuzluca	Iğdır	town	40.0402	43.6638
+Ulubey	Uşak	town	38.4193	29.2909
+Uluborlu	Isparta	town	38.0787	30.4492
+Ulukışla	Niğde	town	37.5465	34.4843
+Uzunköprü	Edirne	town	41.2626	26.6856
+Uğurludağ	Çorum	town	40.4463	34.4525
+Vize	Kırklareli	town	41.5729	27.7670
+Yahşihan	Kırıkkale	town	39.8498	33.4524
+Yapraklı	Çankırı	town	40.7571	33.7788
+Yenice	Canakkale	town	39.9298	27.2555
+Yenifakılı	Yozgat	town	39.2110	35.0019
+Yenipazar	Bilecik	town	40.1767	30.5191
+Yeşilova	Burdur	town	37.5064	29.7552
+Yeşilyurt	Tokat	town	40.0073	36.2194
+Çamardı	Niğde	town	37.8344	34.9864
+Çamaş	Ordu	town	40.9026	37.5281
+Çan	Canakkale	town	40.0289	27.0512
+Çatalpınar	Ordu	town	40.8790	37.4532
+Çavdarhisar	Kütahya	town	39.1944	29.6195
+Çavdır	Burdur	town	37.1550	29.6900
+Çay	Afyonkarahisar	town	38.5926	31.0274
+Çaybaşı	Ordu	town	41.0172	37.0987
+Çayırova	Kocaeli	town	40.8337	29.3815
+Çelebi	Kırıkkale	town	39.4637	33.5244
+Çeltikçi	Burdur	town	37.5338	30.4826
+Çerkeş	Çankırı	town	40.8113	32.8909
+Çiftlikköy	Yalova	town	40.6645	29.3229
+Çine	Aydın	town	37.6125	28.0623
+Çiçekdağı	Kırşehir	town	39.6036	34.4158
+Ürgüp	Nevşehir	town	38.6301	34.9116
+Ürgüp İlçe Merkezi	Nevşehir	town	38.6301	34.9116
+İkizce	Ordu	town	41.0544	37.0778
+İnhisar	Bilecik	town	40.0503	30.3848
+İpsala	Edirne	town	40.9217	26.3840
+İscehisar	Afyonkarahisar	town	38.8621	30.7510
+Şabanözü	Çankırı	town	40.4832	33.2826
+Şarkikaraağaç	Isparta	town	38.0807	31.3661
+Şarköy	Tekirdağ	town	40.6149	27.1122
+Şuhut	Afyonkarahisar	town	38.5340	30.5461
+Istanbul	Istanbul	state	41.0707	29.0509	15701602	İstanbul	34
+Ankara	Ankara	state	39.7160	32.7060	5803482		06
+Antalya	Antalya	state	36.9280	30.7277	2696249		07
+Adana	Adana	state	37.1438	35.4984	2201670		01
+Şanlıurfa	Şanlıurfa	state	37.2595	39.0408	2143020		63
+Kocaeli	Kocaeli	state	40.8216	29.9507	2102907		41
+Mersin	Mersin	state	36.8328	33.9686	1891145		33
+Diyarbakır	Diyarbakır	state	38.0815	40.4298	1804880		21
+Kayseri	Kayseri	state	38.6582	35.5546	1445683		38
+Samsun	Samsun	state	41.2304	35.9683	1371274		55
+Tekirdağ	Tekirdağ	state	41.0731	27.4102	1167059		59
+Van	Van	state	38.3250	43.6590	1141015		65
+Sakarya	Sakarya	state	40.7732	30.4816	1060876		54
+Denizli	Denizli	state	37.8276	29.2390	1051056		20
+Muğla	Muğla	state	37.1642	28.2624	1021141		48
+Mardin	Mardin	state	37.3611	40.8959	862757		47
+Trabzon	Trabzon	state	40.8526	39.7849	816684		61
+Sivas	Sivas	state	39.4192	37.1012	650401		58
+Batman	Batman	state	37.7874	41.2574	634491		72
+Zonguldak	Zonguldak	state	41.2503	31.8390	589684		67
+Şırnak	Şırnak	state	37.4552	42.5212	546589		73
+Kastamonu	Kastamonu	state	41.3680	33.7619	375592		37
+Bitlis	Bitlis	state	38.4951	42.1678	352277		13
+Rize	Rize	state	40.9570	40.8844	345662		53
+Amasya	Amasya	state	40.6569	35.7727	335331		05
+Siirt	Siirt	state	37.8647	42.0510	331980		56
+Bolu	Bolu	state	40.6212	31.6460	320014		14
+Karabük	Karabük	state	41.1110	32.6194	249287		78
+Sinop	Sinop	state	41.6476	34.9560	218408		57
+Tunceli	Tunceli	state	39.2197	39.4140	88198		62
+Adıyaman	Adıyaman	state	37.7894	38.3141			02
+Afyonkarahisar	Afyonkarahisar	state	38.6853	30.6427			03
+Aksaray	Aksaray	state	38.4326	33.8977			68
+Ardahan	Ardahan	state	41.0372	42.7462			75
+Artvin	Artvin	state	41.1605	41.8399			08
+Aydın	Aydın	state	37.7406	28.0676			09
+Ağrı	Ağrı	state	39.5292	43.3836			04
+Balıkesir	Balıkesir	state	39.5401	28.0229			10
+Bartın	Bartın	state	41.4948	32.4354			74
+Bayburt	Bayburt	state	40.2023	40.2122			69
+Bilecik	Bilecik	state	40.1543	30.1480			11
+Bingöl	Bingöl	state	39.0738	40.7296			12
+Burdur	Burdur	state	37.5183	30.1691			15
+Bursa	Bursa	state	39.9896	28.8945			16
+Canakkale	Canakkale	state	40.0550	26.9278		Çanakkale	17
+Düzce	Düzce	state	40.8775	31.2010			81
+Edirne	Edirne	state	41.1804	26.6222			22
+Elazığ	Elazığ	state	38.5825	39.3962		Elâzığ	23
+Erzincan	Erzincan	state	39.6073	39.2013			24
+Erzurum	Erzurum	state	39.7582	41.4032			25
+Eskişehir	Eskişehir	state	39.6821	31.0723			26
+Gaziantep	Gaziantep	state	36.9666	37.4074			27
+Giresun	Giresun	state	40.6532	38.5172			28
+Gümüşhane	Gümüşhane	state	40.2533	39.3850			29
+Hakkâri	Hakkâri	state	37.4954	44.1055			30
+Hatay	Hatay	state	36.3451	36.0748			31
+Isparta	Isparta	state	37.9465	30.9602			32
+Izmir	Izmir	state	38.2317	27.0300		İzmir	35
+Iğdır	Iğdır	state	39.8945	43.9427			76
+Kahramanmaraş	Kahramanmaraş	state	37.7830	36.8307			46
+Karaman	Karaman	state	37.1797	33.3384			70
+Kars	Kars	state	40.4558	42.9980			36
+Kilis	Kilis	state	36.7797	37.1417			79
+Konya	Konya	state	38.0212	32.5225			42
+Kütahya	Kütahya	state	39.2523	29.4938			43
+Kırklareli	Kırklareli	state	41.7078	27.6051			39
+Kırıkkale	Kırıkkale	state	39.8860	33.8279			71
+Kırşehir	Kırşehir	state	39.3303	34.1266			40
+Malatya	Malatya	state	38.4820	38.1035			44
+Manisa	Manisa	state	38.8574	28.0566			45
+Muş	Muş	state	38.9741	41.9590			49
+Nevşehir	Nevşehir	state	38.7235	34.7194			50
+Niğde	Niğde	state	38.0665	34.7051			51
+Ordu	Ordu	state	40.8293	37.4083			52
+Osmaniye	Osmaniye	state	37.2518	36.2993			80
+Tokat	Tokat	state	40.3892	36.6315			60
+Uşak	Uşak	state	38.5769	29.3730			64
+Yalova	Yalova	state	40.5795	29.1687			77
+Yozgat	Yozgat	state	39.7152	35.1710			66
+Çankırı	Çankırı	state	40.6668	33.4526			18
+Çorum	Çorum	state	40.5698	34.7269			19

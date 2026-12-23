@@ -1,0 +1,440 @@
+Ulaanbaatar	Ulaanbaatar	city	47.9185	106.9177	1672627	Улаанбаатар ᠤᠯᠠᠭᠠᠨ ᠪᠠᠭᠠᠲᠤᠷ
+Erdenet	Orkhon	city	49.0276	104.0444	86866	Эрдэнэт ᠡᠷᠳᠡᠨᠢᠲᠦ
+Darkhan	Darkhan-Uul	city	49.4922	105.9361	74738	Дархан ᠳᠠᠷᠬᠠᠨ
+Choibalsan	Dornod	city	48.0688	114.5241	38537	Чойбалсан ᠴᠣᠶᠢ ᠪᠠᠯᠰᠠᠩ
+Murun	Hovsgel	city	49.6285	100.1745	35789	Мөрөн ᠮᠥᠷᠡᠨ
+Murun	Hovsgel	city	49.6320	100.1700	35789	Мөрөн
+Nalaikh	Ulaanbaatar	city	47.7712	107.2512	30049	Налайх ᠨᠠᠯᠠᠶᠢᠬᠤ
+Nalaikh	Ulaanbaatar	city	47.7787	107.2569	30049	Налайх
+Bayankhongor	Bayankhongor	city	46.1937	100.7143	29817	Баянхонгор ᠪᠠᠶᠠᠨ ᠬᠣᠩᠭᠣᠷ
+Khovd	Khovd	city	48.0006	91.6452	28601	Ховд ᠬᠣᠪᠳᠤ
+Arvaikheer	Övörkhangai	city	46.2682	102.7863	27162	Арвайхээр ᠠᠷᠪᠠᠶ ᠬᠡᠭᠡᠷ᠎ᠡ
+Ulaangom	Uvs	city	49.9800	92.0688	22300	Улаангом ᠤᠯᠠᠭᠠᠨ ᠭᠣᠮ
+Baganuur	Ulaanbaatar	city	47.7827	108.3706	22210	Багануур ᠪᠠᠭᠠ ᠨᠠᠭᠤᠷ
+Tsetserleg	Arkhangai	city	47.4766	101.4533	20604	Цэцэрлэг ᠴᠡᠴᠡᠷᠯᠢᠭ
+Sainshand	Dornogovi	city	44.8884	110.1431	19891	Сайншанд ᠰᠠᠶᠢᠨᠱᠠᠩᠳᠠ
+Sukhbaatar	Selenge	city	50.2359	106.2095	19662	Сүхбаатар ᠰᠦᠬᠡ ᠪᠠᠭᠠᠲᠤᠷ
+Dalanzadgad	Ömnögovi	city	43.5717	104.4259	18700	Даланзадгад ᠳᠠᠯᠠᠨ ᠵᠠᠳᠠᠭᠠᠳ
+Chinggis City	Khentii	city	47.3256	110.6649	18140	Чингис хот ᠴᠢᠩᠭᠢᠰ ᠬᠣᠲᠠ
+Uliastai	Zavkhan	city	47.7416	96.8475	17468	Улиастай ᠤᠯᠢᠶᠠᠰᠤᠲᠠᠢ
+Altai	Govi-Altai	city	46.3643	96.2532	15800	Алтай ᠠᠯᠲᠠᠢ
+Baruun-Urt	Sükhbaatar	city	46.6808	113.2845	14089	Баруун-Урт ᠪᠠᠷᠠᠭᠤᠨ ᠤᠷᠲᠤ
+Zuunmod	Töv	city	47.7083	106.9545	13330	Зуунмод ᠵᠠᠭᠤᠨ ᠮᠣᠳᠤ
+Bulgan	Bulgan	city	48.8129	103.5323	11320	Булган ᠪᠤᠯᠠᠭᠠᠨ
+Mandalgobi	Dundgovi	city	45.7630	106.2704	10888	Мандалговь ᠮᠠᠨᠳᠠᠯ ᠭᠣᠪᠢ
+Choir	Govisumber	city	46.3581	108.3615	8526	Чойр ᠴᠣᠶᠢᠷ
+Sharyn gol	Darkhan-Uul	city	49.2465	106.4221	7795	Шарынгол ᠱᠠᠷ᠎ᠠ ᠶᠢᠨ ᠭᠣᠣᠯ
+Arvaikheer	Övörkhangai	city	46.2576	102.7742		Арвайхээр
+Baruun-Urt	Sükhbaatar	city	46.6833	113.2853		Баруун-Урт
+Dalanzadgad	Ömnögovi	city	43.5798	104.4150		Даланзадгад
+Erdenet	Orkhon	city	49.0346	104.0433		Эрдэнэт
+Sainshand	Dornogovi	city	44.8980	110.1383		Сайншанд
+Sükhbaatar	Selenge	city	50.2383	106.2120		Сүхбаатар
+Ulaanbaatar	Ulaanbaatar	city	47.9410	106.9180		Улан-Батор
+Ölgii	Bayan-Ölgii	city	48.9682	89.9621		Өлгий ᠥᠯᠦᠭᠡᠢ
+Zuunkharaa	Selenge	town	48.8520	106.4573	18002	Зүүнхараа ᠵᠡᢉᠦᠨ ᠬᠠᠷᠠᠭ᠎ᠠ
+Zamiin uud	Dornogovi	town	43.7180	111.9049	13285	Замын-Үүд ᠵᠠᠮ ᠤᠨ ᠡᠭᠦᠳᠡ
+Kharkhorin	Övörkhangai	town	47.1928	102.8202	8411	Хархорин ᠬᠠᠷ᠎ᠠ ᠬᠣᠷᠢᠨ
+Bor-Undur	Khentii	town	46.2550	109.4227	8080	Бор-Өндөр ᠪᠣᠷᠣ ᠥᠨᠳᠥᠷ
+Sharyn gol	Darkhan-Uul	town	49.2473	106.4238	7795	Шарын гол
+Tosontsengel	Zavkhan	town	48.7617	98.2747	6393	Тосонцэнгэл ᠲᠣᠰᠤᠨ ᠴᠡᠩᠭᠡᠯ
+Tosontsengel	Hovsgel	town	49.4757	100.8926	6393	Тосонцэнгэл ᠲᠣᠰᠤᠨ ᠴᠡᠩᠭᠡᠯ
+Altanbulag	Selenge	town	50.3141	106.4970	4680	Алтанбулаг ᠠᠯᠲᠠᠨ ᠪᠤᠯᠠᠭ
+Erdenetsagaan	Sükhbaatar	town	45.9050	115.3726	4639	Эрдэнэцагаан ᠡᠷᠳᠡᠨᠢ ᠴᠠᠭᠠᠨ
+Bayandelger	Sükhbaatar	town	45.7278	112.3520	4614	Баяндэлгэр ᠪᠠᠶ᠋ᠠᠨ ᠳᠡᠯᠭᠡᠷ
+Tüvshinshiree	Sükhbaatar	town	46.2055	111.8099	4327	Тувшинширээ ᠲᠥᠪᠰᠢᠨ ᠰᠢᠷᠡᠭᠡ
+Mönkhkhaan	Sükhbaatar	town	46.9703	112.0545	4269	Мөнххаан ᠮᠥᠩᠬᠡ ᠬᠠᠭᠠᠨ
+Bagakhangai	Ulaanbaatar	town	47.3553	107.4906	3864	Багахангай ᠪᠠᠭᠠ ᠬᠠᠩᠭ᠋ᠠᠢ
+Altai	Bayan-Ölgii	town	48.3036	89.5145	3811	Алтай ᠠᠯᠲᠠᠢ
+Ulaan-Uul	Hovsgel	town	50.6772	99.2258	3726	Улаан-Уул ᠤᠯᠠᠭᠠᠨ ᠠᠭᠤᠯᠠ
+Ongon	Sükhbaatar	town	45.3539	113.1345	3655	Онгон ᠣᠩᠭᠣᠨ
+Sukhbaatar	Sükhbaatar	town	46.7715	113.8820	3178	Сүхбаатар ᠰᠦᠬᠡ ᠪᠠᠭᠠᠲᠤᠷ
+Dadal	Khentii	town	49.0212	111.6203	3136
+Dariganga	Sükhbaatar	town	45.3030	113.8522	2856	Дарьганга ᠳᠠᠷᠢᠭᠠᠩᠭ᠋᠎ᠠ
+Khatgal	Hovsgel	town	50.4442	100.1579	2796	Хатгал ᠬᠠᠳᠭᠠᠯ
+Uulbayan	Sükhbaatar	town	46.4933	112.3486	2780	Уулбаян ᠠᠭᠤᠯᠠ ᠪᠠᠶ᠋ᠠᠨ
+Batnorov	Khentii	town	47.9487	111.5005	2693	Батноров ᠪᠠᠲᠤ ᠨᠣᠷᠪᠤ
+Tumentsogt	Sükhbaatar	town	47.5748	112.3496	2391	Түмэнцогт ᠲᠦᠮᠡᠨ ᠴᠣᠭᠲᠤ
+Khankh	Hovsgel	town	51.5056	100.6595	2140	Ханх ᠬᠠᠩᠬ᠎ᠠ
+Tsengel	Bayan-Ölgii	town	48.9523	89.1461	2028	Цэнгэл ᠴᠡᠩᠭᠡᠯ
+Asgat	Sükhbaatar	town	46.3627	113.5743	1752	Асгат ᠠᠰᠠᠭᠲᠤ
+Naran	Sükhbaatar	town	45.1309	113.6780	1550	Наран ᠨᠠᠷᠠᠨ
+Altantsugts	Bayan-Ölgii	town	49.0614	90.4557	250	Алтанцөгц ᠠᠯᠲᠠᠨ ᠴᠥ᠋ᠭᠦᠴᠡ
+Adaatsag	Dundgovi	town	46.3926	105.7329		Адаацаг ᠠᠳᠠᠭᠠᠴᠠᠭ
+Airag	Dornogovi	town	45.7998	109.3142		Айраг ᠠᠶᠢᠷᠠᠭ
+Alag-Erdene	Hovsgel	town	50.1179	100.0511		Алаг-Эрдэнэ ᠠᠯᠠᠭ ᠡᠷᠳᠡᠨᠢ
+Aldarkhaan	Zavkhan	town	47.6390	96.5325		Алдархаан ᠠᠯᠳᠠᠷ ᠬᠠᠭᠠᠨ
+Altai	Govi-Altai	town	44.6173	94.9215		Алтай
+Altai	Govi-Altai	town	44.6225	94.9195		Алтай ᠠᠯᠲᠠᠢ
+Altai	Khovd	town	46.0133	92.5229		Алтай ᠠᠯᠲᠠᠢ
+Altanbulag	Töv	town	47.6992	106.4069		Алтанбулаг ᠠᠯᠲᠠᠨ ᠪᠤᠯᠠᠭ
+Altanbulag	Selenge	town	50.3107	106.5047		Алтанбулаг
+Altanshiree	Dornogovi	town	45.5421	110.4684		Алтанширээ ᠠᠯᠲᠠᠨ ᠰᠢᠷᠡᠭᠡ
+Altantsugts	Bayan-Ölgii	town	49.0601	90.4551		Алтанцөгц
+Argalant	Töv	town	47.9437	105.9012		Аргалант ᠠᠷᠭᠠᠯᠠᠩᠲᠤ
+Baatsagaan	Bayankhongor	town	45.5554	99.4356		Баацагаан ᠪᠠ ᠴᠠᠭᠠᠨ
+Baruunbayan-Ulaan	Övörkhangai	town	45.1787	101.4211		Баруун Баян-Улаан ᠪᠠᠷᠠᠭᠤᠨᠪᠠᠶ᠋ᠠᠨ ᠤᠯᠠᠭᠠᠨ
+Baruunburen	Selenge	town	49.1694	104.8265		Баруунбүрэн ᠪᠠᠷᠠᠭᠤᠨ ᠪᠦᠷᠢᠨ
+Baruunturuun	Uvs	town	49.6598	94.4051		Баруунтуруун ᠪᠠᠷᠠᠭᠤᠨ ᠲᠤᠷᠤᠭᠤᠨ
+Bat-Ölzii	Övörkhangai	town	46.8188	102.2418		Бат-Өлзий ᠪᠠᠲᠤ ᠥᠯᠵᠡᠢ
+Batnorov	Khentii	town	47.9490	111.4996		Батноров
+Batshireet	Khentii	town	48.6928	110.1899		Батширээт ᠪᠠᠲᠤ ᠰᠢᠷᠡᠭᠡᠲᠦ
+Batsumber	Töv	town	48.3660	106.7344		Батсүмбэр ᠪᠠᠲᠤ ᠰᠦ᠋ᠮᠪᠦᠷ
+Batsumber	Töv	town	48.3692	106.7387		Батсүмбэр
+Battsengel	Arkhangai	town	47.7952	101.9759		Батцэнгэл ᠪᠠᠲᠤ ᠴᠡᠩᠭᠡᠯ
+Bayan	Töv	town	47.2507	107.5398		Баян
+Bayan	Töv	town	47.2517	107.5374		Баян ᠪᠠᠶ᠋ᠠᠨ
+Bayan Ovoo	Khentii	town	47.7853	112.1166		Баян-Овоо
+Bayan Ovoo	Khentii	town	47.7862	112.1178		Баян-Овоо ᠪᠠᠶ᠋ᠠᠨ ᠣᠪᠤᠭ᠎ᠠ
+Bayan-Adraga	Khentii	town	48.5556	111.0812		Баян-Адрага ᠪᠠᠶ᠋ᠠᠨ ᠠᠳᠤᠷᠭ᠎ᠠ
+Bayan-Agt	Bulgan	town	49.0397	102.0863		Баян-Агт ᠪᠠᠶ᠋ᠠᠨ ᠠᠭᠲᠠ
+Bayan-Undur	Bayankhongor	town	44.7998	98.6596		Баян-Өндөр
+Bayan-Undur	Övörkhangai	town	46.4989	104.1179		Баян-Өндөр
+Bayan-Undur	Övörkhangai	town	46.4991	104.1177		Баян-Өндөр ᠪᠠᠶᠠᠨ ᠥᠨᠳᠥᠷ
+Bayan-Unjuul	Töv	town	47.0389	105.9536		Баян-Өнжүүл
+Bayan-Unjuul	Töv	town	47.0394	105.9564		Баян-Өнжүүл ᠪᠠᠶ᠋ᠠᠨ ᠥᠨᠵᠢᠭᠦᠯ
+Bayan-Uul	Govi-Altai	town	46.9940	95.1996		Баян-Уул ᠪᠠᠶ᠋ᠠᠨ ᠠᠭᠤᠯᠠ
+Bayan-Uul	Dornod	town	49.1209	112.6727		Баян-Уул ᠪᠠᠶ᠋ᠠᠨ ᠠᠭᠤᠯᠠ
+Bayan-Öndör	Bayankhongor	town	44.8004	98.6578		Баян-Өндөр ᠪᠠᠶ᠋ᠠᠨ ᠥᠨᠳᠦᠷ
+Bayanbulag	Bayankhongor	town	46.8122	98.0867		Баянбулаг ᠪᠠᠶ᠋ᠠᠨ ᠪᠤᠯᠠᠭ
+Bayanchandmani	Töv	town	48.2235	106.2912		Баянчандмань ᠪᠠᠶ᠋ᠠᠨ ᠴᠢᠨᠳᠠᠮᠠᠨᠢ
+Bayandalai	Ömnögovi	town	43.4664	103.5096		Баяндалай
+Bayandalai	Ömnögovi	town	43.4674	103.5104		Баяндалай ᠪᠠᠶ᠋ᠠᠨ ᠳᠠᠯᠠᠢ
+Bayandun	Dornod	town	49.2430	113.3809		Баяндун сум
+Bayandun	Dornod	town	49.2459	113.3745		Баяндун ᠪᠠᠶ᠋ᠠᠨ ᠳᠣᠩ
+Bayangol	Selenge	town	48.9147	106.0866		Баянгол ᠪᠠᠶᠠᠨ ᠭᠣᠤᠯ
+Bayangol	Selenge	town	48.9166	106.0905		Баянгол
+Bayangovi	Bayankhongor	town	44.7371	100.3926		Баянговь ᠪᠠᠶ᠋ᠠᠨ ᠭᠣᠪᠢ
+Bayanjargalan	Dundgovi	town	45.7578	107.9935		Баянжаргалан ᠪᠠᠶ᠋ᠠᠨ ᠵᠢᠷᠭᠠᠯᠠᠩ
+Bayanjargalan	Töv	town	47.1796	108.2602		Баянжаргалан ᠪᠠᠶ᠋ᠠᠨ ᠵᠢᠷᠭᠠᠯᠠᠩ
+Bayankhairkhan	Zavkhan	town	49.3060	96.3434		Баянхайрхан ᠪᠠᠶ᠋ᠠᠨ ᠬᠠᠶᠢᠷᠬᠠᠨ
+Bayankhairkhan	Zavkhan	town	49.3067	96.3411		Баянхайрхан
+Bayankhangai	Töv	town	47.9527	105.5456		Баянхангай ᠪᠠᠶ᠋ᠠᠨ ᠬᠠᠩᠭ᠋ᠠᠢ
+Bayankhutag	Khentii	town	47.1706	110.8172		Баянхутаг ᠪᠠᠶ᠋ᠠᠨ ᠬᠤᠲᠤᠭ
+Bayanlig	Bayankhongor	town	44.5447	100.8294		Баянлиг ᠪᠠᠶ᠋ᠠᠨ ᠯᠢᠭ
+Bayanmunkh	Khentii	town	46.8997	109.7621		Баянмөнх
+Bayanmönkh	Khentii	town	46.8991	109.7611		Баянмөнх ᠪᠠᠶ᠋ᠠᠨ ᠮᠥᠩᠬᠡ
+Bayannuur	Bulgan	town	47.8302	104.4401		Баяннуур ᠪᠠᠶ᠋ᠠᠨ ᠨᠠᠭᠤᠷ
+Bayannuur	Bayan-Ölgii	town	48.9523	91.1583		Баяннуур ᠪᠠᠶ᠋ᠠᠨ ᠨᠠᠭᠤᠷ
+Bayantal	Govisumber	town	46.5654	108.3022		Баянтал ᠪᠠᠶ᠋ᠠᠨ ᠲᠠᠯ᠎ᠠ
+Bayantes	Zavkhan	town	49.6998	96.3623		Баянтэс ᠪᠠᠶᠠᠨ ᠲᠡᠰ
+Bayantes	Zavkhan	town	49.7015	96.3601		Баянтэс
+Bayantsagaan	Bayankhongor	town	45.0142	98.9287		Баянцагаан ᠪᠠᠶ᠋ᠠᠨ ᠴᠠᠭᠠᠨ
+Bayantsagaan	Töv	town	46.7714	107.1428		Баянцагаан ᠪᠠᠶ᠋ᠠᠨ ᠴᠠᠭᠠᠨ
+Bayantsogt	Töv	town	48.1272	105.8140		Баянцогт ᠪᠠᠶ᠋ᠠᠨ ᠴᠣᠭᠲᠤ
+Bayantumen	Dornod	town	48.0519	114.3689		Баянтүмэн ᠪᠠᠶ᠋ᠠᠨ ᠲᠦ᠋ᠮᠡᠨ
+Bayantumen	Dornod	town	48.0543	114.3793		Баянтүмэн
+Bayanzurkh	Hovsgel	town	50.1742	98.9735		Баянзүрх ᠪᠠᠶᠠᠨ ᠵᠢᠷᠦᠬᠡ
+Berkh	Khentii	town	47.7837	111.1610		Бэрх ᠪᠡᠷᠬᠡ
+Binder	Khentii	town	48.6164	110.6063		Биндэр ᠪᠢᠨᠳᠦᠷ
+Bogd	Övörkhangai	town	44.6708	102.1727		Богд ᠪᠣᠭᠳᠠ
+Bogd	Bayankhongor	town	45.1992	100.7691		Богд ᠪᠣᠭᠳᠠ
+Bornuur	Töv	town	48.4637	106.2523		Борнуур ᠪᠣᠷᠤ ᠨᠠᠭᠤᠷ
+Bornuur	Töv	town	48.4641	106.2560		Борнуур
+Bugat	Govi-Altai	town	45.5569	94.3628		Бугат ᠪᠤᠭᠠᠲᠤ
+Bugat	Bulgan	town	49.0680	103.6768		Бугат ᠪᠤᠭᠠᠲᠤ
+Bukhmurun	Uvs	town	49.6620	90.2883		Бөхмөрөн
+Bulgan	Ömnögovi	town	44.0961	103.5419		Булган
+Bulgan	Ömnögovi	town	44.0962	103.5427		Булган ᠪᠤᠯᠠᠭᠠᠨ
+Bulgan	Khovd	town	46.0941	91.5526		Булган ᠪᠤᠯᠠᠭᠠᠨ
+Bulgan	Bayan-Ölgii	town	46.9249	91.0898		Булган ᠪᠤᠯᠠᠭᠠᠨ
+Bulgan	Arkhangai	town	47.3176	101.1191		Булган ᠪᠤᠯᠠᠭᠠᠨ
+Bulgan	Dornod	town	47.9980	113.9310		Хэрлэн барс хотын төр
+Burd	Övörkhangai	town	46.9808	103.7875		Бүрд
+Buregkhangai	Bulgan	town	48.2599	103.8787		Бүрэгхангай ᠪᠦᠷᠦᠭ ᠬᠠᠩᠭ᠋ᠠᠢ
+Buren	Töv	town	46.9210	105.0548		Бүрэн ᠪᠦᠷᠢᠨ
+Buren	Töv	town	46.9213	105.0579		Бүрэн
+Burenkhangai	Bulgan	town	48.2541	103.8762		Бүрэгхангай
+Burentogtoh	Hovsgel	town	49.6169	99.5919		Бүрэнтогтох ᠪᠦᠷᠢᠨ ᠲᠣᠭᠲᠣᠬᠤ
+Buutsagaan	Bayankhongor	town	46.1733	98.6938		Бууцагаан ᠪᠤᠤ ᠴᠠᠭᠠᠨ
+Buyant	Khovd	town	48.1735	91.7626		Буянт ᠪᠤᠶ᠋ᠠᠨᠲᠤ
+Buyant	Bayan-Ölgii	town	48.5789	89.5490		Буяант ᠪᠤᠶ᠋ᠠᠨᠲᠤ
+Bökhmörön	Uvs	town	49.6632	90.2915		Бөхмөрөн ᠪᠥᠬᠡ ᠮᠥ᠋ᠷᠡᠨ
+Bömbögör	Bayankhongor	town	46.2106	99.6002		Бөмбөгөр ᠪᠥᠮᠪᠦᠭᠡᠷ
+Bürd	Övörkhangai	town	46.9815	103.7853		Бүрд ᠪᠦᠷᠢᠳᠦ
+Chandmani	Govi-Altai	town	45.3352	97.9905		Чандмань ᠴᠢᠨᠳᠠᠮᠠᠨᠢ
+Chandmani	Khovd	town	47.6663	92.8158		Чандмань ᠴᠢᠨᠳᠠᠮᠠᠨᠢ
+Chandmani-Undur	Hovsgel	town	50.4759	100.9314		Чандмань-Өндөр ᠴᠢᠨᠳᠠᠮᠠᠨᠢ ᠥᠨᠳᠦᠷ
+Choibalsan	Dornod	town	48.4404	114.8715		Чойбалсан ᠴᠣᠶᠢᠪᠯᠰᠠᠩ
+Chuluunkhoroot	Dornod	town	49.8742	115.6976		Чулуунхороот ᠴᠠᠯᠠᠭᠤᠨ ᠬᠣᠷᠢᠶ᠋ᠠᠲᠤ
+Chuluut	Arkhangai	town	47.5364	100.2281		Чулуут ᠴᠢᠯᠠᠭᠤᠲᠤ
+Dadal	Khentii	town	49.0202	111.6228		Дадал ᠳᠠᠳᠠᠯ
+Dalanjargalan	Dornogovi	town	45.9210	109.0658		Даланжаргалан ᠳᠠᠯᠠᠨ ᠵᠢᠷᠭᠠᠯᠠᠩ
+Darvi	Govi-Altai	town	46.4636	94.1040		Дарви ᠳᠠᠷᠪᠢ
+Darvi	Khovd	town	46.9367	93.6188		Дарви ᠳᠠᠷᠪᠢ
+Dashbalbar	Dornod	town	49.5466	114.4065		Дашбалбар ᠳᠰᠢᠪᠠᠯᠪᠠᠷ
+Dashinchilen	Bulgan	town	47.8504	104.0458		Дашинчилэн ᠳᠠᠰᠢᠨᠴᠢᠯᠢᠩ
+Davst	Uvs	town	50.6106	92.4045		Давст ᠳᠠᠪᠤᠰᠤᠲᠤ
+Delger	Govi-Altai	town	46.3532	97.3711		Дэлгэр ᠳᠡᠯᠭᠡᠷ
+Delgerekh	Dornogovi	town	45.7996	111.2133		Дэлгэрэх ᠳᠡᠯᠭᠡᠷᠡᠬᠦ
+Delgerkhaan	Töv	town	46.6181	104.5683		Дэлгэрхаан ᠳᠡᠯᠭᠡᠷ ᠬᠠᠭᠠᠨ
+Delgerkhaan	Khentii	town	47.1778	109.1900		Дэлгэрхаан ᠳᠡᠯᠭᠡᠷ ᠬᠠᠨ
+Delgerkhangai	Dundgovi	town	45.2429	104.8068		Дэлгэрхангай ᠳᠡᠯᠭᠡᠷ ᠬᠠᠩᠭ᠋ᠠᠢ
+Deluun	Bayan-Ölgii	town	47.8643	90.6992		Дэлүүн
+Deluun	Bayan-Ölgii	town	47.8656	90.6986		Дэлүүн ᠳᠡᠯᠢᠭᠦᠨ
+Deren	Dundgovi	town	46.2105	106.7098		Дэрэн ᠳᠡᠷᠡᠩ
+Durgun	Khovd	town	48.3356	92.6308		Дөргөн
+Durvuljin	Zavkhan	town	47.6495	95.0003		Дөрвөлжин
+Duut	Khovd	town	47.5196	91.6298		Дуут ᠳᠠᠭᠤᠲᠤ
+Dörgön	Khovd	town	48.3363	92.6317		Дөргөн ᠳᠥᠷᠭᠦᠨ
+Dörvöljin	Zavkhan	town	47.6521	94.9985		Дөрвөлжин ᠳᠥᠷᠪᠡᠯᠵᠢᠨ
+Erdene	Dornogovi	town	44.4457	111.0837		Эрдэнэ ᠡᠷᠳᠡᠨᠢ
+Erdene	Töv	town	47.7176	107.8007		Эрдэнэ ᠡᠷᠳᠡᠨᠢ
+Erdene	Töv	town	47.7206	107.7934		Эрдэнэ
+Erdenebulgan	Hovsgel	town	50.1140	101.5866		Эрдэнэбулган ᠡᠷᠳᠡᠨᠢ ᠪᠤᠯᠠᠭᠠᠨ
+Erdeneburen	Khovd	town	48.5036	91.4484		Эрдэнэбүрэн ᠡᠷᠳᠡᠨᠢ ᠪᠦᠷᠢᠨ
+Erdenedalai	Dundgovi	town	46.0078	104.9448		Эрдэнэдалай ᠡᠷᠳᠡᠨᠢ ᠳᠠᠯᠠᠢ
+Erdenekhairkhan	Zavkhan	town	48.1232	95.7158		Эрдэнэхайрхан ᠡᠷᠳᠡᠨᠢ ᠬᠠᠶᠢᠷᠬᠠᠨ
+Erdenemandal	Arkhangai	town	48.5306	101.3750		Эрдэнэмандал ᠡᠷᠳᠡᠨᠢ ᠮᠠᠨᠳᠠᠯ
+Erdenesant	Töv	town	47.3278	104.4900		Эрдэнэсант
+Erdenesant	Töv	town	47.3306	104.4957		Эрдэнэсант ᠡᠷᠳᠡᠨᠢ ᠰᠠᠩᠲᠤ
+Erdenetsogt	Bayankhongor	town	46.4186	100.8245		Эрдэнэцогт ᠡᠷᠳᠡᠨᠢ ᠴᠣᠭᠲᠤ
+Ereen	Dornod	town	49.2748	112.4911		Эрээн баг ᠡᠷᠢᠶᠡᠨ ᠪᠠᠭ
+Galshar	Khentii	town	46.2405	110.8386		Галшар ᠭᠠᠯᠰᠢᠷ
+Galt	Hovsgel	town	48.7686	99.8744		Галт ᠭᠠᠯᠲᠤ
+Galt	Hovsgel	town	48.7721	99.8704		Галт
+Galuut	Bayankhongor	town	46.7010	100.1421		Галуут
+Galuut	Bayankhongor	town	46.7026	100.1410		Галуут ᠭᠠᠯᠠᠭᠲᠤ
+Govi-Ugtaal	Dundgovi	town	46.0484	107.4901		Говь-Угтаал ᠭᠣᠪᠢ ᠤᠭᠲᠠᠭᠠᠯ
+Guchin-Us	Övörkhangai	town	45.4627	102.4210		Гучин-Ус ᠭᠤᠴᠢᠨ ᠤᠰᠤ
+Gurvanbulag	Bayankhongor	town	47.2270	98.5708		Гурванбулаг ᠭᠤᠷᠪᠠᠨ ᠪᠤᠯᠠᠭ
+Gurvanbulag	Bulgan	town	47.7403	103.4872		Гурванбулаг ᠭᠤᠷᠪᠠᠨ ᠪᠤᠯᠠᠭ
+Gurvansaikhan	Dundgovi	town	45.5324	107.0429		Гурвансайхан ᠭᠤᠷᠪᠠᠨ ᠰᠠᠶᠢᠬᠠᠨ
+Gurvansaikhan	Hovsgel	town	51.3569	99.3478		Гурвансайхан ᠭᠤᠷᠪᠠᠨ ᠰᠠᠶᠢᠬᠠᠨ
+Gurvantes	Ömnögovi	town	43.2280	101.0441		Гурвантэс ᠭᠤᠷᠪᠠᠨ ᠲᠡᠰ
+Gurvantes	Ömnögovi	town	43.2300	101.0447		Гурвантэс
+Gurvanzagal	Dornod	town	49.1477	114.8760		Гурванзагал ᠭᠤᠷᠪᠠᠨ ᠵᠠᠭᠠᠯ
+Guulin	Govi-Altai	town	46.5680	97.2897		Гуулин ᠭᠠᠤᠯᠢᠨ
+Ider	Zavkhan	town	48.2192	97.3770		Идэр ᠢᠳᠡᠷ
+Ikh-Tamir	Arkhangai	town	47.5952	101.2043		Их тамир ᠶᠡᠬᠡ ᠲᠠᠮᠢᠷ
+Ikh-Uul	Zavkhan	town	48.7180	98.7963		Их-Уул ᠶᠡᠬᠡ ᠠᠭᠤᠯᠠ
+Ikh-Uul	Hovsgel	town	49.4419	101.4745		Их-Уул ᠶᠡᠬᠡ ᠠᠭᠤᠯᠠ
+Jargalan	Govi-Altai	town	46.9784	95.9257		Жаргалан ᠵᠢᠷᠭᠠᠯᠠᠩ
+Jargalant	Bayankhongor	town	47.0212	99.4771		Жаргалант ᠵᠢᠷᠭᠠᠯᠠᠩᠲᠤ
+Jargalant	Töv	town	48.5255	105.8722		Жаргалант ᠵᠢᠷᠭᠠᠯᠠᠩᠲᠤ
+Jargalant	Hovsgel	town	48.5831	99.3486		Жаргалант
+Jargalant	Hovsgel	town	48.5842	99.3519		Жаргалант ᠵᠢᠷᠭᠠᠯᠠᠩᠲᠤ
+Jargalant	Arkhangai	town	48.7252	100.7784		Жаргалант ᠵᠢᠷᠭᠠᠯᠠᠩᠲᠤ
+Jargalant	Orkhon	town	49.0680	104.4123		Жаргалант ᠵᠢᠷᠭᠠᠯᠠᠩᠲᠤ
+Jargaltkhaan	Khentii	town	47.4930	109.4731		Жаргалтхаан ᠵᠢᠷᠭᠠᠯᠲᠤ ᠬᠠᠨ
+Javkhlant	Selenge	town	49.7405	106.2591		Жавхлант ᠵᠢᠪᠬᠤᠯᠠᠩᠲᠤ
+Jinst	Bayankhongor	town	45.4114	100.5761		Жинст ᠵᠢᠩᠰᠡᠲᠦ
+Khairkhan	Arkhangai	town	48.6052	101.9382		Хайрхан ᠬᠠᠶᠢᠷᠬᠠᠨ
+Khairkhandulaan	Övörkhangai	town	45.9617	102.0618		Хайрхандулаан ᠬᠠᠶᠢᠷᠬᠠᠨ ᠳᠤᠯᠠᠭᠠᠨ
+Khaliun	Govi-Altai	town	45.9294	96.1630		Халиун ᠬᠠᠯᠢᠭᠤᠨ
+Khalkhgol	Dornod	town	47.6293	118.6246		Халхгол ᠬᠠᠯᠬ᠎ᠠ ᠭᠣᠣᠯ
+Khan khongor	Ömnögovi	town	43.7843	104.4820		Ханхонгор ᠬᠠᠩ ᠬᠣᠩᠭ᠋ᠤᠷ
+Khanbogd	Ömnögovi	town	43.1958	107.1934		Ханбогд ᠬᠠᠨ ᠪᠣᠭᠳᠠ
+Khangai	Arkhangai	town	47.8537	99.4274		Хангай ᠬᠠᠩᠭ᠋ᠠᠢ
+Khankh	Hovsgel	town	51.5036	100.6702		Ханх
+Khashaat	Arkhangai	town	47.4522	103.1487		Хашаат ᠬᠠᠰᠢᠶ᠋ᠠᠲᠤ
+Khishig-Öndör	Bulgan	town	48.2929	103.4331		Хишиг-Өндөр ᠬᠡᠰᠢᠭ ᠥᠨᠳᠦᠷ
+Khongor	Darkhan-Uul	town	49.3080	105.9307		Хонгор ᠬᠣᠩᠭ᠋ᠤᠷ
+Khongor	Darkhan-Uul	town	49.3091	105.9273		Хонгор
+Khotont	Arkhangai	town	47.3631	102.4707		Хотонт ᠬᠣᠲᠤᠩᠲᠤ
+Khovd	Uvs	town	49.2799	90.9129		Ховд ᠬᠣᠪᠳᠤ
+Khovd sum	Khovd	town	48.1288	91.3741		Ховд сум ᠬᠣᠪᠳᠤ ᠰᠤᠮᠤ
+Khovsgol	Dornogovi	town	43.6064	109.6424		Хөвсгөл ᠬᠥᠪᠰᠦᠭᠦᠯ
+Khtanbulag	Dornogovi	town	43.1552	109.1418		Хатанбулаг ᠬᠠᠲᠤᠨ ᠪᠤᠯᠠᠭ
+Khuder	Selenge	town	49.7785	107.5180		Хүдэр
+Khujirt	Övörkhangai	town	46.8987	102.7661		Хужирт ᠬᠤᠵᠢᠷᠲᠤ
+Khukhmorit	Govi-Altai	town	47.3580	94.5310		Хөхморьт
+Khuld	Dundgovi	town	45.2219	105.5579		Хулд ᠬᠤᠯᠤᠳ
+Khulunbuir	Dornod	town	47.9238	112.9581		Хөлөнбуйр сум
+Khurmen	Ömnögovi	town	43.3064	104.0745		Хүрмэн
+Khushaat	Selenge	town	49.6738	105.8245		Хушаат ᠬᠠᠰᠢᠶ᠋ᠠᠲᠤ
+Khutag-Undur	Bulgan	town	49.3935	102.7044		Хутаг-Өндөр ᠬᠤᠲᠤᠭ ᠥᠨᠳᠦᠷ
+Khyalganat	Bulgan	town	49.5019	104.2891		Хялганат ᠬᠢᠯᠭᠠᠨ᠎ᠠ ᠳᠤ
+Khökh morit	Govi-Altai	town	47.3564	94.5338		Хөхморьт ᠬᠥᠬᠡ ᠮᠣᠷᠢᠲᠤ
+Khölönbuir	Dornod	town	47.9250	112.9610		Хөлөнбуйр ᠬᠥᠯᠥᠨ ᠪᠤᠶᠢᠷ
+Khötöl	Selenge	town	49.0957	105.5531		Хөтөл ᠬᠥᠲᠥᠯ
+Khüder	Selenge	town	49.7830	107.5205		Хүдэр ᠬᠦᠳᠡᠷᠢ
+Khüreemaral	Bayankhongor	town	46.4089	98.2859		Хүрээмарал ᠬᠦᠷᠢᠶ᠋ᠡ ᠮᠠᠷᠠᠯ
+Khürmen	Ömnögovi	town	43.3078	104.0740		Хүрмэн ᠬᠦᠷᠮᠡᠨ
+Lun	Töv	town	47.8676	105.2532		Лүн ᠯᠦᠩ
+Lun	Töv	town	47.8683	105.2556		Лүн
+Malchin	Uvs	town	49.7278	93.2685		Малчин ᠮᠠᠯᠴᠢᠨ
+Mandakh	Dornogovi	town	44.4064	108.2509		Мандах ᠮᠠᠨᠳᠤᠬᠤ
+Mandal	Selenge	town	48.8415	106.4798		Мандал сум ᠮᠠᠨᠳᠠᠯ ᠰᠤᠮᠤ
+Mandal-Ovoo	Ömnögovi	town	44.6560	104.0593		Мандал-Овоо ᠮᠠᠨᠳᠠᠯ ᠣᠪᠤᠭ᠎ᠠ
+Mankhan	Khovd	town	47.4209	92.2241		Манхан ᠮᠠᠩᠬᠠᠨ
+Manlai	Ömnögovi	town	44.0821	106.8695		Манлай ᠮᠠᠩᠯᠠᠢ
+Matad	Dornod	town	46.9525	115.2918		Матад ᠮᠠᠲᠠᠳ
+Mogod	Bulgan	town	48.2782	102.9865		Могод ᠮᠣᠭᠤᠳᠤ
+Mongonmorit	Töv	town	48.2102	108.4855		Мөнгөнморьт ᠮᠥᠩᠭᠦᠨ ᠮᠣᠷᠢᠲᠤ
+Mungunmorit	Töv	town	48.2075	108.4791		Мөнгөнморьт
+Munkhkhairkhan	Khovd	town	47.0607	91.8520		Мөнххайрхан
+Must	Khovd	town	46.6930	92.7971		Мөст
+Myangad	Khovd	town	48.2331	91.9243		Мянгад ᠮᠢᠩᠭ᠋ᠠᠳ
+Mönkhkhairkhan	Khovd	town	47.0654	91.8484		Мөнххайрхан ᠮᠥᠩᠬᠡ ᠬᠠᠶᠢᠷᠬᠠᠨ
+Mörön	Khentii	town	47.3830	110.3174		Мөрөн ᠮᠥᠷᠡᠨ
+Möst	Khovd	town	46.6946	92.7960		Мөст ᠮᠥᠰᠦᠲᠦ
+Naranbulag	Uvs	town	49.3817	92.5792		Наранбулаг ᠨᠠᠷᠠᠨ ᠪᠤᠯᠠᠭ
+Nariinteel	Övörkhangai	town	45.9644	101.4578		Нарийнтээл ᠨᠠᠷᠢᠨ ᠲᠡᠭᠡᠯᠢ
+Nariynteel	Övörkhangai	town	45.9613	101.4580		Нарийнтээл
+Nogoonnuur	Bayan-Ölgii	town	49.6161	90.2426		Ногооннуур ᠨᠣᠭᠤᠭᠠᠨ ᠨᠠᠭᠤᠷ
+Norovlin	Khentii	town	48.6912	111.9998		Норовлин ᠨᠣᠷᠪᠤᠯᠢᠩ
+Noyon	Ömnögovi	town	43.1498	102.1287		Ноён ᠨᠣᠶ᠋ᠨ
+Nömrög	Zavkhan	town	48.8736	96.9615		Нөмрөг ᠨᠥᠮᠦᠷᠭᠡ
+Orgon	Dornogovi	town	44.7309	110.7817		Өргөн ᠳᠥᠷᠭᠦᠨ
+Orkhon	Bulgan	town	48.6322	103.5368		Орхон ᠣᠷᠬᠤᠨ
+Orkhon	Selenge	town	49.1451	105.3960		Орхон ᠣᠷᠬᠤᠨ
+Orkhon	Darkhan-Uul	town	49.8370	106.1367		Орхон ᠣᠷᠬᠤᠨ
+Orkhontuul	Selenge	town	48.9467	104.9796		Орхонтуул ᠣᠷᠬᠤᠨ ᠪᠤᠯᠠᠭ
+Otgon	Zavkhan	town	47.2107	97.6066		Отгон ᠣᠳᠬᠠᠨ
+Rashaant	Bulgan	town	47.3758	103.9490		Рашаант ᠷᠠᠰᠢᠶ᠋ᠠᠨᠲᠤ
+Rashaant	Hovsgel	town	49.1224	101.4359		Рашаант ᠷᠠᠰᠢᠶ᠋ᠠᠨᠲᠤ
+Renchinlkhumbe	Hovsgel	town	51.1079	99.6720		Рэнчинлхүмбэ ᠷᠢᠨᠴᠢᠨ ᡀᠦᠮᠪᠦ
+Sagil	Uvs	town	50.3414	91.6070		Сагил
+Sagil	Uvs	town	50.3415	91.6079		Сагил ᠰᠠᠭᠢᠯᠢ
+Sagsai	Bayan-Ölgii	town	48.9082	89.6509		Сагсай
+Sagsai	Bayan-Ölgii	town	48.9103	89.6521		Сагсай ᠰᠠᠭᠰᠠᠢ
+Saikhan-Ovoo	Dundgovi	town	45.4596	103.9028		Сайхан-Овоо ᠰᠠᠶᠢᠬᠠᠨ ᠣᠪᠤᠭ᠎ᠠ
+Saikhandulaan	Dornogovi	town	44.6948	109.0253		Сайхандулаан ᠰᠠᠶᠢᠬᠠᠨ ᠳᠤᠯᠠᠭᠠᠨ
+Sant	Övörkhangai	town	46.0944	103.8369		Сант ᠰᠠᠩᠲᠤ
+Sant	Selenge	town	49.2469	105.3753		Сант ᠰᠠᠩᠲᠤ
+Santmargats	Zavkhan	town	48.5887	95.4342		Сантмаргац ᠰᠠᠩᠲᠤ ᠮᠠᠷᠭᠠᠴᠠ
+Selenge	Bulgan	town	49.4567	103.9728		Сэлэнгэ ᠰᠡᠯᠡᠩᠭᠡ
+Sergelen	Töv	town	47.6100	107.0217		Сэргэлэн ᠰᠡᠷᠭᠦᠯᠡᠩ
+Sergelen	Dornod	town	48.5097	114.0271		Сэргэлэн ᠰᠡᠷᠭᠦᠯᠡᠩ
+Sevrey	Ömnögovi	town	43.5882	102.1884		Сэврэй ᠰᠡᠪᠡᠷᠡᠢ
+Shaamar	Selenge	town	50.0765	106.1720		Шаамар
+Shaamar	Selenge	town	50.0848	106.1877		Шаамар ᠱᠠᠮᠠᠷ
+Sharga	Govi-Altai	town	46.2676	95.2711		Шарга ᠰᠢᠷᠭ᠎ᠠ
+Shiluustei	Zavkhan	town	46.8005	97.1965		Шилүүстэй ᠰᠢᠯᠢᠭᠦᠰᠦᠲᠡᠢ
+Shine-Ider	Hovsgel	town	48.9493	99.5377		Шинэ-Идэр ᠰᠢᠨ᠎ᠡ ᠢᠳᠡᠷ
+Shinejinst	Bayankhongor	town	44.5461	99.2769		Шинэжинст
+Shinejinst	Bayankhongor	town	44.5469	99.2797		Шинэжинст ᠰᠢᠨ᠎ᠡ ᠵᠢᠩᠰᠡᠲᠦ
+Shiveegovi	Govisumber	town	46.1051	108.6104		Шивээговь
+Shiveegovi	Govisumber	town	46.1053	108.6219		Шивээговь ᠰᠢᠪᠡᠭᠡ ᠭᠣᠪᠢ
+Songino	Zavkhan	town	49.0213	95.9291		Сонгино ᠰᠣᠩᠭᠢᠨ᠎ᠠ
+Sumber	Töv	town	48.8021	105.9250		Сүмбэр ᠰᠦᠮᠪᠦᠷ
+Sumber	Töv	town	48.8021	105.9258		Сүмбэр
+Taishir	Govi-Altai	town	46.7129	96.5284		Тайшир ᠲᠠᠶᠢᠰᠢᠷᠢ
+Taishir	Govi-Altai	town	46.7145	96.5277		Тайшир
+Taragt	Övörkhangai	town	46.3044	102.4485		Тарагт ᠲᠠᠷᠠᠭᠲᠤ
+Tarialan	Hovsgel	town	49.6178	101.9914		Тариалан ᠲᠠᠷᠢᠶ᠋ᠠᠯᠠᠩ
+Tarialan	Uvs	town	49.8017	92.0675		Тариалан ᠲᠠᠷᠢᠶ᠋ᠠᠯᠠᠩ
+Tariat	Arkhangai	town	48.1564	99.8871		Тариат ᠲᠠᠷᠢᠶ᠋ᠠᠲᠤ
+Telmen	Zavkhan	town	48.6425	97.6142		Тэлмэн ᠲᠡᠯᠡᠮᠡᠨ
+Tes	Zavkhan	town	49.6556	95.7903		Тэс
+Tes	Uvs	town	50.4777	93.5942		Тэс ᠲᠡᠰ
+Teshig	Bulgan	town	49.9484	102.6703		Тэшиг ᠲᠡᠰᠢᠭ
+Tolbo	Bayan-Ölgii	town	48.4127	90.2870		Толбо ᠲᠣᠯᠪᠤ
+Tonkhil	Govi-Altai	town	46.3076	93.9021		Тонхил ᠲᠣᠩᠬᠢᠯ
+Tsagaan Khairkhan	Zavkhan	town	47.4968	96.8050		Цагаанхайрхан ᠴᠠᠭᠠᠨ ᠬᠠᠶᠢᠷᠬᠠᠨ
+Tsagaan-Ovoo	Dornod	town	48.5670	113.2347		Цагаан-Овоо ᠴᠠᠭᠠᠨ ᠣᠪᠤᠭ᠎ᠠ
+Tsagaan-Uur	Hovsgel	town	50.5392	101.5185		Цагаан-Үүр ᠴᠠᠭᠠᠨ ᠡᠭᠦᠷ
+Tsagaanchuluut	Zavkhan	town	47.1125	96.6726		Цагаанчулуут ᠴᠠᠭᠠᠨ ᠴᠢᠯᠠᠭᠤᠳᠤ
+Tsagaandelger	Dundgovi	town	46.4087	107.6351		Цагаандэлгэр ᠴᠠᠭᠠᠨ ᠳᠡᠯᠭᠡᠷ
+Tsagaankhairkhan	Uvs	town	49.4050	94.2458		Цагаанхайрхан ᠴᠠᠭᠠᠨ ᠬᠠᠶᠢᠷᠬᠠᠨ
+Tsagaannuur	Bayan-Ölgii	town	49.5056	89.7294		Цагааннуур
+Tsagaannuur	Selenge	town	50.1141	105.4481		Цагааннуур ᠴᠠᠭᠠᠨ ᠨᠠᠭᠤᠷ
+Tsakhir	Arkhangai	town	48.1035	99.1329		Цахир ᠴᠠᠬᠢᠷ
+Tseel	Govi-Altai	town	45.5637	95.8674		Цээл ᠴᠡᠭᠡᠯ
+Tseel	Töv	town	48.4638	105.3163		Цээл ᠴᠡᠭᠡᠯ
+Tsenkher	Arkhangai	town	47.4443	101.7562		Цэнхэр ᠴᠡᠩᠬᠡᠷ
+Tsenkhermandal	Khentii	town	47.7438	109.0484		Цэнхэрмандал ᠴᠡᠩᠬᠡᠷ ᠮᠠᠨᠳᠠᠯ
+Tsetseg	Khovd	town	46.5908	93.2684		Цэцэг ᠴᠡᠴᠡᠭ
+Tsetsen-Uul	Zavkhan	town	48.7521	95.9985		Цэцэн-уул
+Tsetserleg	Hovsgel	town	49.5258	97.7395		Цэцэрлэг ᠴᠡᠴᠡᠷᠯᠢᠭ
+Tsetserleg sum	Arkhangai	town	48.8828	101.2410		Цэцэрлэг сум ᠴᠡᠴᠡᠷᠯᠢᠭ ᠰᠤᠮᠤ
+Tsogt	Govi-Altai	town	45.3497	96.6418		Цогт ᠴᠣᠭᠲᠤ
+Tsogt-Ovoo	Ömnögovi	town	44.4218	105.3207		Цогт-Овоо ᠴᠣᠭᠲᠤ ᠣᠪᠤᠭ᠎ᠠ
+Tsogttsetsii	Ömnögovi	town	43.7250	105.5762		Цогтцэций
+Tsogttsetsii	Ömnögovi	town	43.7296	105.5734		Цогтцэций ᠴᠣᠭᠲᠤ ᠴᠡᠴᠡᠢ
+Tubshruulekh	Arkhangai	town	47.3797	101.9091		Түвшрүүлэх
+Tubshruulekh	Arkhangai	town	47.3840	101.9131		Түвшрүүлэх ᠲᠦᠪᠰᠢᠷᠡᠭᠦᠯᠬᠦ
+Tugrug	Govi-Altai	town	45.8285	94.8154		Төгрөг
+Tumurbulag	Hovsgel	town	49.2972	100.2595		Төмөрбулаг ᠲᠡᠮᠦᠷ ᠪᠤᠯᠠᠭ
+Tumurbulag	Hovsgel	town	49.2981	100.2581		Төмөрбулаг
+Tunel	Hovsgel	town	49.8616	100.6267		Түнэл ᠲᠦᠨᠡᠯ
+Turgen	Uvs	town	50.0983	91.6766		Түргэн ᠲᠦᠷᠭᠡᠨ
+Turgen	Uvs	town	50.0991	91.6749		Түргэн
+Tushig	Selenge	town	50.3248	105.0417		Түшиг
+Tögrög	Övörkhangai	town	45.5385	102.9968		Төгрөг ᠲᠥᠭᠦᠷᠢᠭ
+Tögrög	Govi-Altai	town	45.8283	94.8172		Төгрөг ᠲᠦᠭᠦᠷᠢᠭ
+Tüdevtei	Zavkhan	town	48.9854	96.5447		Түдэвтэй ᠲᠦᠳᠦᠪᠲᠡᠢ
+Tüshig	Selenge	town	50.3199	105.0433		Түшиг ᠲᠦᠰᠢᠭ
+Ugiinnuur	Arkhangai	town	47.6723	102.5523		Өгийнуур
+Ugtaaltsaidam	Töv	town	48.2596	105.4177		Угтаалцайдам ᠤᠭᠲᠠᠭᠠᠯ ᠴᠠᠶᠢᠳᠠᠮ
+Ulaanbadrakh	Dornogovi	town	43.8703	110.4244		Улаанбадрах ᠤᠯᠠᠭᠠᠨ ᠪᠠᠳᠠᠷᠠᠬᠤ
+Ulaankhus	Bayan-Ölgii	town	49.0414	89.4385		Улаанхус ᠤᠯᠠᠭᠠᠩ ᠬᠤᠰᠤ
+Umnudelger	Khentii	town	47.8878	109.8084		Өмнөдэлгэр
+Umnugovi	Uvs	town	49.1038	91.7164		Өмнөговь
+Umnugovi	Uvs	town	49.1071	91.7157		Өмнөговь ᠡᠮᠦᠨᠡ ᠭᠣᠪᠢ
+Undur-Ulaan	Arkhangai	town	48.0444	100.5075		Өндөр-Улаан
+Undurkhangai	Uvs	town	49.2729	94.8608		Өндөрхангай
+Undurshil	Dundgovi	town	45.2336	108.2811		Өндөршил
+Undurshireet	Töv	town	47.4519	105.0566		Өндөрширээт
+Urgamal	Zavkhan	town	48.5170	94.2941		Ургамал ᠤᠷᠭᠤᠮᠠᠯ
+Urgun	Dornogovi	town	44.7306	110.7777		Өргөн
+Uyanga	Övörkhangai	town	46.4621	102.2817		Уянга ᠤᠶᠠᠩᠭ᠎ᠠ
+Uyench	Khovd	town	46.0673	92.0359		Үенч
+Yaruu	Zavkhan	town	48.1138	96.7641		Яруу ᠢᠷᠠᠭᠤ
+Yeröö	Selenge	town	49.7459	106.6650		Ерөө ᠢᠷᠦᠭᠡ
+Yesönzüil	Övörkhangai	town	46.7598	103.5185		Есөнзүйл ᠶᠢᠰᠤᠨ ᠵᠦᠢᠯ
+Yuruu	Selenge	town	49.7451	106.6697		Ерөө
+Zaamar	Töv	town	48.2162	104.7747		Заамар ᠵᠠᠭᠠᠮᠠᠷ
+Zag	Bayankhongor	town	46.9411	99.1649		Заг ᠵᠠᠭ
+Zagasnii aj akhui	Dornod	town	47.9073	117.8753		Загасны аж ахуй ᠵᠠᠭᠠᠰᠤ ᠢᠢᠨ ᠠᠵᠤ ᠠᠬᠤᠶ
+Zamiin uud	Dornogovi	town	43.7246	111.8916		Замын-Үүд
+Zavkhan	Uvs	town	48.8217	93.1004		Завхан ᠵᠠᠪᠬᠠᠨ
+Zavkhan	Uvs	town	48.8236	93.1019		Завхан сум
+Zavkhanmandal	Zavkhan	town	48.3236	95.1094		Завханмандал ᠵᠠᠪᠬᠠᠨ ᠮᠠᠨᠳᠠᠯ
+Zereg	Khovd	town	47.1097	92.8435		Зэрэг ᠵᠡᠷᠭᠡ
+Zuunbayan	Dornogovi	town	44.4896	110.0462		Зүүнбаян ᠵᠡᠭᠦᠨ ᠪᠠᠶᠠᠨ
+Zuunbayan-Ulaan	Övörkhangai	town	46.5233	102.5940		Зүүнбаян-Улаан
+Zuunburen	Selenge	town	50.0697	105.8882		Зүүнбүрэн
+Zuunburen	Selenge	town	50.0746	105.8955		Зүүнбүрэн ᠵᠡᠭᠦᠨ ᠪᠦᠷᠢᠨ
+Zuungovi	Uvs	town	49.9062	93.7873		Зүүнговь
+Zuungovi	Uvs	town	49.9069	93.7888		Зүүнговь ᠵᠡᠭᠦᠨ ᠭᠣᠪᠢ
+Zuunkhangai	Uvs	town	49.3091	95.4510		Зүүнхангай
+Zuunkharaa	Selenge	town	48.8537	106.4578		Зүүнхараа
+Züünbayan-Ulaan	Övörkhangai	town	46.5229	102.5931		Зүүн Баян-Улаан ᠵᠡᠭᠦᠨ ᠪᠠᠶ᠋ᠠᠨ ᠤᠯᠠᠭᠠᠨ
+Züünkhangai	Uvs	town	49.3094	95.4515		Зүүнхангай ᠵᠡᠭᠦᠨ ᠬᠠᠩᠭ᠋ᠠᠢ
+Ögiinuur	Arkhangai	town	47.6695	102.5504		Өгийнуур ᠥᠭᠦᠶ ᠨᠠᠭᠤᠷ
+Ölgii	Uvs	town	49.0329	92.0356		Өлгий ᠥᠯᠦᠭᠡᠢ
+Ölgii	Uvs	town	49.0338	92.0392		Өлгий
+Ölziit	Dundgovi	town	44.9430	106.3250		Өлзийт
+Ölziit	Dundgovi	town	44.9434	106.3231		Өлзийт ᠥᠯᠵᠡᠶᠢᠲᠦ
+Ölziit	Övörkhangai	town	46.6087	103.5472		Өлзийт
+Ölziit	Övörkhangai	town	46.6089	103.5496		Өлзийт ᠥᠯᠵᠡᠶᠢᠲᠦ
+Ölziit	Arkhangai	town	48.0990	102.5569		Өлзийт ᠥᠯᠵᠡᠶᠢᠲᠦ
+Ölziit	Arkhangai	town	48.1027	102.5562		Өлзийт
+Ömnödelger	Khentii	town	47.8875	109.8098		Өмнөдэлгэр ᠡᠮᠦᠨᠡ ᠳᠡᠯᠭᠡᠷ
+Öndör-Ulaan	Arkhangai	town	48.0434	100.5083		Өндөр-Улаан ᠥᠨᠳᠦᠷ ᠤᠯᠠᠭᠠᠨ
+Öndörkhangai	Uvs	town	49.2730	94.8601		Өндөрхангай ᠥᠨᠳᠦᠷ ᠬᠠᠩᠭ᠋ᠠᠢ
+Öndörshil	Dundgovi	town	45.2316	108.2818		Өндөршил ᠥᠨᠳᠦᠷᠰᠢᠯᠢ
+Öndörshireet	Töv	town	47.4532	105.0550		Өндөрширээт ᠥᠨᠳᠦᠷ ᠰᠢᠷᠡᠭᠡᠲᠦ
+Üyench	Khovd	town	46.0651	92.0340		Үенч ᠦᠶ᠋ᠡᠩᠴᠢ
+Багануур	Ulaanbaatar	town	47.7993	108.3299
+Баянчандмань	Töv	town	48.2228	106.2913
+Бөмбөгөр	Bayankhongor	town	46.2098	99.5977
+Есөнзүйл	Övörkhangai	town	46.7577	103.5159
+Жаргалант	Töv	town	48.5211	105.8684
+Тэшиг	Bulgan	town	49.9465	102.6631
+Төгрөг	Övörkhangai	town	45.5392	102.9955
+Цэцэрлэг	Arkhangai	town	47.4730	101.4486
+Arkhangai	Arkhangai	state	47.8626	101.0316		Архангай ᠠᠷᠤ ᠬᠠᠩᠭ᠋ᠠᠢ	073
+Bayan-Ölgii	Bayan-Ölgii	state	48.5470	89.8549		Баян-Өлгий ᠪᠠᠶ᠋ᠠᠨ ᠥᠯᠦᠭᠡᠢ	071
+Bayankhongor	Bayankhongor	state	45.2381	99.5147		Баянхонгор ᠪᠠᠶᠠᠨ ᠬᠣᠩᠭᠣᠷ	069
+Bulgan	Bulgan	state	48.9521	103.3965		Булган ᠪᠤᠯᠠᠭᠠᠨ	067
+Darkhan-Uul	Darkhan-Uul	state	49.3767	106.2901		Дархан-Уул ᠳᠠᠷᠬᠠᠨ ᠠᠭᠤᠯᠠ	037
+Dornod	Dornod	state	47.6773	115.2177		Дорнод ᠳᠣᠷᠤᠨᠠᠳᠤ	061
+Dornogovi	Dornogovi	state	44.4180	109.7784		Дорноговь ᠳᠣᠷᠤᠨᠠ ᠭᠣᠪᠢ	063
+Dundgovi	Dundgovi	state	45.5187	106.2612		Дундговь ᠳᠤᠮᠳᠠ ᠭᠣᠪᠢ	059
+Govi-Altai	Govi-Altai	state	45.3463	95.9326		Говь-Алтай ᠭᠣᠪᠢ ᠠᠯᠲᠠᠢ	065
+Govisumber	Govisumber	state	46.4611	108.5173		Говьсүмбэр ᠭᠣᠪᠢ ᠰᠦᠮᠪᠦᠷ	064
+Hovsgel	Hovsgel	state	50.2206	99.9170		Хөвсгөл ᠬᠥᠪᠰᠦᠭᠦᠯ	041
+Khentii	Khentii	state	47.8860	110.4201		Хэнтий ᠬᠡᠨᠲᠡᠢ	039
+Khovd	Khovd	state	46.8998	92.2960		Ховд ᠬᠣᠪᠳᠤ	043
+Orkhon	Orkhon	state	49.0244	104.2999		Орхон ᠣᠷᠬᠤᠨ	035
+Selenge	Selenge	state	49.3910	107.0629		Сэлэнгэ ᠰᠡᠯᠡᠩᠭᠡ	049
+Sükhbaatar	Sükhbaatar	state	46.2093	113.5077		Сүхбаатар ᠰᠦᠬᠡ ᠪᠠᠭᠠᠲᠤᠷ	051
+Töv	Töv	state	47.7529	105.6151		Төв ᠲᠥᠪ	047
+Ulaanbaatar	Ulaanbaatar	state	47.9593	107.0612		Улаанбаатар ᠤᠯᠠᠭᠠᠨ ᠪᠠᠭᠠᠲᠤᠷ	1
+Uvs	Uvs	state	49.6314	92.9558		Увс ᠤᠪᠰᠤ	046
+Zavkhan	Zavkhan	state	48.2568	96.3016		Завхан ᠵᠠᠪᠬᠠᠨ	057
+Ömnögovi	Ömnögovi	state	43.2824	104.1134		Өмнөговь ᠡᠮᠦᠨᠡ ᠭᠣᠪᠢ	053
+Övörkhangai	Övörkhangai	state	45.8297	102.7238		Өвөрхангай ᠥᠪᠦᠷ ᠬᠠᠩᠭ᠋ᠠᠢ	055

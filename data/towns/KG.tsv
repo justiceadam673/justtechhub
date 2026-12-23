@@ -1,0 +1,52 @@
+Bishkek	Bishkek City	city	42.8761	74.6037	1321900	Бишкек
+Osh City	Osh City	city	40.5173	72.8050	270347	Ош шаары
+Manas	Jalal-Abad Region	city	40.9298	73.0012	123200	Манас
+Karakol	Issyk-Kul Region	city	42.4917	78.3969	84300	Каракол
+Tokmok	Chuy Region	city	42.8377	75.2952	71400	Токмок
+Kyzyl-Kiya	Batken Region	city	40.2600	72.1312	64106	Кызыл-Кыя
+Balykchy	Issyk-Kul Region	city	42.4570	76.1962	51300	Балыкчы
+Uzgen	Osh Region	city	40.7688	73.2987	49410	Өзгөн
+Naryn	Naryn Region	city	41.4286	75.9976	41100	Нарын
+Talas	Talas Region	city	42.5220	72.2477	32886	Талас
+Batken	Batken Region	city	40.0612	70.8201	27700	Баткен
+Kara-Balta	Chuy Region	town	42.8011	73.8523	37834	Кара-Балта
+Bazar-Kurgan	Jalal-Abad Region	town	41.0349	72.7429	33359	Базар-Коргон
+Kerben	Jalal-Abad Region	town	41.4896	71.7546	30200	Кербен
+Razzakov	Batken Region	town	39.8361	69.5312	27962	Раззаков
+Kara-Köl	Jalal-Abad Region	town	41.6316	72.6717	26900	Кара-Көл
+Mailuu-Suu	Jalal-Abad Region	town	41.2457	72.4508	25900	Майлуу-Суу
+Kant	Chuy Region	town	42.8888	74.8501	22800	Кант
+Kara-Suu	Osh Region	town	40.7069	72.8799	20900	Кара-Суу
+Toktogul	Jalal-Abad Region	town	41.8719	72.9378	20600	Токтогул
+Sülüktü	Batken Region	town	39.9407	69.5712	20000	Сүлүктү
+Taş-Kömür	Jalal-Abad Region	town	41.3453	72.2215	19310	Таш-Көмүр
+Nookat	Osh Region	town	40.2657	72.6178	18300	Ноокат
+Koçkor-Ata	Jalal-Abad Region	town	41.0354	72.4834	17500	Кочкор-Ата
+Cholpon-Ata	Issyk-Kul Region	town	42.6417	77.0665	14200	Чолпон-Ата
+Kadamjay	Batken Region	town	40.1302	71.7288	14049	Кадамжай
+Şamaldı-Say	Jalal-Abad Region	town	41.1987	72.1802	12300	Шамалды-Сай
+Kök-Jangak	Jalal-Abad Region	town	41.0308	73.1978	12100	Көк-Жаңгак
+Aydarken	Batken Region	town	39.9464	71.3424	12000	Айдаркен
+Uch-Kurgan	Batken Region	town	40.2399	72.0522	12000	Үч-Коргон
+Gul'cha	Osh Region	town	40.3118	73.4438	11691	Гульча
+Bökönbaev	Issyk-Kul Region	town	42.1141	76.9962	10648	Бөкөнбаев
+Kazarman	Jalal-Abad Region	town	41.4034	74.0202	9486	Казарман
+Shopokov	Chuy Region	town	42.8575	74.3420	8700	Шопоков
+Восточный	Batken Region	town	39.9219	69.6502	8600
+Kemin	Chuy Region	town	42.7821	75.6895	8169	Кемин
+Kayıŋdı	Chuy Region	town	42.8271	73.6784	7526	Кайыңды
+Orlovka	Chuy Region	town	42.7427	75.5888	4800	Орловка
+Ak-Suu	Issyk-Kul Region	town	42.4997	78.5224		Ак-Суу
+Aravan	Osh Region	town	40.5115	72.4998		Араван
+Chuy	Chuy Region	town	42.8232	75.2897		Чүй
+Ketmen-Töbö	Jalal-Abad Region	town	41.7315	73.1291		Кетмен-Төбө
+КРУГОВО	Osh Region	town	40.2658	72.6178
+Bishkek City	Bishkek City	state	42.8622	74.6001	1012500	Бишкек шаары	GB
+Batken Region	Batken Region	state	39.8661	71.5761		Баткен облусу	B
+Chuy Region	Chuy Region	state	42.5550	74.6220		Чүй облусу	C
+Issyk-Kul Region	Issyk-Kul Region	state	42.0610	78.1323		Ысык-Көл облусу	Y
+Jalal-Abad Region	Jalal-Abad Region	state	41.5107	73.2283		Жалал-Абад облусу	J
+Naryn Region	Naryn Region	state	41.3671	75.9930		Нарын облусу	N
+Osh City	Osh City	state	40.4936	72.7700		Ош шаары	GO
+Osh Region	Osh Region	state	40.1622	73.3667		Ош облусу	O
+Talas Region	Talas Region	state	42.4432	72.1338		Талас облусу	T

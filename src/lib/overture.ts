@@ -4,15 +4,9 @@
  */
 import { zstdDecompressSync } from "node:zlib";
 import { type AsyncBuffer, type FileMetaData, parquetMetadata, parquetReadObjects } from "hyparquet";
+import type { Box } from "./map-data.ts";
 
 export const OVERTURE = "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/";
-
-export interface Box {
-  west: number;
-  east: number;
-  south: number;
-  north: number;
-}
 
 /** Where to find one group of places, and the area it covers. */
 export interface Part extends Box {
@@ -40,8 +34,6 @@ async function get(path: string, signal: AbortSignal, range?: string): Promise<R
     }
   }
 }
-
-export const overlaps = (a: Box, b: Box) => a.west <= b.east && a.east >= b.west && a.south <= b.north && a.north >= b.south;
 
 export async function latestRelease(signal: AbortSignal): Promise<string> {
   const list = await (await get("?list-type=2&prefix=release/&delimiter=/", signal)).text();

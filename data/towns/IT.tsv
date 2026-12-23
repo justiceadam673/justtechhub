@@ -1,0 +1,1333 @@
+Rome	Lazio	city	41.8933	12.4829	2802048	Roma
+Milan	Lombardy	city	45.4642	9.1896	1396827	Milano
+Naples	Campania	city	40.8359	14.2488	922719	Napoli
+Turin	Piedmont	city	45.0677	7.6825	861341	Torino
+Palermo	Sicily	city	38.1112	13.3524	631479
+Genoa	Liguria	city	44.4073	8.9339	567904	Genova
+Bologna	Emilia-Romagna	city	44.4938	11.3426	394721
+Florence	Tuscany	city	43.7698	11.2556	362348	Firenze
+Bari	Apulia	city	41.1258	16.8620	318809
+Catania	Sicily	city	37.5024	15.0874	302269
+Verona	Veneto	city	45.4385	10.9924	255970
+Venice	Veneto	city	45.4372	12.3346	252193	Venezia
+Messina	Sicily	city	38.1938	15.5542	219754
+Padua	Veneto	city	45.4077	11.8734	212469	Padova
+Brescia	Lombardy	city	45.5398	10.2200	203663
+Parma	Emilia-Romagna	city	44.8015	10.3280	203154
+Trieste	Friuli – Venezia Giulia	city	45.6496	13.7773	200208
+Prato	Tuscany	city	43.8806	11.0969	197594
+Taranto	Apulia	city	40.4712	17.2432	185843
+Modena	Emilia-Romagna	city	44.6459	10.9256	183548
+Reggio Emilia	Emilia-Romagna	city	44.6978	10.6305	172318
+Reggio Calabria	Calabria	city	38.1035	15.6398	170567	Reggio di Calabria
+Perugia	Umbria	city	43.1120	12.3890	163907
+Ravenna	Emilia-Romagna	city	44.4161	12.2018	156925
+Livorno	Tuscany	city	43.5507	10.3091	153179
+Rimini	Emilia-Romagna	city	44.0594	12.5684	150910
+Cagliari	Sardinia	city	39.2172	9.1133	147552	Casteddu/Cagliari
+Foggia	Apulia	city	41.4620	15.5433	145783
+Latina	Lazio	city	41.4673	12.9038	132088
+Ferrara	Emilia-Romagna	city	44.8373	11.6186	129209
+Giugliano in Campania	Campania	city	40.9283	14.2011	127947
+Salerno	Campania	city	40.6804	14.7595	126963
+Monza	Lombardy	city	45.5845	9.2749	124648
+Bergamo	Lombardy	city	45.6945	9.6699	122708
+Tàttari/Sassari	Sardinia	city	40.7235	8.5613	121067
+Trento	Trentino – Alto Adige/Südtirol	city	46.0664	11.1258	119953
+Pescara	Abruzzo	city	42.4696	14.2059	119131
+Forlì	Emilia-Romagna	city	44.2227	12.0413	118362
+Syracuse	Sicily	city	37.0646	15.2907	116552	Siracusa
+Vicenza	Veneto	city	45.5488	11.5479	111697
+Bolzano	Trentino – Alto Adige/Südtirol	city	46.4985	11.3547	107303	Bolzano - Bozen
+Terni	Umbria	city	42.5641	12.6405	107303
+Novara	Piedmont	city	45.4464	8.6197	104794
+Piacenza	Emilia-Romagna	city	45.0535	9.6947	104772
+Ancona	Marche	city	43.6170	13.5171	101817
+Udine	Friuli – Venezia Giulia	city	46.0635	13.2358	99154
+Arezzo	Tuscany	city	43.4629	11.8782	97824
+Andria	Apulia	city	41.2276	16.2955	96954
+Lecce	Apulia	city	40.3570	18.1718	95822
+Cesena	Emilia-Romagna	city	44.1363	12.2422	95661
+Alessandria	Piedmont	city	44.9130	8.6155	95345
+Pesaro	Marche	city	43.9098	12.9131	95272
+La Spezia	Liguria	city	44.1034	9.8217	93337
+Barletta	Apulia	city	41.3215	16.2869	92396
+Pisa	Tuscany	city	43.7159	10.4019	92177
+Lucca	Tuscany	city	43.8428	10.5029	89578
+Pistoia	Tuscany	city	43.9336	10.9174	89558
+Treviso	Veneto	city	45.6658	12.2455	86711
+Busto Arsizio	Lombardy	city	45.6119	8.8518	85101
+Como	Lombardy	city	45.8116	9.0830	84316
+Catanzaro	Calabria	city	38.9076	16.5960	83096
+Grosseto	Tuscany	city	42.7597	11.1137	82027
+Brindisi	Apulia	city	40.6375	17.9455	81946
+Varese	Lombardy	city	45.8175	8.8264	80034
+Ragusa	Sicily	city	36.9257	14.7308	75083
+Caserta	Campania	city	41.0720	14.3313	74052
+Asti	Piedmont	city	44.9005	8.2069	73834
+Pavia	Lombardy	city	45.1860	9.1546	73783
+L'Aquila	Abruzzo	city	42.3489	13.3980	71764
+Cremona	Lombardy	city	45.1335	10.0249	71490
+Viterbo	Lazio	city	42.4168	12.1051	67939
+Massa	Tuscany	city	44.0359	10.1396	66406
+Cosenza	Calabria	city	39.3100	16.2502	65028
+Potenza	Basilicata	city	40.6384	15.8022	63606
+Matera	Basilicata	city	40.6670	16.6063	59678
+Savona	Liguria	city	44.3080	8.4810	58699
+Crotone	Calabria	city	39.0806	17.1272	58680
+Caltanissetta	Sicily	city	37.4903	14.0633	58356
+Cuneo	Piedmont	city	44.3896	7.5479	56056
+Agrigento	Sicily	city	37.3123	13.5746	55689
+Benevento	Campania	city	41.1296	14.7825	55618
+Trani	Apulia	city	41.2782	16.4186	55220
+Trapani	Sicily	city	38.0174	12.5160	55209
+Siena	Tuscany	city	43.3186	11.3317	53596
+Pordenone	Friuli – Venezia Giulia	city	45.9562	12.6597	52868
+Avellino	Campania	city	40.9142	14.7889	52381
+Teramo	Abruzzo	city	42.6613	13.6984	52378
+Mantua	Lombardy	city	45.1567	10.7917	50908	Mantova
+Rovigo	Veneto	city	45.0698	11.7888	50767
+Chieti	Abruzzo	city	42.3446	14.1660	49182
+Campobasso	Molise	city	41.5598	14.6603	48063
+Lecco	Lombardy	city	45.8554	9.3896	47782
+Vercelli	Piedmont	city	45.3251	8.4228	46991
+Lodi	Lombardy	city	45.3138	9.5024	46296
+Ascoli Piceno	Marche	city	42.8546	13.5755	45543
+Rieti	Lazio	city	42.4025	12.8605	45400
+Frosinone	Lazio	city	41.6407	13.3509	43630
+Biella	Piedmont	city	45.5664	8.0543	43565
+Imperia	Liguria	city	43.8862	8.0286	42974
+Gorizia	Friuli – Venezia Giulia	city	45.9441	13.6252	33559
+Lido di Ostia	Lazio	town	41.7318	12.2780	100000
+Fiumicino	Lazio	town	41.7712	12.2279	85580
+Sesto San Giovanni	Lombardy	town	45.5348	9.2372	80237
+Marsala	Sicily	town	37.7979	12.4342	80073
+Torre del Greco	Campania	town	40.7879	14.3683	79458
+Aprilia	Lazio	town	41.5942	12.6486	76167
+Cinisello Balsamo	Lombardy	town	45.5586	9.2142	76021
+Carpi	Emilia-Romagna	town	44.7836	10.8855	75463
+Pozzuoli	Campania	town	40.8226	14.1219	74751
+Casoria	Campania	town	40.9046	14.2901	73995
+Altamura	Apulia	town	40.8286	16.5527	70656
+Gela	Sicily	town	37.0664	14.2502	70285
+Imola	Emilia-Romagna	town	44.3535	11.7141	69716
+Lamezia Terme	Calabria	town	38.9645	16.3021	68465
+Vittoria	Sicily	town	36.9515	14.5305	67422
+Pomezia	Lazio	town	41.6675	12.5048	65993
+Vigevano	Lombardy	town	45.3171	8.8586	64683
+Anzio	Lazio	town	41.4471	12.6286	63251
+Afragola	Campania	town	40.9260	14.3108	62554
+Castellammare di Stabia	Campania	town	40.6943	14.4805	62484
+Legnano	Lombardy	town	45.5946	8.9182	61506
+Viareggio	Tuscany	town	43.8672	10.2506	61069
+Carrara	Tuscany	town	44.0797	10.0978	60572
+Fano	Marche	town	43.8424	13.0147	59967
+Acerra	Campania	town	40.9461	14.3750	59357
+Faenza	Emilia-Romagna	town	44.2855	11.8832	58653
+Marano di Napoli	Campania	town	40.8976	14.1905	58401
+Cerignola	Apulia	town	41.2648	15.8997	57519
+Molfetta	Apulia	town	41.1992	16.5968	57500
+Tivoli	Lazio	town	41.9609	12.7989	56786
+Moncalieri	Piedmont	town	45.0005	7.6848	56275
+Foligno	Umbria	town	42.9560	12.7035	55911
+Acilia	Lazio	town	41.7827	12.3653	54378
+Sanremo	Liguria	town	43.8170	7.7751	54176
+Gallarate	Lombardy	town	45.6599	8.7932	54082
+Modica	Sicily	town	36.8589	14.7613	54046
+Montesilvano	Abruzzo	town	42.5136	14.1516	53930
+Velletri	Lazio	town	41.6867	12.7770	53803
+Bagheria	Sicily	town	38.0793	13.5093	53596
+Ardea	Lazio	town	41.6087	12.5194	53446
+Bisceglie	Apulia	town	41.2408	16.5019	53348
+Manfredonia	Apulia	town	41.6255	15.9096	53324
+Bitonto	Apulia	town	41.1085	16.6915	53088
+Rho	Lombardy	town	45.5289	9.0416	51586
+Portici	Campania	town	40.8190	14.3387	51483
+Civitavecchia	Lazio	town	42.0937	11.7922	51424
+Acireale	Sicily	town	37.6128	15.1659	50864
+Mestre	Veneto	town	45.4943	12.2418	50739
+Mazara del Vallo	Sicily	town	37.6537	12.5887	50469
+Empoli	Tuscany	town	43.7195	10.9459	50175
+Battipaglia	Campania	town	40.6093	14.9821	49952
+Nettuno	Lazio	town	41.4575	12.6614	49655
+Cava de' Tirreni	Campania	town	40.7005	14.7063	49621
+Scandicci	Tuscany	town	43.7567	11.1848	49603
+Ercolano	Campania	town	40.8063	14.3609	49524
+Aversa	Campania	town	40.9732	14.2049	49491
+San Severo	Apulia	town	41.6898	15.3776	49412
+Sesto Fiorentino	Tuscany	town	43.8317	11.1992	49209
+Misterbianco	Sicily	town	37.5192	15.0079	48946
+Paderno Dugnano	Lombardy	town	45.5719	9.1692	48490
+Campi Bisenzio	Tuscany	town	43.8216	11.1367	48263
+Scafati	Campania	town	40.7500	14.5269	48197
+Monopoli	Apulia	town	40.9522	17.2999	47825
+Cologno Monzese	Lombardy	town	45.5286	9.2782	47749
+San Benedetto del Tronto	Marche	town	42.9525	13.8807	47726
+Collegno	Piedmont	town	45.0775	7.5724	47632
+Marino	Lazio	town	41.7698	12.6586	47575
+Capannori	Tuscany	town	43.8420	10.5735	47197
+Chioggia	Veneto	town	45.2189	12.2786	47134
+Casalnuovo di Napoli	Campania	town	40.9045	14.3511	47023
+Martina Franca	Apulia	town	40.7042	17.3400	47007
+Corato	Apulia	town	41.1528	16.4115	46975
+Lissone	Lombardy	town	45.6108	9.2408	46874
+Rivoli	Piedmont	town	45.0697	7.5177	46568
+Terracina	Lazio	town	41.2871	13.2492	46201
+Nichelino	Piedmont	town	44.9955	7.6466	45824
+Settimo Torinese	Piedmont	town	45.1372	7.7713	45741
+Talsano	Apulia	town	40.4085	17.2805	45612
+Seregno	Lombardy	town	45.6497	9.2054	45394
+Cascina	Tuscany	town	43.6767	10.5492	44911
+Alcamo	Sicily	town	37.9766	12.9627	44800
+Paternò	Sicily	town	37.5671	14.9054	44622
+Senigallia	Marche	town	43.7150	13.2179	44043
+Nocera Inferiore	Campania	town	40.7472	14.6433	43555
+Bassano del Grappa	Veneto	town	45.7669	11.7343	42599
+San Donà di Piave	Veneto	town	45.6295	12.5641	42503
+Ladispoli	Lazio	town	41.9537	12.0735	42360
+Civitanova Marche	Marche	town	43.3055	13.7229	42357
+Gravina in Puglia	Apulia	town	40.8197	16.4228	42157
+Rozzano	Lombardy	town	45.3830	9.1545	42135
+Carini	Sicily	town	38.1312	13.1819	41996
+Desio	Lombardy	town	45.6183	9.2081	41926
+Quarto	Campania	town	40.8772	14.1402	41909
+Monterotondo	Lazio	town	42.0518	12.6184	41900
+San Giorgio a Cremano	Campania	town	40.8293	14.3342	41765
+Vasto	Abruzzo	town	42.1243	14.7059	41566
+Avezzano	Abruzzo	town	42.0348	13.4265	41540
+Sassuolo	Emilia-Romagna	town	44.5410	10.7829	41352
+Voghera	Lombardy	town	44.9927	9.0087	40983
+Cesano Maderno	Lombardy	town	45.6284	9.1468	40961
+Macerata	Marche	town	43.3009	13.4535	40807
+Cantù	Lombardy	town	45.7395	9.1291	40781
+Rovereto	Trentino – Alto Adige/Südtirol	town	45.8865	11.0452	40747
+Fondi	Lazio	town	41.3573	13.4300	40722
+Albano Laziale	Lazio	town	41.7289	12.6583	40516
+San Giuliano Milanese	Lombardy	town	45.3950	9.2843	40257
+Barcellona Pozzo di Gotto	Sicily	town	38.1483	15.2176	40153
+Pomigliano d'Arco	Campania	town	40.9079	14.3862	40093
+Torre Annunziata	Campania	town	40.7525	14.4550	39871
+Jesi	Marche	town	43.5228	13.2438	39786
+Ciampino	Lazio	town	41.8003	12.6005	39519
+Saronno	Lombardy	town	45.6257	9.0373	39242
+Schio	Veneto	town	45.7113	11.3554	39144
+Eboli	Campania	town	40.6175	15.0569	39142
+Fasano	Apulia	town	40.8344	17.3584	39121
+Monreale	Sicily	town	38.0826	13.2920	39049
+Cerveteri	Lazio	town	41.9983	12.0991	38813
+Sciacca	Sicily	town	37.5068	13.0819	38574
+Marcianise	Campania	town	41.0330	14.2984	38385
+Rende	Calabria	town	39.3320	16.1844	38156
+Pioltello	Lombardy	town	45.5010	9.3263	38070
+Città di Castello	Umbria	town	43.4574	12.2403	38036
+Mira	Veneto	town	45.4330	12.1233	37621
+Segrate	Lombardy	town	45.4907	9.2948	37556
+Bollate	Lombardy	town	45.5427	9.1176	37104
+Formia	Lazio	town	41.2593	13.6080	36896
+Maddaloni	Campania	town	41.0399	14.3792	36743
+Melito di Napoli	Campania	town	40.9205	14.2300	36655
+Cisterna di Latina	Lazio	town	41.5906	12.8290	36644
+Spoleto	Umbria	town	42.7343	12.7382	36483
+Modugno	Apulia	town	41.0826	16.7806	36213
+Grugliasco	Piedmont	town	45.0680	7.5776	36204
+Limbiate	Lombardy	town	45.5984	9.1194	36164
+Chieri	Piedmont	town	45.0139	7.8224	36083
+Fermo	Marche	town	43.1616	13.7182	36083
+Cento	Emilia-Romagna	town	44.7274	11.2903	35879
+Pinerolo	Piedmont	town	44.8873	7.3319	35855
+Mugnano di Napoli	Campania	town	40.9093	14.2068	35792
+Brugherio	Lombardy	town	45.5507	9.3012	35782
+Caltagirone	Sicily	town	37.2372	14.5132	35764
+Belluno	Veneto	town	46.1375	12.2182	35627
+Casalecchio di Reno	Emilia-Romagna	town	44.4760	11.2757	35367
+Cassino	Lazio	town	41.4926	13.8305	35346
+Pagani	Campania	town	40.7499	14.6133	35319
+Augusta	Sicily	town	37.2369	15.2197	35192
+Conegliano	Veneto	town	45.8862	12.2978	35147
+Osimo	Marche	town	43.4861	13.4824	34934
+Corsico	Lombardy	town	45.4316	9.1097	34917
+Cernusco sul Naviglio	Lombardy	town	45.5248	9.3306	34836
+Nola	Campania	town	40.9211	14.5327	34765
+Licata	Sicily	town	37.1016	13.9377	34709
+Angri	Campania	town	40.7377	14.5723	34662
+Canicattì	Sicily	town	37.3589	13.8504	34656
+Formigine	Emilia-Romagna	town	44.5751	10.8470	34524
+Francavilla Fontana	Apulia	town	40.5302	17.5827	34467
+Fonte Nuova	Lazio	town	41.9963	12.6236	34297
+Crema	Lombardy	town	45.3629	9.6874	34248
+Riccione	Emilia-Romagna	town	43.9983	12.6474	34244
+Adrano	Sicily	town	37.6618	14.8331	34040
+Lanciano	Abruzzo	town	42.2305	14.3908	33994
+Somma Vesuviana	Campania	town	40.8716	14.4361	33737
+Castelfranco Emilia	Emilia-Romagna	town	44.5949	11.0529	33722
+Castelfranco Veneto	Veneto	town	45.6713	11.9261	33403
+Abbiategrasso	Lombardy	town	45.3987	8.9162	33297
+Sant'Antimo	Campania	town	40.9457	14.2314	33004
+Nuoro	Sardinia	town	40.3211	9.3297	32994	Nùgoro/Nuoro
+Casale Monferrato	Piedmont	town	45.1363	8.4498	32933
+San Lazzaro di Savena	Emilia-Romagna	town	44.4716	11.4049	32900
+Villafranca di Verona	Veneto	town	45.3509	10.8460	32824
+Lugo	Emilia-Romagna	town	44.4203	11.9114	32455
+Santa Maria Capua Vetere	Campania	town	41.0799	14.2564	32444
+Mascalucia	Sicily	town	37.5736	15.0517	32416
+Piombino	Tuscany	town	42.9232	10.5268	32382
+Massafra	Apulia	town	40.5885	17.1121	32231
+Castel Volturno	Campania	town	41.0343	13.9408	32213
+Termoli	Molise	town	41.9983	14.9939	32117
+San Donato Milanese	Lombardy	town	45.4181	9.2716	32116
+Villaricca	Campania	town	40.9216	14.1898	31937
+Camaiore	Tuscany	town	43.9381	10.3040	31936
+Venaria Reale	Piedmont	town	45.1348	7.6269	31916
+Arzano	Campania	town	40.9160	14.2680	31682
+Treviglio	Lombardy	town	45.5211	9.5925	31676
+Vibo Valentia	Calabria	town	38.6749	16.0985	31437
+Monfalcone	Friuli – Venezia Giulia	town	45.8049	13.5331	31341
+Favara	Sicily	town	37.3162	13.6624	31336
+Sarno	Campania	town	40.8108	14.6198	31302
+Partinico	Sicily	town	38.0439	13.1198	31292
+San Giuliano Terme	Tuscany	town	43.7630	10.4410	31106
+Montebelluna	Veneto	town	45.7763	12.0453	31067
+Nardò	Apulia	town	40.1763	18.0306	31003
+San Giuseppe Vesuviano	Campania	town	40.8298	14.5044	31001
+Alba	Piedmont	town	44.7007	8.0358	30997
+Avola	Sicily	town	36.9095	15.1350	30866
+Comiso	Sicily	town	36.9507	14.6075	30754
+Pontedera	Tuscany	town	43.6635	10.6355	30550
+Lucera	Apulia	town	41.5083	15.3376	30400
+Gubbio	Umbria	town	43.3518	12.5773	30216
+Ostuni	Apulia	town	40.7278	17.5797	30134
+Grottaglie	Apulia	town	40.5362	17.4342	30128
+Bra	Piedmont	town	44.6977	7.8543	30057
+Aristanis/Oristano	Sardinia	town	39.9059	8.5916	30007
+Desenzano del Garda	Lombardy	town	45.4695	10.5389	29992
+Verbania	Piedmont	town	45.9344	8.5580	29970
+Castelvetrano	Sicily	town	37.6828	12.7955	29953
+Milazzo	Sicily	town	38.2208	15.2415	29935
+Marigliano	Campania	town	40.9249	14.4569	29896
+Rapallo	Liguria	town	44.3492	9.2316	29870
+Manduria	Apulia	town	40.4018	17.6335	29732
+Mondragone	Campania	town	41.1141	13.8935	29564
+Misilmeri	Sicily	town	38.0352	13.4514	29456
+Frattamaggiore	Campania	town	40.9414	14.2722	28979
+Cervia	Emilia-Romagna	town	44.2610	12.3495	28942
+Fabriano	Marche	town	43.3358	12.9046	28672
+Parabiago	Lombardy	town	45.5586	8.9480	28632
+Belpasso	Sicily	town	37.5892	14.9782	28573
+Ceraxus/Selargius	Sardinia	town	39.2570	9.1676	28452
+San Giovanni in Persiceto	Emilia-Romagna	town	44.6387	11.1874	28311
+Mogliano Veneto	Veneto	town	45.5613	12.2377	28307
+Cecina	Tuscany	town	43.3113	10.5173	28274
+Poggibonsi	Tuscany	town	43.4677	11.1488	28052
+Carmagnola	Piedmont	town	44.8456	7.7193	28025
+Spinea	Veneto	town	45.4912	12.1650	27952
+San Miniato	Tuscany	town	43.6797	10.8501	27901
+Albignasego	Veneto	town	45.3475	11.8672	27839
+Novi Ligure	Piedmont	town	44.7608	8.7896	27777
+Fidenza	Emilia-Romagna	town	44.8665	10.0612	27750
+Assisi	Umbria	town	43.0712	12.6147	27682
+Orta di Atella	Campania	town	40.9665	14.2680	27618
+Alatri	Lazio	town	41.7266	13.3423	27603
+Aci Catena	Sicily	town	37.6026	15.1420	27534
+Chiavari	Liguria	town	44.3176	9.3245	27496
+Gragnano	Campania	town	40.6900	14.5211	27434
+Vittorio Veneto	Veneto	town	45.9898	12.2959	27429
+Canosa di Puglia	Apulia	town	41.2196	16.0675	27397
+Jesolo	Veneto	town	45.5367	12.6383	27360
+Scicli	Sicily	town	36.7936	14.7070	27207
+Garbagnate Milanese	Lombardy	town	45.5772	9.0800	27164
+Mirano	Veneto	town	45.4930	12.1094	27111
+Quarrata	Tuscany	town	43.8475	10.9777	27079
+Tortona	Piedmont	town	44.8967	8.8641	27036
+Giarre	Sicily	town	37.7269	15.1877	26917
+Giussano	Lombardy	town	45.6994	9.2097	26774
+Pontecagnano Faiano	Campania	town	40.6409	14.8819	26774
+Bresso	Lombardy	town	45.5372	9.1890	26657
+Montichiari	Lombardy	town	45.4152	10.3907	26608
+Roseto degli Abruzzi	Abruzzo	town	42.6776	14.0145	26601
+Vimercate	Lombardy	town	45.6140	9.3701	26576
+Lainate	Lombardy	town	45.5709	9.0271	26564
+San Giovanni Rotondo	Apulia	town	41.7069	15.7288	26519
+Gioia del Colle	Apulia	town	40.7967	16.9236	26384
+Falconara Marittima	Marche	town	43.6294	13.3967	26350
+Buccinasco	Lombardy	town	45.4223	9.1083	26338
+Chivasso	Piedmont	town	45.1898	7.8860	26174
+Volla	Campania	town	40.8784	14.3429	26148
+Arzignano	Veneto	town	45.5193	11.3386	26143
+Legnago	Veneto	town	45.1925	11.3111	26133
+Scandiano	Emilia-Romagna	town	44.5993	10.6878	26085
+Conversano	Apulia	town	40.9685	17.1150	26079
+Sant'Anastasia	Campania	town	40.8669	14.4048	26054
+Terlizzi	Apulia	town	41.1302	16.5425	26027
+Francavilla al Mare	Abruzzo	town	42.4168	14.2915	26013
+Cesenatico	Emilia-Romagna	town	44.1999	12.3970	26004
+Porto Sant'Elpidio	Marche	town	43.2587	13.7584	25953
+Valdagno	Veneto	town	45.6413	11.3041	25921
+Seriate	Lombardy	town	45.6844	9.7180	25906
+Noicattaro	Apulia	town	41.0323	16.9877	25869
+Mesagne	Apulia	town	40.5598	17.8085	25860
+Marghera	Veneto	town	45.4758	12.2248	25834
+Boscoreale	Campania	town	40.7740	14.4774	25781
+Erice	Sicily	town	38.0382	12.5872	25734
+Assèmini/Assemini	Sardinia	town	39.2915	9.0015	25718
+Putignano	Apulia	town	40.8492	17.1226	25668
+Triggiano	Apulia	town	41.0634	16.9217	25667
+Santeramo in Colle	Apulia	town	40.7930	16.7553	25650
+Mariano Comense	Lombardy	town	45.6971	9.1784	25618
+San Giovanni Lupatoto	Veneto	town	45.3820	11.0449	25607
+Carbonia	Sardinia	town	39.1653	8.5278	25513
+Magenta	Lombardy	town	45.4654	8.8838	25439
+Gravina di Catania	Sicily	town	37.5604	15.0618	25378
+Vignola	Emilia-Romagna	town	44.4784	11.0091	25353
+Correggio	Emilia-Romagna	town	44.7706	10.7798	25272
+Galatina	Apulia	town	40.1743	18.1678	25258
+Mirandola	Emilia-Romagna	town	44.8872	11.0661	25063
+Qualiano	Campania	town	40.9188	14.1536	25059
+Bacoli	Campania	town	40.7966	14.0778	25001
+Sora	Lazio	town	41.7203	13.6140	24985
+Bagno a Ripoli	Tuscany	town	43.7522	11.3200	24895
+Noto	Sicily	town	36.8909	15.0706	24873
+Enna	Sicily	town	37.5668	14.2807	24868
+San Giovanni la Punta	Sicily	town	37.5774	15.0942	24833
+Termini Imerese	Sicily	town	37.9837	13.6956	24816
+Niscemi	Sicily	town	37.1465	14.3942	24746
+Thiene	Veneto	town	45.7060	11.4797	24611
+Peschiera Borromeo	Lombardy	town	45.4318	9.3115	24533
+Sezze	Lazio	town	41.4984	13.0592	24486
+Montevarchi	Tuscany	town	43.5235	11.5676	24407
+Ruvo di Puglia	Apulia	town	41.1172	16.4845	24308
+Montecchio Maggiore	Veneto	town	45.5051	11.4084	24289
+Portogruaro	Veneto	town	45.7756	12.8375	24285
+Seveso	Lombardy	town	45.6435	9.1374	24212
+Mola di Bari	Apulia	town	41.0613	17.0917	24189
+Fossano	Piedmont	town	44.5493	7.7250	24124
+Casa Santa	Sicily	town	38.0198	12.5494	23980
+Castiglione delle Stiviere	Lombardy	town	45.3897	10.4889	23966
+Meda	Lombardy	town	45.6625	9.1568	23953
+Dalmine	Lombardy	town	45.6472	9.6019	23880
+Giulianova	Abruzzo	town	42.7536	13.9668	23845
+Rossano Stazione	Calabria	town	39.5995	16.6330	23824
+Albenga	Liguria	town	44.0492	8.2131	23822
+Ventimiglia	Liguria	town	43.7918	7.6033	23795
+Muggiò	Lombardy	town	45.5932	9.2271	23658
+Pompei	Campania	town	40.7491	14.5006	23654
+Ottaviano	Campania	town	40.8498	14.4901	23629
+Vigonza	Veneto	town	45.4430	11.9831	23557
+Brixen - Bressanone	Trentino – Alto Adige/Südtirol	town	46.7164	11.6578	23476
+Nocera Superiore	Campania	town	40.7416	14.6715	23444
+Nova Milanese	Lombardy	town	45.5893	9.2004	23320
+Frascati	Lazio	town	41.8082	12.6804	23254
+Cesano Boscone	Lombardy	town	45.4475	9.0934	23221
+Cabuderra/Capoterra	Sardinia	town	39.1753	8.9719	23192
+Biancavilla	Sicily	town	37.6463	14.8614	23128
+Poggiomarino	Campania	town	40.8031	14.5390	23124
+Mentana	Lazio	town	42.0350	12.6423	23095
+Selvazzano Dentro	Veneto	town	45.3898	11.7859	23035
+Fucecchio	Tuscany	town	43.7292	10.8082	23023
+Pachino	Sicily	town	36.7152	15.0914	22906
+Orbassano	Piedmont	town	45.0073	7.5369	22773
+Pietrasanta	Tuscany	town	43.9589	10.2332	22772
+Copertino	Apulia	town	40.2717	18.0503	22763
+Ivrea	Piedmont	town	45.4674	7.8748	22748
+Palestrina	Lazio	town	41.8390	12.8912	22669
+Mondovì	Piedmont	town	44.3900	7.8205	22512
+San Nicola la Strada	Campania	town	41.0518	14.3313	22448
+Genzano di Roma	Lazio	town	41.7068	12.6898	22423
+Santarcangelo di Romagna	Emilia-Romagna	town	44.0634	12.4467	22372
+Casal di Principe	Campania	town	41.0114	14.1248	22262
+Paese	Veneto	town	45.6727	12.1536	22156
+Montecatini Terme	Tuscany	town	43.8832	10.7710	22133
+Trezzano sul Naviglio	Lombardy	town	45.4182	9.0711	22095
+Comacchio	Emilia-Romagna	town	44.6959	12.1812	22071
+Ortona	Abruzzo	town	42.3496	14.4039	22070
+Ceccano	Lazio	town	41.5677	13.3333	22067
+Lumezzane	Lombardy	town	45.6499	10.2615	22022
+Sarzana	Liguria	town	44.1132	9.9600	21978
+Ginosa	Apulia	town	40.5798	16.7562	21899
+Massarosa	Tuscany	town	43.8676	10.3397	21838
+Savigliano	Piedmont	town	44.6440	7.6559	21819
+Agropoli	Campania	town	40.3469	14.9966	21818
+Senago	Lombardy	town	45.5779	9.1220	21808
+Sulmona	Abruzzo	town	42.0474	13.9270	21778
+Cardito	Campania	town	40.9420	14.2994	21659
+Trecate	Piedmont	town	45.4320	8.7350	21623
+Colle di Val d'Elsa	Tuscany	town	43.4226	11.1264	21603
+Pergine Valsugana	Trentino – Alto Adige/Südtirol	town	46.0605	11.2407	21594
+Sondrio	Lombardy	town	46.1712	9.8716	21577
+San Bonifacio	Veneto	town	45.3956	11.2701	21575
+Gorgonzola	Lombardy	town	45.5316	9.4047	21522
+Suzzara	Lombardy	town	44.9920	10.7432	21514
+Argenta	Emilia-Romagna	town	44.6144	11.8367	21505
+Palma di Montechiaro	Sicily	town	37.1917	13.7637	21504
+Cassano Magnago	Lombardy	town	45.6752	8.8256	21478
+Bastia Umbra	Umbria	town	43.0677	12.5496	21452
+Mercato San Severino	Campania	town	40.7831	14.7557	21436
+Borgomanero	Piedmont	town	45.6989	8.4624	21354
+Romano di Lombardia	Lombardy	town	45.5202	9.7553	21354
+Lentini	Sicily	town	37.2847	14.9988	21305
+Floridia	Sicily	town	37.0820	15.1523	21300
+Minturno	Lazio	town	41.2630	13.7465	21249
+Trentola Ducenta	Campania	town	40.9762	14.1772	21247
+Martellago	Veneto	town	45.5466	12.1577	21228
+Cormano	Lombardy	town	45.5440	9.1708	21147
+Bussolengo	Veneto	town	45.4741	10.8462	21034
+Monsummano Terme	Tuscany	town	43.8707	10.8140	20997
+Salsomaggiore Terme	Emilia-Romagna	town	44.8148	9.9796	20933
+Piazza Armerina	Sicily	town	37.3859	14.3672	20865
+Cornaredo	Lombardy	town	45.5017	9.0257	20848
+Castel San Pietro Terme	Emilia-Romagna	town	44.4013	11.5855	20841
+Cortona	Tuscany	town	43.2753	11.9851	20829
+Palazzolo sull'Oglio	Lombardy	town	45.5991	9.8850	20812
+Ariano Irpino	Campania	town	41.1527	15.0886	20788
+Abano Terme	Veneto	town	45.3603	11.7898	20769
+Rosolini	Sicily	town	36.8203	14.9536	20752
+Sestu	Sardinia	town	39.2999	9.0926	20717
+Isernia	Molise	town	41.6002	14.2383	20707
+Feltre	Veneto	town	46.0164	11.9063	20677
+Anagni	Lazio	town	41.7447	13.1526	20648
+Castrovillari	Calabria	town	39.8119	16.2026	20631
+Posthudorra/Porto Torres	Sardinia	town	40.8370	8.4013	20630
+Colleferro	Lazio	town	41.7270	13.0042	20625
+Grottaferrata	Lazio	town	41.7886	12.6667	20622
+Novate Milanese	Lombardy	town	45.5317	9.1407	20620
+Recanati	Marche	town	43.4035	13.5486	20607
+Montalto Uffugo	Calabria	town	39.4048	16.1580	20366
+Pontassieve	Tuscany	town	43.7738	11.4346	20350
+San Salvo	Abruzzo	town	42.0433	14.7272	20326
+Sessa Aurunca	Campania	town	41.2369	13.9347	20325
+Palo del Colle	Apulia	town	41.0575	16.7008	20287
+San Cataldo	Sicily	town	37.4872	13.9918	20280
+Piove di Sacco	Veneto	town	45.2962	12.0356	20259
+Oderzo	Veneto	town	45.7834	12.4938	20214
+Vico Equense	Campania	town	40.6623	14.4265	20199
+Ferentino	Lazio	town	41.6922	13.2534	20144
+Lastra a Signa	Tuscany	town	43.7710	11.1072	20124
+Rivalta di Torino	Piedmont	town	45.0340	7.5184	20110
+Cassano d'Adda	Lombardy	town	45.5263	9.5215	20103
+Settimo Milanese	Lombardy	town	45.4795	9.0547	20098
+Cittadella	Veneto	town	45.6488	11.7836	20062
+Follonica	Tuscany	town	42.9263	10.7616	20039
+Sacile	Friuli – Venezia Giulia	town	45.9548	12.5034	19999
+Rovato	Lombardy	town	45.5670	9.9986	19962
+Viadana	Lombardy	town	44.9268	10.5202	19812
+Ischia	Campania	town	40.7342	13.9471	19780
+Gioia Tauro	Calabria	town	38.4240	15.8990	19770
+Acquaviva delle Fonti	Apulia	town	40.8978	16.8425	19742
+Castellana Grotte	Apulia	town	40.8868	17.1661	19729
+Chiari	Lombardy	town	45.5365	9.9288	19720
+Sabaudia	Lazio	town	41.3016	13.0259	19708
+Veroli	Lazio	town	41.6913	13.4176	19587
+Villabate	Sicily	town	38.0765	13.4437	19578
+Arese	Lombardy	town	45.5499	9.0783	19530
+Zola Predosa	Emilia-Romagna	town	44.4897	11.2183	19524
+Bellaria-Igea Marina	Emilia-Romagna	town	44.1421	12.4697	19518
+Pescia	Tuscany	town	43.9017	10.6898	19469
+Anguillara Sabazia	Lazio	town	42.0837	12.2830	19424
+Zagarolo	Lazio	town	41.8384	12.8310	19415
+Rosignano Solvay	Tuscany	town	43.3960	10.4340	19239
+Giovinazzo	Apulia	town	41.1875	16.6717	19214
+Tradate	Lombardy	town	45.7143	8.9041	19209
+Montemurlo	Tuscany	town	43.9269	11.0367	19172
+Tremestieri Etneo	Sicily	town	37.5765	15.0732	19171
+Cusano Milanino	Lombardy	town	45.5513	9.1820	19156
+Corbetta	Lombardy	town	45.4659	8.9201	19130
+Pozzallo	Sicily	town	36.7265	14.8466	19106
+Orvieto	Umbria	town	42.7186	12.1088	19095
+Acqui Terme	Piedmont	town	44.6743	8.4685	19082
+Casamassima	Apulia	town	40.9571	16.9204	19064
+Scorzè	Veneto	town	45.5714	12.1084	19059
+Spoltore	Abruzzo	town	42.4552	14.1406	19058
+Casalgrande	Emilia-Romagna	town	44.5880	10.7373	19012
+Casarano	Apulia	town	40.0108	18.1618	19011
+Gallipoli	Apulia	town	40.0547	17.9758	19003
+Gaeta	Lazio	town	41.2183	13.5628	18925
+Signa	Tuscany	town	43.7807	11.0965	18918
+Adria	Veneto	town	45.0531	12.0572	18917
+Isola di Capo Rizzuto	Calabria	town	38.9600	17.0933	18886
+Sant'Antonio Abate	Campania	town	40.7237	14.5465	18829
+Santa Marinella	Lazio	town	42.0355	11.8679	18780
+Laives - Leifers	Trentino – Alto Adige/Südtirol	town	46.4228	11.3348	18768
+Melzo	Lombardy	town	45.4986	9.4243	18754
+Caronno Pertusella	Lombardy	town	45.5971	9.0509	18692
+Ghedi	Lombardy	town	45.4014	10.2771	18597
+Budrio	Emilia-Romagna	town	44.5379	11.5355	18559
+Borgo San Lorenzo	Tuscany	town	43.9542	11.3865	18513
+Pavullo nel Frignano	Emilia-Romagna	town	44.3397	10.8341	18495
+Castel Maggiore	Emilia-Romagna	town	44.5757	11.3648	18482
+Ceglie Messapica	Apulia	town	40.6460	17.5171	18470
+Palmi	Calabria	town	38.3574	15.8466	18447
+Bracciano	Lazio	town	42.1011	12.1739	18437
+Casavatore	Campania	town	40.8992	14.2766	18420
+Castelfidardo	Marche	town	43.4646	13.5467	18413
+Capua	Campania	town	41.1080	14.2097	18406
+Melegnano	Lombardy	town	45.3588	9.3240	18403
+Valenza	Piedmont	town	45.0148	8.6457	18400
+Rutigliano	Apulia	town	41.0112	17.0055	18390
+San Mauro Torinese	Piedmont	town	45.1044	7.7620	18339
+Rocca di Papa	Lazio	town	41.7608	12.7096	18300
+Acri	Calabria	town	39.4930	16.3849	18239
+Aci Sant'Antonio	Sicily	town	37.6064	15.1269	18208
+Ciriè	Piedmont	town	45.2353	7.6003	18171
+Carate Brianza	Lombardy	town	45.6765	9.2372	18170
+Bronte	Sicily	town	37.7872	14.8338	18155
+Marsciano	Umbria	town	42.9105	12.3377	18150
+Noci	Apulia	town	40.7947	17.1236	18133
+Savignano sul Rubicone	Emilia-Romagna	town	44.0925	12.3991	18083
+Ariccia	Lazio	town	41.7207	12.6713	18067
+Forio	Campania	town	40.7368	13.8581	18026
+Siderno	Calabria	town	38.2750	16.2974	18022
+Agliana	Tuscany	town	43.9038	11.0034	18013
+Pianoro	Emilia-Romagna	town	44.3856	11.3435	18002
+Somma Lombardo	Lombardy	town	45.6836	8.7071	17980
+Arcore	Lombardy	town	45.6265	9.3215	17975
+Calenzano	Tuscany	town	43.8652	11.1674	17959
+San Vito dei Normanni	Apulia	town	40.6562	17.7037	17916
+Ribera	Sicily	town	37.5028	13.2662	17902
+Arco	Trentino – Alto Adige/Südtirol	town	45.9181	10.8861	17800
+Pescantina	Veneto	town	45.4834	10.8691	17798
+Piossasco	Piedmont	town	44.9909	7.4629	17795
+Riva del Garda	Trentino – Alto Adige/Südtirol	town	45.8848	10.8397	17762
+Narni	Umbria	town	42.5196	12.5152	17737
+Terzigno	Campania	town	40.8124	14.4965	17724
+Policoro	Basilicata	town	40.2105	16.6764	17715
+Albino	Lombardy	town	45.7607	9.7969	17706
+Saluzzo	Piedmont	town	44.6446	7.4926	17678
+Marcon	Veneto	town	45.5544	12.2993	17668
+Cordenons	Friuli – Venezia Giulia	town	45.9882	12.7068	17641
+Villorba	Veneto	town	45.7292	12.2562	17585
+Castelfiorentino	Tuscany	town	43.6056	10.9712	17576
+Domodossola	Piedmont	town	46.1152	8.2920	17573
+Aci Castello	Sicily	town	37.5542	15.1486	17553
+Campagna	Campania	town	40.6647	15.1071	17515
+Tolentino	Marche	town	43.2087	13.2844	17461
+Sìnnia/Sinnai	Sardinia	town	39.3042	9.2035	17399
+Maranello	Emilia-Romagna	town	44.5255	10.8664	17377
+Rubano	Veneto	town	45.4287	11.7883	17367
+Beinasco	Piedmont	town	45.0221	7.5794	17358
+Polignano a Mare	Apulia	town	40.9944	17.2225	17341
+Lonato del Garda	Lombardy	town	45.4610	10.4845	17340
+Grumo Nevano	Campania	town	40.9381	14.2593	17321
+Carovigno	Apulia	town	40.7072	17.6568	17300
+Cerea	Veneto	town	45.1920	11.2129	17294
+Bareggio	Lombardy	town	45.4777	8.9960	17291
+Bruneck - Brunico	Trentino – Alto Adige/Südtirol	town	46.7963	11.9355	17265
+Fiano Romano	Lazio	town	42.1719	12.5927	17230
+Valenzano	Apulia	town	41.0453	16.8851	17224
+Ispica	Sicily	town	36.7859	14.9076	17120
+Nerviano	Lombardy	town	45.5536	8.9707	17104
+Vimodrone	Lombardy	town	45.5128	9.2847	17070
+Monselice	Veneto	town	45.2418	11.7509	17048
+Sestri Levante	Liguria	town	44.2714	9.3959	17040
+Bovisio Masciago	Lombardy	town	45.6100	9.1490	17024
+San Cesareo	Lazio	town	41.8192	12.8003	16968
+Tricase	Apulia	town	39.9304	18.3553	16944
+Carlentini	Sicily	town	37.2759	15.0150	16920
+San Felice a Cancello	Campania	town	41.0124	14.4830	16920
+Baronissi	Campania	town	40.7469	14.7700	16906
+Melfi	Basilicata	town	40.9961	15.6557	16902
+Cassano all'Ionio	Calabria	town	39.7841	16.3166	16875
+Medicina	Emilia-Romagna	town	44.4766	11.6384	16862
+Castenaso	Emilia-Romagna	town	44.5089	11.4698	16792
+San Martino Buon Albergo	Veneto	town	45.4233	11.0934	16790
+Malnate	Lombardy	town	45.8001	8.8782	16745
+Cercola	Campania	town	40.8600	14.3590	16742
+San Giovanni Valdarno	Tuscany	town	43.5649	11.5306	16742
+Cattolica	Emilia-Romagna	town	43.9640	12.7442	16739
+Vedelago	Veneto	town	45.6868	12.0188	16702
+Gussago	Lombardy	town	45.5927	10.1534	16700
+Caravaggio	Lombardy	town	45.4973	9.6437	16681
+Reggello	Tuscany	town	43.6831	11.5369	16669
+Pisticci	Basilicata	town	40.3905	16.5567	16636
+Lusciano	Campania	town	40.9695	14.1917	16635
+Martinsicuro	Abruzzo	town	42.8851	13.9155	16630
+Orta Nova	Apulia	town	41.3299	15.7107	16596
+Fiorano Modenese	Emilia-Romagna	town	44.5391	10.8118	16590
+Giaveno	Piedmont	town	45.0420	7.3520	16556
+Leini	Piedmont	town	45.1846	7.7133	16545
+Sant'Elpidio a Mare	Marche	town	43.2347	13.6878	16514
+Torremaggiore	Apulia	town	41.6875	15.2930	16514
+Negrar di Valpolicella	Veneto	town	45.5297	10.9400	16512
+Bagnacavallo	Emilia-Romagna	town	44.4161	11.9765	16510
+Alpignano	Piedmont	town	45.0957	7.5254	16502
+Samarate	Lombardy	town	45.6282	8.7843	16459
+Nonantola	Emilia-Romagna	town	44.6776	11.0436	16448
+Bovolone	Veneto	town	45.2578	11.1204	16438
+Adelfia	Apulia	town	41.0043	16.8717	16413
+Palma Campania	Campania	town	40.8674	14.5500	16363
+Collesalvetti	Tuscany	town	43.5889	10.4763	16356
+Saviano	Campania	town	40.9056	14.5050	16342
+Altopascio	Tuscany	town	43.8150	10.6744	16337
+Erba	Lombardy	town	45.8097	9.2167	16324
+San Casciano in Val di Pesa	Tuscany	town	43.6570	11.1857	16319
+Brusciano	Campania	town	40.9232	14.4239	16308
+Umbertide	Umbria	town	43.3056	12.3366	16259
+Lentate sul Seveso	Lombardy	town	45.6784	9.1182	16222
+Noale	Veneto	town	45.5502	12.0720	16221
+Casalpusterlengo	Lombardy	town	45.1793	9.6483	16208
+Mortara	Lombardy	town	45.2518	8.7377	16193
+Concorezzo	Lombardy	town	45.5897	9.3359	16186
+Lonigo	Veneto	town	45.3881	11.3880	16186
+Galliate	Piedmont	town	45.4783	8.6969	16084
+Darfo Boario Terme	Lombardy	town	45.8835	10.1807	16069
+Tarquinia	Lazio	town	42.2532	11.7592	16054
+Valeggio sul Mincio	Veneto	town	45.3537	10.7345	16036
+Scordia	Sicily	town	37.2964	14.8462	16035
+Valmontone	Lazio	town	41.7769	12.9177	15997
+Molinella	Emilia-Romagna	town	44.6208	11.6702	15993
+Zevio	Veneto	town	45.3751	11.1359	15991
+Agrate Brianza	Lombardy	town	45.5762	9.3509	15961
+Ponsacco	Tuscany	town	43.6207	10.6308	15921
+Grottammare	Marche	town	42.9905	13.8688	15909
+Este	Veneto	town	45.2240	11.6598	15906
+Castellaneta	Apulia	town	40.6304	16.9347	15886
+Pieve Emanuele	Lombardy	town	45.3559	9.2021	15842
+Concesio	Lombardy	town	45.6052	10.2170	15835
+Codogno	Lombardy	town	45.1601	9.7044	15822
+Carugate	Lombardy	town	45.5498	9.3437	15818
+Finale Emilia	Emilia-Romagna	town	44.8346	11.2939	15816
+Azzano Decimo	Friuli – Venezia Giulia	town	45.8814	12.7143	15813
+Certaldo	Tuscany	town	43.5477	11.0410	15769
+Palagiano	Apulia	town	40.5782	17.0374	15766
+Sant'Arpino	Campania	town	40.9595	14.2489	15760
+Pianezza	Piedmont	town	45.1058	7.5434	15748
+Copparo	Emilia-Romagna	town	44.8942	11.8279	15723
+Lido	Veneto	town	45.4165	12.3706	15719
+Codroipo	Friuli – Venezia Giulia	town	45.9611	12.9790	15710
+Porto San Giorgio	Marche	town	43.1827	13.7934	15696
+Guidonia	Lazio	town	41.9972	12.7263	15673
+Frattaminore	Campania	town	40.9557	14.2709	15670
+Pedara	Sicily	town	37.6168	15.0602	15622
+Cassola	Veneto	town	45.7328	11.7984	15578
+Palagonia	Sicily	town	37.3282	14.7462	15573
+Todi	Umbria	town	42.7824	12.4063	15561
+Soliera	Emilia-Romagna	town	44.7383	10.9248	15544
+Porto Empedocle	Sicily	town	37.2883	13.5275	15495
+Besana in Brianza	Lombardy	town	45.7025	9.2895	15477
+Cassano delle Murge	Apulia	town	40.8910	16.7686	15447
+San Giovanni in Fiore	Calabria	town	39.2537	16.6978	15410
+Potenza Picena	Marche	town	43.3664	13.6207	15337
+Castiglione del Lago	Umbria	town	43.1272	12.0452	15335
+Casalmaggiore	Lombardy	town	44.9864	10.4153	15323
+San Vito al Tagliamento	Friuli – Venezia Giulia	town	45.9145	12.8566	15312
+Pontinia	Lazio	town	41.4085	13.0443	15299
+Cerro Maggiore	Lombardy	town	45.5930	8.9514	15268
+Vinovo	Piedmont	town	44.9483	7.6338	15251
+Sansepolcro	Tuscany	town	43.5701	12.1404	15240
+Castelnuovo Rangone	Emilia-Romagna	town	44.5492	10.9395	15226
+Civita Castellana	Lazio	town	42.2952	12.4092	15224
+Paola	Calabria	town	39.3599	16.0396	15199
+Teverola	Campania	town	40.9956	14.2074	15182
+Santa Croce sull'Arno	Tuscany	town	43.7101	10.7819	15180
+Capurso	Apulia	town	41.0477	16.9205	15175
+Campodarsego	Veneto	town	45.5029	11.9075	15149
+Mottola	Apulia	town	40.6332	17.0372	15137
+Corigliano Scalo	Calabria	town	39.6266	16.5120	15136
+Castellarano	Emilia-Romagna	town	44.5103	10.7286	15130
+Villanova	Lazio	town	41.9635	12.7543	15117
+Città Sant'Angelo	Abruzzo	town	42.5181	14.0592	15106
+Volpiano	Piedmont	town	45.2017	7.7770	15100
+Merate	Lombardy	town	45.6981	9.4173	15082
+Dolo	Veneto	town	45.4234	12.0743	15081
+Fiorenzuola d'Arda	Emilia-Romagna	town	44.9281	9.9107	15070
+Sava	Apulia	town	40.4034	17.5584	15046
+Ospitaletto	Lombardy	town	45.5552	10.0739	15036
+Galatone	Apulia	town	40.1429	18.0704	15003
+Castellammare del Golfo	Sicily	town	38.0188	12.8858	14999
+Sorrento	Campania	town	40.6249	14.3748	14974
+San Marcellino	Campania	town	40.9865	14.1753	14917
+Sasso Marconi	Emilia-Romagna	town	44.3996	11.2476	14876
+Porcia	Friuli – Venezia Giulia	town	45.9595	12.6134	14875
+Collecchio	Emilia-Romagna	town	44.7520	10.2167	14852
+Pineto	Abruzzo	town	42.6078	14.0671	14851
+Taurianova	Calabria	town	38.3551	16.0148	14807
+Corridonia	Marche	town	43.2485	13.5092	14737
+San Giovanni Teatino	Abruzzo	town	42.4105	14.2010	14726
+Cardano al Campo	Lombardy	town	45.6457	8.7725	14718
+Magione	Umbria	town	43.1427	12.2035	14715
+Mascali	Sicily	town	37.7603	15.1974	14680
+Guastalla	Emilia-Romagna	town	44.9213	10.6542	14651
+Rosà	Veneto	town	45.7244	11.7627	14647
+Malo	Veneto	town	45.6603	11.4075	14625
+Santa Maria a Vico	Campania	town	41.0269	14.4652	14619
+Leno	Lombardy	town	45.3670	10.2185	14615
+Laterza	Apulia	town	40.6295	16.7997	14608
+Rubiera	Emilia-Romagna	town	44.6532	10.7811	14566
+Vinci	Tuscany	town	43.7874	10.9271	14561
+Rescaldina	Lombardy	town	45.6160	8.9489	14549
+Sommacampagna	Veneto	town	45.4078	10.8409	14543
+Opera	Lombardy	town	45.3773	9.2098	14542
+Cirò Marina	Calabria	town	39.3691	17.1329	14539
+Rosarno	Calabria	town	38.4873	15.9765	14533
+Carmignano	Tuscany	town	43.8141	11.0190	14528
+Ozzano dell'Emilia	Emilia-Romagna	town	44.4450	11.4760	14498
+Surbo	Apulia	town	40.3960	18.1334	14483
+Mondolfo	Marche	town	43.7505	13.0993	14469
+Sòssu/Sorso	Sardinia	town	40.7966	8.5778	14463
+Castel San Giovanni	Emilia-Romagna	town	45.0591	9.4342	14422
+Fisciano	Campania	town	40.7728	14.7994	14411
+Bondeno	Emilia-Romagna	town	44.8862	11.4108	14399
+Montelupo Fiorentino	Tuscany	town	43.7331	11.0209	14371
+Cesate	Lombardy	town	45.5964	9.0780	14364
+Oleggio	Piedmont	town	45.5972	8.6371	14328
+Oria	Apulia	town	40.4973	17.6413	14318
+Villasanta	Lombardy	town	45.6041	9.2999	14309
+Massa Lubrense	Campania	town	40.6117	14.3434	14286
+Chiaravalle	Marche	town	43.6021	13.3254	14269
+Crevalcore	Emilia-Romagna	town	44.7206	11.1498	14264
+Impruneta	Tuscany	town	43.6853	11.2547	14255
+Formello	Lazio	town	42.0825	12.4003	14243
+Gualdo Tadino	Umbria	town	43.2317	12.7810	14207
+Busto Garolfo	Lombardy	town	45.5456	8.8833	14206
+Fara in Sabina	Lazio	town	42.2096	12.7292	14204
+Misano Adriatico	Emilia-Romagna	town	43.9775	12.6987	14196
+Omegna	Piedmont	town	45.8798	8.4080	14173
+Marostica	Veneto	town	45.7454	11.6569	14154
+Cassina de' Pecchi	Lombardy	town	45.5188	9.3626	14139
+Amantea	Calabria	town	39.1332	16.0746	14118
+Varedo	Lombardy	town	45.5973	9.1566	14101
+Luino	Lombardy	town	45.9989	8.7399	14080
+Riposto	Sicily	town	37.7319	15.2042	14077
+San Ferdinando di Puglia	Apulia	town	41.3026	16.0705	14044
+Urbino	Marche	town	43.7263	12.6363	14022
+Travagliato	Lombardy	town	45.5239	10.0798	14001
+Romano d'Ezzelino	Veneto	town	45.7962	11.7584	13971
+Orbetello	Tuscany	town	42.4381	11.2107	13960
+Alzachèna/Arzachena	Sardinia	town	41.0809	9.4279	13958
+Castellanza	Lombardy	town	45.6115	8.8997	13939
+Fiesole	Tuscany	town	43.8067	11.2931	13937
+Stezzano	Lombardy	town	45.6514	9.6535	13920
+Cefalù	Sicily	town	38.0350	14.0245	13884
+San Giorgio Ionico	Apulia	town	40.4566	17.3787	13881
+Calderara di Reno	Emilia-Romagna	town	44.5630	11.2717	13866
+Cossato	Piedmont	town	45.5699	8.1800	13865
+San Cipriano d'Aversa	Campania	town	40.9988	14.1317	13859
+Castelfranco di Sotto	Tuscany	town	43.6997	10.7452	13851
+Trepuzzi	Apulia	town	40.4055	18.0706	13828
+Caselle Torinese	Piedmont	town	45.1775	7.6464	13821
+Cervignano del Friuli	Friuli – Venezia Giulia	town	45.8228	13.3364	13811
+Castel San Giorgio	Campania	town	40.7844	14.6994	13808
+Arona	Piedmont	town	45.7598	8.5604	13799
+Priverno	Lazio	town	41.4726	13.1798	13781
+Artena	Lazio	town	41.7419	12.9122	13780
+Locorotondo	Apulia	town	40.7552	17.3265	13779
+Sant'Angelo Lodigiano	Lombardy	town	45.2381	9.4087	13743
+Calolziocorte	Lombardy	town	45.8015	9.4330	13716
+Rezzato	Lombardy	town	45.5142	10.3169	13716
+Manerbio	Lombardy	town	45.3561	10.1379	13641
+Porto Viro	Veneto	town	45.0253	12.2252	13635
+Dueville	Veneto	town	45.6355	11.5486	13608
+Parete	Campania	town	40.9589	14.1619	13602
+Trinitapoli	Apulia	town	41.3589	16.0874	13536
+San Nicandro Garganico	Apulia	town	41.8384	15.5653	13531
+Santa Maria a Monte	Tuscany	town	43.6981	10.6930	13522
+Bellizzi	Campania	town	40.6202	14.9485	13505
+Vieste	Apulia	town	41.8828	16.1792	13490
+Alzano Lombardo	Lombardy	town	45.7336	9.7305	13481
+Vetralla	Lazio	town	42.3205	12.0575	13476
+Noceto	Emilia-Romagna	town	44.8099	10.1773	13471
+Alba Adriatica	Abruzzo	town	42.8343	13.9278	13464
+Novellara	Emilia-Romagna	town	44.8446	10.7299	13427
+Villa Literno	Campania	town	41.0097	14.0743	13421
+Gricignano di Aversa	Campania	town	40.9801	14.2337	13410
+Terrasini	Sicily	town	38.1528	13.0821	13382
+Lariano	Lazio	town	41.7251	12.8313	13372
+Palombara Sabina	Lazio	town	42.0666	12.7658	13372
+San Pietro in Casale	Emilia-Romagna	town	44.6991	11.4029	13353
+San Martino di Lupari	Veneto	town	45.6487	11.8570	13330
+Leverano	Apulia	town	40.2894	17.9994	13316
+Sarezzo	Lombardy	town	45.6619	10.1959	13315
+Figline Valdarno	Tuscany	town	43.6183	11.4719	13287
+Squinzano	Apulia	town	40.4365	18.0418	13278
+Granarolo dell'Emilia	Emilia-Romagna	town	44.5532	11.4432	13273
+Latiano	Apulia	town	40.5538	17.7182	13266
+Melilli	Sicily	town	37.1783	15.1266	13261
+Vigodarzere	Veneto	town	45.4582	11.8829	13252
+Monteroni di Lecce	Apulia	town	40.3244	18.0976	13242
+Casandrino	Campania	town	40.9359	14.2488	13239
+Latisana	Friuli – Venezia Giulia	town	45.7777	12.9967	13233
+Sedriano	Lombardy	town	45.4883	8.9687	13187
+Forlimpopoli	Emilia-Romagna	town	44.1873	12.1259	13164
+Casale sul Sile	Veneto	town	45.5978	12.3257	13137
+Lipari	Sicily	town	38.4693	14.9564	13122
+Loreto	Marche	town	43.4395	13.6070	13122
+Capo d'Orlando	Sicily	town	38.1596	14.7451	13119
+Ficarazzi	Sicily	town	38.0885	13.4638	13118
+Pellaro	Calabria	town	38.0246	15.6510	13111
+Calcinato	Lombardy	town	45.4572	10.4136	13097
+Carpenedolo	Lombardy	town	45.3646	10.4294	13097
+Veglie	Apulia	town	40.3351	17.9652	13095
+Cavallino	Apulia	town	40.3125	18.2004	13078
+Olgiate Olona	Lombardy	town	45.6310	8.8898	13075
+Maglie	Apulia	town	40.1185	18.2989	13070
+Ponte San Nicolò	Veneto	town	45.3652	11.9373	13065
+Porto Recanati	Marche	town	43.4351	13.6630	13062
+Turi	Apulia	town	40.9173	17.0212	13054
+Calvizzano	Campania	town	40.9057	14.1933	13045
+Spilamberto	Emilia-Romagna	town	44.5334	11.0241	13043
+Lanuvio	Lazio	town	41.6745	12.6972	13040
+Montefiascone	Lazio	town	42.5379	12.0310	13036
+Montesarchio	Campania	town	41.0639	14.6398	13033
+Cairo Montenotte	Liguria	town	44.3993	8.2746	13022
+San Pietro in Cariano	Veneto	town	45.5209	10.8864	13019
+Montepulciano	Tuscany	town	43.0945	11.7827	13017
+Trebaseleghe	Veneto	town	45.5918	12.0510	12986
+Casagiove	Campania	town	41.0747	14.3077	12982
+Osio Sotto	Lombardy	town	45.6161	9.5891	12971
+Fontanafredda	Friuli – Venezia Giulia	town	45.9734	12.5691	12970
+Camponogara	Veneto	town	45.3848	12.0724	12965
+Tèmpiu/Tempio Pausania	Sardinia	town	40.8974	9.1035	12952
+San Pietro Vernotico	Apulia	town	40.4915	17.9989	12876
+Castiglion Fiorentino	Tuscany	town	43.3417	11.9238	12874
+Castel Goffredo	Lombardy	town	45.2953	10.4730	12865
+Baranzate	Lombardy	town	45.5267	9.1170	12855
+Crispiano	Apulia	town	40.6052	17.2313	12845
+Lavello	Basilicata	town	41.0456	15.7908	12845
+Biddacidru/Villacidro	Sardinia	town	39.4570	8.7367	12835
+Villa San Giovanni	Calabria	town	38.2181	15.6385	12833
+Salzano	Veneto	town	45.5213	12.1064	12810
+Mazzano	Lombardy	town	45.5044	10.3576	12788
+Patti	Sicily	town	38.1389	14.9648	12763
+Cavarzere	Veneto	town	45.1361	12.0813	12757
+Pollena Trocchia	Campania	town	40.8549	14.3794	12717
+San Stino di Livenza	Veneto	town	45.7311	12.6800	12712
+Cicciano	Campania	town	40.9647	14.5389	12696
+Arluno	Lombardy	town	45.5051	8.9415	12672
+Bagnolo Mella	Lombardy	town	45.4291	10.1844	12671
+Apricena	Apulia	town	41.7839	15.4437	12670
+Chiampo	Veneto	town	45.5446	11.2809	12650
+Borgo San Dalmazzo	Piedmont	town	44.3287	7.4875	12608
+Orzinuovi	Lombardy	town	45.4020	9.9243	12606
+Gavardo	Lombardy	town	45.5846	10.4382	12584
+Lavagna	Liguria	town	44.3085	9.3462	12572
+Statte	Apulia	town	40.5632	17.2098	12536
+Portomaggiore	Emilia-Romagna	town	44.6993	11.8041	12532
+Trezzo sull'Adda	Lombardy	town	45.6095	9.5193	12503
+Morbegno	Lombardy	town	46.1313	9.5697	12467
+San Mauro Pascoli	Emilia-Romagna	town	44.1065	12.4149	12466
+Spresiano	Veneto	town	45.7804	12.2593	12463
+Rionero in Vulture	Basilicata	town	40.9262	15.6694	12458
+Fagnano Olona	Lombardy	town	45.6689	8.8728	12446
+Anzola dell'Emilia	Emilia-Romagna	town	44.5467	11.1933	12445
+Grammichele	Sicily	town	37.2147	14.6365	12432
+Nicosia	Sicily	town	37.7481	14.3983	12426
+Montegranaro	Marche	town	43.2325	13.6316	12410
+Biassono	Lombardy	town	45.6310	9.2751	12395
+Cinisi	Sicily	town	38.1549	13.1098	12389
+Tortoreto	Abruzzo	town	42.8039	13.9136	12387
+Catanzaro Lido	Calabria	town	38.8217	16.6163	12385
+Montecorvino Rovella	Campania	town	40.6959	14.9761	12385
+Sala Consilina	Campania	town	40.3982	15.5964	12384
+Rocca Priora	Lazio	town	41.7911	12.7620	12377
+Rivarolo Canavese	Piedmont	town	45.3320	7.7230	12372
+Varazze	Liguria	town	44.3593	8.5753	12361
+Russi	Emilia-Romagna	town	44.3719	12.0326	12357
+Castel d'Azzano	Veneto	town	45.3559	10.9530	12353
+Seravezza	Tuscany	town	43.9947	10.2258	12331
+Motta Sant'Anastasia	Sicily	town	37.5134	14.9671	12323
+Bedizzole	Lombardy	town	45.5106	10.4230	12313
+Campiglia Marittima	Tuscany	town	43.0606	10.6155	12273
+Scalea	Calabria	town	39.8144	15.7914	12265
+San Marco in Lamis	Apulia	town	41.7131	15.6398	12261
+San Gennaro Vesuviano	Campania	town	40.8604	14.5292	12250
+Sinalunga	Tuscany	town	43.2121	11.7365	12247
+Olgiate Comasco	Lombardy	town	45.7853	8.9678	12225
+Ugento	Apulia	town	39.9285	18.1623	12204
+Sant'Agata di Militello	Sicily	town	38.0681	14.6333	12193
+Pontecorvo	Lazio	town	41.4616	13.6667	12192
+Bernalda	Basilicata	town	40.4129	16.6911	12157
+Piano di Sorrento	Campania	town	40.6330	14.4113	12157
+Ponte San Pietro	Lombardy	town	45.6978	9.5874	12144
+Terranuova Bracciolini	Tuscany	town	43.5512	11.5858	12140
+San Prisco	Campania	town	41.0857	14.2784	12135
+Leonforte	Sicily	town	37.6392	14.3924	12114
+Avigliana	Piedmont	town	45.0779	7.3984	12100
+Occhiobello	Veneto	town	44.9212	11.5814	12089
+Lizzanello	Apulia	town	40.3041	18.2225	12077
+Solofra	Campania	town	40.8291	14.8456	12057
+Grumo Appula	Apulia	town	41.0135	16.7085	12054
+Mestrino	Veneto	town	45.4428	11.7583	12045
+Locri	Calabria	town	38.2385	16.2655	12025
+Monte di Procida	Campania	town	40.8009	14.0518	12010
+Santa Maria la Carità	Campania	town	40.7210	14.5128	11984
+Pero	Lombardy	town	45.5102	9.0894	11962
+Borgosesia	Piedmont	town	45.7167	8.2769	11960
+Vecchiano	Tuscany	town	43.7833	10.3844	11944
+Eraclea	Veneto	town	45.5763	12.6729	11943
+Bibbiena	Tuscany	town	43.6955	11.8173	11931
+Santa Croce Camerina	Sicily	town	36.8279	14.5255	11930
+Ronchi dei Legionari	Friuli – Venezia Giulia	town	45.8278	13.5018	11886
+Casteldaccia	Sicily	town	38.0541	13.5302	11871
+Sant'Ambrogio di Valpolicella	Veneto	town	45.5221	10.8344	11868
+Spilimbergo	Friuli – Venezia Giulia	town	46.1113	12.9016	11867
+Camposampiero	Veneto	town	45.5718	11.9319	11854
+Stradella	Lombardy	town	45.0759	9.2937	11851
+Menfi	Sicily	town	37.6066	12.9678	11847
+Serravalle Pistoiese	Tuscany	town	43.9058	10.8330	11846
+Isola della Scala	Veneto	town	45.2731	11.0069	11844
+Fiume Veneto	Friuli – Venezia Giulia	town	45.9279	12.7322	11827
+Monte San Giovanni Campano	Lazio	town	41.6406	13.5137	11822
+Portoferraio	Tuscany	town	42.8141	10.3310	11809
+Raffadali	Sicily	town	37.4041	13.5321	11795
+San Severino Marche	Marche	town	43.2290	13.1780	11795
+Cornedo Vicentino	Veneto	town	45.6111	11.3434	11794
+Gardone Val Trompia	Lombardy	town	45.6887	10.1830	11748
+Bitetto	Apulia	town	41.0414	16.7487	11747
+Altavilla Vicentina	Veneto	town	45.5084	11.4707	11730
+Alfonsine	Emilia-Romagna	town	44.5055	12.0410	11703
+Torri di Quartesolo	Veneto	town	45.5193	11.6171	11683
+Acate	Sicily	town	37.0250	14.4930	11669
+Montegrotto Terme	Veneto	town	45.3315	11.7912	11666
+Carmiano	Apulia	town	40.3448	18.0430	11661
+Crispano	Campania	town	40.9525	14.2899	11652
+Giffoni Valle Piana	Campania	town	40.7181	14.9423	11650
+Castenedolo	Lombardy	town	45.4716	10.2983	11647
+Monte Compatri	Lazio	town	41.8089	12.7378	11641
+Trecastagni	Sicily	town	37.6161	15.0792	11614
+Lauria	Basilicata	town	40.0473	15.8354	11594
+Mercogliano	Campania	town	40.9202	14.7386	11584
+Capaci	Sicily	town	38.1707	13.2392	11583
+San Gregorio di Catania	Sicily	town	37.5653	15.1118	11567
+Francofonte	Sicily	town	37.2307	14.8803	11565
+Inzago	Lombardy	town	45.5405	9.4821	11563
+Ponte San Giovanni	Umbria	town	43.0907	12.4391	11562
+Borgaro Torinese	Piedmont	town	45.1521	7.6580	11551
+Lendinara	Veneto	town	45.0833	11.6042	11515
+Bitritto	Apulia	town	41.0425	16.8267	11512
+Barrafranca	Sicily	town	37.3728	14.2033	11509
+Amelia	Umbria	town	42.5535	12.4168	11505
+Pieve di Soligo	Veneto	town	45.8998	12.1731	11494
+Maniago	Friuli – Venezia Giulia	town	46.1710	12.7074	11488
+Sant'Ilario d'Enza	Emilia-Romagna	town	44.7605	10.4499	11421
+Cologno al Serio	Lombardy	town	45.5798	9.7078	11418
+Musile di Piave	Veneto	town	45.6174	12.5619	11412
+Monteforte Irpino	Campania	town	40.8919	14.7139	11403
+Lonate Pozzolo	Lombardy	town	45.5968	8.7547	11388
+Chiugiana	Umbria	town	43.1053	12.3091	11382
+Taviano	Apulia	town	39.9835	18.0868	11379
+Thiniscole/Siniscola	Sardinia	town	40.5732	9.6940	11349
+Campagnano di Roma	Lazio	town	42.1411	12.3837	11343
+Caldogno	Veneto	town	45.6118	11.5076	11324
+Capena	Lazio	town	42.1401	12.5402	11305
+Campobello di Mazara	Sicily	town	37.6358	12.7443	11302
+Montopoli in Val d'Arno	Tuscany	town	43.6703	10.7608	11302
+Noventa Padovana	Veneto	town	45.4142	11.9508	11301
+Nembro	Lombardy	town	45.7440	9.7593	11300
+Martinengo	Lombardy	town	45.5704	9.7674	11293
+Creazzo	Veneto	town	45.5321	11.4786	11271
+Valderice	Sicily	town	38.0390	12.6170	11243
+Valmadrera	Lombardy	town	45.8463	9.3582	11243
+Pulsano	Apulia	town	40.3847	17.3557	11240
+Paullo	Lombardy	town	45.4170	9.3992	11235
+Bertinoro	Emilia-Romagna	town	44.1487	12.1342	11234
+San Valentino Torio	Campania	town	40.7930	14.5980	11178
+San Felice sul Panaro	Emilia-Romagna	town	44.8394	11.1432	11174
+Teano	Campania	town	41.2511	14.0672	11160
+Camisano Vicentino	Veneto	town	45.5220	11.7135	11152
+Langhirano	Emilia-Romagna	town	44.6131	10.2661	11135
+Arenzano	Liguria	town	44.4025	8.6831	11129
+Cave	Lazio	town	41.8179	12.9284	11123
+Taurisano	Apulia	town	39.9566	18.2141	11118
+Margherita di Savoia	Apulia	town	41.3742	16.1502	11092
+Caorle	Veneto	town	45.5979	12.8876	11085
+Santa Flavia	Sicily	town	38.0813	13.5254	11085
+Barberino di Mugello	Tuscany	town	44.0005	11.2384	11071
+Priolo Gargallo	Sicily	town	37.1579	15.1860	11063
+Tortolì	Sardinia	town	39.9266	9.6592	11061
+Cepagatti	Abruzzo	town	42.3643	14.0718	11052
+San Giustino	Umbria	town	43.5490	12.1758	11051
+Sesto Calende	Lombardy	town	45.7239	8.6344	11038
+Aulla	Tuscany	town	44.2145	9.9678	11012
+Castano Primo	Lombardy	town	45.5516	8.7776	11007
+Cameri	Piedmont	town	45.4997	8.6605	11000
+Botticino	Lombardy	town	45.5429	10.3235	10971
+Gambettola	Emilia-Romagna	town	44.1169	12.3388	10964
+Peschiera del Garda	Veneto	town	45.4389	10.6920	10962
+Ovada	Piedmont	town	44.6383	8.6452	10959
+Trabia	Sicily	town	37.9944	13.6564	10959
+Castel Mella	Lombardy	town	45.4996	10.1450	10933
+Cisternino	Apulia	town	40.7430	17.4257	10926
+Pellezzano	Campania	town	40.7252	14.7574	10925
+Treviolo	Lombardy	town	45.6715	9.6117	10916
+Monte Sant'Angelo	Apulia	town	41.7054	15.9677	10884
+Finale Ligure	Liguria	town	44.1691	8.3436	10872
+Penne	Abruzzo	town	42.4582	13.9273	10867
+Massa Lombarda	Emilia-Romagna	town	44.4474	11.8261	10863
+Riano	Lazio	town	42.1001	12.5057	10851
+Grezzana	Veneto	town	45.5185	11.0162	10801
+Matino	Apulia	town	40.0325	18.1339	10801
+Villa Carcina	Lombardy	town	45.6322	10.1944	10767
+Loano	Liguria	town	44.1288	8.2600	10765
+Racale	Apulia	town	39.9631	18.0938	10759
+Cividale del Friuli	Friuli – Venezia Giulia	town	46.0936	13.4303	10750
+Cerreto Guidi	Tuscany	town	43.7589	10.8790	10742
+Belmonte Mezzagno	Sicily	town	38.0485	13.3911	10722
+Favaro Veneto	Veneto	town	45.5046	12.2820	10720
+Itri	Lazio	town	41.2911	13.5304	10687
+Campolongo Maggiore	Veneto	town	45.3305	12.0483	10684
+Venafro	Molise	town	41.4834	14.0451	10673
+Nave	Lombardy	town	45.5860	10.2879	10641
+Bordighera	Liguria	town	43.7803	7.6733	10639
+Trevignano	Veneto	town	45.7335	12.0940	10635
+Novi di Modena	Emilia-Romagna	town	44.8934	10.9013	10629
+Venosa	Basilicata	town	40.9613	15.8149	10611
+Taormina	Sicily	town	37.8512	15.2830	10599
+Silea	Veneto	town	45.6534	12.2960	10590
+Paceco	Sicily	town	37.9812	12.5574	10578
+Trofarello	Piedmont	town	44.9836	7.7452	10559
+Motta di Livenza	Veneto	town	45.7766	12.6105	10541
+Isola del Liri	Lazio	town	41.6792	13.5731	10537
+Santena	Piedmont	town	44.9491	7.7718	10537
+Gùspini/Guspini	Sardinia	town	39.5413	8.6331	10517
+Mazzarino	Sicily	town	37.3050	14.2141	10517
+Bomporto	Emilia-Romagna	town	44.7298	11.0384	10496
+Fiuggi	Lazio	town	41.7986	13.2205	10475
+Montecchio Emilia	Emilia-Romagna	town	44.7004	10.4464	10473
+Cori	Lazio	town	41.6431	12.9158	10469
+Melito di Porto Salvo	Calabria	town	37.9204	15.7779	10459
+Montale	Tuscany	town	43.9352	11.0159	10428
+Induno Olona	Lombardy	town	45.8524	8.8396	10421
+Gemona del Friuli	Friuli – Venezia Giulia	town	46.2770	13.1401	10416
+Santu Antiogu/Sant'Antioco	Sardinia	town	39.0648	8.4563	10407
+Badia Polesine	Veneto	town	45.0941	11.4935	10385
+Castelnovo ne' Monti	Emilia-Romagna	town	44.4356	10.4033	10357
+Rignano Flaminio	Lazio	town	42.2100	12.4811	10354
+Arcola	Liguria	town	44.1144	9.9060	10320
+Salò	Lombardy	town	45.6057	10.5201	10317
+Ravanusa	Sicily	town	37.2682	13.9731	10315
+Avigliano	Basilicata	town	40.7314	15.7174	10301
+Busca	Piedmont	town	44.5181	7.4743	10300
+San Marzano sul Sarno	Campania	town	40.7752	14.5874	10292
+San Maurizio Canavese	Piedmont	town	45.2167	7.6312	10287
+Isola Vicentina	Veneto	town	45.6287	11.4431	10277
+Riesi	Sicily	town	37.2820	14.0824	10271
+Atessa	Abruzzo	town	42.0718	14.4489	10251
+Atripalda	Campania	town	40.9208	14.8335	10240
+Ponzano	Veneto	town	45.7108	12.2237	10238
+San Felice Circeo	Lazio	town	41.2326	13.0894	10224
+Celano	Abruzzo	town	42.0843	13.5462	10217
+Scanzorosciate	Lombardy	town	45.7108	9.7351	10185
+Corleone	Sicily	town	37.8121	13.3015	10166
+Sedico	Veneto	town	46.1110	12.0972	10166
+Sant'Agata de' Goti	Campania	town	41.0885	14.5038	10164
+Goito	Lombardy	town	45.2545	10.6729	10151
+Procida	Campania	town	40.7650	14.0239	10149
+Poirino	Piedmont	town	44.9208	7.8469	10147
+Nizza Monferrato	Piedmont	town	44.7733	8.3537	10146
+Ramacca	Sicily	town	37.3880	14.6927	10141
+Vaiano	Tuscany	town	43.9690	11.1241	10136
+Macerata Campania	Campania	town	41.0633	14.2737	10126
+Torre Santa Susanna	Apulia	town	40.4656	17.7356	10110
+Canelli	Piedmont	town	44.7193	8.2871	10102
+Lomazzo	Lombardy	town	45.6984	9.0364	10101
+Barano d'Ischia	Campania	town	40.7090	13.9186	10094
+Piedimonte Matese	Campania	town	41.3594	14.3766	10064
+Verucchio	Emilia-Romagna	town	43.9836	12.4212	10058
+Santo Stefano di Magra	Liguria	town	44.1651	9.9173	10054
+Montignoso	Tuscany	town	44.0193	10.1764	10050
+Conselve	Veneto	town	45.2337	11.8740	10047
+Sant'Egidio alla Vibrata	Abruzzo	town	42.8210	13.7179	10039
+Randazzo	Sicily	town	37.8779	14.9462	10032
+Volpago del Montello	Veneto	town	45.7781	12.1198	10027
+Boscotrecase	Campania	town	40.7743	14.4620	10010
+Polistena	Calabria	town	38.4065	16.0775	9986
+Alberobello	Apulia	town	40.7841	17.2377	9973
+Asola	Lombardy	town	45.2212	10.4129	9972
+Alassio	Liguria	town	44.0080	8.1730	9955
+Castellamonte	Piedmont	town	45.3820	7.7121	9922
+Gambolò	Lombardy	town	45.2590	8.8591	9885
+Atri	Abruzzo	town	42.5798	13.9753	9880
+Mandello del Lario	Lombardy	town	45.9192	9.3193	9880
+Valdobbiadene	Veneto	town	45.9014	11.9955	9877
+Poggio a Caiano	Tuscany	town	43.8161	11.0546	9803
+Morrovalle	Marche	town	43.3146	13.5795	9802
+Traversetolo	Emilia-Romagna	town	44.6392	10.3818	9794
+Garlasco	Lombardy	town	45.1962	8.9227	9780
+Salemi	Sicily	town	37.8174	12.8009	9744
+Mussomeli	Sicily	town	37.5802	13.7538	9740
+Bisignano	Calabria	town	39.5130	16.2858	9691
+Lurate Caccivio	Lombardy	town	45.7670	9.0013	9676
+Campi Salentina	Apulia	town	40.3985	18.0183	9670
+Tolmezzo	Friuli – Venezia Giulia	town	46.4054	13.0158	9669
+Racconigi	Piedmont	town	44.7698	7.6789	9655
+San Giorgio del Sannio	Campania	town	41.0620	14.8538	9642
+Cittanova	Calabria	town	38.3539	16.0806	9635
+Soresina	Lombardy	town	45.2871	9.8570	9547
+Piombino Dese	Veneto	town	45.6075	11.9994	9533
+Terraba/Terralba	Sardinia	town	39.7203	8.6361	9530
+Otieri/Ozieri	Sardinia	town	40.5859	9.0010	9524
+Cuorgnè	Piedmont	town	45.3897	7.6498	9470
+Cutro	Calabria	town	39.0354	16.9793	9468
+Cingoli	Marche	town	43.3738	13.2163	9463
+Casaluce	Campania	town	41.0019	14.1980	9445
+Lizzano	Apulia	town	40.3910	17.4476	9429
+Albisola Superiore	Liguria	town	44.3398	8.5094	9419
+Castelleone	Lombardy	town	45.2938	9.7643	9414
+Casorate Primo	Lombardy	town	45.3124	9.0180	9332
+Recco	Liguria	town	44.3618	9.1433	9305
+Oggiono	Lombardy	town	45.7913	9.3451	9293
+Bagnara Calabra	Calabria	town	38.2885	15.8078	9282
+Noventa Vicentina	Veneto	town	45.2906	11.5399	9272
+Cetraro	Calabria	town	39.5166	15.9407	9264
+Volterra	Tuscany	town	43.4003	10.8600	9262
+Lerici	Liguria	town	44.0736	9.9099	9258
+Mosciano Sant'Angelo	Abruzzo	town	42.7493	13.8880	9221
+Montagnana	Veneto	town	45.2333	11.4658	9212
+Lacchiarella	Lombardy	town	45.3216	9.1373	9178
+Cecchina	Lazio	town	41.6958	12.6496	9141
+Monteroni d'Arbia	Tuscany	town	43.2311	11.4215	9067
+Pandino	Lombardy	town	45.4049	9.5517	9046
+Iseo	Lombardy	town	45.6598	10.0488	9030
+Asolo	Veneto	town	45.8007	11.9142	8948
+Ponte Buggianese	Tuscany	town	43.8409	10.7475	8937
+San Pancrazio Salentino	Apulia	town	40.4191	17.8394	8913
+Tarcento	Friuli – Venezia Giulia	town	46.2156	13.2221	8903
+Tirano	Lombardy	town	46.2157	10.1732	8899
+Mozzate	Lombardy	town	45.6752	8.9558	8842
+Cabras	Sardinia	town	39.9303	8.5321	8787	Crabas/Cabras
+Clusone	Lombardy	town	45.8871	9.9497	8686
+Soverato	Calabria	town	38.6877	16.5500	8584
+Pianella	Abruzzo	town	42.3960	14.0463	8583
+Cologna Veneta	Veneto	town	45.3103	11.3844	8581
+Sirmione	Lombardy	town	45.4929	10.6077	8556
+San Nicolò a Trebbia	Emilia-Romagna	town	45.0542	9.6094	8497
+Sant'Agnello	Campania	town	40.6300	14.3971	8452
+Rivolta d'Adda	Lombardy	town	45.4707	9.5125	8428
+Levico Terme	Trentino – Alto Adige/Südtirol	town	46.0091	11.3018	8410
+Lesmo	Lombardy	town	45.6489	9.3057	8377
+Motta Visconti	Lombardy	town	45.2882	8.9925	8322
+Colico	Lombardy	town	46.1363	9.3738	8251
+Guardiagrele	Abruzzo	town	42.1955	14.2197	8237
+Santa Margherita Ligure	Liguria	town	44.3347	9.2127	8231
+Campomarino	Molise	town	41.9563	15.0343	8229
+Castelnuovo Magra	Liguria	town	44.0994	10.0173	8221
+Massa Marittima	Tuscany	town	43.0500	10.8880	8165
+Santhià	Piedmont	town	45.3666	8.1742	8162
+Luni	Liguria	town	44.0850	10.0425	8117
+Chiusi	Tuscany	town	43.0165	11.9477	8082
+Opicina / Opčine	Friuli – Venezia Giulia	town	45.6878	13.7886	8009
+San Daniele del Friuli	Friuli – Venezia Giulia	town	46.1600	13.0106	7953
+Vallo della Lucania	Campania	town	40.2297	15.2658	7883
+Meta	Campania	town	40.6392	14.4182	7836
+Appiano Gentile	Lombardy	town	45.7346	8.9791	7815
+Lodi Vecchio	Lombardy	town	45.3011	9.4166	7709
+San Colombano al Lambro	Lombardy	town	45.1817	9.4889	7671
+Soncino	Lombardy	town	45.3998	9.8735	7558
+Maderno	Lombardy	town	45.6406	10.6067	7554
+Sonnino	Lazio	town	41.4143	13.2415	7553
+Bojano	Molise	town	41.4826	14.4723	7525
+Gattinara	Piedmont	town	45.6142	8.3711	7524
+Grado	Friuli – Venezia Giulia	town	45.6781	13.3979	7483
+Castiglione Olona	Lombardy	town	45.7555	8.8659	7471
+Chiavenna	Lombardy	town	46.3201	9.4007	7375
+Montorio al Vomano	Abruzzo	town	42.5827	13.6325	7355
+Borgo Valsugana	Trentino – Alto Adige/Südtirol	town	46.0533	11.4566	7285
+Nicotera	Calabria	town	38.5533	15.9387	7153
+Sterzing - Vipiteno	Trentino – Alto Adige/Südtirol	town	46.8963	11.4319	7093
+Dronero	Piedmont	town	44.4659	7.3673	7066
+Binasco	Lombardy	town	45.3320	9.1000	7045
+Loreto Aprutino	Abruzzo	town	42.4346	13.9832	7024
+Roccadaspide	Campania	town	40.4254	15.1918	6936
+Pontremoli	Tuscany	town	44.3772	9.8830	6904
+Pratola Peligna	Abruzzo	town	42.0983	13.8740	6866
+Fivizzano	Tuscany	town	44.2383	10.1260	6855
+Trino	Piedmont	town	45.1939	8.2970	6829
+Varallo	Piedmont	town	45.8146	8.2542	6825
+Quiliano	Liguria	town	44.2925	8.4127	6813
+Borgo Val di Taro	Emilia-Romagna	town	44.4871	9.7658	6762
+Livigno	Lombardy	town	46.5382	10.1360	6690
+Castel di Sangro	Abruzzo	town	41.7843	14.1081	6671
+Nervesa della Battaglia	Veneto	town	45.8254	12.2092	6608
+Tagliacozzo	Abruzzo	town	42.0693	13.2547	6493
+Schlanders - Silandro	Trentino – Alto Adige/Südtirol	town	46.6281	10.7735	6447
+Cittaducale	Lazio	town	42.3868	12.9483	6427
+Casteggio	Lombardy	town	45.0143	9.1233	6400
+Praia a Mare	Calabria	town	39.9009	15.7793	6373
+Fossacesia	Abruzzo	town	42.2446	14.4829	6357
+Sapri	Campania	town	40.0751	15.6298	6278
+Larino	Molise	town	41.8006	14.9107	6258
+Pizzighettone	Lombardy	town	45.1872	9.7834	6251
+Abbadia San Salvatore	Tuscany	town	42.8810	11.6724	6228
+Montenero di Bisaccia	Molise	town	41.9573	14.7809	6196
+Cernobbio	Lombardy	town	45.8414	9.0759	6182
+Mede	Lombardy	town	45.0965	8.7363	6129
+Robbio	Lombardy	town	45.2900	8.5933	6068
+Camerino	Marche	town	43.1358	13.0683	5981
+Mattinata	Apulia	town	41.7101	16.0516	5892
+Camporosso	Liguria	town	43.8151	7.6284	5800
+Tropea	Calabria	town	38.6753	15.8948	5735
+Casalbordino	Abruzzo	town	42.1506	14.5848	5643
+Otranto	Apulia	town	40.1457	18.4908	5627
+Montalcino	Tuscany	town	43.0576	11.4903	5576
+Nereto	Abruzzo	town	42.8189	13.8161	5557
+Diano Marina	Liguria	town	43.9099	8.0821	5503
+Girifalco	Calabria	town	38.8233	16.4264	5410
+Ispra	Lombardy	town	45.8155	8.6101	5402
+Angera	Lombardy	town	45.7722	8.5751	5344
+Cortina d'Ampezzo	Veneto	town	46.5383	12.1373	5339
+Palmanova	Friuli – Venezia Giulia	town	45.9055	13.3099	5288
+Klausen - Chiusa	Trentino – Alto Adige/Südtirol	town	46.6399	11.5663	5213
+Rossano	Calabria	town	39.5750	16.6333	5194
+Acquapendente	Lazio	town	42.7440	11.8650	5184
+Gandino	Lombardy	town	45.8115	9.9031	5159
+Carsoli	Abruzzo	town	42.0989	13.0849	5013
+Casoli	Abruzzo	town	42.1147	14.2907	5012
+Guglionesi	Molise	town	41.9139	14.9136	4922
+Lagonegro	Basilicata	town	40.1239	15.7666	4877
+Camogli	Liguria	town	44.3511	9.1525	4838
+Dorno	Lombardy	town	45.1549	8.9515	4636
+Riccia	Molise	town	41.4840	14.8351	4632
+San Pellegrino Terme	Lombardy	town	45.8386	9.6647	4605
+Popoli Terme	Abruzzo	town	42.1713	13.8328	4567
+Maratea	Basilicata	town	39.9931	15.7231	4545
+Civitella del Tronto	Abruzzo	town	42.7734	13.6723	4543
+Agnone	Molise	town	41.8096	14.3770	4490
+Edolo	Lombardy	town	46.1806	10.3333	4472
+Norcia	Umbria	town	42.7924	13.0929	4464
+San Martino in Pensilis	Molise	town	41.8704	15.0112	4394
+Gropello Cairoli	Lombardy	town	45.1771	8.9919	4391
+Trivento	Molise	town	41.7814	14.5511	4244
+Ballabio	Lombardy	town	45.8961	9.4240	4193
+San Bartolomeo in Galdo	Campania	town	41.4099	15.0154	4151
+Agordo	Veneto	town	46.2821	12.0350	4068
+Bormio	Lombardy	town	46.4677	10.3775	3867
+Tarvisio	Friuli – Venezia Giulia	town	46.5053	13.5784	3837
+Pieve di Cadore	Veneto	town	46.4287	12.3753	3605
+Bobbio	Emilia-Romagna	town	44.7693	9.3863	3380
+Innichen - San Candido	Trentino – Alto Adige/Südtirol	town	46.7328	12.2820	3310
+Bagnoregio	Lazio	town	42.6271	12.0908	3261
+Amandola	Marche	town	42.9800	13.3561	3230
+Varzi	Lombardy	town	44.8235	9.1969	3031
+Auronzo di Cadore	Veneto	town	46.5512	12.4430	2959
+Alano di Piave	Veneto	town	45.9078	11.9081	2773
+Sistiana / Sesljan	Friuli – Venezia Giulia	town	45.7716	13.6373	2621
+Gissi	Abruzzo	town	42.0212	14.5457	2375
+Amatrice	Lazio	town	42.6292	13.2892	2111
+Pescasseroli	Abruzzo	town	41.8084	13.7893	1971
+Quero	Veneto	town	45.9210	11.9306	1807
+Segusino	Veneto	town	45.9167	11.9539	1797
+Santa Croce / Križ	Friuli – Venezia Giulia	town	45.7333	13.6940	1248
+Glurns - Glorenza	Trentino – Alto Adige/Südtirol	town	46.6715	10.5539	943
+Aurisina / Nabrežina	Friuli – Venezia Giulia	town	45.7504	13.6709	719
+Prosecco / Prosek	Friuli – Venezia Giulia	town	45.7084	13.7336
+Silvi Marina	Abruzzo	town	42.5527	14.1174
+Tivoli Terme	Lazio	town	41.9545	12.7177
+Villa d'Agri	Basilicata	town	40.3548	15.8258
+Lombardy	Lombardy	state	45.5704	9.7733	9964993	Lombardia	25
+Campania	Campania	state	40.8607	14.8440	5834056		72
+Lazio	Lazio	state	41.9802	12.7668	5728688		62
+Veneto	Veneto	state	45.6477	11.8665	4937854		34
+Sicily	Sicily	state	37.5878	14.1550	4788454	Sicilia	82
+Emilia-Romagna	Emilia-Romagna	state	44.5257	11.0394	4500714		45
+Piedmont	Piedmont	state	45.0607	7.9235	4457335	Piemonte	21
+Apulia	Apulia	state	40.9843	16.6210	4091259	Puglia	75
+Tuscany	Tuscany	state	43.4587	11.1389	3749813	Toscana	52
+Calabria	Calabria	state	39.0566	16.5250	1833953		78
+Sardinia	Sardinia	state	40.0913	9.0306	1675411	Sardigna/Sardegna	88
+Liguria	Liguria	state	44.4778	8.7026	1616788		42
+Marche	Marche	state	43.3458	13.1416	1565335		57
+Abruzzo	Abruzzo	state	42.2277	13.8550	1271566		65
+Friuli – Venezia Giulia	Friuli – Venezia Giulia	state	46.1510	13.0559	1197392	Friuli-Venezia Giulia	36
+Trentino – Alto Adige/Südtirol	Trentino – Alto Adige/Südtirol	state	46.4415	11.2821	1037114	Trentino-Alto Adige/Südtirol	32
+Umbria	Umbria	state	42.9659	12.4902	865013		55
+Basilicata	Basilicata	state	40.5006	16.0820	587517		77
+Molise	Molise	state	41.6847	14.5956	312686		67
+Aosta Valley	Aosta Valley	state	45.7301	7.3874	123360	Valle d'Aosta / Vallée d'Aoste	23

@@ -1,0 +1,74 @@
+Amman	Amman	city	31.9516	35.9240	4000000	عمان
+Zarqa	Zarqa	city	32.0668	36.0886	395227	الزرقاء
+Irbid	Irbid	city	32.5556	35.8493	292000	إربد
+Aqaba	Aqaba	city	29.5266	35.0075	103100	العقبة
+Madaba	Madaba	city	31.7166	35.7944	65000	مادبا
+Al Mafraq	Mafraq	city	32.3424	36.2075	60000	المفرق
+Sakib	Jarash	city	32.2844	35.8086	11586	ساكب
+Al Ramtha	Irbid	city	32.5592	36.0069		الرمثا
+Al Ruseifa	Zarqa	city	32.0175	36.0435		الرصيفة
+Al Salt	Balqa	city	32.0391	35.7270		السلط
+Ar Rāshidīyah	Aqaba	city	29.7312	35.2827		الراشدية
+Maan	Maan	city	30.2000	35.7333		معان
+Munayshīr	Aqaba	city	29.5886	35.5652		منيشير
+Sahab	Amman	city	31.8787	36.0043		سحاب
+Der Abi Saeed	Irbid	town	32.5009	35.6839	29590	دير أبي سعيد
+Al Karak	Karak Governorate	town	31.1847	35.7047	23000	الكرك
+Za'tary	Mafraq	town	32.3107	36.3013	13354	الزعتري
+Hamra	Mafraq	town	32.4417	36.1487	12267	الحمراء
+Al Manshiya	Mafraq	town	32.3708	36.0810	11237	المنشية
+Sabha	Mafraq	town	32.3296	36.5015	10819	صبحا
+Ajloun	Ajlun	town	32.3323	35.7520	9020	عجلون
+المحمدية	Amman	town	31.6662	36.1349	1250
+Al Hashemiya	Zarqa	town	32.1372	36.1199		الهاشمية الزرقاء
+Al Jizah	Amman	town	31.7000	35.9500		الجيزة
+Al Nueiyima	Irbid	town	32.4202	35.9131		النعيمة
+Al Quweira	Aqaba	town	29.8052	35.3119		القويرة
+Al-Jubaiha	Amman	town	32.0189	35.8819		الجبيهة
+Al-Turah	Irbid	town	32.6394	35.9895		الطره
+Anjara	Ajlun	town	32.3066	35.7557		عنجرة
+At Tafila	Tafilah	town	30.8333	35.6000		الطفيلة
+At Tafila	Tafilah	town	30.8363	35.6132		الطفيلة
+Aydoun	Irbid	town	32.5107	35.8559		ايدون
+Ayn al Basha	Balqa	town	32.0600	35.8308		عين الباشا
+Bayt Ras	Irbid	town	32.5985	35.8533		بيت رأس
+Dabouq	Amman	town	31.9881	35.8113		دابوق
+Dhiban	Madaba	town	31.4985	35.7801		ذيبان
+Dhlail	Zarqa	town	32.1308	36.2716		الضليل
+Husn	Irbid	town	32.4878	35.8800		الحصن
+Iraq Al-Amir	Amman	town	31.9151	35.7539		عراق الأمير
+Jaber as-Sirhan	Mafraq	town	32.5111	36.1961		جابر السرحان
+Jerash	Jarash	town	32.2812	35.9010		جرش
+Judaita	Irbid	town	32.4087	35.7070		جديتا
+Kufranjah	Ajlun	town	32.2971	35.7049		كفرنجة
+Malka	Irbid	town	32.6717	35.7508		ملكا
+Mgayer assrhan	Mafraq	town	32.4589	36.1944		مغير السرحان
+Mudawwara	Maan	town	29.3342	36.0232		مدورة
+Nahdhah	Mafraq	town	32.3988	36.3256		النهضة
+New Zarqa	Zarqa	town	32.0881	36.0964		الزرقاء الجديدة
+Orient City	Zarqa	town	32.0566	36.1210		مدينة الشرق
+Rabba	Karak Governorate	town	31.2692	35.7378		الربة
+Safawi	Mafraq	town	32.1938	37.1252		الصفاوي
+Sakhra	Ajlun	town	32.3723	35.8411		قضاء صخرة
+Sama as-Sirhan	Mafraq	town	32.4695	36.2427		سما السرحان
+Sarieh	Irbid	town	32.5043	35.8959		الصريح
+Shaubak	Maan	town	30.5200	35.5384		الشوبك
+Souf	Jarash	town	32.3133	35.8387		سوف
+Sweileh	Amman	town	32.0250	35.8381
+Um al Surab	Mafraq	town	32.4291	36.3119		أم السرب
+Wadi Musa	Maan	town	30.3217	35.4801		وادي موسى
+المطلة	Mafraq	town	32.4340	36.1911
+خربیه السوق	Amman	town	31.8701	35.9292
+ضاحية البستان	Zarqa	town	32.1070	36.0549
+Ajlun	Ajlun	state	32.3194	35.7033		عجلون	AJ
+Amman	Amman	state	31.6301	36.2520		عمان	AM
+Aqaba	Aqaba	state	29.5802	35.2892		العقبة	AQ
+Balqa	Balqa	state	32.0061	35.6344		البلقاء	BA
+Irbid	Irbid	state	32.6050	35.7551		إربد	IR
+Jarash	Jarash	state	32.2485	35.8605		جرش	JA
+Karak Governorate	Karak Governorate	state	31.1405	35.8147		الكرك	KA
+Maan	Maan	state	30.5298	36.5343		معان	MN
+Madaba	Madaba	state	31.6185	35.7060		مادبا	MD
+Mafraq	Mafraq	state	32.1934	37.4473		المفرق	MA
+Tafilah	Tafilah	state	30.7864	35.6991		الطفيلة	AT
+Zarqa	Zarqa	state	31.9414	36.7495		الزرقاء	AZ

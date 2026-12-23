@@ -1,0 +1,594 @@
+Bamako	Bamako	city	12.6493	-8.0003	1809106
+Sikasso	Sikasso Region	city	11.3166	-5.6778	226000
+Ségou	Ségou Region	city	13.4415	-6.2681	165000
+Kayes	Kayes	city	14.4434	-11.4379	127368
+Kati	Koulikoro	city	12.7389	-8.0684	114983
+Mopti	Mopti	city	14.4877	-4.1892	114296
+Koutiala	Koutiala Region	city	12.3869	-5.4601	99000
+Bougouni	Bougouni Region	city	11.4194	-7.4834	59679
+Gao	Gao	city	16.2788	-0.0412	58000
+Kita	Kita Region	city	13.0408	-9.4890	54548
+Timbuktu	Taoudénit Region	city	16.7719	-3.0087	36000	Tombouctou
+Ansongo	Gao	city	15.6639	0.5068	32700
+Douentza	Douentza Region	city	15.0069	-2.9530	27775
+San	San Region	city	13.3043	-4.8957	26744
+Kidal	Kidal	city	18.4408	1.4075	25000
+Diré	Timbuktu	city	16.2678	-3.3971	22400
+Nara	Nara Region	city	15.1682	-7.2871	21257
+Ménaka	Ménaka	city	15.9167	2.4000	20700
+Goundam	Timbuktu	city	16.4169	-3.6636	16253
+Bankass	Bandiagara Region	city	14.0786	-3.5187	8675
+Banamba	Koulikoro	city	13.5485	-7.4465
+Bandiagara	Bandiagara Region	city	14.3505	-3.6113
+Bourem	Gao	city	16.9575	-0.3468
+Dioïla	Dioïla Region	city	12.4864	-6.7949
+Djenné	Mopti	city	13.9052	-4.5549
+Gourma-Rharous	Timbuktu	city	16.8777	-1.9254
+Kadiolo	Sikasso Region	city	10.5540	-5.7593
+Kangaba	Koulikoro	city	11.9418	-8.4143
+Kolondièba	Bougouni Region	city	11.0885	-6.8931
+Koro	Bandiagara Region	city	14.0698	-3.0807
+Koulikoro	Koulikoro	city	12.8646	-7.5561
+Kéniéba	Kayes	city	12.8407	-11.2322
+Niafunké	Timbuktu	city	15.9310	-3.9900
+Nioro du Sahel	Nioro Region	city	15.2305	-9.5899
+Tenenkou	Mopti	city	14.4548	-4.9165		Ténenkou
+Tominian	San Region	city	13.2868	-4.5902
+Yanfolila	Bougouni Region	city	11.1749	-8.1523
+Youwarou	Mopti	city	15.3706	-4.2615
+Yélimané	Kayes	city	15.1189	-10.5728
+Niono-Socoura	Ségou Region	town	14.2515	-5.9783	47000
+Sévaré	Mopti	town	14.5224	-4.0921	40000
+Ke Macina	Ségou Region	town	13.9622	-5.3595	36170
+Dougabougou	Ségou Region	town	13.8201	-6.1249	26500
+Diallassagou	Bandiagara Region	town	13.7407	-3.6264	22539
+Kolokani	Koulikoro	town	13.5736	-8.0332	18721
+Diéma	Nioro Region	town	14.5419	-9.1913	17200
+Léré	Timbuktu	town	15.7161	-4.9022	16000
+Sagalo	Kayes	town	12.2002	-10.6996	15830
+Bla	Ségou Region	town	12.9494	-5.7621	15000
+Goumbou	Nara Region	town	14.9895	-7.4547	14731
+Kambila	Koulikoro	town	12.7942	-8.1041	13974
+Samabogo	Ségou Region	town	12.8521	-5.4993	13165
+Lambidou	Nioro Region	town	14.3133	-9.5499	12565
+Boussin	Ségou Region	town	13.5070	-5.9353	12401
+Madiga-Sacko	Nioro Region	town	14.3592	-9.3057	12400
+Bara	Gao	town	15.8172	0.3251	12354
+Kiban	Koulikoro	town	13.5782	-7.3530	11300
+Diangounté-Kamara	Nioro Region	town	14.5453	-9.5144	10800
+Samine	Ségou Region	town	13.1349	-6.0824	10500
+Sebougou	Ségou Region	town	13.4169	-6.3172	9500
+Inekar	Ménaka	town	15.9487	3.1573	8700
+Tessalit	Kidal	town	20.2020	1.0125	8700
+Fatao	Nioro Region	town	14.3254	-9.5314	8500
+Séféto	Kita Region	town	14.1397	-9.8273	7928
+Somankidi	Kayes	town	14.5467	-11.6078	7900
+Ballé	Nara Region	town	15.3400	-8.5835	7648
+Diaramana	Ségou Region	town	12.8446	-5.4119	7500
+Diafarabé	Mopti	town	14.1393	-5.0185	7300
+Didiéni	Koulikoro	town	13.8837	-8.0910	7184
+Sokoura	Bandiagara Region	town	13.5060	-3.7664	7170
+Tinkaré	Nioro Region	town	14.4898	-9.1786	7100
+Molodo-Centre	Ségou Region	town	14.2375	-6.0200	7040
+Dilly	Nara Region	town	14.9991	-7.6689	6162
+Nyamina	Koulikoro	town	13.3186	-6.9824	6135
+Temou	Ségou Region	town	13.7395	-6.1374	5900
+Koporo Pen	Bandiagara Region	town	14.2263	-3.2993	5700
+Kléla	Sikasso Region	town	11.6879	-5.6637	5566
+Guire	Nara Region	town	14.6417	-6.6919	5480
+Konodimini	Ségou Region	town	13.3242	-6.4222	5200
+Kenekoun	Koulikoro	town	13.1040	-7.2430	5100
+Sekoro	Ségou Region	town	13.3966	-6.3514	5100
+Saye	Ségou Region	town	13.8290	-4.9928	4900
+Boidie	Ségou Region	town	13.2158	-6.8705	4800
+Toubakoro	Koulikoro	town	13.8747	-7.1834	4800
+Guémoukouraba	Kita Region	town	14.2618	-9.3217	4650
+Molodo-Bambara	Ségou Region	town	14.2484	-6.0518	4600
+Fani	Ségou Region	town	13.1810	-5.3678	4500
+Moambougou	Ségou Region	town	13.0835	-6.3431	4500
+Niagané	Kita Region	town	14.2652	-9.7410	4350
+Djoungounte	Kita Region	town	14.1216	-9.9769	4256
+Souransan-Tomoto	Kita Region	town	13.3510	-9.4950	4105
+N'Gassola	Ségou Region	town	13.0842	-6.2047	4100
+Allahina	Nara Region	town	15.2269	-8.7405	3983
+Gouendo	Ségou Region	town	12.7955	-6.3213	3900
+Koréra-Koré	Nioro Region	town	15.1414	-8.9545	3836
+Soubala	Bandiagara Region	town	13.8637	-3.5021	3800
+Diamou	Kayes	town	14.0866	-11.2625	3793
+Dioumara Koussata	Nioro Region	town	14.5378	-8.5661	3700
+Youdiou	Bandiagara Region	town	14.2778	-3.1715	3680
+Dimbal-Habbe	Bandiagara Region	town	14.0284	-3.6177	3600
+Néguébougou	Kita Region	town	14.1876	-9.7009	3600
+Inadiatafane	Timbuktu	town	15.6419	-2.1528	3557
+Moro-Moro	Kita Region	town	13.3914	-9.0851	3550
+N'Gara	Ségou Region	town	13.3099	-6.5052	3300
+Souleye	Ségou Region	town	13.8772	-5.2433	3060
+Cité des Cadres	Kayes	town	13.2228	-10.4680	1000
+Achibogo	Ménaka	town	17.6373	2.5858
+Adiora	Timbuktu	town	16.0872	-1.2639
+Agazragane	Ménaka	town	16.0425	3.4320
+Aglal	Taoudénit Region	town	16.6177	-2.6842
+Anderamboukane	Ménaka	town	15.4221	3.0225		Andéramboukane
+Anoumalane	Kidal	town	19.0449	0.6551
+Anuzagren	Ménaka	town	15.6312	2.8924
+Aourou	Kayes	town	14.9647	-11.5863
+Badinko	Kita Region	town	12.9712	-9.2194
+Badji Gourma	Gao	town	15.6991	0.4326
+Badogo	Bougouni Region	town	11.0312	-8.2156
+Bafarara	Kayes	town	15.3764	-11.4734
+Bafoulabe	Kayes	town	13.8089	-10.8342		Bafoulabé
+Baguineda	Koulikoro	town	12.6167	-7.7796
+Balamassala	Koulikoro	town	12.1867	-8.7594
+Balandougou	Kita Region	town	13.3565	-9.5528
+Balandougou II	Koulikoro	town	11.9822	-8.5121
+Balia	Kita Region	town	12.2302	-9.9626
+Bamba-Poste	Gao	town	17.0346	-1.4040
+Bambara-Maoundé	Timbuktu	town	15.8510	-2.7861
+Banakane	Bandiagara Region	town	14.6432	-3.2270
+Banancoro	Koulikoro	town	11.7157	-8.6749
+Banankoro	Ségou Region	town	13.4952	-6.1719
+Bananso	Sikasso Region	town	10.8807	-6.0318
+Banco	Dioïla Region	town	12.0992	-6.5245
+Bandiougoula	Kayes	town	15.2482	-10.5032
+Bangadié	Bandiagara Region	town	14.5878	-2.1058
+Bangassi	Kayes	town	14.4905	-11.5085
+Banikane	Timbuktu	town	16.0442	-3.5950
+Bankoumana	Koulikoro	town	12.2078	-8.2658
+Baramba	Koutiala Region	town	12.5857	-5.4525
+Barouéli	Ségou Region	town	13.0728	-6.8318
+Baye	Kayes	town	12.8294	-11.0182
+Beleko Soba	Dioïla Region	town	12.4751	-6.4079
+Bendougou	Kayes	town	14.5574	-10.2666
+Beneko	Koulikoro	town	11.9547	-7.7930
+Ber	Taoudénit Region	town	16.8395	-2.5267
+Berdosso	Bandiagara Region	town	14.7354	-3.0544
+Bidadji	Kayes	town	15.1955	-10.6961
+Binko	Bougouni Region	town	11.6432	-8.2402
+Bintagoungou	Timbuktu	town	16.7376	-3.7310
+Blendio	Sikasso Region	town	11.6138	-6.3431
+Bobola-Zangasso	Koutiala Region	town	12.5364	-4.9928
+Boky-Were	Ségou Region	town	14.0106	-5.6031
+Bonegue	Dioïla Region	town	12.1820	-6.1732
+Boni	Douentza Region	town	15.0769	-2.2211
+Borko	Bandiagara Region	town	14.9513	-3.3546
+Boron	Koulikoro	town	14.0123	-7.5145
+Bougarybaya	Kita Region	town	12.8172	-9.8439
+Bougoukourala	Dioïla Region	town	12.3835	-6.3620
+Bougoula	Bougouni Region	town	10.7791	-6.9171
+Boura	Koutiala Region	town	12.4160	-4.5430
+Bourdala	Kayes	town	13.5133	-11.4684
+Bourem Sidi Amar	Timbuktu	town	16.3667	-3.3334
+Bourem-Inaly	Taoudénit Region	town	16.6904	-2.8515
+Boutounguissi	Kayes	town	15.1523	-11.6494
+Béma	Nioro Region	town	15.0430	-9.3532
+Cinzana	Ségou Region	town	13.2500	-5.9670
+Dabia	Kayes	town	12.6707	-11.1379
+Daka	Timbuktu	town	16.0756	-2.6708
+Dallah	Douentza Region	town	15.1053	-2.6403
+Damada	Bandiagara Region	town	14.7335	-3.1788
+Danderesso	Sikasso Region	town	11.4864	-5.4822
+Dandoli	Bandiagara Region	town	14.3982	-3.5445
+Dandougou	Dioïla Region	town	12.5533	-6.4951
+Dangha	Timbuktu	town	16.4651	-3.1362
+Debelin	Bougouni Region	town	11.5533	-6.9887
+Defina	Bougouni Region	town	11.0111	-7.1557
+Deh	Bandiagara Region	town	14.7789	-3.2589
+Dia	Mopti	town	14.3526	-4.9567
+Diabaly	Ségou Region	town	14.6857	-6.0224
+Diabarou	Kayes	town	12.6304	-11.0942
+Diabigué	Nioro Region	town	15.1546	-9.3209
+Diago	Koulikoro	town	12.7820	-8.1543
+Diaka	Bougouni Region	town	11.1686	-7.1317
+Diakaba	Kayes	town	13.3317	-10.7799
+Diakon	Kayes	town	14.4715	-10.2509
+Diala-Banlieue	Kayes	town	14.4625	-11.4901
+Dialafara	Kayes	town	13.4616	-11.3781
+Dialakoro	Koulikoro	town	11.7123	-8.1602
+Dialakoro	Sikasso Region	town	12.0766	-6.1211
+Dialakoroba	Koulikoro	town	12.2664	-7.9274
+Dialakorodji	Koulikoro	town	12.7081	-7.9698
+Dialan	Kayes	town	14.2070	-10.1616
+Dialloube	Mopti	town	15.0171	-4.2290
+Diamabacourou	Mopti	town	14.8225	-3.9753
+Diandioumé	Nioro Region	town	15.3985	-9.3762
+Diangarela	Dioïla Region	town	11.9366	-6.4105
+Dianikoro	Dioïla Region	town	12.3451	-7.4086
+Diankabou	Bandiagara Region	town	14.5861	-3.0803
+Diaramana	Koutiala Region	town	12.0272	-4.8850
+Diaye-Coura	Nioro Region	town	15.1805	-9.9836
+Diboli	Kayes	town	14.4572	-12.2006
+Diebé	Dioïla Region	town	12.2094	-6.3441
+Dieli	San Region	town	13.0618	-5.1096
+Dienfein	Koulikoro	town	12.1216	-7.8620
+Dinangourou	Bandiagara Region	town	14.4509	-2.2450
+Dio Gare	Koulikoro	town	12.8050	-8.2456
+Diona	Douentza Region	town	15.3265	-3.2347
+Diondiori	Mopti	town	14.6126	-4.7736
+Diongaga	Kayes	town	15.0750	-10.8782
+Dionkoulané	Kayes	town	15.1027	-10.6447
+Dioro	Ségou Region	town	13.6890	-5.8314
+Diou	Sikasso Region	town	10.5883	-5.9694
+Dioulafoundo	Koulikoro	town	11.6423	-8.7541
+Dioungani-Peulh	Bandiagara Region	town	14.3156	-2.7403
+Dioura	Mopti	town	14.8254	-5.2506
+Diourdaloma	Kayes	town	13.5740	-11.5102
+Diéoura	Nioro Region	town	14.2997	-9.8505
+Djebock	Gao	town	16.3428	0.2784
+Djenidie	Koulikoro	town	13.3789	-7.3841
+Djidian	Kita Region	town	13.2027	-9.4558
+Djoliba	Koulikoro	town	12.3422	-8.1408
+Djoulouna	Douentza Region	town	14.5437	-1.9489
+Dogo	Mopti	town	15.1684	-4.4313
+Dogodouman	Koulikoro	town	12.6243	-8.0662
+Dogofry	Kayes	town	15.0125	-10.9406
+Dogoni	Sikasso Region	town	12.1434	-6.0044
+Dombia	Kayes	town	12.7801	-11.0506
+Dougoubala	Sikasso Region	town	11.8424	-5.7455
+Dougouolo	Ségou Region	town	12.9327	-5.5642
+Doumanaba	Sikasso Region	town	11.6683	-5.9288
+Doumanani	Sikasso Region	town	11.6742	-6.1717
+Douna	Douentza Region	town	14.6487	-1.7365
+Doura	Ségou Region	town	13.9285	-6.2079
+Doussoudiana	Bougouni Region	town	11.1497	-7.8050
+Duari	Bandiagara Region	town	14.5367	-2.3067
+Echell	Timbuktu	town	16.2749	-3.9431
+Essakane	Timbuktu	town	16.7810	-3.6347
+Fadou	Nioro Region	town	14.9565	-9.2550
+Fakola	Bougouni Region	town	10.5507	-6.9170
+Faladié	Koulikoro	town	13.1367	-8.3370
+Falani	Koulikoro	town	12.4452	-7.7999
+Falla	Dioïla Region	town	11.8641	-6.7198
+Falo	Ségou Region	town	12.9115	-6.2396
+Faléa	Kayes	town	12.2652	-11.2739
+Fama	Sikasso Region	town	11.5270	-5.6924
+Famessasso	Koutiala Region	town	12.4585	-5.3151
+Fana	Dioïla Region	town	12.7824	-6.9556
+Fanga	Kayes	town	15.0056	-10.4164
+Faraba	Koulikoro	town	11.9065	-8.1453
+Faraba	Kayes	town	12.4332	-10.8981
+Farakala	Sikasso Region	town	11.3592	-6.0069
+Fassoudébé	Nioro Region	town	15.1180	-9.4337
+Fatine	Ségou Region	town	13.5747	-5.3818
+Fatoma	Mopti	town	14.6136	-4.0599
+Ferekoroba	Koulikoro	town	11.9572	-7.8620
+Figuira Tomo	Koulikoro	town	11.9290	-8.3541
+Finkolo	Sikasso Region	town	11.2287	-6.1976
+Finkolo	Sikasso Region	town	11.2692	-5.5113
+Fonfona	Koutiala Region	town	12.6703	-5.6095
+Forgho Sonrhai	Gao	town	16.5078	-0.0733
+Fourou	Sikasso Region	town	10.7466	-6.1369
+Freintoumou	Koulikoro	town	12.2155	-7.9868
+Fégui	Kayes	town	14.6219	-12.1479
+Gagna	Mopti	town	14.0114	-4.5109
+Garalo	Bougouni Region	town	10.9927	-7.4369
+Garbakoira	Timbuktu	town	16.5074	-3.1820
+Gargando	Timbuktu	town	16.4678	-4.1689
+Gassambarou	Nara Region	town	15.3754	-8.2852
+Gathi-Loumo	Mopti	town	15.4694	-4.6117
+Gogui	Nioro Region	town	15.6861	-9.3291
+Goléa	Gao	town	15.6076	0.4527
+Gory Diafounou	Kayes	town	15.1056	-10.7577
+Gossi	Timbuktu	town	15.8197	-1.3101
+Goumera	Kayes	town	14.5579	-11.2986
+Gounfan	Kayes	town	13.4943	-11.0885
+Grouméra	Nioro Region	town	14.8288	-9.1395
+Guihoyo	Koulikoro	town	13.5036	-8.2437
+Guimini	Bandiagara Region	town	14.3639	-2.3660
+Guiri	Bandiagara Region	town	14.3234	-2.1885
+Guénikoro	Kita Region	town	13.1345	-8.8301
+Habaladougou	Koulikoro	town	12.0432	-8.6374
+Hamdallaye	Kayes	town	15.2013	-10.2561
+Hangabera	Timbuktu	town	16.5875	-3.7258
+Hombori	Douentza Region	town	15.2831	-1.6991
+In Chinnana	Ménaka	town	15.6063	3.3791
+Inabag	Taoudénit Region	town	19.3461	-1.2336
+Kabara	Taoudénit Region	town	16.7071	-2.9851
+Kadiana	Bougouni Region	town	10.7492	-6.5043
+Kafana	Sikasso Region	town	11.5155	-6.1370
+Kafouziéla	Sikasso Region	town	11.4278	-5.6120
+Kalaban Coro	Koulikoro	town	12.5725	-8.0310
+Kalaban Coura	Bamako	town	12.5766	-7.9873
+Kalana	Bougouni Region	town	10.7870	-8.1893
+Kaledougou	Koutiala Region	town	12.5908	-4.8949
+Kalifabougou	Koulikoro	town	12.9522	-8.1736
+Kalinioro	Kayes	town	15.3631	-11.7514
+Kallan	Ségou Region	town	13.4255	-5.6245
+Kanadjiquila	Koulikoro	town	12.5654	-8.0867
+Kandara	Mopti	town	13.7158	-4.7451
+Kangare	Bougouni Region	town	11.6441	-8.1911
+Kapala	Sikasso Region	town	11.1167	-5.7189
+Kapala	Koutiala Region	town	12.2117	-5.4589
+Kara	Ségou Region	town	13.8294	-5.4732
+Karaba	San Region	town	12.9219	-4.9009
+Karan	Koulikoro	town	12.1333	-8.5247
+Karangana	Koutiala Region	town	12.2210	-5.0331
+Karangasso	Koutiala Region	town	12.2811	-5.2586
+Kargué	Bandiagara Region	town	14.7934	-3.8144
+Kassaro	Kita Region	town	12.9549	-8.8752
+Kassela	Koulikoro	town	12.5904	-7.6703
+Katiena	Ségou Region	town	13.3235	-5.6416
+Kaïnéra	Nioro Region	town	14.4766	-9.5313
+Kebila	Bougouni Region	town	11.2734	-7.0420
+Kelouga	Kayes	town	12.9172	-11.3300
+Kerouane	Koulikoro	town	13.4347	-7.2919
+Kersignané	Kayes	town	14.9928	-10.9850
+Kessana	Sikasso Region	town	11.6933	-6.2472
+Kiffosso I	Koutiala Region	town	12.5020	-4.9013
+Kignan	Sikasso Region	town	11.8516	-6.0123
+Kimparana	San Region	town	12.8347	-4.9244
+Kindia	Dioïla Region	town	12.5262	-6.3730
+Kirané	Kayes	town	15.4082	-10.2255
+Kirchamba	Timbuktu	town	16.3624	-3.2473
+Kirina	Koulikoro	town	12.3083	-8.1514
+Kobalakoro	Koulikoro	town	12.5877	-7.7661
+Kobri	Kita Region	town	13.1185	-9.8994
+Kodiè	Kayes	town	15.2046	-10.5290
+Koffing	Kayes	town	13.1992	-11.3298
+Kofoulatie	Koulikoro	town	11.7943	-8.7132
+Kokofata	Kita Region	town	12.8809	-9.9473
+Kolongo-Tomo	Ségou Region	town	13.8790	-5.6861
+Koloni	Bougouni Region	town	11.0411	-7.7619
+Kominé	Ségou Region	town	13.6606	-5.8716
+Koméoulou	Kayes	town	15.0923	-10.8131
+Kondi	Timbuktu	town	16.3677	-3.4761
+Kondonya	Kayes	town	12.3577	-11.0501
+Koniakary	Kayes	town	14.5777	-10.8999
+Konina	Koutiala Region	town	12.4782	-6.1796
+Konna	Mopti	town	14.9441	-3.8904
+Konobougou	Ségou Region	town	12.9192	-6.7591
+Konona	Sikasso Region	town	11.7629	-6.3308
+Konseguela	Koutiala Region	town	12.4037	-5.8858
+Korientzé	Mopti	town	15.3934	-3.7830
+Kormou	Mopti	town	15.6753	-4.2194
+Korodougou	Dioïla Region	town	12.4319	-6.2891
+Korokoro	Dioïla Region	town	12.7353	-7.3833
+Korompo	Kayes	town	15.3277	-10.2220
+Koronga	Nara Region	town	15.3332	-7.6150
+Kotoula	Dioïla Region	town	12.3937	-6.4245
+Koula	Koulikoro	town	13.1134	-7.6540
+Koumankou	Sikasso Region	town	12.0952	-6.1393
+Koumantou	Bougouni Region	town	11.4086	-6.8464
+Koumbia	Koutiala Region	town	12.5948	-4.6894
+Kounabougou	Dioïla Region	town	12.1869	-6.4119
+Koundian	Kayes	town	13.1614	-10.6837
+Kouo	Koutiala Region	town	12.3782	-6.0562
+Kouoro Barrage	Sikasso Region	town	11.9706	-5.6896
+Kourouba	Koulikoro	town	12.0100	-8.2903
+Kouroukoto	Kayes	town	12.6037	-10.4025
+Kourouma	Sikasso Region	town	11.8790	-5.8392
+Kourouninkoto	Kita Region	town	13.8571	-9.5759
+Koury	Koutiala Region	town	12.1812	-4.8017
+Kourémalé 1	Koulikoro	town	11.9545	-8.7768
+Koussané	Kayes	town	14.8855	-11.2339
+Koutiala	Koutiala Region	town	12.3895	-5.4639
+Kremis	Kayes	town	15.3533	-10.3528
+Kroukéto	Kayes	town	14.0532	-11.7322
+Krousalé	Koulikoro	town	12.2618	-8.1872
+Kéléya	Bougouni Region	town	11.8275	-7.7892
+Kéniéba	Kayes	town	13.0943	-11.3857
+Lafiabougou	Bamako	town	12.6373	-8.0426
+Lakamané	Nioro Region	town	14.5062	-9.9070
+Lakanguemou	Kayes	town	15.4273	-10.2764
+Lena	Koulikoro	town	12.0971	-8.0424
+Leya	Kayes	town	15.1085	-11.8256
+Lobougoula	Sikasso Region	town	11.0429	-5.9813
+Loulouni	Sikasso Region	town	10.8948	-5.6080
+M'Pessoba	Koutiala Region	town	12.6655	-5.7207
+M'Piebougou	Koulikoro	town	11.9763	-8.0030
+Madiakoye	Timbuktu	town	16.7504	-2.3648
+Madiama	Mopti	town	13.7944	-4.3935
+Madina	San Region	town	12.7061	-4.8536
+Madina Sacko	Koulikoro	town	13.7846	-7.5459
+Madina UP5	Ségou Region	town	14.4569	-6.0107
+Madougou-Dogon	Bandiagara Region	town	14.4007	-3.0815
+Mahina	Kayes	town	13.7573	-10.8486
+Mahou	Koutiala Region	town	12.1324	-4.6288
+Mamaribougou	Koulikoro	town	12.5615	-8.1023
+Mambri	Kita Region	town	13.3609	-9.4679
+Manabougou	Koulikoro	town	12.0839	-7.9888
+Manankoro	Bougouni Region	town	10.4554	-7.4459
+Manantali	Kayes	town	13.2031	-10.4523
+Mandiakuy	San Region	town	13.0211	-4.4629
+Marka-Coungo	Dioïla Region	town	12.7386	-7.2881
+Markala	Ségou Region	town	13.6859	-6.0686
+Markala	Ségou Region	town	14.1795	-5.5349
+Maréna	Koutiala Region	town	12.7253	-4.5564
+Maréna Diombougou	Kayes	town	14.5680	-11.0482
+Massako	Dioïla Region	town	12.0951	-6.7143
+Massako	Koulikoro	town	12.1612	-7.9537
+Massigui	Dioïla Region	town	11.8613	-6.7715
+Matomo	Ségou Region	town	13.8478	-4.9665
+Menamba 1	Koutiala Region	town	12.3940	-4.6719
+Miena	Koutiala Region	town	12.6305	-5.9978
+Miniko-Soba	Sikasso Region	town	11.1752	-6.3344
+Minkiéri	Timbuktu	town	16.7573	-2.4450
+Misséni	Sikasso Region	town	10.3217	-6.0757
+Molobala	Koutiala Region	town	12.1770	-5.3315
+Mondoro-Habe	Douentza Region	town	14.6759	-1.9501
+Monimpébougou	Ségou Region	town	14.1480	-5.5204
+Monzonga	Gao	town	15.7300	0.4648
+Moribabougou	Koulikoro	town	12.6891	-7.8667
+Moribila	San Region	town	12.6613	-5.0458
+Mougna	Mopti	town	13.8815	-4.8182
+Mountougoula	Koulikoro	town	12.5295	-7.8188
+Mourdiah	Nara Region	town	14.4737	-7.4691
+Médina Coura	Bamako	town	12.6588	-7.9870
+N'Gabakoro-Droit	Koulikoro	town	12.6867	-7.8385
+N'Gara	Dioïla Region	town	12.3729	-6.8711
+N'Golobougou	Dioïla Region	town	12.1757	-6.7170
+N'Golonianasso	Koutiala Region	town	12.4228	-5.6821
+N'Gorkou	Timbuktu	town	15.6585	-3.7177
+N'Gouma	Douentza Region	town	15.6379	-3.3706
+N'Gouraba	Koulikoro	town	12.4269	-7.4901
+N'Goutjina	Koutiala Region	town	12.2967	-5.4786
+N'Kourala	Sikasso Region	town	11.3605	-6.1149
+N'Tentou	Bougouni Region	town	11.3518	-7.7224
+N'Tjikouna	Sikasso Region	town	11.1286	-6.2371
+N'Togonasso	Koutiala Region	town	12.5407	-5.1642
+N'Tossoni	Koutiala Region	town	12.5301	-5.7704
+Namala	Kita Region	town	13.3637	-9.3865
+Nampala	Ségou Region	town	15.2792	-5.5518
+Nangalasso	Bougouni Region	town	10.8722	-6.3141
+Nangola	Dioïla Region	town	12.6704	-6.6054
+Naréna	Koulikoro	town	12.2264	-8.6340
+Niagadina	Koulikoro	town	12.1348	-8.2318
+Niala	Ségou Region	town	12.9425	-5.8599
+Niamana	San Region	town	13.0337	-5.2019
+Niangassoba	Sikasso Region	town	11.0875	-5.7357
+Niantasso	Kita Region	town	13.2766	-10.1741
+Niantjila	Dioïla Region	town	11.7986	-6.5494
+Niaro	Ségou Region	town	13.8994	-5.7251
+Niono Km23	Ségou Region	town	14.2251	-5.9735
+Niougoméra	Kayes	town	15.0969	-10.5017
+Niouma-Makana	Koulikoro	town	12.4127	-8.8781
+Niéna	Sikasso Region	town	11.4257	-6.3491
+Nongo-Souala	Sikasso Region	town	11.7625	-5.5626
+Nossombougou	Koulikoro	town	13.0964	-7.9341
+Nouveau Fadougou	Kayes	town	12.5582	-11.4042
+Nyambourgou	Timbuktu	town	16.5421	-3.4470
+Néguéla	Koulikoro	town	12.8590	-8.4525
+Ouattagouna	Gao	town	15.1822	0.7223
+Ouori-Marka	Bandiagara Region	town	13.4954	-3.7323
+Ourikela	Koutiala Region	town	12.1093	-5.0631
+Ouroun	Bougouni Region	town	11.7038	-7.9193
+Oussoubidiandia	Kayes	town	14.2494	-10.4620
+Ouènzzindougou	Koulikoro	town	12.5442	-8.0868
+Ouélessébougou	Koulikoro	town	11.9918	-7.9095
+Para Djicoroni	Bamako	town	12.6209	-8.0295
+Pigna	Mopti	town	14.3947	-4.0299
+Razelma	Timbuktu	town	16.5924	-4.4596
+Sabalibougou	Bamako	town	12.5962	-8.0047
+Sadiola	Kayes	town	13.8916	-11.7054
+Sagabari	Kita Region	town	12.5837	-9.8031
+Sah	Mopti	town	15.6244	-4.0487
+Salakoira	Timbuktu	town	16.0594	-3.4594
+Samayé	Mopti	town	14.0076	-4.7322
+Sambaga	Kayes	town	15.0937	-10.8013
+Sananfara	Koulikoro	town	12.7139	-8.0551
+Sanankoroba	Koulikoro	town	12.3983	-7.9379
+Sandama	Koulikoro	town	12.4352	-8.7396
+Sandaré	Nioro Region	town	14.7035	-10.3056
+Sangarebougou	Koulikoro	town	12.6840	-7.9296
+Sangha	Bandiagara Region	town	14.4684	-3.3065
+Sansanding	Ségou Region	town	13.7242	-6.0051
+Sanzana	Sikasso Region	town	11.7495	-5.9522
+Saraféré	Timbuktu	town	15.8232	-3.6961
+Sarayamou	Timbuktu	town	16.0873	-3.2372
+Sarro	Ségou Region	town	13.7209	-5.2386
+Selinkegny	Kayes	town	14.0959	-10.7819
+Sendégué	Mopti	town	15.2614	-3.9487
+Senko	Kita Region	town	12.8117	-9.3547
+Seribila	Dioïla Region	town	11.9264	-6.5314
+Sero	Kayes	town	14.8114	-11.0622
+Seyna-Île	Gao	town	15.6113	0.4888
+Sibila	Ségou Region	town	13.7776	-5.8768
+Siby	Koulikoro	town	12.3747	-8.3369
+Sido	Bougouni Region	town	11.6672	-7.6004
+Simbi	Nioro Region	town	14.9085	-9.6799
+Simidji	Koulikoro	town	12.0961	-7.8948
+Sinkolo	Koutiala Region	town	12.0871	-5.5490
+Sirakoro	Kita Region	town	12.6826	-9.2289
+Sirakorola	Koulikoro	town	13.2845	-7.5715
+Siribala Koura	Ségou Region	town	14.0432	-6.0618
+Sitakily	Kayes	town	13.1079	-11.2237
+Siékorolé	Bougouni Region	town	11.3222	-8.2618
+Sobokou	Kayes	town	14.6593	-11.9796
+Socoura	Mopti	town	14.5381	-4.0904
+Sofara	Mopti	town	14.0171	-4.2312
+Soke	Ségou Region	town	13.5980	-5.9386
+Sokolo	Ségou Region	town	14.7414	-6.1209
+Solea	Kayes	town	12.3881	-11.3791
+Solomanibougou	Koulikoro	town	12.6773	-7.8928
+Somasso	Ségou Region	town	12.8647	-5.5984
+Somo	San Region	town	13.2430	-4.7785
+Soribougou	Koulikoro	town	12.4530	-8.1249
+Soribougou	Kita Region	town	12.9418	-8.6567
+Soroly	Bandiagara Region	town	14.4403	-3.4863
+Soroweli	Ségou Region	town	14.2736	-5.9468
+Soumpi	Timbuktu	town	15.8437	-4.3243
+Sébabougou	Nioro Region	town	14.3720	-8.2083
+Sébékoro	Kita Region	town	12.9627	-8.9880
+Sébénikoro	Bamako	town	12.5903	-8.0678
+Ségala Ndi	Kayes	town	14.5630	-10.9727
+Séléfougou	Koulikoro	town	11.7442	-8.3384
+Sénou	Bamako	town	12.5205	-7.9293
+Sérinati	Kayes	town	14.9157	-11.7277
+Tabakoto	Kayes	town	12.9545	-11.2115
+Taboye	Gao	town	16.7147	-0.2586
+Takaba	Kayes	town	15.0368	-10.4772
+Talataye	Ménaka	town	16.5314	1.5161
+Tamalate	Ménaka	town	15.7814	3.6974
+Tambacara	Kayes	town	15.0701	-10.8389
+Tambaga	Kita Region	town	12.9690	-9.8729
+Tarkint	Gao	town	17.4789	0.1148
+Tassiga C-Boura	Gao	town	15.4738	0.7091
+Tatrima	Ségou Region	town	13.5351	-5.2762
+Teichibe	Kayes	town	15.2742	-11.7062
+Tella	Sikasso Region	town	11.7832	-6.2514
+Teneni	San Region	town	13.3352	-4.8082
+Tessit	Gao	town	15.2256	0.2921
+Tichy Ambidedi	Kayes	town	14.9926	-11.7937
+Tidarméné	Ménaka	town	16.6186	2.4280
+Tiemana	Ségou Region	town	12.9864	-5.9467
+Tienfala	Koulikoro	town	12.7358	-7.7519
+Tienkour	Timbuktu	town	16.2547	-3.3291
+Tin Aicha	Timbuktu	town	16.7768	-4.0186
+Tin Hama	Gao	town	15.5808	0.8902
+Tindirma	Timbuktu	town	16.1323	-3.6363
+Tiongui	Bougouni Region	town	10.7618	-6.3827
+Tiélé	Koulikoro	town	12.3017	-7.5682
+Todjel Gabero	Gao	town	15.8475	0.2345
+Togo	Dioïla Region	town	12.0619	-6.6937
+Togou	Ségou Region	town	13.5912	-5.9989
+Tongo-Tongo	Douentza Region	town	14.8464	-3.1641
+Tongué	Ségou Region	town	13.5952	-5.2772
+Tonka	Timbuktu	town	16.1370	-3.7491
+Torakoro	Bougouni Region	town	11.4169	-7.9975
+Torodo	Nioro Region	town	14.5113	-8.8428
+Touba	Koulikoro	town	13.4637	-7.3805
+Toukabangou Tao	Timbuktu	town	16.7236	-3.7803
+Toukoroba	Koulikoro	town	13.6105	-7.0396
+Toukoto	Kita Region	town	13.4480	-9.8768
+Toungourou	Bandiagara Region	town	14.1431	-2.6787
+Tourougoumbé	Nioro Region	town	15.2654	-9.2300
+Tourourou	Nioro Region	town	15.4325	-9.3220
+Tousseguela	Bougouni Region	town	11.0646	-6.6295
+Toutiala	Bougouni Region	town	10.9690	-7.1007
+Toya	Taoudénit Region	town	16.6568	-3.0494
+Téné	San Region	town	13.4121	-4.5832
+Wabaria	Gao	town	16.1908	-0.0322
+Wola	Bougouni Region	town	11.7392	-6.6714
+Yaguiné	Kayes	town	15.1255	-10.7250
+Yangasso	Ségou Region	town	13.0696	-5.3221
+Yoro	Bandiagara Region	town	14.2794	-2.1357
+Yorobougoula	Bougouni Region	town	10.9130	-8.0016
+Yorosso	Koutiala Region	town	12.3525	-4.7768
+Youri	Nioro Region	town	15.1065	-9.8099
+Yéréré	Nioro Region	town	15.2587	-9.4264
+Zamblala	San Region	town	12.6589	-4.9041
+Zamiasso	Sikasso Region	town	11.5963	-6.2118
+Zanferebougou	Sikasso Region	town	11.2858	-6.0689
+Zangaradougou	Sikasso Region	town	11.3872	-5.5970
+Zantiguila	Dioïla Region	town	12.7102	-7.4384
+Zanzoni	Koutiala Region	town	12.6098	-5.5670
+Zégoua	Sikasso Region	town	10.4828	-5.6531
+Sikasso Region	Sikasso Region	state	11.2199	-5.8869	2625919	Région de Sikasso	3
+Koulikoro	Koulikoro	state	12.9436	-7.9289	2418305		2
+Ségou Region	Ségou Region	state	14.0488	-6.0047	2336255	Ségou	4
+Mopti	Mopti	state	14.7035	-4.7193	2037330		5
+Kayes	Kayes	state	13.7710	-11.0374	1996812		1
+Gao	Gao	state	17.0024	-0.0991	544120		7
+Kidal	Kidal	state	19.8021	0.7253	67638		8
+Timbuktu	Timbuktu	state	16.2097	-3.0281	54400	Tombouctou	6
+Bamako	Bamako	state	12.6133	-7.9850			BKO
+Bandiagara Region	Bandiagara Region	state	14.0707	-3.4456		Bandiagara	19
+Bougouni Region	Bougouni Region	state	11.2993	-7.4543		Bougouni	15
+Dioïla Region	Dioïla Region	state	12.3141	-6.6284		Dioïla	13
+Douentza Region	Douentza Region	state	15.1605	-2.4459		Douentza	18
+Kita Region	Kita Region	state	13.2070	-9.3886		Kita	12
+Koutiala Region	Koutiala Region	state	12.3633	-5.2817		Koutiala	16
+Ménaka	Ménaka	state	16.6517	2.8263			9
+Nara Region	Nara Region	state	14.8180	-7.4711		Nara	14
+Nioro Region	Nioro Region	state	14.9165	-9.4218		Nioro	11
+San Region	San Region	state	13.2449	-4.7307		San	17
+Taoudénit Region	Taoudénit Region	state	20.8583	-3.3982		Taoudénit	10

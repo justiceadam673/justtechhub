@@ -1,0 +1,331 @@
+Kabul	Kabul Province	city	34.5269	69.1851	3289000	کابل
+Kandahar	Kandahar Province	city	31.6206	65.7158	450300	کندهار
+Herat	Herat Province	city	34.3491	62.2163	349000	هرات
+Mazar-i-Sharif	Balkh Province	city	36.7090	67.1114	300600	مزار شريف
+Kunduz	Kunduz Province	city	36.7176	68.8673	264100	کندوز
+Taloqan	Takhar Province	city	36.7346	69.5409	196400	تالقان ښار
+Jalalabad	Nangarhar Province	city	34.4302	70.4601	168600	جلال آباد
+Ghazni	Ghazni Province	city	33.5449	68.4132	141000	غزني
+Sar-e Pol	Sar-e Pol Province	city	36.2150	65.9333	141000	سر پل
+Baghlan	Baghlan Province	city	36.1201	68.6819	119607	بغلان
+Baghlan	Baghlan Province	city	36.1747	68.7490	119607	بغلان
+Pul-i-Alam	Logar Province	city	34.0058	69.0113	108000	پل علم ښار
+Maymana	Faryab Province	city	35.9209	64.7837	75900	میمنه
+Gardez	Paktia Province	city	33.6015	69.2235	70000	ګردېزښار
+Puli Khumri	Baghlan Province	city	35.9404	68.7166	60000	پل خمری
+Sheberghan	Jowzjan Province	city	36.6671	65.7509	60000	شبرغان
+Qala i Naw	Badghis Province	city	34.9884	63.1337	58900	قلعه نو
+Lashkar Gah	Helmand Province	city	31.5831	64.3601	45846	لښکرګاه
+Farah	Farah Province	city	32.3741	62.1146	37400	فراه
+Maidan Shar	Maidan Wardak Province	city	34.3931	68.8641	35008	میدان ښار
+Charikar	Parwan Province	city	35.0132	69.1742	34900	چاریکار
+Fayzabad	Badakhshan Province	city	37.1187	70.5785	27200	فیض‌آباد
+Firozkoh	Ghor Province	city	34.5190	65.2555	15000	فیروزکوه
+Khost	Khost Province	city	33.3391	69.9206	11987	خوست
+Tarinkot	Uruzgan Province	city	32.6218	65.8688	10000	ترینکوټ
+Asadabad	Kunar Province	city	34.8728	71.1508		اسعد‌آباد
+Aybak	Samangan Province	city	36.2731	68.0218		ایبک
+Bamian	Bamyan Province	city	34.8156	67.8315		بامیان
+Hairatan	Balkh Province	city	37.2221	67.4249		حیرتان
+Paghman	Kabul Province	city	34.5884	68.9580		پغمان
+Parun	Nuristan Province	city	35.3131	70.8665		پارون
+Qalat	Zabul Province	city	32.1034	66.9066		قلات
+Samangan	Samangan Province	city	36.2675	68.0215		سمنگان
+Balkh	Balkh Province	town	36.7581	66.8979	138000	بلخ
+Almar	Faryab Province	town	35.8462	64.5307	75900	علاقه داری المار
+Zaranj	Nimruz Province	town	30.9548	61.8595	49851	زرنج
+Andkhoy	Faryab Province	town	36.9517	65.1264	26700	اندخوی
+Karukh	Herat Province	town	34.4913	62.5919	18800	کرخ
+Mīrābād	Helmand Province	town	30.5714	63.5968	14160
+Arghandab	Kandahar Province	town	31.6536	65.6505	14000	ارغنداب
+Dowlatabad	Faryab Province	town	36.4204	64.8975	12400	دولت آباد
+Ezat Mina	Kabul Province	town	34.5140	69.2871	11000	عزت مینه
+Aqcha	Jowzjan Province	town	36.9026	66.1821	8000	آقچه
+Ghurghuri	Nimruz Province	town	31.4453	62.6372	4000	غورغوری
+Bahramcha	Helmand Province	town	29.4174	64.0014	3700	بهرامچه
+Sharan	Paktika Province	town	33.1714	68.7852	2200	ښرنه
+کوکران	Kandahar Province	town	31.6154	65.5968	1000
+Ab Band	Ghazni Province	town	32.9833	67.9667		آب بند
+Ab-e Kamari	Badghis Province	town	35.0880	63.0678		آب کمری
+Achin	Nangarhar Province	town	34.0825	70.6682		اچین
+Adraskan	Herat Province	town	33.6460	62.2686		ادرسکن
+Afghan-e Doshi	Baghlan Province	town	35.6256	68.6886		افغان دوشی
+Alasay	Kapisa Province	town	34.8958	69.7190		اله سای
+Aliabad	Kunduz Province	town	36.5222	68.8992		علي اباد ولسوالۍ
+Alice Ghan Refugee Town	Kabul Province	town	34.8193	69.2471		الیسگان د مهاجرینو ښارګوټی
+Anar Darah	Farah Province	town	32.7587	61.6540		انار دره
+Andarab	Baghlan Province	town	35.6195	69.2124		اندراب
+Archi	Kunduz Province	town	37.0704	69.2984		ارچی
+Arghestan	Kandahar Province	town	31.5699	66.5173		ارغستان
+Asmar	Kunar Province	town	35.0333	71.3581		آسمار
+Azrah	Logar Province	town	34.1736	69.6456		حکومتی ازره
+Baghran	Helmand Province	town	33.0775	65.0911		بغران
+Bagram	Parwan Province	town	34.9334	69.2341		بگرام
+Bagrami	Kabul Province	town	34.4938	69.2757		بگرامی
+Baharak	Badakhshan Province	town	36.9953	70.8933		بهارک
+Baharak Distrikt , Takhar	Takhar Province	town	36.8084	69.3980		د بهارک ولسوالۍ ، تخار
+Bala Murghab	Badghis Province	town	35.5841	63.3290		بالا مرغاب
+Banu	Baghlan Province	town	35.6335	69.2602		بنو
+Baraki Barak	Logar Province	town	33.9674	68.9492		برکی برک
+Baraki Rijan	Logar Province	town	33.9394	68.9221		برکی
+Bazar-e Panjva'i	Kandahar Province	town	31.5462	65.4600		د پنجوايي بازار
+Beni Hesar	Kabul Province	town	34.4850	69.2180		بنی حصار
+Big Mohammad	Panjshir Province	town	35.2169	69.3628		بگ محمد
+Bilchiragh	Faryab Province	town	35.8403	65.2309		بل چراغ
+Burkah	Baghlan Province	town	36.2237	69.1527		بورکه
+Chak-e Wardak	Maidan Wardak Province	town	34.1077	68.5787		چک وردګ
+Chakhansur	Nimruz Province	town	31.1752	62.0645		چخانسور
+Chal'	Takhar Province	town	36.5283	69.5391		چال
+Char Borjak	Nimruz Province	town	30.2799	62.0569		چهار برجک
+Char Bulak	Balkh Province	town	36.7559	66.7209		چهار بولاق
+Char Darah	Kunduz Province	town	36.6927	68.7995		چاردره
+Charkh	Logar Province	town	33.7971	68.9375		چرخ
+Chayab	Takhar Province	town	37.3982	69.8158		چاه آب ولسوالۍ
+Chemtal	Balkh Province	town	36.6787	66.8008		چمتال
+Chishti Sharif	Herat Province	town	34.3375	63.7397		چشت شریف
+Dado	Ghazni Province	town	33.6682	68.6008		دادو
+Dadwal	Khost Province	town	33.3104	69.8007		ډاډوال
+Dagana	Balkh Province	town	36.2231	67.1172
+Dahaneh-ye Ghowri	Baghlan Province	town	35.9062	68.4887		حکومتی دهنه غوری
+Dalan Pass	Balkh Province	town	36.2151	67.1768
+Darayim	Badakhshan Province	town	36.9111	70.3686		درايم
+Daraz Gerd	Parwan Province	town	34.9979	68.8689		دراز ګیرډ
+Darqad	Takhar Province	town	37.3841	69.4529		درقد
+Darzab	Jowzjan Province	town	35.9774	65.3783		درز آب
+Dast-i-Qal'a	Takhar Province	town	37.1457	69.4491		دشت قلعه ولسوالۍ
+Dawlat Yar	Ghor Province	town	34.5513	65.7930		دولتیار
+De Hayat	Maidan Wardak Province	town	34.3681	68.7757		ده حیات
+Deh Khwahan	Badakhshan Province	town	37.8897	70.2188		ده خواهان
+Deh Now-ye Farzah	Kabul Province	town	34.7890	69.0414		ده نوی فرزه
+Deh Rawud	Uruzgan Province	town	32.6195	65.4597		ده راود
+Deh Saleh	Baghlan Province	town	35.6876	69.3139		ده صلاح
+Dehdadi	Balkh Province	town	36.6625	66.9942		دهدادی
+Dehyak	Ghazni Province	town	33.4747	68.6533		دهک
+Delaram	Nimruz Province	town	32.1635	63.4236		دلارام
+Disi	Ghazni Province	town	33.0213	68.4227		دي سي
+Doab	Baghlan Province	town	36.0164	69.6025		دواب
+Dowlat Shah	Laghman Province	town	34.9504	70.0710		دولت شاه
+Dowlatabad	Balkh Province	town	36.9889	66.8233		دولت آباد
+Ettefaq	Kabul Province	town	34.5075	69.0113		اتفاق ښارګوټی
+Farah Rud	Farah Province	town	32.7556	62.5909		فراه رود
+Farkhar	Takhar Province	town	36.5729	69.8578		د فرخار ولسوالۍ / ولسوالی فرخار
+Farsi	Herat Province	town	33.7853	63.2474		قلعۀ فارسی
+Ferozi Teachers Town	Kabul Province	town	34.7435	69.2795		فیروزی د معلمینو ښارګوټي
+Feyzabad	Jowzjan Province	town	36.8209	66.4592		فیض آباد
+Garmsir	Helmand Province	town	31.1179	64.2072		ګرمسير
+Ghaziabad	Kunar Province	town	35.1464	71.3910		غازی آباد
+Ghorak	Kandahar Province	town	32.0325	65.1358		غورک
+Ghormach	Badghis Province	town	35.7301	63.7809		غورماچ
+Ghurian	Herat Province	town	34.3451	61.4934		غوریان
+Girishk	Helmand Province	town	31.8209	64.5700		گرشک
+Gizab	Daykundi Province	town	33.3813	66.2654		گیزاب
+Gosfandi	Sar-e Pol Province	town	35.9428	66.5178		گوسفندی
+Gulran	Herat Province	town	35.1055	61.6901		گلران
+Gurziwan	Faryab Province	town	35.7121	65.2258		گرزیوان
+Guzarah	Herat Province	town	34.2122	62.2124		گذره
+Hajjikheyl	Kapisa Province	town	35.1092	69.4334		حاجی خېل
+Hazrat-e Sultan	Samangan Province	town	36.4507	67.8962		حضرت سلطان
+Hesarak Bazaar د حصارک بازار	Nangarhar Province	town	34.2922	69.8096
+Imam Sahib Woloaswalay	Kunduz Province	town	37.1825	68.9131		امام صاحب ولسوالۍ
+Ishkamish	Takhar Province	town	36.3853	69.3152		اشکامش
+Ishkashim	Badakhshan Province	town	36.7090	71.5768		اشکاشم
+Islam Qala	Herat Province	town	34.6646	61.0997		اسلام قلعه
+Jabal us Saraj	Parwan Province	town	35.1218	69.2329		جبل‌ سراج
+Jarkana	Paktika Province	town	33.0861	68.4998		جرقنه
+Jawand	Badghis Province	town	35.0635	64.1510		جوند
+Joy Haft	Nangarhar Province	town	34.4272	70.4320
+Jurm	Badakhshan Province	town	36.8648	70.8342		جرم
+Kahmard	Bamyan Province	town	35.3234	67.6365		کهمرد ولسوالی
+Kajaki	Helmand Province	town	32.3008	65.0964		کجکی علیا
+Kajran	Daykundi Province	town	33.2073	65.4694		مرکز کجیران
+Kalafgan	Takhar Province	town	36.7752	69.9407		کلفگان ولسوالۍ
+Kalakan	Kabul Province	town	34.7837	69.1500		کلکان
+Kaldar	Balkh Province	town	37.2044	67.6594		کلدار
+Kamdesh	Nuristan Province	town	35.4094	71.3399		کامدیش
+Kan-e `Ezzat	Maidan Wardak Province	town	34.3560	68.8036		کان عزت
+Karburi	Kunar Province	town	34.9660	71.2746		كربوړی
+Karizak	Kandahar Province	town	31.9826	65.4749		کارېزک
+Kaza	Nangarhar Province	town	34.2409	70.1827		کږه
+Keshindeh	Balkh Province	town	36.0835	66.8403		آق کپرک
+Khadir	Daykundi Province	town	33.9235	65.9331		خدیر
+Khake Jabar	Kabul Province	town	34.3641	69.3949		علاقه داری خاک جبار
+Kham Ab	Jowzjan Province	town	37.5275	65.7583		خمياب
+Khan Nishin	Helmand Province	town	30.5505	63.7843		خان نشین
+Khan-e Chahar Bagh	Faryab Province	town	37.0011	65.2239		چهار باغ
+Khaneqah	Jowzjan Province	town	36.8628	66.1665		خانقاه
+Kharibin	Paktika Province	town	33.1440	68.5737		خیربین
+Khenjan	Baghlan Province	town	35.6030	68.9035		خنجان
+Khodzha-Dokukh	Jowzjan Province	town	36.8288	65.6243		خواجه دو کوه
+Khoshi	Logar Province	town	34.0096	69.2060		خوشی
+Khushamand	Paktika Province	town	32.6850	68.2378		خوشامند
+Khvajeh Baha od Din	Takhar Province	town	37.3455	69.5352		خواجه بهاالدین
+Khwaja Jiran	Baghlan Province	town	36.0420	69.2489		خواجه جیران
+Khwajah Ghar	Takhar Province	town	37.0659	69.4212		خواجه غار ولسوالۍ
+Kishim	Badakhshan Province	town	36.8178	70.1014		کشم ولسوالۍ
+Koh-i-Sayad	Faryab Province	town	36.2684	64.8517		کوه صياد
+Kohsan	Herat Province	town	34.6546	61.2001		کهسان
+Koran va Monjan	Badakhshan Province	town	36.0287	70.7726		علاقه داری کران و منجان
+Koshk	Herat Province	town	34.7991	62.1383		رباط سنگی پائین
+Kusk-i-Kohna	Herat Province	town	34.8707	62.5475		کشک کهنه
+Lal	Ghor Province	town	34.5014	66.2800		لعل
+Lalkhanabad	Laghman Province	town	34.5470	70.2444		لال خان آباد
+Lalpur	Nangarhar Province	town	34.2392	71.0454		لعلپوره
+Lash-e Juwayn	Farah Province	town	31.7153	61.6233		لاش جوين
+Ma`ruf	Kandahar Province	town	31.6577	67.1842		معروف
+Malestan	Ghazni Province	town	33.2943	67.1848		بازار مالستان
+Marawara	Kunar Province	town	34.8910	71.1813		مروره
+Mardyan	Jowzjan Province	town	36.9925	66.2965		مردیان
+Marmul	Balkh Province	town	36.5427	67.3145		مرمل
+Mata Khan	Paktika Province	town	33.2400	68.8663		متا خان
+Mihtarlam	Laghman Province	town	34.6644	70.2057		مهترلام
+Mingajik	Jowzjan Province	town	37.0276	66.1280		منگجک
+Mir Bachah Kot	Kabul Province	town	34.7500	69.1190		میر بچه کوټ
+Miramoor District	Daykundi Province	town	33.8149	66.7846		ولسوالی میرامور
+Miran	Maidan Wardak Province	town	34.2215	68.3089		ميران
+Mist	Paktika Province	town	32.9661	68.5596		مېست
+Mohammad Agha	Logar Province	town	34.2154	69.0972		دمحمدآغي ولسوالي
+Muqer	Ghazni Province	town	32.8201	67.7693		مقر
+Muqur	Badghis Province	town	35.0399	63.2926		مقر
+Murichaq	Badghis Province	town	35.8116	63.1416		مورچاق
+Musa Qal`eh	Helmand Province	town	32.3511	64.7704		موسى قلعه
+Mushkhil	Paktika Province	town	33.0828	68.6879		مشخېل
+Nad Ali	Helmand Province	town	31.6434	64.2378		نادعلي
+Nadir Shah Kot	Khost Province	town	33.3066	69.6938		نادر شاه كوټ
+Nadir Shah Kot	Nangarhar Province	town	34.2435	70.7285		نادر شاه کوټ
+Nahrin	Baghlan Province	town	36.0649	69.1334		نهرین
+Nakhonay	Kandahar Province	town	31.5032	65.5627		ناخوني
+Nari	Kunar Province	town	35.2200	71.5228		ناړی
+Nawah	Ghazni Province	town	32.3216	67.8866		ناوه
+Nijrab	Kapisa Province	town	34.9789	69.5724		نجراب
+Nili	Daykundi Province	town	33.7228	66.1445		نیلي ښار
+Now Zad	Helmand Province	town	32.4031	64.4696		نو زاد
+Obe	Herat Province	town	34.3697	63.1764		اوبه
+Obātu	Kandahar Province	town	31.4839	67.0297
+Omnah	Paktika Province	town	32.9003	68.7963		اومنه
+Panjab	Bamyan Province	town	34.3879	67.0233		پنجاب
+Parwan Refugee Town	Parwan Province	town	34.8988	69.3180		د پروان د کډوالو ښارګوټی
+Pasab	Kandahar Province	town	31.5735	65.4284		پساب
+Pasnay	Sar-e Pol Province	town	35.7666	65.7649		پسنی
+Pastun Zarghun	Herat Province	town	34.2981	62.6809		پوستین
+Pir Nakhchir	Samangan Province	town	36.5187	67.6865		پیر نخچیر
+Pul-e Hisar	Baghlan Province	town	35.6202	69.4658		پل حصار
+Puli-Matak	Parwan Province	town	35.0820	69.1951		پل متک
+Pur Chaman	Farah Province	town	33.1422	63.8612		پر چمن
+Qadis	Badghis Province	town	34.8045	63.4384		قادس
+Qal'a-i-Kah	Farah Province	town	32.3005	61.5110		قلعه کاه
+Qal'a-i-Zal	Kunduz Province	town	37.0085	68.4447		قلعه زال ولسوالۍ
+Qal-e Zubayd	Ghor Province	town	34.9145	65.2884		قال زبید
+Qal`a	Faryab Province	town	35.3821	64.7566		قلعه
+Qal`ah-ye Sang-e Takht	Daykundi Province	town	34.2633	66.1355		قلعۀ سنگ تخت
+Qala-e-Hashmat Khan	Kabul Province	town	34.4911	69.1946		قلعه حشمت خان
+Qaleh-ye Na'im	Kabul Province	town	34.3980	69.1641		قلعه نعيم
+Qarabagh	Ghazni Province	town	33.1980	68.1080		قره باغ
+Qarabagh	Kabul Province	town	34.8429	69.1519		قره باغ
+Qaramqol	Faryab Province	town	36.8637	65.0634		قرمقل
+Qarqin	Jowzjan Province	town	37.4139	66.0333		قرقین
+Qeysar	Faryab Province	town	35.6873	64.2928		قیصار
+Qurghan	Faryab Province	town	36.9194	65.0649		قرغان
+Qush Tepah	Jowzjan Province	town	36.0841	65.3879		قوش‌تپ
+Rustaq	Takhar Province	town	37.1415	69.7991		رستاق ولسوالۍ
+Ruy Doab	Samangan Province	town	35.5600	67.8254		روی دواب ولسوالی
+Ruy-e do Aab	Samangan Province	town	35.9571	67.2694		رویی دو آب
+Saghar	Ghor Province	town	33.6900	63.8626		ساغر
+Sahrestan	Daykundi Province	town	33.6897	66.5512		شهرستان
+Sang-e-Masha	Ghazni Province	town	33.1397	67.4407		سنگ ماشه
+Sangar	Ghazni Province	town	33.5239	67.2058		سنگر
+Sangin	Helmand Province	town	32.0702	64.8471		سنگین
+Sarkani	Kunar Province	town	34.7902	71.1096		سرکاڼی
+Sarobi	Kabul Province	town	34.5918	69.7564		سروبی
+Sayad	Sar-e Pol Province	town	36.1353	65.8297		صیاد
+Sayghan	Bamyan Province	town	35.1831	67.6796		سیغان علاقه داری
+Sayyidabad	Maidan Wardak Province	town	34.0004	68.7135		مرکز سيد آباد
+Sehgana	Paktika Province	town	32.9214	68.5187		سیګانه
+Sekhamir Kalay	Khost Province	town	33.2874	69.9128		شیخ امیر کلی
+Shah Joy	Zabul Province	town	32.5215	67.4131		علاقه داری شاه جوی
+Shahr-i-Buzurg	Badakhshan Province	town	37.3108	70.1689		شهر بزرگ
+Shahrak	Ghor Province	town	34.1074	64.3052		شهرک
+Shamal	Khost Province	town	33.3055	69.5538		بارگی
+Shavak	Paktia Province	town	33.4336	69.3773		ښواک
+Shindand	Herat Province	town	33.3056	62.1566		شینډنډ
+Shinkot	Ghor Province	town	33.6899	64.8560		شين کوټ
+Shir Khan Bandar	Kunduz Province	town	37.1908	68.6177		شېرخان بندر
+Shirkhankheyl	Kapisa Province	town	35.1447	69.2943		شیر خان خېل
+Shomalzay	Zabul Province	town	31.9087	67.6461		د شمولزیانو سيمه
+Shur Teypah	Balkh Province	town	37.3295	66.8087		شور تپه
+Siyahgird	Parwan Province	town	34.9958	68.8562		سیاه گرد
+Sozma Qala	Sar-e Pol Province	town	36.0992	66.2082		سوزمه قلعه
+Spin Boldak	Kandahar Province	town	31.0054	66.3979		سپین بولدک
+Sra	Nangarhar Province	town	34.2388	69.6402		سره
+Sultan Bakwa	Farah Province	town	32.2414	62.9494		بکوا ولسوالۍ
+Sultanpur	Nangarhar Province	town	34.4183	70.3236		سلطانپور
+Tagab	Kapisa Province	town	34.8550	69.6492		تگاب
+Tagab-e-Jeria Khana	Maidan Wardak Province	town	34.5764	67.4973		تگاب جریه خانه
+Tani	Khost Province	town	33.2412	69.8297		تڼی
+Tarkhuj	Sar-e Pol Province	town	35.5017	66.5064		ترخج
+Tarwe	Paktika Province	town	31.7911	68.3984		تروې
+Taywara	Ghor Province	town	33.5221	64.4160		تيوره
+Tere Zayi	Khost Province	town	33.4362	70.0671
+Teshkan	Badakhshan Province	town	36.8817	70.2767		بازار تشکان
+Toraghundi	Herat Province	town	35.2434	62.2841		تورغونډۍ
+Tukzar	Sar-e Pol Province	town	35.9568	66.4283		تکزار
+Tulak	Ghor Province	town	33.9751	63.7287		تولک
+Tunian	Herat Province	town	34.3075	62.5160
+Urgun	Paktika Province	town	32.9411	69.1800		ارگون
+Wahdat	Badakhshan Province	town	37.0517	70.4186		وحدت
+Warsaj	Takhar Province	town	36.2018	70.0071		ورسج ولسوالۍ
+Washer	Helmand Province	town	32.2512	63.8555		واشیر
+Watahpur	Kunar Province	town	34.9191	71.0986		وټه پور
+Yaftali Sufla	Badakhshan Province	town	37.2843	70.4160		یفتل سفلی
+Yahya Khel	Paktika Province	town	32.9374	68.6462		یحیى خېل
+Yakavlang	Bamyan Province	town	34.7352	66.9738		بازار يکاولنگ
+Yakubi	Khost Province	town	33.4582	69.9950		یعقوبی
+Yamgan	Badakhshan Province	town	36.5166	70.7952		يمگان
+Yangi Qala	Takhar Province	town	37.4695	69.6208		ینگی قلعه ولسوالۍ
+Yosuf Khel	Paktika Province	town	33.0485	68.6536		یوسف خېل
+Yousifkhil Bazar	Paktika Province	town	33.0663	68.6753		د یوسف خېلو بازار
+Zarghun Shar	Paktika Province	town	32.8473	68.4457		زرغون شار
+Zebak	Badakhshan Province	town	36.5303	71.3406		زېباک
+Zindah Jan	Herat Province	town	34.3426	61.7467		زنده جان
+Zurmat	Paktia Province	town	33.4360	69.0324		زرمت
+`Alaqahdari Naysh	Kandahar Province	town	32.4269	65.6371		علاقه داری نیش
+khuram-o Sarbagh	Samangan Province	town	35.9947	68.0508		خرم و سارباغ
+Наибабад	Balkh Province	town	36.7894	67.3910
+خان اباد ولسوالۍ	Kunduz Province	town	36.6868	69.1165
+خلم	Balkh Province	town	36.6946	67.6981
+دوقلعه	Farah Province	town	32.1442	61.4473
+دیزک	Farah Province	town	32.1557	61.5604
+پشتون زرغون	Herat Province	town	34.2290	62.6891
+Helmand Province	Helmand Province	state	31.0000	64.0000	745000	هلمند ولايت	HEL
+Ghor Province	Ghor Province	state	34.1605	64.9202	485000	غور	GHO
+Sar-e Pol Province	Sar-e Pol Province	state	35.5532	66.2427	87670	سرپل	SAR
+Badakhshan Province	Badakhshan Province	state	36.8040	71.3677		ولایت بدخشان	BDS
+Badghis Province	Badghis Province	state	35.0000	63.7500		ولایت بادغیس	BDG
+Baghlan Province	Baghlan Province	state	35.7500	69.0000		ولایت بغلان	BGL
+Balkh Province	Balkh Province	state	36.7992	67.2373		ولایت بلخ	BAL
+Bamyan Province	Bamyan Province	state	34.7500	67.2500		ولایت بامیان	BAM
+Daykundi Province	Daykundi Province	state	33.7251	66.2197		ولایت دایکندی	DAY
+Farah Province	Farah Province	state	32.6071	62.6710		ولایت فراه	FRA
+Faryab Province	Faryab Province	state	35.6481	64.8809		ولایت فاریاب / فاریاب ولایتی	FYB
+Ghazni Province	Ghazni Province	state	33.3150	67.8290		ولایت غزنی	GHA
+Herat Province	Herat Province	state	34.1577	62.2906		ولایت هرات	HER
+Jowzjan Province	Jowzjan Province	state	36.9666	65.9560		ولایت جوزجان / جوزجان ولایتی	JOW
+Kabul Province	Kabul Province	state	34.5000	69.4167		ولایت كابل	KAB
+Kandahar Province	Kandahar Province	state	30.9910	65.7068		کندهار ولايت	KAN
+Kapisa Province	Kapisa Province	state	34.9056	69.7417		کاپيسا ولايت	KAP
+Khost Province	Khost Province	state	33.4015	69.8912		خوست ولايت	KHO
+Kunar Province	Kunar Province	state	34.9500	71.1333		کونړ ولايت	KNR
+Kunduz Province	Kunduz Province	state	36.8707	68.7563		کندوز ولایت	KDZ
+Laghman Province	Laghman Province	state	34.7833	70.1833		لغمان ولايت	LAG
+Logar Province	Logar Province	state	34.0654	69.1602		لوگر ولايت	LOG
+Maidan Wardak Province	Maidan Wardak Province	state	34.3191	68.3360		ميدان وردگ ولايت	WAR
+Nangarhar Province	Nangarhar Province	state	34.2204	70.3800		ننگرهار ولايت	NAN
+Nimruz Province	Nimruz Province	state	30.7754	62.4793		ولایت نیمروز	NIM
+Nuristan Province	Nuristan Province	state	35.3000	70.8333		نورستان ولایت	NUR
+Paktia Province	Paktia Province	state	33.7057	69.4083		پکتيا ولايت	PIA
+Paktika Province	Paktika Province	state	32.3936	68.7036		پکتيکا ولايت	PKA
+Panjshir Province	Panjshir Province	state	35.4339	69.7931		پنجشېر ولايت	PAN
+Parwan Province	Parwan Province	state	34.9797	68.9147		ولایت پروان	PAR
+Samangan Province	Samangan Province	state	36.0000	67.6667		ولایت سمنگان	SAM
+Takhar Province	Takhar Province	state	36.5941	69.7939		تخار ولايت	TAK
+Uruzgan Province	Uruzgan Province	state	32.8130	66.0183		روزگان ولايت	URU
+Zabul Province	Zabul Province	state	32.3069	67.1299		زابل ولايت	ZAB

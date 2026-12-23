@@ -1,0 +1,50 @@
+Reykjavik	Capital Region	city	64.1460	-21.9422	139804	Reykjavík
+Akureyri	Northeastern Region	city	65.6826	-18.0913	20067
+Kópavogur	Capital Region	town	64.1113	-21.9048	40286
+Hafnarfjordur	Capital Region	town	64.0695	-21.9576	32398	Hafnarfjörður
+Reykjanesbær	Southern Peninsula	town	63.9833	-22.5562	22697
+Garðabær	Capital Region	town	64.0880	-21.9194	17755
+Keflavík	Southern Peninsula	town	63.9998	-22.5565	15000
+Mosfellsbær	Capital Region	town	64.1675	-21.6971	13417
+Selfoss	Southern Region	town	63.9368	-21.0035	11000
+Akranes	Western Region	town	64.3171	-22.0834	8429
+Njarðvík	Southern Peninsula	town	63.9733	-22.5427	5000
+Seltjarnarnes	Capital Region	town	64.1526	-21.9880	4609
+Vestmannaeyjar	Southern Region	town	63.4401	-20.2786	4518	Vestmannaeyjabær
+Hveragerði	Southern Region	town	63.9976	-21.1868	3342
+Ísafjörður	Westfjords Region	town	66.0727	-23.1194	2807
+Egilsstaðir	Eastern Region	town	65.2620	-14.4035	2719
+Sauðárkrókur	Northwestern Region	town	65.7443	-19.6386	2672
+Húsavík	Northeastern Region	town	66.0433	-17.3410	2403
+Þorlákshöfn	Southern Region	town	63.8562	-21.3866	2316
+Borgarnes	Western Region	town	64.5383	-21.9202	2250
+Sandgerði	Southern Peninsula	town	64.0388	-22.7059	2188
+Garður	Southern Peninsula	town	64.0703	-22.6512	2006
+Vogar	Southern Peninsula	town	63.9832	-22.3874	1818
+Höfn	Southern Region	town	64.2533	-15.2080	1813
+Neskaupstaður	Eastern Region	town	65.1487	-13.6889	1478
+Reyðarfjörður	Eastern Region	town	65.0341	-14.2085	1470
+Dalvík	Northeastern Region	town	65.9711	-18.5304	1385
+Stykkishólmur	Western Region	town	65.0743	-22.7303	1218
+Hvolsvöllur	Southern Region	town	63.7508	-20.2238	1181
+Siglufjörður	Northeastern Region	town	66.1505	-18.9096	1159
+Hella	Southern Region	town	63.8355	-20.3987	1083
+Eskifjörður	Eastern Region	town	65.0713	-14.0124	1063
+Bolungarvík	Westfjords Region	town	66.1575	-23.2507	985
+Ólafsvík	Western Region	town	64.8959	-23.7084	978
+Blönduós	Northwestern Region	town	65.6601	-20.2810	853
+Grindavík	Southern Peninsula	town	63.8442	-22.4318	817
+Grundarfjörður	Western Region	town	64.9250	-23.2593	810
+Ólafsfjörður	Northeastern Region	town	66.0720	-18.6480	771
+Patreksfjörður	Westfjords Region	town	65.5973	-24.0009	714
+Fáskrúðsfjörður	Eastern Region	town	64.9300	-14.0084	707
+Seydisfjordur	Eastern Region	town	65.2598	-14.0049	648	Seyðisfjörður
+Vopnafjörður	Eastern Region	town	65.7541	-14.8295	503
+Capital Region	Capital Region	state	64.1727	-21.5668		Höfuðborgarsvæðið	1
+Eastern Region	Eastern Region	state	65.1941	-15.0924		Austurland	7
+Northeastern Region	Northeastern Region	state	65.4736	-17.4433		Norðurland eystra	6
+Northwestern Region	Northwestern Region	state	65.4622	-19.8471		Norðurland vestra	5
+Southern Peninsula	Southern Peninsula	state	63.9415	-22.2019		Suðurnes	2
+Southern Region	Southern Region	state	64.1292	-18.7122		Suðurland	8
+Western Region	Western Region	state	64.9021	-21.7068		Vesturland	3
+Westfjords Region	Westfjords Region	state	65.9082	-21.8079		Vestfirðir	4
