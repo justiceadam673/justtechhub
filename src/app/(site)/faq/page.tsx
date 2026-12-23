@@ -3,7 +3,7 @@ import { PageHero } from "@/components/site/PageHero";
 import { Invite, Questions } from "@/components/site/sections";
 import { getContent } from "@/lib/site-content";
 
-export const metadata: Metadata = { title: "FAQ", description: "Short answers about cost, payment and getting started with Justtechhub." };
+export const metadata: Metadata = { title: "Questions about cost, payment and timing", description: "Short answers about what software costs, how you pay, how long it takes and who owns it when it is finished." };
 
 export default async function FaqPage() {
   const questions = await getContent("faq");

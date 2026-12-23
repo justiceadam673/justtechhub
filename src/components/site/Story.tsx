@@ -146,7 +146,7 @@ export function Story() {
             ))}
           </h1>
           <p className="lede">
-            Justtechhub finds the problem that is costing you, then designs and builds the software that ends it.
+            Justtechhub builds websites, apps and business software in Nigeria. We find the problem that is costing you, then build what ends it.
           </p>
           <a className="button" href="#start">
             Tell us your problem

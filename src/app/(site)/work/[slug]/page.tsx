@@ -2,9 +2,11 @@ import type { Metadata } from "next";
 import Image from "next/image";
 import Link from "next/link";
 import { notFound } from "next/navigation";
+import { JsonLd } from "@/components/site/JsonLd";
 import { PageHero } from "@/components/site/PageHero";
 import { PostBody } from "@/components/site/PostBody";
 import { Invite } from "@/components/site/sections";
+import { trailData } from "@/lib/structured-data";
 import { lines } from "@/lib/work";
 import { getWork } from "@/lib/work-data";
 
@@ -12,7 +14,8 @@ export async function generateMetadata({ params }: PageProps<"/work/[slug]">): P
   const { slug } = await params;
   const work = (await getWork()).find((w) => w.slug === slug);
   if (!work) return {};
-  return { title: work.name, description: work.what, openGraph: { title: work.name, description: work.what, images: work.pictures.slice(0, 1).map((p) => p.src) } };
+  const description = [work.what, ...lines(work.does)].join(". ");
+  return { title: work.what ? `${work.name}: ${work.what}` : work.name, description, openGraph: { title: work.name, description, images: work.pictures.slice(0, 1).map((p) => p.src) } };
 }
 
 export default async function WorkItemPage({ params }: PageProps<"/work/[slug]">) {
@@ -26,6 +29,7 @@ export default async function WorkItemPage({ params }: PageProps<"/work/[slug]">
   const [main, ...others] = work.pictures;
   return (
     <>
+      <JsonLd data={trailData(["Portfolio", "/work"], [work.name, `/work/${work.slug}`])} />
       <PageHero colour="ink" title={work.name} lede={work.what}>
         {work.url && (
           <p className="work-open">

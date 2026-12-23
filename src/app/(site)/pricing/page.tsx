@@ -7,8 +7,8 @@ import { formatMoney } from "@/lib/money";
 import { PRICE_GROUPS, type PriceGroup, RUNNING_COSTS } from "@/lib/price-list";
 
 export const metadata: Metadata = {
-  title: "Pricing",
-  description: "The price of every Justtechhub package and extra, monthly care after launch, and a calculator that shows each payment.",
+  title: "Website and app development prices in Nigeria",
+  description: "What a website, online store or web app costs in Nigeria. Every Justtechhub package and extra with its price in naira, and a calculator that shows each payment.",
 };
 
 const EXTRAS = (Object.keys(PRICE_GROUPS) as PriceGroup[]).filter((g) => g !== "care");

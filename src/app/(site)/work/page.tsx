@@ -8,8 +8,8 @@ import { lines } from "@/lib/work";
 import { getWork } from "@/lib/work-data";
 
 export const metadata: Metadata = {
-  title: "Portfolio",
-  description: "Shops, communities, video calls, property and business tools we have built. Open them and try them.",
+  title: "Portfolio of websites, online stores and apps",
+  description: "Online stores, community sites, video calls, property and business software built by Justtechhub in Nigeria. Open them and try them.",
 };
 
 export default async function WorkPage() {

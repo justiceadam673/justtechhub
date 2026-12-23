@@ -6,7 +6,7 @@ import { getPackages, getPrices, getSettings } from "@/lib/data";
 import { today } from "@/lib/dates";
 
 export const metadata: Metadata = {
-  title: "Plan your project",
+  title: "Plan your project and see the price",
   description: "Tap your way through a short form, watch the price of your project add up and get your business plan on one page.",
 };
 

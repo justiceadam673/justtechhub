@@ -25,7 +25,7 @@ export const KINDS = {
     title: "Title",
     detail: "One-line summary",
     body: "Text",
-    note: "Leave an empty line between paragraphs. Start a line with ## for a heading, or with - for a list.",
+    note: "Leave an empty line between paragraphs. Start a line with ## for a heading, or with - for a list. Write a link as [words](/pricing).",
   },
   news: {
     name: "Company news",
@@ -34,7 +34,7 @@ export const KINDS = {
     title: "Title",
     detail: "One-line summary",
     body: "Text",
-    note: "Leave an empty line between paragraphs. Start a line with ## for a heading, or with - for a list.",
+    note: "Leave an empty line between paragraphs. Start a line with ## for a heading, or with - for a list. Write a link as [words](/pricing).",
   },
   team: {
     name: "Team",

@@ -5,6 +5,7 @@ import { AGREEMENT_SCHEMA } from "./agreement-schema";
 import { slugify } from "./content-kinds";
 import { PAY_SCHEMA } from "./pay-schema";
 import { MARKET_PRICES, STARTER_PACKAGES, STARTER_PRICES } from "./price-list";
+import { SEARCH_GUIDES } from "./search-guides";
 import { hasPage, STARTER_ANSWERS, STARTER_CONTENT } from "./site-defaults";
 import { SITE_SCHEMA } from "./site-schema";
 import { STAFF_SCHEMA } from "./staff-schema";
@@ -110,8 +111,8 @@ CREATE TABLE IF NOT EXISTS map_searches (
 );
 `;
 const SCHEMA = [BASE_SCHEMA, STAFF_SCHEMA, SITE_SCHEMA, AGREEMENT_SCHEMA, PAY_SCHEMA].join("\n");
-/** Changes with the text above and the price update, so an edit to either is applied on the next start. */
-const SCHEMA_VERSION = createHash("sha256").update(SCHEMA).update(JSON.stringify(MARKET_PRICES)).digest("hex").slice(0, 16);
+/** Changes with the text above, the price update and the added guides, so an edit to any of them is applied on the next start. */
+const SCHEMA_VERSION = createHash("sha256").update(SCHEMA).update(JSON.stringify([MARKET_PRICES, SEARCH_GUIDES])).digest("hex").slice(0, 16);
 
 function connect(url: string) {
   const local = /@(localhost|127\.0\.0\.1)[:/]/.test(url) || /sslmode=disable/.test(url);
@@ -183,6 +184,12 @@ async function migrate(sql: Sql) {
         await tx`UPDATE packages SET price_minor = ${to} WHERE code = ${code} AND price_minor = ${from}`;
         await tx`UPDATE price_items SET price_minor = ${to} WHERE code = ${code} AND price_minor = ${from}`;
       }
+    }
+    const guided = await tx`INSERT INTO settings (key, value) VALUES ('_search_guides', '1') ON CONFLICT DO NOTHING RETURNING key`;
+    if (guided.length) {
+      for (const g of STARTER_CONTENT.filter((c) => SEARCH_GUIDES.some((s) => s.title === c.title)))
+        await tx`INSERT INTO content (kind, title, detail, body, slug, published, published_on, sort)
+          VALUES (${g.kind}, ${g.title}, ${g.detail}, ${g.body}, ${slugify(g.title)}, true, ${g.published_on}, ${g.sort}) ON CONFLICT (slug) DO NOTHING`;
     }
     await tx`INSERT INTO settings (key, value) VALUES ('_schema', ${SCHEMA_VERSION})
       ON CONFLICT (key) DO UPDATE SET value = excluded.value`;

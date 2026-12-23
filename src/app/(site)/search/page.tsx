@@ -16,7 +16,7 @@ export default async function SearchPage({ searchParams }: PageProps<"/search">)
   const [packages, content, works] = await Promise.all([getPackages(true), getContent("guide", "news", "faq"), getWork()]);
   const entries: Entry[] = [
     ...PAGES.map((p) => ({ kind: "Page", title: p.name, text: p.about, more: "", href: p.href })),
-    ...SERVICES.map((s) => ({ kind: "Service", title: s.name, text: s.line, more: s.gets.join(" "), href: `/services#${s.id}` })),
+    ...SERVICES.map((s) => ({ kind: "Service", title: s.name, text: s.line, more: s.gets.join(" "), href: `/services/${s.id}` })),
     ...INDUSTRIES.map((i) => ({
       kind: "Industry",
       title: i.name,

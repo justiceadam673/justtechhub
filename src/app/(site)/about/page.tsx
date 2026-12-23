@@ -7,8 +7,8 @@ import { getContent } from "@/lib/site-content";
 import { getWork } from "@/lib/work-data";
 
 export const metadata: Metadata = {
-  title: "About",
-  description: "Justtechhub is a software company that looks for the problem first, then builds the product that ends it.",
+  title: "About our software company",
+  description: "Justtechhub is a software development company in Nigeria, led by Adam Justice. We look for the problem first, then build the product that ends it.",
 };
 
 const BELIEFS = [

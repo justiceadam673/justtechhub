@@ -7,8 +7,8 @@ import { INDUSTRIES, PROBLEM_IDS, PROBLEMS } from "@/lib/offer";
 import { getWork } from "@/lib/work-data";
 
 export const metadata: Metadata = {
-  title: "Industries",
-  description: "What Justtechhub would build for shops, solar companies, property, events, churches, schools and service businesses.",
+  title: "Software for shops, schools, churches and property",
+  description: "Websites and software for shops, solar companies, property, events, churches, schools and service businesses in Nigeria.",
 };
 
 const sentence = (text: string) => text.charAt(0).toUpperCase() + text.slice(1);
