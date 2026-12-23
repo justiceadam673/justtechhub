@@ -1,8 +1,10 @@
 "use server";
 
+import { after } from "next/server";
 import { z } from "zod";
 import type { ActionResult } from "@/components/ActionForm";
-import { TOPIC_IDS } from "@/lib/content-kinds";
+import { sendAlert } from "@/lib/alerts";
+import { TOPIC_IDS, TOPICS } from "@/lib/content-kinds";
 import { db, hasDatabase } from "@/lib/db";
 import { clientIp, withinLimit } from "@/lib/ratelimit";
 
@@ -30,9 +32,25 @@ export async function sendEnquiry(_: ActionResult, data: FormData): Promise<Acti
 
   const v = parsed.data;
   const sql = await db();
-  await sql`INSERT INTO leads (name, business, email, phone, source, package_id, problem)
+  const [lead] = await sql`INSERT INTO leads (name, business, email, phone, source, package_id, problem)
     VALUES (${v.name}, ${v.business}, ${v.email}, ${v.phone}, 'Website',
-      (SELECT id FROM packages WHERE id = ${Number(v.package_id) || 0} AND published), ${v.problem})`;
+      (SELECT id FROM packages WHERE id = ${Number(v.package_id) || 0} AND published), ${v.problem})
+    RETURNING id, (SELECT name FROM packages WHERE id = package_id) AS package`;
+  after(() =>
+    sendAlert({
+      subject: `New enquiry from ${v.name}`,
+      path: `/admin/leads/${lead.id}`,
+      button: "Open the lead",
+      rows: [
+        ["Business", v.business],
+        ["Email", v.email],
+        ["Phone", v.phone],
+        ["Package", lead.package ?? ""],
+      ],
+      words: v.problem,
+      replyTo: v.email,
+    }),
+  );
   return { ok: "Thank you. We’ve got it and we’ll be in touch." };
 }
 
@@ -59,6 +77,20 @@ export async function sendMessage(_: ActionResult, data: FormData): Promise<Acti
   const v = parsed.data;
   const sql = await db();
   await sql`INSERT INTO messages (topic, name, email, phone, body) VALUES (${v.topic}, ${v.name}, ${v.email}, ${v.phone}, ${v.body})`;
+  after(() =>
+    sendAlert({
+      subject: `New message from ${v.name}`,
+      path: "/admin/messages",
+      button: "Open messages",
+      rows: [
+        ["About", TOPICS[v.topic]],
+        ["Email", v.email],
+        ["Phone", v.phone],
+      ],
+      words: v.body,
+      replyTo: v.email,
+    }),
+  );
   return thanks;
 }
 

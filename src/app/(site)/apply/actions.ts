@@ -3,16 +3,18 @@
 import { randomBytes } from "node:crypto";
 import { headers } from "next/headers";
 import { redirect } from "next/navigation";
+import { after } from "next/server";
 import { z } from "zod";
 import type { ActionResult } from "@/components/ActionForm";
+import { sendAlert } from "@/lib/alerts";
 import { DRAWING } from "@/lib/agreements";
 import { planPath } from "@/lib/application-data";
 import { getPackages, getPrices, getSettings } from "@/lib/data";
-import { today } from "@/lib/dates";
+import { formatDate, today } from "@/lib/dates";
 import { db, hasDatabase } from "@/lib/db";
 import { email, read, refresh, required, text } from "@/lib/forms";
-import { parseMoney } from "@/lib/money";
-import { PLAN_IDS, type PlanId } from "@/lib/plans";
+import { formatMoney, parseMoney } from "@/lib/money";
+import { PLAN_IDS, PLANS, type PlanId } from "@/lib/plans";
 import {
   BUYERS,
   CARE,
@@ -103,13 +105,14 @@ export async function apply(_: ActionResult, data: FormData): Promise<ActionResu
   }
 
   const token = randomBytes(24).toString("base64url");
+  const problem = [a.offer, a.goal].filter(Boolean).join("\n\n");
   const sql = await db();
-  await sql.begin(async (tx) => {
+  const leadId = await sql.begin(async (tx) => {
     const [lead] = await tx<{ id: number }[]>`
       INSERT INTO leads ${tx({
         ...person,
         business: a.business,
-        problem: [a.offer, a.goal].filter(Boolean).join("\n\n") || `A project for ${a.business}`,
+        problem: problem || `A project for ${a.business}`,
         package_id: pickPackage(a, packages).item?.id ?? null,
         plan: a.plan,
         wanted_by: a.wanted_by || null,
@@ -118,7 +121,28 @@ export async function apply(_: ActionResult, data: FormData): Promise<ActionResu
       })} RETURNING id`;
     await tx`INSERT INTO applications (lead_id, token, answers, quote, currency, discount_minor)
       VALUES (${lead.id}, ${token}, ${tx.json(a)}, ${tx.json({ ...quote })}, ${settings.currency}, ${discount_minor})`;
+    return lead.id;
   });
+  const money = (minor: number) => formatMoney(minor, settings.currency);
+  after(() =>
+    sendAlert({
+      subject: `New application from ${a.business}`,
+      path: `/admin/leads/${leadId}`,
+      button: "Open the application",
+      rows: [
+        ["Name", person.name],
+        ["Email", person.email],
+        ["Phone", person.phone],
+        ["Package", quote.guessed ? `${quote.package_name} (our guess, they asked us to choose)` : quote.package_name],
+        ["Estimate", `${quote.from ? "from " : ""}${money(quote.total_minor)}`],
+        ["Discount", discount_minor ? `They could pay ${money(quote.total_minor - discount_minor)}` : ""],
+        ["Paying", PLANS[a.plan].name],
+        ["Needed by", a.wanted_by && formatDate(a.wanted_by)],
+      ],
+      words: problem,
+      replyTo: person.email,
+    }),
+  );
   refresh();
   redirect(planPath(token));
 }

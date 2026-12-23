@@ -25,7 +25,7 @@ While you plan a project, your answers are saved in your own browser so you can 
 When you send a form, we store your internet address with a count of how many forms came from it. This stops one person from flooding the site. The count stops applying after an hour and is cleared later.
 
 ## Where it is kept
-In our database. The companies that host this website and its database store it for us.
+In our database. When you send a form, we also email ourselves a copy of the main details so we can reply quickly. The companies that host this website and its database, and the ones that carry our email, handle it for us.
 
 ## Your choices
 You can ask what we hold about you, ask us to correct it, or ask us to delete it. You can also ask to be taken off the list for guides. Use the contact page and tell us which email or phone number you used.`;

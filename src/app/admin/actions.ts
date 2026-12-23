@@ -5,6 +5,7 @@ import { z } from "zod";
 import type { ActionResult } from "@/components/ActionForm";
 import { endSession, ensureOwner, hashPassword, requireUser, startSession, verifyPassword } from "@/lib/auth";
 import { logActivity } from "@/lib/activity";
+import { saveAlertAddress, sendAlert } from "@/lib/alerts";
 import { formatDate, today } from "@/lib/dates";
 import { db, hasDatabase } from "@/lib/db";
 import { addProject, findOrAddClient } from "@/lib/deals";
@@ -421,4 +422,23 @@ export async function saveSettings(_: ActionResult, data: FormData): Promise<Act
   await logActivity(user, "Changed the company settings", "/admin/settings");
   refresh();
   return { ok: "Saved." };
+}
+
+/** Saves where alerts go and sends one there, so a mistake shows now and not when a client writes. */
+export async function saveAlerts(_: ActionResult, data: FormData): Promise<ActionResult> {
+  const user = await requireUser("company");
+  const { value, error } = read(z.object({ alert_email: z.email("That email address doesn’t look right.").max(200) }), data);
+  if (error !== undefined) return { error };
+  if (!(await withinLimit("alert-test", 10, 3600))) return { error: "That’s a lot of test emails. Please try again in an hour." };
+  await saveAlertAddress(value.alert_email);
+  await logActivity(user, "Changed where email alerts go", "/admin/settings");
+  const problem = await sendAlert({
+    subject: "Your email alerts work",
+    path: "/admin/leads",
+    button: "Open leads",
+    rows: [],
+    words: "You’ll get an email like this when someone sends an enquiry, an application or a message through the website.",
+  });
+  refresh();
+  return problem ? { error: `Address saved, but the test email didn’t go out. ${problem}` } : { ok: `Saved. A test email is on its way to ${value.alert_email}.` };
 }
