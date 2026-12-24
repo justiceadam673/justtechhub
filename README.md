@@ -67,12 +67,15 @@ Each new enquiry, application and website message is emailed to the address unde
 
 ## How writing to found businesses works
 
-**Find clients** drafts a sales message for each business, by WhatsApp and by email. The wording fits the kind of business and shows a project from the portfolio that suits it. Pressing the button opens the message in the person's own WhatsApp or Gmail, where they press send.
+**Find clients** drafts a sales message for each business, by WhatsApp and by email. The wording fits the kind of business and shows a project from the portfolio that suits it. WhatsApp messages open in the person's own WhatsApp, where they press send. Emails do the same in Gmail until a Gmail account is connected. After that, **Send email** sends them from the workspace.
 
 - Leadership sets the early discount, the days to reply and the wording under **Find clients, Sales message**. It starts at 10%. The days count from the first message to each business (7 unless changed), and a second message never restarts them.
 - Opening a message saves the business as a lead, notes it in the history and sets a follow-up in 3 days.
 - Every message offers a way to stop. When someone does, press **They asked us to stop** on the lead. That number and address are then never offered again, also if the lead is deleted.
-- The workspace doesn't send these by itself on purpose. Resend forbids email to people who haven't asked for it, WhatsApp only lets a business write to people who agreed to it, and Nigeria's data protection directive (GAID 2025, article 18) asks for consent for direct marketing. Don't add automatic sending without that consent.
+- To connect Gmail, turn on 2-Step Verification for the account, make an [app password](https://myaccount.google.com/apppasswords), add `GMAIL_ADDRESS` and `GMAIL_APP_PASSWORD` in Vercel for Production and redeploy. **Sales message** has a test button. Everyone who can open Find clients sends from this one account. Google cancels the app password when the account's password changes.
+- Each email is sent by one press, after reading it, to one business. The same business can't be emailed twice in a day, and at most 20 emails go out in a day.
+- Gmail [forbids unsolicited commercial mail](https://www.google.com/gmail/about/policy/) and may close an account over it. A separate account keeps the main one out of that risk.
+- The workspace doesn't send in bulk or by itself on purpose. Resend forbids email to people who haven't asked for it, WhatsApp only lets a business write to people who agreed to it, and Nigeria's data protection directive (GAID 2025, article 18) asks for consent for direct marketing. Don't add automatic sending without that consent.
 
 ## How applying and signing work
 

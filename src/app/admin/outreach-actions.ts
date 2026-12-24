@@ -1,16 +1,20 @@
 "use server";
 
+import type { TransactionSql } from "postgres";
 import { z } from "zod";
 import type { ActionResult } from "@/components/ActionForm";
 import { logActivity } from "@/lib/activity";
 import { requireUser } from "@/lib/auth";
-import { getLead } from "@/lib/data";
+import { getLead, getSettings } from "@/lib/data";
 import { addDays, today } from "@/lib/dates";
 import { db } from "@/lib/db";
 import { read, refresh, required } from "@/lib/forms";
+import { salesMailbox, sendFromGmail } from "@/lib/gmail";
 import { getSalesSettings, getWritten, hasStopped, saveSalesSettings } from "@/lib/outreach-data";
 import { keepProspect } from "@/lib/prospects";
-import { type Channel, CHANNELS, contactKeys, DEFAULT_TEMPLATES, offerLine, unknownBlank } from "@/lib/sales-message";
+import { withinLimit } from "@/lib/ratelimit";
+import { type Channel, CHANNELS, contactKeys, DAILY_EMAILS, DEFAULT_TEMPLATES, keepStopLine, offerLine, senderName, unknownBlank } from "@/lib/sales-message";
+import type { Lead } from "@/lib/types";
 
 const FOLLOW_UP_DAYS = 3;
 
@@ -20,31 +24,107 @@ const targetShape = z.union([
 ]);
 export type OutreachTarget = z.infer<typeof targetShape>;
 
-/** Notes that a message was opened, ready to send. Whether it was then sent only the person knows. */
-export async function noteOutreach(target: OutreachTarget, channel: Channel): Promise<ActionResult> {
-  const user = await requireUser("leads");
+/** The lead a message is for, saved first if it comes from a search. */
+async function leadFor(target: OutreachTarget, userId: number): Promise<{ lead: Lead; error?: never } | { error: string; lead?: never }> {
   const to = targetShape.parse(target);
-  const by = z.enum(Object.keys(CHANNELS) as [Channel, ...Channel[]]).parse(channel);
-  const id = "lead" in to ? to.lead : await keepProspect(to.search, to.ref, user.id);
+  const id = "lead" in to ? to.lead : await keepProspect(to.search, to.ref, userId);
   const lead = id ? await getLead(id) : undefined;
   if (!lead) return { error: "This couldn’t be saved as a lead. Search again, then save it." };
   if (await hasStopped(lead)) return { error: "They asked us to stop. Please don’t send it." };
+  return { lead };
+}
 
+/** What this business has been promised, for its history. */
+async function promisedTo(leadId: number) {
   const { offer } = await getSalesSettings();
-  const promised = offerLine(offer, today(), (await getWritten([lead.id])).get(lead.id)?.first);
+  const line = offerLine(offer, today(), (await getWritten([leadId])).get(leadId)?.first);
+  return line && `The offer: ${line}`;
+}
+
+async function keepInHistory(tx: TransactionSql, leadId: number, userId: number, what: string) {
+  await tx`INSERT INTO lead_notes (lead_id, author_id, body) VALUES (${leadId}, ${userId}, ${what})`;
+  await tx`UPDATE leads SET stage = CASE WHEN stage = 'new' THEN 'contacted' ELSE stage END,
+    next_follow_up = coalesce(next_follow_up, ${addDays(today(), FOLLOW_UP_DAYS)}::date) WHERE id = ${leadId} AND stage NOT IN ('won', 'lost')`;
+}
+
+/** Notes that a message was opened, ready to send. Whether it was then sent only the person knows. */
+export async function noteOutreach(target: OutreachTarget, channel: Channel): Promise<ActionResult> {
+  const user = await requireUser("leads");
+  const by = z.enum(Object.keys(CHANNELS) as [Channel, ...Channel[]]).parse(channel);
+  const { lead, error } = await leadFor(target, user.id);
+  if (error !== undefined) return { error };
+
+  const promised = await promisedTo(lead.id);
   const sql = await db();
   await sql.begin(async (tx) => {
     // Pressing again, or on the other email button, isn't a second message.
     const [recent] = await tx`SELECT 1 FROM outreach WHERE lead_id = ${lead.id} AND channel = ${by} AND opened_at > now() - interval '1 hour'`;
     if (recent) return;
     await tx`INSERT INTO outreach (lead_id, channel, user_id) VALUES (${lead.id}, ${by}, ${user.id})`;
-    await tx`INSERT INTO lead_notes (lead_id, author_id, body)
-      VALUES (${lead.id}, ${user.id}, ${[`Opened the sales message in ${CHANNELS[by]}.`, promised && `The offer: ${promised}`].filter(Boolean).join(" ")})`;
-    await tx`UPDATE leads SET stage = CASE WHEN stage = 'new' THEN 'contacted' ELSE stage END,
-      next_follow_up = coalesce(next_follow_up, ${addDays(today(), FOLLOW_UP_DAYS)}::date) WHERE id = ${lead.id} AND stage NOT IN ('won', 'lost')`;
+    await keepInHistory(tx, lead.id, user.id, [`Opened the sales message in ${CHANNELS[by]}.`, promised].filter(Boolean).join(" "));
   });
   refresh();
   return { ok: "Saved in Leads, with a follow-up in 3 days." };
+}
+
+const emailShape = z.object({
+  to: z.email("This email address doesn’t look right.").max(200),
+  subject: z.string().trim().min(1, "The email needs a subject.").max(200),
+  text: z.string().trim().min(1, "The email is empty.").max(8000, "This email is too long."),
+});
+
+/** Sends one email to one business, because someone read it and pressed Send. There is no way to send to many at once, on purpose. */
+export async function sendSalesEmail(target: OutreachTarget, email: z.input<typeof emailShape>): Promise<ActionResult> {
+  const user = await requireUser("leads");
+  const parsed = emailShape.safeParse(email);
+  if (!parsed.success) return { error: parsed.error.issues[0].message };
+  const { to, subject, text } = parsed.data;
+  const { lead, error } = await leadFor(target, user.id);
+  if (error !== undefined) return { error };
+  if (lead.email.trim().toLowerCase() !== to.toLowerCase()) return { error: `This lead’s email address is now ${lead.email || "empty"}. Open the lead and write from there.` };
+
+  const promised = await promisedTo(lead.id);
+  const { company_name } = await getSettings();
+  const sql = await db();
+  // The place is taken before sending, so that two presses, or two people, can't send twice or pass the limit.
+  const claim = await sql.begin(async (tx): Promise<{ id: number; error?: never } | { error: string; id?: never }> => {
+    await tx`SELECT pg_advisory_xact_lock(74726802)`;
+    const [{ today: all, them }] = await tx`SELECT count(*) AS today, count(*) FILTER (WHERE lead_id = ${lead.id}) AS them FROM outreach
+      WHERE sent AND (opened_at AT TIME ZONE 'Africa/Lagos')::date = ${today()}`;
+    if (them > 0) return { error: "They’ve already been emailed today." };
+    if (all >= DAILY_EMAILS) return { error: `${DAILY_EMAILS} emails have gone out today, which is the limit here. It keeps your Gmail account from being closed. Carry on tomorrow.` };
+    const [row] = await tx`INSERT INTO outreach (lead_id, channel, user_id, sent) VALUES (${lead.id}, 'email', ${user.id}, true) RETURNING id`;
+    return { id: row.id };
+  });
+  if (claim.error !== undefined) return { error: claim.error };
+
+  const failed = await sendFromGmail({ to, from: senderName(user.name, company_name), subject, text: keepStopLine(text) });
+  if (failed && !failed.maybeSent) {
+    await sql`DELETE FROM outreach WHERE id = ${claim.id}`;
+    refresh();
+    return { error: failed.problem };
+  }
+  await sql.begin((tx) =>
+    keepInHistory(tx, lead.id, user.id, [failed ? `Tried to email “${subject}”. ${failed.problem}` : `Emailed “${subject}” to ${to}.`, promised].filter(Boolean).join(" ")),
+  );
+  refresh();
+  return failed ? { error: failed.problem } : { ok: "Sent. It’s in Leads, with a follow-up in 3 days." };
+}
+
+/** Sends the sample to the connected account itself. */
+export async function testSalesEmail(): Promise<ActionResult> {
+  const user = await requireUser("company");
+  const address = salesMailbox();
+  if (!address) return { error: "No Gmail account is connected yet." };
+  if (!(await withinLimit("sales-mail-test", 5, 3600))) return { error: "That’s a lot of tests. Please try again in an hour." };
+  const { company_name } = await getSettings();
+  const failed = await sendFromGmail({
+    to: address,
+    from: senderName(user.name, company_name),
+    subject: "Your sales emails work",
+    text: "This came from your workspace. You can now send emails straight from Find clients, and replies arrive in this inbox.",
+  });
+  return failed ? { error: failed.problem } : { ok: `Sent. Look in the inbox of ${address}.` };
 }
 
 export async function stopOutreach(id: number): Promise<ActionResult> {

@@ -2,7 +2,7 @@
 
 import Link from "next/link";
 import { createContext, useContext, useRef, useState, useTransition } from "react";
-import { noteOutreach, type OutreachTarget } from "@/app/admin/outreach-actions";
+import { noteOutreach, type OutreachTarget, sendSalesEmail } from "@/app/admin/outreach-actions";
 import type { ActionResult } from "@/components/ActionForm";
 import { formatDate } from "@/lib/dates";
 import { whatsappNumber } from "@/lib/outreach";
@@ -20,7 +20,7 @@ interface Contact extends Recipient {
   email: string;
 }
 
-/** The message to one business, to read, change and open in WhatsApp or email. Nothing is sent from here. */
+/** The message to one business, to read, change and send. Emails go out from here once a Gmail account is connected. */
 export function SalesMessage({ to, target, opened }: { to: Contact; target: OutreachTarget; opened: Channel[] }) {
   const kit = useContext(KitContext)!;
   const number = whatsappNumber(to.phone);
@@ -32,6 +32,7 @@ export function SalesMessage({ to, target, opened }: { to: Contact; target: Outr
   }));
   const [subject, setSubject] = useState(() => writeMessage(kit.templates.subject, to, kit));
   const [result, setResult] = useState<ActionResult>(null);
+  const [sent, setSent] = useState(false);
   const [pending, start] = useTransition();
   if (!ways.length) return <p>There is no email address or WhatsApp number to write to.</p>;
 
@@ -41,6 +42,15 @@ export function SalesMessage({ to, target, opened }: { to: Contact; target: Outr
       const answer = await noteOutreach(target, channel).catch(() => ({ error: "The message opened, but it couldn’t be noted in Leads." }));
       setResult(answer);
     });
+  const send = () =>
+    start(async () => {
+      const answer = await sendSalesEmail(target, { to: to.email, subject, text }).catch(() => ({
+        error: "Something went wrong. Look in Gmail’s Sent folder before you try again.",
+      }));
+      setResult(answer);
+      setSent(Boolean(answer && "ok" in answer));
+    });
+  const sendsHere = channel === "email" && kit.mailbox;
   const open = { target: "_blank", rel: "noreferrer", onClick: note };
 
   return (
@@ -48,9 +58,13 @@ export function SalesMessage({ to, target, opened }: { to: Contact; target: Outr
       {ways.length > 1 && (
         <div className="sales-ways" role="group" aria-label="Send by">
           {ways.map((c) => (
-            <button key={c} type="button" className="button quiet" aria-pressed={c === channel} onClick={() => setChannel(c)}>
+            <button key={c} type="button" className="button quiet" aria-pressed={c === channel} disabled={pending}
+              onClick={() => {
+                setChannel(c);
+                setResult(null);
+              }}>
               {CHANNELS[c]}
-              {opened.includes(c) && " (opened)"}
+              {opened.includes(c) && " (written)"}
             </button>
           ))}
         </div>
@@ -72,19 +86,30 @@ export function SalesMessage({ to, target, opened }: { to: Contact; target: Outr
           </a>
         ) : (
           <>
-            <a className="button" href={gmailLink(to.email, subject, text)} {...open}>
+            {kit.mailbox && (
+              <button type="button" className="button" disabled={pending || sent} onClick={send}>
+                {pending ? "Sending…" : sent ? "Sent" : "Send email"}
+              </button>
+            )}
+            <a className={kit.mailbox ? "button quiet" : "button"} href={gmailLink(to.email, subject, text)} {...open}>
               Open in Gmail
             </a>
-            <a className="button quiet" href={mailLink(to.email, subject, text)} onClick={note}>
-              Another email app
-            </a>
+            {!kit.mailbox && (
+              <a className="button quiet" href={mailLink(to.email, subject, text)} onClick={note}>
+                Another email app
+              </a>
+            )}
           </>
         )}
         <p role="status" className={result?.error ? "form-error" : "form-ok"}>
-          {pending ? "Saving…" : (result?.error ?? result?.ok)}
+          {pending ? (sendsHere ? "" : "Saving…") : (result?.error ?? result?.ok)}
         </p>
       </div>
-      <small>It opens ready to go. Nothing is sent until you press send there.</small>
+      <small>
+        {sendsHere
+          ? `“Send email” sends it at once from ${kit.mailbox}. Replies arrive in that inbox.`
+          : "It opens ready to go. Nothing is sent until you press send there."}
+      </small>
     </div>
   );
 }
