@@ -806,3 +806,24 @@ summary {
   white-space: pre-wrap;
   overflow-wrap: anywhere;
 }
+
+.sales-mailbox {
+  margin-bottom: 24px;
+}
+
+.sales-mailbox h2 {
+  margin-top: 0;
+}
+
+.sales-mailbox ol {
+  display: grid;
+  gap: 6px;
+  margin: 0;
+  padding-left: 22px;
+  list-style: decimal;
+}
+
+.sales-mailbox a {
+  color: var(--blue);
+  text-decoration: underline;
+}

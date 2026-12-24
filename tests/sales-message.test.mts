@@ -6,7 +6,7 @@ import {
 } from "../src/lib/sales-message.ts";
 import { STARTER_WORK } from "../src/lib/work.ts";
 
-const kit: Kit = { templates: DEFAULT_TEMPLATES, offer: { percent: 15, days: 7 }, today: "2026-12-23", sender: "Ada from Justtechhub", siteUrl: "https://site.test", work: STARTER_WORK };
+const kit: Kit = { templates: DEFAULT_TEMPLATES, offer: { percent: 15, days: 7 }, today: "2026-12-23", sender: "Ada from Justtechhub", mailbox: null, siteUrl: "https://site.test", work: STARTER_WORK };
 const salon = { business: "Bright Star", kind: "beauty", hasWebsite: false, firstWritten: null };
 
 test("each kind of business gets its own reason and a project that suits it", () => {

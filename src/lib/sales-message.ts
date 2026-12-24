@@ -11,6 +11,9 @@ export type Channel = keyof typeof CHANNELS;
 /** After this many in a day the workspace advises to stop. A careful choice of ours, not a published limit. */
 export const DAILY_ADVICE = 20;
 
+/** Emails the workspace itself sends in a day, from everyone together, because they all use one Gmail account. */
+export const DAILY_EMAILS = 20;
+
 /** Every message ends with this, whatever the template says. */
 export const STOP_LINE = "If you’d rather not hear from us, reply STOP and I won’t write again.";
 
@@ -106,6 +109,8 @@ export interface Kit {
   offer: Offer;
   today: string;
   sender: string;
+  /** The Gmail address the workspace can send from, or null when emails have to be opened in Gmail. */
+  mailbox: string | null;
   siteUrl: string;
   work: Pick<Work, "slug" | "name" | "what">[];
 }
@@ -145,6 +150,9 @@ export function writeMessage(template: string, to: Recipient, kit: Kit): string 
 }
 
 export const withStopLine = (message: string) => `${message.trim()}\n\n${STOP_LINE}`;
+
+/** For an email that goes out at once: the way to stop is put back if it was taken out. */
+export const keepStopLine = (message: string) => (/\bSTOP\b/.test(message) ? message.trim() : withStopLine(message));
 
 /** A word in braces that isn't one of ours would reach a client as it is. */
 export const unknownBlank = (template: string) => [...template.matchAll(/\{([^{}]*)\}/g)].map((m) => m[1]).find((name) => !Object.hasOwn(BLANKS, name));

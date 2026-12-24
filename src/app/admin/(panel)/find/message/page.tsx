@@ -4,8 +4,8 @@ import { ActionForm } from "@/components/ActionForm";
 import { Field, PageTitle } from "@/components/admin/ui";
 import { requireUser } from "@/lib/auth";
 import { getKit, getSalesSettings } from "@/lib/outreach-data";
-import { BLANKS, STOP_LINE, withStopLine, writeMessage } from "@/lib/sales-message";
-import { resetSalesMessage, saveSalesMessage } from "../../../outreach-actions";
+import { BLANKS, DAILY_EMAILS, STOP_LINE, withStopLine, writeMessage } from "@/lib/sales-message";
+import { resetSalesMessage, saveSalesMessage, testSalesEmail } from "../../../outreach-actions";
 
 export const metadata: Metadata = { title: "Sales message" };
 
@@ -20,6 +20,37 @@ export default async function SalesMessagePage() {
           Back to Find clients
         </Link>
       </PageTitle>
+      <section className="card agreement-next sales-mailbox">
+        <h2>Send emails from here</h2>
+        {kit.mailbox ? (
+          <>
+            <p>
+              On. Emails go out from {kit.mailbox}, one at a time, when someone presses “Send email”. Replies arrive in that inbox. At most {DAILY_EMAILS} go out in a
+              day.
+            </p>
+            <ActionForm action={testSalesEmail} submit="Send a test to that inbox" pendingLabel="Sending…" buttonClass="button quiet" />
+          </>
+        ) : (
+          <>
+            <p>Off. Until you connect a Gmail account, emails open in Gmail and you press send there. To connect one:</p>
+            <ol>
+              <li>
+                Choose the Gmail account. A separate one for sales is safer, because Google can close an account when people report its emails as spam.
+              </li>
+              <li>
+                Turn on 2-Step Verification for it, then make an{" "}
+                <a href="https://myaccount.google.com/apppasswords" target="_blank" rel="noreferrer">
+                  app password
+                </a>
+                .
+              </li>
+              <li>In Vercel, add GMAIL_ADDRESS with the address and GMAIL_APP_PASSWORD with the app password. Mark the password as sensitive.</li>
+              <li>Redeploy, come back here and send a test.</li>
+            </ol>
+            <p>The app password can open that whole mailbox, so never share it. You can cancel it at any time on the same Google page.</p>
+          </>
+        )}
+      </section>
       <div className="split wide-left">
         <div>
           <ActionForm key={resets} action={saveSalesMessage} submit="Save" className="card">

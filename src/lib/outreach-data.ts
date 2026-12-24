@@ -3,6 +3,7 @@ import type { User } from "./auth";
 import { getSettings } from "./data";
 import { today } from "./dates";
 import { db } from "./db";
+import { salesMailbox } from "./gmail";
 import { type Channel, contactKeys, DEFAULT_TEMPLATES, type Kit, type Offer, senderName, type Templates } from "./sales-message";
 import { SITE_URL } from "./site-url";
 import { getWork } from "./work-data";
@@ -39,6 +40,7 @@ export async function getKit(user: User): Promise<Kit> {
     offer,
     today: today(),
     sender: senderName(user.name, company_name),
+    mailbox: salesMailbox(),
     siteUrl: SITE_URL,
     work: work.map(({ slug, name, what }) => ({ slug, name, what })),
   };
