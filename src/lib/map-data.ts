@@ -171,6 +171,8 @@ export interface Business {
   ref: string;
   name: string;
   kind: string;
+  /** The one of KINDS that fits it best, which decides what a sales message says. */
+  group: KindId | null;
   address: string;
   phone: string;
   email: string;
@@ -236,6 +238,9 @@ export function boxAround(at: Point, km: number) {
   return { west: at.lon - lon, east: at.lon + lon, south: at.lat - lat, north: at.lat + lat };
 }
 
+/** The most exact category decides, so a shop for beauty products counts as beauty. */
+const groupOf = (path: readonly string[]) =>
+  path.toReversed().flatMap((c) => (Object.keys(KINDS) as KindId[]).filter((id) => (KINDS[id].categories as readonly string[]).includes(c)))[0] ?? null;
 const contactsOf = (p: MapPlace) => ({ phone: p.phones?.[0] ?? "", email: p.emails?.[0] ?? "" });
 const websiteOf = (p: MapPlace) => p.websites?.find((s) => !networkOf(s)) ?? "";
 
@@ -295,6 +300,7 @@ export function readBusinesses(places: MapPlace[], wanted: Wanted): Business[] {
           ref: `overture/${p.id}`,
           name,
           kind: (p.taxonomy?.primary ?? "").replaceAll("_", " "),
+          group: groupOf(p.taxonomy?.hierarchy ?? []),
           address: [address?.freeform, address?.locality].filter(Boolean).join(", "),
           phone,
           email,

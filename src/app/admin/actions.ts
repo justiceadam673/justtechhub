@@ -15,7 +15,7 @@ import { PLANS, PLAN_IDS, type PlanId, splitPrice } from "@/lib/plans";
 import { clientIp, withinLimit } from "@/lib/ratelimit";
 import { getSettings } from "@/lib/data";
 import { type OnlinePayment, settle } from "@/lib/paystack";
-import { readSearch } from "@/lib/prospects";
+import { keepProspect } from "@/lib/prospects";
 import { METHODS, PROJECT_STATUSES, PROJECT_STATUS_LABEL, SOURCES, STAGES, STAGE_LABEL, type Project } from "@/lib/types";
 
 /* ---------------------------------------------------------------- sign in */
@@ -156,19 +156,7 @@ export async function deleteLead(id: number): Promise<ActionResult> {
 /** Saves a business from a map search as a lead. Details come from the stored search, not from the browser. */
 export async function saveProspect(searchKey: string, ref: string): Promise<ActionResult> {
   const user = await requireUser("leads");
-  const found = (await readSearch(searchKey))?.businesses.find((b) => b.ref === ref);
-  if (!found) return { error: "Search again, then save it." };
-  const problem = [
-    found.website ? `Has a website: ${found.website}` : "No website listed on the map.",
-    [found.kind, found.address].filter(Boolean).join(", "),
-    ...(found.socials ?? []),
-  ]
-    .filter(Boolean)
-    .join("\n");
-  const sql = await db();
-  await sql`INSERT INTO leads (name, business, email, phone, source, problem, map_ref, owner_id)
-    VALUES (${found.name.slice(0, 200)}, ${found.name.slice(0, 200)}, ${found.email}, ${found.phone}, 'Outreach', ${problem}, ${ref}, ${user.id})
-    ON CONFLICT (map_ref) DO NOTHING`;
+  if (!(await keepProspect(searchKey, ref, user.id))) return { error: "Search again, then save it." };
   refresh();
   return { ok: "Saved to leads." };
 }

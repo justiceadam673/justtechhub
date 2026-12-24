@@ -2,12 +2,16 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { Suspense } from "react";
 import { ActionForm } from "@/components/ActionForm";
+import { OfferNotice, SalesButton, SalesKit } from "@/components/admin/SalesMessage";
 import { Field, PageTitle } from "@/components/admin/ui";
-import { requireUser } from "@/lib/auth";
+import { requireUser, type User } from "@/lib/auth";
 import { CONTINENTS, countriesIn, COUNTRY_CODES, countryName, regionName, WORLD } from "@/lib/countries";
 import { CONTACTS, type ContactId, KINDS, type KindId, networkOf } from "@/lib/map-data";
 import { NETWORK_NAMES, socialLookup, socialSearch, whatsappNumber } from "@/lib/outreach";
+import { getKit, getWritten, stoppedContacts, writtenToday } from "@/lib/outreach-data";
 import { findBusinesses, type Question, savedRefs } from "@/lib/prospects";
+import { contactKeys, DAILY_ADVICE } from "@/lib/sales-message";
+import { can } from "@/lib/teams";
 import { saveProspect } from "../../actions";
 
 export const metadata: Metadata = { title: "Find clients" };
@@ -45,7 +49,7 @@ function SocialSearch({ question }: { question: Question }) {
   );
 }
 
-async function Results({ question, page }: { question: Question; page: number }) {
+async function Results({ question, page, user }: { question: Question; page: number; user: User }) {
   const search = await findBusinesses(question).catch((error) => {
     console.error("Map search failed", error);
     return "failed" as const;
@@ -62,6 +66,13 @@ async function Results({ question, page }: { question: Question; page: number })
   const pages = Math.max(1, Math.ceil(search.businesses.length / PER_PAGE));
   const current = Math.min(page, pages);
   const list = search.businesses.slice((current - 1) * PER_PAGE, current * PER_PAGE);
+  const keysOf = (b: (typeof list)[number]) => contactKeys({ map_ref: b.ref, phone: b.phone, email: b.email });
+  const [kit, stopped, written, writtenCount] = await Promise.all([
+    getKit(user),
+    stoppedContacts(list.flatMap(keysOf)),
+    getWritten(list.flatMap((b) => saved.get(b.ref) ?? [])),
+    writtenToday(user.id),
+  ]);
   const further = search.step + 1 < search.steps && linkTo({ ...question, step: search.step + 1 });
 
   return (
@@ -106,76 +117,99 @@ async function Results({ question, page }: { question: Question; page: number })
           ))}
         </p>
       )}
+      {list.length > 0 && <OfferNotice kit={kit} mayChange={can(user, "company")} />}
+      {writtenCount >= DAILY_ADVICE && (
+        <p className="notice">
+          You’ve written to {writtenCount} businesses today. Stop here until tomorrow. Many messages to people who don’t know you can get your WhatsApp number or email
+          account blocked.
+        </p>
+      )}
       {list.length ? (
-        <div className="sheet">
-          <table>
-            <thead>
-              <tr>
-                <th>Business</th>
-                <th>Contact</th>
-                <th>Social media</th>
-                {question.withWebsite && <th>Website</th>}
-                <th>Lead</th>
-              </tr>
-            </thead>
-            <tbody>
-              {list.map((b) => {
-                const whatsapp = b.phone && whatsappNumber(b.phone);
+        <SalesKit kit={kit}>
+          <div className="sheet">
+            <table>
+              <thead>
+                <tr>
+                  <th>Business</th>
+                  <th>Contact</th>
+                  <th>Social media</th>
+                  {question.withWebsite && <th>Website</th>}
+                  <th>Message</th>
+                </tr>
+              </thead>
+              <tbody>
+                {list.map((b) => {
+                  const whatsapp = b.phone && whatsappNumber(b.phone);
+                  const before = written.get(saved.get(b.ref) ?? 0);
                 const known = new Set(b.socials.map(networkOf));
-                return (
-                  <tr key={b.ref}>
-                    <td>
-                      {b.name}
-                      <small>{[b.kind, b.address].filter(Boolean).join(", ")}</small>
-                    </td>
-                    <td className="find-links find-contact">
-                      {b.phone && <a href={`tel:${b.phone.replace(/[^\d+]/g, "")}`}>{b.phone}</a>}
-                      {whatsapp && (
-                        <a href={`https://wa.me/${whatsapp}`} target="_blank" rel="noreferrer">
-                          Try WhatsApp
-                        </a>
-                      )}
-                      {b.email && <a href={`mailto:${b.email}`}>{b.email}</a>}
-                    </td>
-                    <td className="find-links">
-                      {b.socials.map((link) => (
-                        <a key={link} href={link} target="_blank" rel="noreferrer">
-                          {networkOf(link) ?? "Social page"}
-                        </a>
-                      ))}
-                      <details>
-                        <summary>Look up</summary>
-                        {NETWORK_NAMES.filter((n) => !known.has(n)).map((network) => (
-                          <a key={network} href={socialLookup(network, b.name, question.place || (b.address.split(", ").at(-1) ?? ""))} target="_blank" rel="noreferrer">
-                            {network}
+                  return (
+                    <tr key={b.ref}>
+                      <td>
+                        {b.name}
+                        <small>{[b.kind, b.address].filter(Boolean).join(", ")}</small>
+                      </td>
+                      <td className="find-links find-contact">
+                        {b.phone && <a href={`tel:${b.phone.replace(/[^\d+]/g, "")}`}>{b.phone}</a>}
+                        {whatsapp && (
+                          <a href={`https://wa.me/${whatsapp}`} target="_blank" rel="noreferrer">
+                            Try WhatsApp
+                          </a>
+                        )}
+                        {b.email && <a href={`mailto:${b.email}`}>{b.email}</a>}
+                      </td>
+                      <td className="find-links">
+                        {b.socials.map((link) => (
+                          <a key={link} href={link} target="_blank" rel="noreferrer">
+                            {networkOf(link) ?? "Social page"}
                           </a>
                         ))}
-                      </details>
-                    </td>
-                    {question.withWebsite && (
-                      <td>
-                        {b.website ? (
-                          <a href={b.website} target="_blank" rel="noreferrer">
-                            Has one
-                          </a>
-                        ) : (
-                          <span className="tag tag-due">None listed</span>
-                        )}
+                        <details>
+                          <summary>Look up</summary>
+                          {NETWORK_NAMES.filter((n) => !known.has(n)).map((network) => (
+                            <a key={network} href={socialLookup(network, b.name, question.place || (b.address.split(", ").at(-1) ?? ""))} target="_blank" rel="noreferrer">
+                              {network}
+                            </a>
+                          ))}
+                        </details>
                       </td>
-                    )}
-                    <td>
-                      {saved.has(b.ref) ? (
-                        <Link href={`/admin/leads/${saved.get(b.ref)}`}>Open lead</Link>
-                      ) : (
-                        <ActionForm action={saveProspect.bind(null, search.key, b.ref)} submit="Save as lead" buttonClass="button quiet" />
+                      {question.withWebsite && (
+                        <td>
+                          {b.website ? (
+                            <a href={b.website} target="_blank" rel="noreferrer">
+                              Has one
+                            </a>
+                          ) : (
+                            <span className="tag tag-due">None listed</span>
+                          )}
+                        </td>
                       )}
-                    </td>
-                  </tr>
-                );
-              })}
-            </tbody>
-          </table>
-        </div>
+                      <td>
+                        <div className="sales-lead">
+                          {keysOf(b).some((key) => stopped.has(key)) ? (
+                            <span className="tag tag-overdue">Asked us to stop</span>
+                          ) : (
+                            (whatsapp || b.email) && (
+                              <SalesButton
+                                to={{ business: b.name, kind: b.group, hasWebsite: b.website !== "", firstWritten: before?.first ?? null, phone: b.phone, email: b.email }}
+                                target={{ search: search.key, ref: b.ref }}
+                                opened={before?.channels ?? []}
+                              />
+                            )
+                          )}
+                          {saved.has(b.ref) ? (
+                            <Link href={`/admin/leads/${saved.get(b.ref)}`}>Open lead</Link>
+                          ) : (
+                            <ActionForm action={saveProspect.bind(null, search.key, b.ref)} submit="Save as lead" buttonClass="button quiet" />
+                          )}
+                        </div>
+                      </td>
+                    </tr>
+                  );
+                })}
+              </tbody>
+            </table>
+          </div>
+        </SalesKit>
       ) : (
         <p className="empty">Nothing on the map fits. Try a bigger area, another kind of business or fewer words.</p>
       )}
@@ -194,7 +228,7 @@ async function Results({ question, page }: { question: Question; page: number })
 }
 
 export default async function FindPage({ searchParams }: PageProps<"/admin/find">) {
-  await requireUser("leads");
+  const user = await requireUser("leads");
   const query = await searchParams;
   const text = (name: string) => (typeof query[name] === "string" ? query[name].trim().slice(0, 80) : "");
   const number = (name: string) => Math.max(1, Math.min(10_000, Math.floor(Number(text(name))) || 1));
@@ -277,7 +311,7 @@ export default async function FindPage({ searchParams }: PageProps<"/admin/find"
             key={JSON.stringify(question)}
             fallback={<p className="empty">Searching the map. The first search of the day can take up to a minute.</p>}
           >
-            <Results question={question} page={page} />
+            <Results question={question} page={page} user={user} />
           </Suspense>
         </>
       )}

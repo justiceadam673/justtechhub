@@ -187,7 +187,7 @@ export async function findBusinesses(question: Question) {
   const steps = Math.max(1, Math.ceil(chosen.length / PARTS_PER_STEP));
   const step = Math.min(question.step, steps - 1);
   const { kind, contact, withWebsite, word } = question;
-  const key = ["v3", release, area.key, kind ?? "all", contact, withWebsite, plain(word), step].join("|");
+  const key = ["v4", release, area.key, kind ?? "all", contact, withWebsite, plain(word), step].join("|");
 
   let result = await readSearch(key);
   if (!result) {
@@ -207,4 +207,26 @@ export async function savedRefs(): Promise<Map<string, number>> {
   const sql = await db();
   const rows = await sql<{ id: number; map_ref: string }[]>`SELECT id, map_ref FROM leads WHERE map_ref IS NOT NULL`;
   return new Map(rows.map((r) => [r.map_ref, r.id]));
+}
+
+/** Saves a business from a stored search as a lead, or finds the lead it already is. Null when the search is too old. */
+export async function keepProspect(searchKey: string, ref: string, ownerId: number): Promise<number | null> {
+  const sql = await db();
+  const [known] = await sql<{ id: number }[]>`SELECT id FROM leads WHERE map_ref = ${ref}`;
+  if (known) return known.id;
+  const found = (await readSearch(searchKey))?.businesses.find((b) => b.ref === ref);
+  if (!found) return null;
+  const problem = [
+    found.website ? `Has a website: ${found.website}` : "No website listed on the map.",
+    [found.kind, found.address].filter(Boolean).join(", "),
+    ...(found.socials ?? []),
+  ]
+    .filter(Boolean)
+    .join("\n");
+  const name = found.name.slice(0, 200);
+  const [lead] = await sql<{ id: number }[]>`
+    INSERT INTO leads (name, business, email, phone, source, problem, map_ref, map_kind, has_website, owner_id)
+    VALUES (${name}, ${name}, ${found.email}, ${found.phone}, 'Outreach', ${problem}, ${ref}, ${found.group}, ${found.website !== ""}, ${ownerId})
+    ON CONFLICT (map_ref) DO UPDATE SET map_ref = excluded.map_ref RETURNING id`;
+  return lead.id;
 }

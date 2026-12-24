@@ -16,6 +16,9 @@ Only what you type into a form on this site:
 ## What we use it for
 To reply to you, to do the work you hire us for, to show who signed an agreement and when, and to send new guides if you asked for them. We don’t sell your details.
 
+## If we wrote to your business first
+We look for businesses we could help on Overture Maps, a public map of businesses, and may write to the phone number or email address listed there. We keep the business’s name, address, listed contact details and links, and a note of when we wrote. Reply STOP, or tell us through the contact page, and we won’t write again. We then keep only what we need to remember that.
+
 ## Cookies and tracking
 This site sets no cookies for visitors and has no advertising or analytics trackers. Staff get one cookie when they sign in to the private office.
 

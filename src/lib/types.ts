@@ -53,6 +53,10 @@ export interface Lead {
   client_id: number | null;
   /** The map entry this lead was found through. */
   map_ref: string | null;
+  /** What kind of business the map says it is, one of KINDS in map-data.ts. */
+  map_kind: string | null;
+  /** Whether the map lists a website for it. */
+  has_website: boolean;
   /** The colleague who looks after this lead. */
   owner_id: number | null;
   /** Chosen on the application form. Leads from anywhere else have neither. */

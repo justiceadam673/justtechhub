@@ -673,7 +673,7 @@ summary {
   margin: 0;
 }
 
-.first-message div {
+.first-message > div:not(.sales-message) {
   display: flex;
   flex-wrap: wrap;
   gap: 10px;
@@ -730,4 +730,79 @@ summary {
 .find-links details a {
   display: block;
   width: fit-content;
+}
+
+.sales-message {
+  display: grid;
+  gap: 16px;
+}
+
+.sales-message small {
+  color: var(--soft);
+}
+
+.sales-ways,
+.sales-send {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px;
+}
+
+.sales-ways .button[aria-pressed="true"] {
+  background: var(--blue);
+  color: #fff;
+}
+
+.sales-dialog {
+  width: min(640px, calc(100% - 24px));
+  max-height: calc(100dvh - 24px);
+  margin: auto;
+  padding: 24px;
+  border: 0;
+  border-radius: 16px;
+  background: #fff;
+  color: inherit;
+  white-space: normal;
+}
+
+.sales-dialog::backdrop {
+  background: rgb(13 11 43 / 0.55);
+}
+
+.sales-dialog header {
+  display: flex;
+  align-items: start;
+  justify-content: space-between;
+  gap: 16px;
+  margin-bottom: 16px;
+}
+
+.sales-dialog h2 {
+  margin: 0;
+  overflow-wrap: anywhere;
+}
+
+.sales-lead {
+  display: grid;
+  justify-items: start;
+  gap: 8px;
+}
+
+.sales-blanks > div + div {
+  margin-top: 10px;
+}
+
+.sales-blanks dt {
+  font-weight: 620;
+}
+
+.sales-blanks dd {
+  margin: 0;
+  color: var(--soft);
+}
+
+.sales-preview {
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
 }

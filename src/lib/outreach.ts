@@ -9,13 +9,9 @@ export function whatsappNumber(phone: string): string | null {
   return null;
 }
 
-export function firstMessage(lead: { name: string; business: string; source: string }, company: string): string {
-  if (lead.source === "Outreach") {
-    const who = lead.business || lead.name;
-    return `Hello, I'm writing from ${company}. We build websites and software for businesses. I came across ${who} and wondered: what is the one thing in running it that takes too much of your time? If it is something software can fix, I'd like to show you how.`;
-  }
-  return `Hello ${lead.name.split(" ")[0]}, thank you for contacting ${company}. I'd like to understand the problem properly. When is a good time to talk?`;
-}
+/** The reply to someone who wrote to the company first. */
+export const firstReply = (name: string, company: string) =>
+  `Hello ${name.split(" ")[0]}, thank you for contacting ${company}. I'd like to understand the problem properly. When is a good time to talk?`;
 
 /**
  * The networks don't let a website search them for businesses, so these open a Google search of one network
