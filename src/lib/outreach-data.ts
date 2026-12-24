@@ -14,6 +14,9 @@ interface SalesSettings {
   resets: number;
 }
 
+/** What the owner chose, until another discount is saved. */
+const STARTING_OFFER: Offer = { percent: 10, days: 7 };
+
 /** Under a name starting with "_", so getSettings() never hands it to the public website. */
 const KEY = "_sales_message";
 
@@ -21,7 +24,7 @@ export async function getSalesSettings(): Promise<SalesSettings> {
   const sql = await db();
   const [row] = await sql<{ value: string }[]>`SELECT value FROM settings WHERE key = ${KEY}`;
   const saved: Partial<SalesSettings> = row ? JSON.parse(row.value) : {};
-  return { templates: { ...DEFAULT_TEMPLATES, ...saved.templates }, offer: saved.offer ?? { percent: 0, days: 7 }, resets: saved.resets ?? 0 };
+  return { templates: { ...DEFAULT_TEMPLATES, ...saved.templates }, offer: saved.offer ?? STARTING_OFFER, resets: saved.resets ?? 0 };
 }
 
 export async function saveSalesSettings(settings: SalesSettings) {
