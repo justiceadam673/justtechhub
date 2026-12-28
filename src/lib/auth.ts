@@ -4,6 +4,7 @@ import { promisify } from "node:util";
 import { cookies } from "next/headers";
 import { redirect } from "next/navigation";
 import { cache } from "react";
+import { sendAlert, sendEmail } from "./alerts";
 import { db, hasDatabase } from "./db";
 import { type Area, can, type TeamId } from "./teams";
 
@@ -90,23 +91,57 @@ export async function requireUser(...areas: Area[]): Promise<User> {
   return user;
 }
 
-const INVITE_DAYS = 7;
+const INVITE_HOURS = 7 * 24;
+const RESET_HOURS = 1;
+
+const newToken = () => crypto.randomBytes(32).toString("base64url");
+const joinPath = (token: string) => `/admin/join/${token}`;
+
+async function saveInvite(userId: number, token: string, hours: number) {
+  const sql = await db();
+  await sql`INSERT INTO invites (user_id, token_hash, expires_at)
+    VALUES (${userId}, ${digest(token)}, now() + ${hours}::int * interval '1 hour')
+    ON CONFLICT (user_id) DO UPDATE SET token_hash = excluded.token_hash, expires_at = excluded.expires_at`;
+}
 
 /** Makes a link for choosing a password. Any earlier link for the same person stops working. */
 export async function createInvite(userId: number): Promise<string> {
+  const token = newToken();
+  await saveInvite(userId, token, INVITE_HOURS);
+  return joinPath(token);
+}
+
+/** Emails a link for choosing a new password. If it can't be delivered, the alert address hears about it, without the link. */
+export async function sendPasswordReset(address: string) {
   const sql = await db();
-  const token = crypto.randomBytes(32).toString("base64url");
-  await sql`INSERT INTO invites (user_id, token_hash, expires_at)
-    VALUES (${userId}, ${digest(token)}, now() + ${INVITE_DAYS}::int * interval '1 day')
-    ON CONFLICT (user_id) DO UPDATE SET token_hash = excluded.token_hash, expires_at = excluded.expires_at`;
-  return `/admin/join/${token}`;
+  const [person] = await sql<{ id: number; email: string; name: string }[]>`
+    SELECT id, email, coalesce(nullif(name, ''), email) AS name FROM users WHERE email = ${address} AND active AND password_hash IS NOT NULL`;
+  if (!person) return;
+  const token = newToken();
+  const problem = await sendEmail(person.email, {
+    subject: "Choose a new Justtechhub password",
+    path: joinPath(token),
+    button: "Choose a new password",
+    rows: [["Account", person.email]],
+    words: "Someone asked for a new password for this account. The link works once, for 1 hour. If it wasn’t you, ignore this email and your password stays the same.",
+  });
+  // Saved only once the email is out, so a failed one leaves a link that Leadership made by hand working.
+  if (!problem) return saveInvite(person.id, token, RESET_HOURS);
+  console.error("Password email not sent:", problem);
+  await sendAlert({
+    subject: `${person.name} can’t sign in`,
+    path: `/admin/people/${person.id}`,
+    button: "Open their page",
+    rows: [["Account", person.email], ["Why no email", problem]],
+    words: "They asked for a new password, but the email couldn’t be sent to them. If it was really them, make a link on their page and send it yourself.",
+  });
 }
 
 export async function readInvite(token: string) {
   if (!hasDatabase()) return undefined;
   const sql = await db();
-  const [person] = await sql<{ email: string; name: string }[]>`
-    SELECT u.email, u.name FROM invites i JOIN users u ON u.id = i.user_id
+  const [person] = await sql<{ email: string; name: string; joined: boolean }[]>`
+    SELECT u.email, u.name, u.password_hash IS NOT NULL AS joined FROM invites i JOIN users u ON u.id = i.user_id
     WHERE i.token_hash = ${digest(token)} AND i.expires_at > now() AND u.active`;
   return person;
 }

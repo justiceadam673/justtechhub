@@ -41,17 +41,22 @@ async function post(body: string, key: string): Promise<string> {
   }
 }
 
+/** Sends one email, trying twice, and returns what went wrong, if anything. */
+export async function sendEmail(to: string, alert: Alert): Promise<string> {
+  if (!canSendAlerts()) return "RESEND_API_KEY isn’t set in Vercel yet.";
+  const body = JSON.stringify({ from: FROM, to, reply_to: alert.replyTo || undefined, ...writeAlert(alert, SITE_URL) });
+  // The same key on both tries, so a slow first one can't turn into two emails.
+  const key = randomUUID();
+  return (await post(body, key)) && (await post(body, key));
+}
+
 /** Sends one alert and returns what went wrong, if anything. Never throws, because the enquiry itself is already saved. */
 export async function sendAlert(alert: Alert): Promise<string> {
   if (!canSendAlerts()) return "RESEND_API_KEY isn’t set in Vercel yet.";
   try {
     const to = await getAlertAddress();
     if (!to) return "There is no address to send alerts to.";
-    const { replyTo, ...email } = { replyTo: alert.replyTo || undefined, ...writeAlert(alert, SITE_URL) };
-    const body = JSON.stringify({ from: FROM, to, reply_to: replyTo, ...email });
-    // The same key on both tries, so a slow first one can't turn into two emails.
-    const key = randomUUID();
-    const problem = (await post(body, key)) && (await post(body, key));
+    const problem = await sendEmail(to, alert);
     if (problem) console.error("Alert not sent:", problem);
     await writeKey("_alert_problem", problem);
     return problem;

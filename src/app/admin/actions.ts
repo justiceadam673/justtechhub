@@ -1,11 +1,12 @@
 "use server";
 
 import { redirect } from "next/navigation";
+import { after } from "next/server";
 import { z } from "zod";
 import type { ActionResult } from "@/components/ActionForm";
-import { endSession, ensureOwner, hashPassword, requireUser, startSession, verifyPassword } from "@/lib/auth";
+import { endSession, ensureOwner, hashPassword, requireUser, sendPasswordReset, startSession, verifyPassword } from "@/lib/auth";
 import { logActivity } from "@/lib/activity";
-import { saveAlertAddress, sendAlert } from "@/lib/alerts";
+import { canSendAlerts, saveAlertAddress, sendAlert } from "@/lib/alerts";
 import { formatDate, today } from "@/lib/dates";
 import { db, hasDatabase } from "@/lib/db";
 import { addProject, findOrAddClient } from "@/lib/deals";
@@ -38,6 +39,20 @@ export async function signIn(_: ActionResult, data: FormData): Promise<ActionRes
 
   await startSession(user.id);
   redirect("/admin");
+}
+
+/** Answers the same whether or not the account exists, so it can't be used to find out who works here. */
+export async function forgotPassword(_: ActionResult, data: FormData): Promise<ActionResult> {
+  if (!hasDatabase()) return { error: "No database is connected yet." };
+  if (!canSendAlerts()) return { error: "Email isn’t switched on yet. Ask Leadership for a link to choose a new password." };
+  const { value, error } = read(z.object({ email: z.email("That email address doesn’t look right.").max(200) }), data);
+  if (error !== undefined) return { error };
+  const address = value.email.toLowerCase();
+  if (!(await withinLimit(`forgot:${await clientIp()}`, 20, 3600)) || !(await withinLimit(`forgot:${address}`, 5, 3600)))
+    return { error: "Too many requests. Please wait an hour." };
+  // Sent after the answer, so the time it takes gives nothing away either.
+  after(() => sendPasswordReset(address));
+  return { ok: "If that’s your sign-in email, a link is on its way. Check your spam folder too. If nothing comes, ask Leadership for a link." };
 }
 
 export async function signOut() {

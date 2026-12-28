@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { ActionForm } from "@/components/ActionForm";
+import { PasswordField } from "@/components/admin/PasswordField";
 import { Field, PageTitle } from "@/components/admin/ui";
 import { requireUser } from "@/lib/auth";
 import { teamNames } from "@/lib/teams";
@@ -31,12 +32,8 @@ export default async function AccountPage() {
       <h2>Password</h2>
       <ActionForm action={changePassword} submit="Change password" className="card" resetOnSuccess>
         <div className="fields">
-          <Field label="Current password">
-            <input name="current" type="password" autoComplete="current-password" required />
-          </Field>
-          <Field label="New password" hint="At least 10 characters.">
-            <input name="next" type="password" autoComplete="new-password" required minLength={10} />
-          </Field>
+          <PasswordField label="Current password" name="current" autoComplete="current-password" required />
+          <PasswordField label="New password" hint="At least 10 characters." name="next" autoComplete="new-password" required minLength={10} />
         </div>
       </ActionForm>
     </>
