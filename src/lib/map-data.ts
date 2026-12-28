@@ -195,6 +195,8 @@ export interface Wanted {
   contact: ContactId;
   /** Also show businesses that have a website. */
   withWebsite: boolean;
+  /** Show only businesses that have a website. */
+  onlyWebsite?: boolean;
   /** A word in the name or the category. */
   word: string;
   isInside: (place: MapPlace) => boolean;
@@ -274,7 +276,7 @@ export function isWanted(p: MapPlace, wanted: Wanted): boolean {
   if (p.operating_status?.includes("closed") || p.brand?.wikidata || p.brand?.names?.primary) return false;
   const categories: readonly string[] | null = wanted.kind && KINDS[wanted.kind].categories;
   if (categories ? !path.some((c) => categories.includes(c)) : NOT_BUSINESSES.includes(path[0])) return false;
-  if (!wanted.withWebsite && websiteOf(p)) return false;
+  if (wanted.onlyWebsite ? !websiteOf(p) : !wanted.withWebsite && websiteOf(p)) return false;
   const word = plain(wanted.word);
   if (word && !plain(`${p.names?.primary ?? ""} ${path.join(" ")}`).includes(word)) return false;
   return wanted.isInside(p);

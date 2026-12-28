@@ -1,0 +1,73 @@
+.gig-tabs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 18px;
+}
+
+.gig-tabs .button.quiet[aria-current="page"] {
+  background: var(--blue);
+  color: #fff;
+}
+
+.gig-more {
+  margin-top: 28px;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 18px;
+  align-items: start;
+}
+
+.gig-more .find-social form > div {
+  margin-top: 14px;
+}
+
+.gig-place {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: end;
+  gap: 10px;
+  margin-top: 18px;
+}
+
+.gig-work {
+  min-width: 300px;
+  max-width: 460px;
+  overflow-wrap: anywhere;
+}
+
+.gig-work details p {
+  max-height: 320px;
+  margin-top: 8px;
+  overflow-y: auto;
+  white-space: pre-line;
+}
+
+.gig-site {
+  font-size: 0.9em;
+}
+
+.gig-faults {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  max-width: 280px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+@media (max-width: 899px) {
+  .gig-more {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+
+.gig-sites {
+  margin-top: 14px;
+}
+
+.gig-sites a {
+  color: var(--blue);
+  text-decoration: underline;
+}
