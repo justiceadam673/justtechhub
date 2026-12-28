@@ -37,7 +37,7 @@ Everyone gets their own day, tasks, projects, hours, time off, expenses, the sta
 | Team | Also opens |
 | --- | --- |
 | Leadership | Everything, including settings, packages and the activity log |
-| Sales | Find clients, leads, website messages, clients, project prices |
+| Sales | Find problems, Find clients, leads, website messages, clients, project prices |
 | Projects | All projects with prices, all tasks and hours, clients, support |
 | Engineering, Design, Quality | Only the projects they or their team work on, without prices |
 | Support | Support requests, website messages, clients, all projects without prices |
@@ -147,3 +147,13 @@ A business can have a website the map doesn't know about, so check before you sa
 | `src/lib/teams.ts` | Teams and what each one can open |
 | `src/lib/db.ts`, `src/lib/staff-schema.ts` | Database tables. Edits apply on the next start, so each line must be safe to run twice |
 | `src/app/admin/*actions.ts` | Everything staff can change |
+
+## How Find problems works
+
+It ranks problems people have in a country, a continent or the whole world, shows the proof and suggests something to build. No account or key is needed.
+
+- **Where problems come from:** `src/lib/problem-list.ts` holds the problems the page knows, with the words that recognise them and a first idea for a solution. Add one there and it is searched and ranked like the others. A typed word that fits none of them gets a more general suggestion.
+- **The score:** up to 50 points for how many out of 100 people have the problem ([World Bank](https://data.worldbank.org), CC BY 4.0), up to 30 for how often newspapers wrote about it in the last 30 days, and up to 20 for how much people ask about it on Hacker News and Stack Exchange. `WEIGHTS` in `src/lib/problem-search.ts` changes that.
+- **Newspapers:** `src/lib/problem-feeds.ts` lists the public feeds it reads. Only the headline and its link are kept, for 30 days. Feeds hold just the newest headlines, so Vercel reads them every hour (`vercel.json`) and the count fills up over the first weeks. A country without its own paper in the list only gets headlines that name it.
+- **What it can't search:** Nairaland, Reddit, Quora and X don't let a site like this search them freely, so those buttons open a Google search in your own browser.
+- **How long answers are kept:** World Bank figures for 30 days, questions for 3 days. A source that doesn't answer is tried again after 10 minutes, and the page says that it is missing.
