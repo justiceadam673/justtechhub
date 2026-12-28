@@ -6,7 +6,7 @@ import { noteOutreach, type OutreachTarget } from "@/app/admin/outreach-actions"
 import type { ActionResult } from "@/components/ActionForm";
 import { formatDate } from "@/lib/dates";
 import { whatsappNumber } from "@/lib/outreach";
-import { type Channel, CHANNELS, gmailLink, type Kit, mailLink, offerEnds, offerLine, type Recipient, whatsappLink, withStopLine, writeMessage } from "@/lib/sales-message";
+import { type Channel, CHANNELS, draftMessage, gmailLink, type Kit, mailLink, offerEnds, offerLine, type Recipient, templatesFor, whatsappLink, writeMessage } from "@/lib/sales-message";
 
 const KitContext = createContext<Kit | null>(null);
 
@@ -25,12 +25,14 @@ export function SalesMessage({ to, target, opened }: { to: Contact; target: Outr
   const kit = useContext(KitContext)!;
   const number = whatsappNumber(to.phone);
   const ways = (Object.keys(CHANNELS) as Channel[]).filter((c) => (c === "whatsapp" ? number : to.email));
-  const [channel, setChannel] = useState<Channel>(ways.find((c) => !opened.includes(c)) ?? ways[0]);
+  // The number on a tender is mostly an office phone, so the email comes first there.
+  const first = to.gig?.kind === "tender" ? ways.toReversed() : ways;
+  const [channel, setChannel] = useState<Channel>(first.find((c) => !opened.includes(c)) ?? first[0]);
   const [texts, setTexts] = useState(() => ({
-    whatsapp: withStopLine(writeMessage(kit.templates.whatsapp, to, kit)),
-    email: withStopLine(writeMessage(kit.templates.email, to, kit)),
+    whatsapp: draftMessage("whatsapp", to, kit),
+    email: draftMessage("email", to, kit),
   }));
-  const [subject, setSubject] = useState(() => writeMessage(kit.templates.subject, to, kit));
+  const [subject, setSubject] = useState(() => writeMessage(templatesFor(to, kit).subject, to, kit));
   const [result, setResult] = useState<ActionResult>(null);
   const [pending, start] = useTransition();
   if (!ways.length) return <p>There is no email address or WhatsApp number to write to.</p>;
@@ -122,14 +124,15 @@ export function SalesButton(props: React.ComponentProps<typeof SalesMessage>) {
   );
 }
 
-export function OfferNotice({ kit, firstWritten = null, mayChange }: { kit: Kit; firstWritten?: string | null; mayChange: boolean }) {
+/** `ownWording` is for messages whose wording Leadership can change on that page. */
+export function OfferNotice({ kit, firstWritten = null, mayChange, ownWording = true }: { kit: Kit; firstWritten?: string | null; mayChange: boolean; ownWording?: boolean }) {
   const line = offerLine(kit.offer, kit.today, firstWritten);
   if (!line && kit.offer.percent > 0)
     return <p className="notice">Their early discount ended on {formatDate(offerEnds(kit.offer, kit.today, firstWritten))}, so the message leaves it out.</p>;
   return (
     <p className={line ? "find-note" : "notice"}>
       <span>{line ? `In your messages: ${line}` : "Your messages don’t mention a discount, because none is set."}</span>{" "}
-      {mayChange && <Link href="/admin/find/message">{line ? "Change the discount or the wording" : "Set the discount"}</Link>}
+      {mayChange && <Link href="/admin/find/message">{!line ? "Set the discount" : ownWording ? "Change the discount or the wording" : "Change the discount"}</Link>}
     </p>
   );
 }

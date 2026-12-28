@@ -186,12 +186,12 @@ export async function findBusinesses(question: Question) {
   const chosen = area.pick(parts);
   const steps = Math.max(1, Math.ceil(chosen.length / PARTS_PER_STEP));
   const step = Math.min(question.step, steps - 1);
-  const { kind, contact, withWebsite, word } = question;
-  const key = ["v4", release, area.key, kind ?? "all", contact, withWebsite, plain(word), step].join("|");
+  const { kind, contact, withWebsite, onlyWebsite, word } = question;
+  const key = ["v4", release, area.key, kind ?? "all", contact, onlyWebsite ? "only" : withWebsite, plain(word), step].join("|");
 
   let result = await readSearch(key);
   if (!result) {
-    const wanted: Wanted = { kind, contact, withWebsite, word, isInside: area.isInside };
+    const wanted: Wanted = { kind, contact, withWebsite, onlyWebsite, word, isInside: area.isInside };
     const own = chosen.slice(step * PARTS_PER_STEP, (step + 1) * PARTS_PER_STEP);
     const businesses = readBusinesses(await readPlaces(own, wanted, signal), wanted);
     result = { count: businesses.length, businesses: businesses.slice(0, KEEP_BUSINESSES) };
@@ -224,9 +224,10 @@ export async function keepProspect(searchKey: string, ref: string, ownerId: numb
     .filter(Boolean)
     .join("\n");
   const name = found.name.slice(0, 200);
+  const [check] = found.website ? await sql<{ faults: string[] | null }[]>`SELECT faults FROM site_checks WHERE url = ${found.website}` : [];
   const [lead] = await sql<{ id: number }[]>`
-    INSERT INTO leads (name, business, email, phone, source, problem, map_ref, map_kind, has_website, owner_id)
-    VALUES (${name}, ${name}, ${found.email}, ${found.phone}, 'Outreach', ${problem}, ${ref}, ${found.group}, ${found.website !== ""}, ${ownerId})
+    INSERT INTO leads (name, business, email, phone, source, problem, map_ref, map_kind, has_website, site_faults, owner_id)
+    VALUES (${name}, ${name}, ${found.email}, ${found.phone}, 'Outreach', ${problem}, ${ref}, ${found.group}, ${found.website !== ""}, ${check?.faults ?? null}, ${ownerId})
     ON CONFLICT (map_ref) DO UPDATE SET map_ref = excluded.map_ref RETURNING id`;
   return lead.id;
 }

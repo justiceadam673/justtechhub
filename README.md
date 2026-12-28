@@ -132,6 +132,20 @@ It searches [Overture Maps](https://overturemaps.org) for businesses in a city, 
 
 A business can have a website the map doesn't know about, so check before you say it has none.
 
+## How Find gigs works
+
+**Posted work** lists people and organisations that have asked for programmers and gave an email or a phone number. It reads three public sources, none of which needs an account, and keeps each list for 6 hours in `gig_feeds`:
+
+- **Hacker News:** people looking for a freelancer in the last two "Seeking freelancer?" threads, which in some months is nobody, and the posts in "Who is hiring?" that offer contract work. Ordinary jobs are left out, because that thread asks readers to write only about a job they want themselves. So are posts that say no to agencies.
+- **World Bank:** open tenders for software in the projects it pays for, many of them in Africa.
+- **UK Contracts Finder:** open public tenders for software and IT, under the Open Government Licence.
+
+Facebook, LinkedIn, X, Instagram, Nairaland and Reddit don't let a site like this search them freely, so those buttons open a Google search of last month's posts. A post found there can be pasted in: its number and email are picked out and it opens as a lead.
+
+**Websites to improve** takes businesses with a website from Overture Maps and opens the first page of each, 60 at a time. It names only faults that the page plainly shows, such as not opening, no https or not being made for phones. A site that is slow or refuses robots is counted as "couldn't be judged". Results are kept for 14 days in `site_checks`. It never connects to private network addresses.
+
+The message fits how someone was found. An answer to a post has no discount and no STOP line, because they asked for replies. A message about a website names what was found, gives the early discount and offers a way to stop. This wording is in `src/lib/sales-message.ts`, and each message can be changed before it is sent.
+
 ## Where things are
 
 | Path | What it holds |

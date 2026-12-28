@@ -1,5 +1,6 @@
 "use server";
 
+import { redirect } from "next/navigation";
 import { z } from "zod";
 import type { ActionResult } from "@/components/ActionForm";
 import { logActivity } from "@/lib/activity";
@@ -7,7 +8,8 @@ import { requireUser } from "@/lib/auth";
 import { getLead } from "@/lib/data";
 import { addDays, today } from "@/lib/dates";
 import { db } from "@/lib/db";
-import { read, refresh, required } from "@/lib/forms";
+import { link, read, refresh, required, text } from "@/lib/forms";
+import { keepGig, keepPastedGig } from "@/lib/gig-data";
 import { getSalesSettings, getWritten, hasStopped, saveSalesSettings } from "@/lib/outreach-data";
 import { keepProspect } from "@/lib/prospects";
 import { type Channel, CHANNELS, contactKeys, DEFAULT_TEMPLATES, offerLine, unknownBlank } from "@/lib/sales-message";
@@ -16,6 +18,7 @@ const FOLLOW_UP_DAYS = 3;
 
 const targetShape = z.union([
   z.object({ lead: z.number().int().positive() }),
+  z.object({ gig: z.string().max(200) }),
   z.object({ search: z.string().max(500), ref: z.string().max(200) }),
 ]);
 export type OutreachTarget = z.infer<typeof targetShape>;
@@ -25,13 +28,13 @@ export async function noteOutreach(target: OutreachTarget, channel: Channel): Pr
   const user = await requireUser("leads");
   const to = targetShape.parse(target);
   const by = z.enum(Object.keys(CHANNELS) as [Channel, ...Channel[]]).parse(channel);
-  const id = "lead" in to ? to.lead : await keepProspect(to.search, to.ref, user.id);
+  const id = "lead" in to ? to.lead : "gig" in to ? await keepGig(to.gig, user.id) : await keepProspect(to.search, to.ref, user.id);
   const lead = id ? await getLead(id) : undefined;
   if (!lead) return { error: "This couldn’t be saved as a lead. Search again, then save it." };
   if (await hasStopped(lead)) return { error: "They asked us to stop. Please don’t send it." };
 
   const { offer } = await getSalesSettings();
-  const promised = offerLine(offer, today(), (await getWritten([lead.id])).get(lead.id)?.first);
+  const promised = lead.gig_title === null && offerLine(offer, today(), (await getWritten([lead.id])).get(lead.id)?.first);
   const sql = await db();
   await sql.begin(async (tx) => {
     // Pressing again, or on the other email button, isn't a second message.
@@ -45,6 +48,27 @@ export async function noteOutreach(target: OutreachTarget, channel: Channel): Pr
   });
   refresh();
   return { ok: "Saved in Leads, with a follow-up in 3 days." };
+}
+
+/** Saves posted work as a lead. Details come from the stored post, not from the browser. */
+export async function saveGig(ref: string): Promise<ActionResult> {
+  const user = await requireUser("leads");
+  if (!(await keepGig(z.string().max(200).parse(ref), user.id))) return { error: "This post is no longer listed. Search again." };
+  refresh();
+  return { ok: "Saved to leads." };
+}
+
+const pastedFields = z.object({ text: required("The post", 3500), who: text(200), contact: text(200), link }).strip();
+
+/** Work someone saw elsewhere, such as in a Facebook group. The lead opens with the message ready. */
+export async function savePastedGig(_: ActionResult, data: FormData): Promise<ActionResult> {
+  const user = await requireUser("leads");
+  const { value, error } = read(pastedFields, data);
+  if (error !== undefined) return { error };
+  const id = await keepPastedGig(value, user.id);
+  if (!id) return { error: "The post shows no email or phone number. Type one under “Their email or number”." };
+  refresh();
+  redirect(`/admin/leads/${id}`);
 }
 
 export async function stopOutreach(id: number): Promise<ActionResult> {

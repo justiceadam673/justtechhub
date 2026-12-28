@@ -1,6 +1,7 @@
 import type { KindId } from "./map-data";
 import { whatsappNumber } from "./outreach.ts";
 import { addDays, formatDate } from "./dates.ts";
+import { FAULTS, isFault } from "./site-check.ts";
 import type { Work } from "./work";
 
 /** The sales message to a business that has not written to us. Kept free of server code, because the browser fills it in. */
@@ -50,6 +51,85 @@ What we do:
 {offer}
 
 May I show you what we could build for you? Just reply to this email, or see more of our work at {website}
+
+{sender}`,
+};
+
+/** The answer to someone who posted work. They asked for replies, so there is no discount and no pitch. */
+const GIG_TEMPLATES: Templates = {
+  whatsapp: `Hello, this is {sender}. I saw your post: “{gig}”
+
+We’re a software company and we’d like to do this work for you.
+
+{example}
+
+Could you tell me a little more about what you need, and by when? I’ll come back with a plan and a price.`,
+  subject: "About your post: {gig}",
+  email: `Hello,
+
+This is {sender}. I saw your post: “{gig}”
+
+We’re a software company and we’d like to do this work for you.
+
+{products}
+
+Could you tell me a little more about what you need, and by when? I’ll come back with a plan and a price.
+
+{sender}
+{website}`,
+};
+
+const TENDER_TEMPLATES: Templates = {
+  whatsapp: `Hello, this is {sender}, a software company. I’m writing about “{gig}”.
+
+We’d like to take part. Could you please tell me how to get the full documents, how to submit our offer, and whether a company like ours may apply?
+
+Thank you.`,
+  subject: "Question about: {gig}",
+  email: `Hello,
+
+This is {sender}, a software company. I’m writing about “{gig}”.
+
+We’d like to take part. Could you please tell me:
+- how to get the full documents
+- how to submit our offer
+- whether a company like ours may apply
+
+{products}
+
+Thank you.
+
+{sender}
+{website}`,
+};
+
+/** To a business whose website could be better. */
+const SITE_TEMPLATES: Templates = {
+  whatsapp: `Hello {business}, this is {sender}. I found you on a public business map and looked at your website. I noticed:
+
+{faults}
+
+We can put this right, or build you a new website.
+
+{example}
+
+{offer}
+
+Shall I send you a short plan and a price?`,
+  subject: "Something I noticed on the {business} website",
+  email: `Hello {business},
+
+This is {sender}. I found you on a public business map and looked at your website. I noticed:
+
+{faults}
+
+We can put this right, or build you a new website.
+
+{products}
+
+{offer}
+
+Shall I send you a short plan and a price? Just reply to this email, or see more of our work at {website}
 
 {sender}`,
 };
@@ -119,6 +199,25 @@ export interface Recipient {
   hasWebsite: boolean;
   /** The day of the first message to them, if there was one. */
   firstWritten: string | null;
+  /** The work they posted, if that is how they were found. */
+  gig?: { title: string; kind: string } | null;
+  /** What could be better on their website. */
+  faults?: string[] | null;
+}
+
+const faultsOf = (to: Recipient) => (to.faults ?? []).filter(isFault);
+
+/** The wording that suits how they were found. Leadership edits the first of these, for Find clients. */
+export function templatesFor(to: Recipient, kit: Kit): Templates {
+  if (to.gig) return to.gig.kind === "tender" ? TENDER_TEMPLATES : GIG_TEMPLATES;
+  return faultsOf(to).length ? SITE_TEMPLATES : kit.templates;
+}
+
+/** The whole message in one channel, as it is offered to be sent. */
+export function draftMessage(channel: Channel, to: Recipient, kit: Kit): string {
+  const text = writeMessage(templatesFor(to, kit)[channel], to, kit);
+  // An answer to someone's own post isn't marketing, so it needs no way out.
+  return to.gig ? text : withStopLine(text);
 }
 
 export function writeMessage(template: string, to: Recipient, kit: Kit): string {
@@ -126,7 +225,7 @@ export function writeMessage(template: string, to: Recipient, kit: Kit): string 
   const fitting = (pitch?.work ?? []).flatMap((slug) => kit.work.find((w) => w.slug === slug) ?? []);
   const work = [...new Set([...fitting, ...kit.work])].slice(0, 3);
   const address = (w: Kit["work"][number]) => `${kit.siteUrl}/work/${w.slug}`;
-  const values: Record<keyof typeof BLANKS, string> = {
+  const values: Record<keyof typeof BLANKS | "gig" | "faults", string> = {
     business: to.business,
     sender: kit.sender,
     seen: to.hasWebsite ? "I found you on a public business map." : "I found you on a public business map, and saw no website listed for you.",
@@ -135,10 +234,12 @@ export function writeMessage(template: string, to: Recipient, kit: Kit): string 
     products: work.length ? `Some of what we’ve built:\n${work.map((w) => `- ${w.name}: ${w.what}. ${address(w)}`).join("\n")}` : "",
     offer: offerLine(kit.offer, kit.today, to.firstWritten),
     website: kit.siteUrl,
+    gig: to.gig?.title ?? "",
+    faults: faultsOf(to).map((f) => `- ${FAULTS[f].says}`).join("\n"),
   };
   return template
     .replace(/\r\n/g, "\n")
-    .replace(/\{(\w+)\}/g, (whole, name: string) => (Object.hasOwn(values, name) ? values[name as keyof typeof BLANKS] : whole))
+    .replace(/\{(\w+)\}/g, (whole, name: string) => (Object.hasOwn(values, name) ? values[name as keyof typeof values] : whole))
     .replace(/[ \t]+$/gm, "")
     .replace(/\n{3,}/g, "\n\n")
     .trim();

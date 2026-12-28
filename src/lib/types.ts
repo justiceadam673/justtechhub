@@ -57,6 +57,12 @@ export interface Lead {
   map_kind: string | null;
   /** Whether the map lists a website for it. */
   has_website: boolean;
+  /** The work they posted, when this lead was found through a post. */
+  gig_title: string | null;
+  /** One of GIG_KINDS in gigs.ts. */
+  gig_kind: string | null;
+  /** What a look at their website found, as FAULTS in site-check.ts. */
+  site_faults: string[] | null;
   /** The colleague who looks after this lead. */
   owner_id: number | null;
   /** Chosen on the application form. Leads from anywhere else have neither. */
