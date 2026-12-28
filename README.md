@@ -37,7 +37,7 @@ Everyone gets their own day, tasks, projects, hours, time off, expenses, the sta
 | Team | Also opens |
 | --- | --- |
 | Leadership | Everything, including settings, packages and the activity log |
-| Sales | Find clients, leads, website messages, clients, project prices |
+| Sales | Find problems, Find clients, leads, website messages, clients, project prices |
 | Projects | All projects with prices, all tasks and hours, clients, support |
 | Engineering, Design, Quality | Only the projects they or their team work on, without prices |
 | Support | Support requests, website messages, clients, all projects without prices |
@@ -135,6 +135,20 @@ It searches [Overture Maps](https://overturemaps.org) for businesses in a city, 
 
 A business can have a website the map doesn't know about, so check before you say it has none.
 
+## How Find gigs works
+
+**Posted work** lists people and organisations that have asked for programmers and gave an email or a phone number. It reads three public sources, none of which needs an account, and keeps each list for 6 hours in `gig_feeds`:
+
+- **Hacker News:** people looking for a freelancer in the last two "Seeking freelancer?" threads, which in some months is nobody, and the posts in "Who is hiring?" that offer contract work. Ordinary jobs are left out, because that thread asks readers to write only about a job they want themselves. So are posts that say no to agencies.
+- **World Bank:** open tenders for software in the projects it pays for, many of them in Africa.
+- **UK Contracts Finder:** open public tenders for software and IT, under the Open Government Licence.
+
+Facebook, LinkedIn, X, Instagram, Nairaland and Reddit don't let a site like this search them freely, so those buttons open a Google search of last month's posts. A post found there can be pasted in: its number and email are picked out and it opens as a lead.
+
+**Websites to improve** takes businesses with a website from Overture Maps and opens the first page of each, 60 at a time. It names only faults that the page plainly shows, such as not opening, no https or not being made for phones. A site that is slow or refuses robots is counted as "couldn't be judged". Results are kept for 14 days in `site_checks`. It never connects to private network addresses.
+
+The message fits how someone was found. An answer to a post has no discount and no STOP line, because they asked for replies. A message about a website names what was found, gives the early discount and offers a way to stop. This wording is in `src/lib/sales-message.ts`, and each message can be changed before it is sent.
+
 ## Where things are
 
 | Path | What it holds |
@@ -150,3 +164,13 @@ A business can have a website the map doesn't know about, so check before you sa
 | `src/lib/teams.ts` | Teams and what each one can open |
 | `src/lib/db.ts`, `src/lib/staff-schema.ts` | Database tables. Edits apply on the next start, so each line must be safe to run twice |
 | `src/app/admin/*actions.ts` | Everything staff can change |
+
+## How Find problems works
+
+It ranks problems people have in a country, a continent or the whole world, shows the proof and suggests something to build. No account or key is needed.
+
+- **Where problems come from:** `src/lib/problem-list.ts` holds the problems the page knows, with the words that recognise them and a first idea for a solution. Add one there and it is searched and ranked like the others. A typed word that fits none of them gets a more general suggestion.
+- **The score:** up to 50 points for how many out of 100 people have the problem ([World Bank](https://data.worldbank.org), CC BY 4.0), up to 30 for how often newspapers wrote about it in the last 30 days, and up to 20 for how much people ask about it on Hacker News and Stack Exchange. `WEIGHTS` in `src/lib/problem-search.ts` changes that.
+- **Newspapers:** `src/lib/problem-feeds.ts` lists the public feeds it reads. Only the headline and its link are kept, for 30 days. Feeds hold just the newest headlines, so Vercel reads them every hour (`vercel.json`) and the count fills up over the first weeks. A country without its own paper in the list only gets headlines that name it.
+- **What it can't search:** Nairaland, Reddit, Quora and X don't let a site like this search them freely, so those buttons open a Google search in your own browser.
+- **How long answers are kept:** World Bank figures for 30 days, questions for 3 days. A source that doesn't answer is tried again after 10 minutes, and the page says that it is missing.

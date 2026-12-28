@@ -110,12 +110,13 @@ export default async function LeadPage({ params }: PageProps<"/admin/leads/[id]"
           )}
           {lead.source === "Outreach" && !stopped && (lead.stage === "new" || lead.stage === "contacted") && (whatsapp || lead.email) && (
             <div className="card first-message">
-              <h2>Sales message</h2>
+              <h2>{lead.gig_title === null ? "Sales message" : "Answer their post"}</h2>
               <SalesKit kit={kit}>
-                <OfferNotice kit={kit} firstWritten={before?.first} mayChange={can(user, "company")} />
+                {lead.gig_title === null && <OfferNotice kit={kit} firstWritten={before?.first} mayChange={can(user, "company")} ownWording={!lead.site_faults?.length} />}
                 <SalesMessage
                   key={`${lead.name}${lead.business}${lead.phone}${lead.email}${kit.offer.percent}`}
-                  to={{ business: lead.business || lead.name, kind: lead.map_kind, hasWebsite: lead.has_website, firstWritten: before?.first ?? null, phone: lead.phone, email: lead.email }}
+                  to={{ business: lead.business || lead.name, kind: lead.map_kind, hasWebsite: lead.has_website, firstWritten: before?.first ?? null, phone: lead.phone, email: lead.email,
+                    gig: lead.gig_title === null ? null : { title: lead.gig_title, kind: lead.gig_kind ?? "" }, faults: lead.site_faults }}
                   target={{ lead: id }}
                   opened={before?.channels ?? []}
                 />

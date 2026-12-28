@@ -11,6 +11,8 @@ interface Email {
   from: string;
   subject: string;
   text: string;
+  /** Adds the unsubscribe link that Gmail shows beside the sender. */
+  canStop?: boolean;
 }
 
 /** Sends one email. Returns nothing when it went out, and otherwise what went wrong and whether it may still have gone. */
@@ -38,7 +40,7 @@ export async function sendFromGmail(email: Email): Promise<{ problem: string; ma
       to: { name: "", address: email.to },
       subject: email.subject,
       text: email.text,
-      list: { unsubscribe: `mailto:${address}?subject=STOP` },
+      list: email.canStop ? { unsubscribe: `mailto:${address}?subject=STOP` } : undefined,
     });
     return null;
   } catch (error) {

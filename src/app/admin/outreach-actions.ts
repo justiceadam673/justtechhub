@@ -1,5 +1,6 @@
 "use server";
 
+import { redirect } from "next/navigation";
 import type { TransactionSql } from "postgres";
 import { z } from "zod";
 import type { ActionResult } from "@/components/ActionForm";
@@ -8,7 +9,8 @@ import { requireUser } from "@/lib/auth";
 import { getLead, getSettings } from "@/lib/data";
 import { addDays, today } from "@/lib/dates";
 import { db } from "@/lib/db";
-import { read, refresh, required } from "@/lib/forms";
+import { link, read, refresh, required, text } from "@/lib/forms";
+import { keepGig, keepPastedGig } from "@/lib/gig-data";
 import { salesMailbox, sendFromGmail } from "@/lib/gmail";
 import { getSalesSettings, getWritten, hasStopped, saveSalesSettings } from "@/lib/outreach-data";
 import { keepProspect } from "@/lib/prospects";
@@ -20,6 +22,7 @@ const FOLLOW_UP_DAYS = 3;
 
 const targetShape = z.union([
   z.object({ lead: z.number().int().positive() }),
+  z.object({ gig: z.string().max(200) }),
   z.object({ search: z.string().max(500), ref: z.string().max(200) }),
 ]);
 export type OutreachTarget = z.infer<typeof targetShape>;
@@ -27,17 +30,18 @@ export type OutreachTarget = z.infer<typeof targetShape>;
 /** The lead a message is for, saved first if it comes from a search. */
 async function leadFor(target: OutreachTarget, userId: number): Promise<{ lead: Lead; error?: never } | { error: string; lead?: never }> {
   const to = targetShape.parse(target);
-  const id = "lead" in to ? to.lead : await keepProspect(to.search, to.ref, userId);
+  const id = "lead" in to ? to.lead : "gig" in to ? await keepGig(to.gig, userId) : await keepProspect(to.search, to.ref, userId);
   const lead = id ? await getLead(id) : undefined;
   if (!lead) return { error: "This couldn’t be saved as a lead. Search again, then save it." };
   if (await hasStopped(lead)) return { error: "They asked us to stop. Please don’t send it." };
   return { lead };
 }
 
-/** What this business has been promised, for its history. */
-async function promisedTo(leadId: number) {
+/** What this business has been promised, for its history. An answer to someone's own post carries no discount. */
+async function promisedTo(lead: Lead) {
+  if (lead.gig_title !== null) return null;
   const { offer } = await getSalesSettings();
-  const line = offerLine(offer, today(), (await getWritten([leadId])).get(leadId)?.first);
+  const line = offerLine(offer, today(), (await getWritten([lead.id])).get(lead.id)?.first);
   return line && `The offer: ${line}`;
 }
 
@@ -54,7 +58,7 @@ export async function noteOutreach(target: OutreachTarget, channel: Channel): Pr
   const { lead, error } = await leadFor(target, user.id);
   if (error !== undefined) return { error };
 
-  const promised = await promisedTo(lead.id);
+  const promised = await promisedTo(lead);
   const sql = await db();
   await sql.begin(async (tx) => {
     // Pressing again, or on the other email button, isn't a second message.
@@ -83,7 +87,7 @@ export async function sendSalesEmail(target: OutreachTarget, email: z.input<type
   if (error !== undefined) return { error };
   if (lead.email.trim().toLowerCase() !== to.toLowerCase()) return { error: `This lead’s email address is now ${lead.email || "empty"}. Open the lead and write from there.` };
 
-  const promised = await promisedTo(lead.id);
+  const promised = await promisedTo(lead);
   const { company_name } = await getSettings();
   const sql = await db();
   // The place is taken before sending, so that two presses, or two people, can't send twice or pass the limit.
@@ -98,7 +102,9 @@ export async function sendSalesEmail(target: OutreachTarget, email: z.input<type
   });
   if (claim.error !== undefined) return { error: claim.error };
 
-  const failed = await sendFromGmail({ to, from: senderName(user.name, company_name), subject, text: keepStopLine(text) });
+  // Someone who posted work asked for replies, so only a sales message needs the way to stop.
+  const isSales = lead.gig_title === null;
+  const failed = await sendFromGmail({ to, from: senderName(user.name, company_name), subject, text: isSales ? keepStopLine(text) : text, canStop: isSales });
   if (failed && !failed.maybeSent) {
     await sql`DELETE FROM outreach WHERE id = ${claim.id}`;
     refresh();
@@ -125,6 +131,27 @@ export async function testSalesEmail(): Promise<ActionResult> {
     text: "This came from your workspace. You can now send emails straight from Find clients, and replies arrive in this inbox.",
   });
   return failed ? { error: failed.problem } : { ok: `Sent. Look in the inbox of ${address}.` };
+}
+
+/** Saves posted work as a lead. Details come from the stored post, not from the browser. */
+export async function saveGig(ref: string): Promise<ActionResult> {
+  const user = await requireUser("leads");
+  if (!(await keepGig(z.string().max(200).parse(ref), user.id))) return { error: "This post is no longer listed. Search again." };
+  refresh();
+  return { ok: "Saved to leads." };
+}
+
+const pastedFields = z.object({ text: required("The post", 3500), who: text(200), contact: text(200), link }).strip();
+
+/** Work someone saw elsewhere, such as in a Facebook group. The lead opens with the message ready. */
+export async function savePastedGig(_: ActionResult, data: FormData): Promise<ActionResult> {
+  const user = await requireUser("leads");
+  const { value, error } = read(pastedFields, data);
+  if (error !== undefined) return { error };
+  const id = await keepPastedGig(value, user.id);
+  if (!id) return { error: "The post shows no email or phone number. Type one under “Their email or number”." };
+  refresh();
+  redirect(`/admin/leads/${id}`);
 }
 
 export async function stopOutreach(id: number): Promise<ActionResult> {
