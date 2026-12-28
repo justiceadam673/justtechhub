@@ -4,6 +4,10 @@
     "check-payments": {
       "schedule": "0 * * * *",
       "path": "/api/paystack/check"
+    },
+    "read-headlines": {
+      "schedule": "30 * * * *",
+      "path": "/api/problems/read"
     }
   }
 }
