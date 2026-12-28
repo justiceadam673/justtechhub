@@ -176,7 +176,7 @@
   align-content: start;
 }
 
-.field > span {
+.field > :is(span, label) {
   font-size: 0.95rem;
   font-weight: 620;
 }
@@ -193,6 +193,33 @@
   border: 1px solid #b9bcd3;
   border-radius: 10px;
   background: #fff;
+}
+
+.password {
+  position: relative;
+}
+
+:is(.admin main, .login) .password input {
+  padding-right: 52px;
+}
+
+.password button {
+  position: absolute;
+  inset: 0 0 0 auto;
+  display: grid;
+  place-items: center;
+  width: 48px;
+  color: var(--soft);
+  cursor: pointer;
+}
+
+.password button:hover {
+  color: var(--ink);
+}
+
+.password svg {
+  width: 22px;
+  height: 22px;
 }
 
 .page-actions select {
@@ -577,6 +604,12 @@ summary {
 .login .logo {
   height: 40px;
   --mark: var(--blue);
+}
+
+.login p a {
+  color: var(--blue);
+  font-weight: 620;
+  text-decoration: underline;
 }
 
 .login form {

@@ -47,6 +47,8 @@ Everyone gets their own day, tasks, projects, hours, time off, expenses, the sta
 
 - A person can be in several teams and gets what each one opens. `src/lib/teams.ts` holds the rules.
 - To add someone, open **People**. You get a link to send them, and they choose their own password. No email is sent for you.
+- Anyone who forgets their password presses **Forgot password?** on the sign-in page and gets a link by email, which works once, for 1 hour. This needs `RESEND_API_KEY`. Until a domain is verified in Resend, the email only reaches the address the Resend account was opened with. For anyone else, the alert address is told instead, and Leadership makes a link on the person's page.
+- `ADMIN_PASSWORD` only creates the first account. Changing it later in Vercel does not change anyone's password.
 - Only Leadership can put people in Leadership, Finance or People, or change those who are.
 - Nobody approves their own expense or time off, except Leadership.
 - Removing someone's access signs them out at once. Their history stays and their open work becomes unassigned.
