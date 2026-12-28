@@ -20,7 +20,7 @@ export const TEAMS = {
   sales: {
     name: "Sales",
     does: "Finds clients, talks to them and turns enquiries into projects.",
-    opens: "Find clients, find gigs, leads, website messages, clients and project prices",
+    opens: "Find problems, Find clients, Find gigs, leads, website messages, clients and project prices",
     areas: ["leads", "clients", "prices"],
   },
   projects: {

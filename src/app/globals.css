@@ -7,6 +7,7 @@
 @import "../styles/project.css";
 @import "../styles/portfolio.css";
 @import "../styles/gigs.css";
+@import "../styles/problems.css";
 
 :root {
   --blue: #2a1bf0;
