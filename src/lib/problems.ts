@@ -96,22 +96,25 @@ const ASKED = new Map(KNOWN_PROBLEMS.filter((p) => p.asked).map((problem) => [`a
 const problemAsks = () => keep([...ASKED.keys()], ASK_HOURS, (key) => readAsks({ problem: ASKED.get(key)! }));
 const wordAsks = (word: string) => keep([`word:${word.toLowerCase()}`], ASK_HOURS, () => readAsks({ word }));
 
-/** Reads the newspapers that haven't been read in the last hour. The headlines add up over time, so older ones stay in the count. */
+/** Reads the newspapers that haven't been read in the last hour, and gives back how many new headlines each had. The headlines add up over time, so older ones stay in the count. */
 export async function readPapers() {
   const sql = await db();
   const due = await sql<{ key: string }[]>`
     INSERT INTO problem_sources (key, retry_at) SELECT key, now() + ${FEED_MINUTES}::int * interval '1 minute' FROM unnest(${FEED_IDS.map((id) => `feed:${id}`)}::text[]) AS key
     ON CONFLICT (key) DO UPDATE SET retry_at = excluded.retry_at WHERE problem_sources.retry_at < now() RETURNING key`;
-  if (!due.length) return 0;
-  let added = 0;
+  const added: Partial<Record<FeedId, number>> = {};
+  if (!due.length) return added;
   await Promise.all(
     due.map(async ({ key }) => {
       const id = key.slice(5) as FeedId;
       try {
         const oldest = Date.now() - HEADLINE_DAYS * 86_400_000;
-        const found = readFeed(await (await get(FEEDS[id].url)).text()).filter((h) => h.at.getTime() > oldest && h.url.length < 1000);
+        const listed = readFeed(await (await get(FEEDS[id].url)).text());
+        // Some sites answer a server they don't trust with an ordinary page instead of an error.
+        if (!listed.length) throw new Error("No headlines in the answer");
+        const found = listed.filter((h) => h.at.getTime() > oldest && h.url.length < 1000);
         const rows = [...new Map(found.map((h) => [h.url, { url: h.url, title: h.title, feed: id, said_at: h.at }])).values()];
-        if (rows.length) added += (await sql`INSERT INTO problem_headlines ${sql(rows)} ON CONFLICT (url) DO NOTHING`).count;
+        added[id] = rows.length ? (await sql`INSERT INTO problem_headlines ${sql(rows)} ON CONFLICT (url) DO NOTHING`).count : 0;
         await sql`UPDATE problem_sources SET result = 'true', read_at = now() WHERE key = ${key}`;
       } catch (error) {
         console.error(`Problem search couldn’t read ${key}`, error);

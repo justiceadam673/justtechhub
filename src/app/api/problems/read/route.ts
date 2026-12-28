@@ -8,7 +8,8 @@ export const maxDuration = 60;
  * Anyone may call it: each paper is read at most once an hour, and the caller is told nothing.
  */
 export async function POST(request: Request) {
-  const added = hasDatabase() ? await readPapers() : 0;
-  console.info(`Headline reading added ${added} for ${request.headers.get("user-agent")?.slice(0, 80) ?? "unknown"}`);
+  const added = hasDatabase() ? await readPapers() : {};
+  const papers = Object.entries(added).map(([paper, count]) => `${paper} ${count}`);
+  console.info(`Headline reading added ${papers.join(", ") || "nothing"} for ${request.headers.get("user-agent")?.slice(0, 80) ?? "unknown"}`);
   return new Response("OK");
 }
