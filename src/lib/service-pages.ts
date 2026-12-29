@@ -139,7 +139,7 @@ Count the hours the task takes in a month and what those hours cost you. If the 
       ["Do I need AI?", "Often you don’t. If the task follows the same steps every time, ordinary software does it more cheaply and never guesses."],
       ["Will an AI chatbot give customers wrong answers?", "It can. We limit it to your own information and have it hand over to a person when it isn’t sure. You should still read what it says in the first weeks."],
       ["What will it cost to run?", "AI tools charge for use, and you pay them directly. The pricing page shows the usual range for a month."],
-      ["Can I see an example?", "Yes. Our Letter Generator fills one Word template with every name on an Excel list. It is in the portfolio, and you can open it now."],
+      ["Can I see an example?", "Yes. Kindred Letters fills one Word letter with every name on an Excel list. It is in the portfolio, and you can open it now."],
     ],
   },
 };

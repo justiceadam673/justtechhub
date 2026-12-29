@@ -12,7 +12,7 @@ import { SEARCH_GUIDES } from "./search-guides";
 import { hasPage, STARTER_ANSWERS, STARTER_CONTENT } from "./site-defaults";
 import { SITE_SCHEMA } from "./site-schema";
 import { STAFF_SCHEMA } from "./staff-schema";
-import { STARTER_WORK } from "./work";
+import { STARTER_WORK, WORK_REFRESH } from "./work";
 
 const BASE_SCHEMA = `
 CREATE TABLE IF NOT EXISTS settings (key TEXT PRIMARY KEY, value TEXT NOT NULL);
@@ -120,8 +120,8 @@ CREATE TABLE IF NOT EXISTS map_index (
 );
 `;
 const SCHEMA = [BASE_SCHEMA, STAFF_SCHEMA, SITE_SCHEMA, AGREEMENT_SCHEMA, PAY_SCHEMA, OUTREACH_SCHEMA, GIG_SCHEMA, PROBLEM_SCHEMA].join("\n");
-/** Changes with the text above, the price update and the added guides, so an edit to any of them is applied on the next start. */
-const SCHEMA_VERSION = createHash("sha256").update(SCHEMA).update(JSON.stringify([MARKET_PRICES, SEARCH_GUIDES])).digest("hex").slice(0, 16);
+/** Changes with the text above, the price update, the added guides and the new portfolio pictures, so an edit to any of them is applied on the next start. */
+const SCHEMA_VERSION = createHash("sha256").update(SCHEMA).update(JSON.stringify([MARKET_PRICES, SEARCH_GUIDES, WORK_REFRESH])).digest("hex").slice(0, 16);
 
 function connect(url: string) {
   const local = /@(localhost|127\.0\.0\.1)[:/]/.test(url) || /sslmode=disable/.test(url);
@@ -184,6 +184,20 @@ async function migrate(sql: Sql) {
           VALUES (${w.slug}, ${w.name}, ${w.what}, ${w.url}, ${w.does}, ${w.home}, ${w.published}, ${sort}) RETURNING id`;
         for (const p of w.pictures)
           await tx`INSERT INTO portfolio_pictures (work_id, src, width, height) VALUES (${row.id}, ${p.src}, ${p.width}, ${p.height})`;
+      }
+    }
+    const redrawn = await tx`INSERT INTO settings (key, value) VALUES ('_work_dec_2026', '1') ON CONFLICT DO NOTHING RETURNING key`;
+    if (redrawn.length && !shown.length) {
+      for (const [from, to] of WORK_REFRESH.pictures)
+        await tx`UPDATE portfolio_pictures SET src = ${to}, width = 1920, height = 1200 WHERE src = ${from}`;
+      // Only words nobody has changed. "What it does" has one thing on each line, so a whole line has to match.
+      for (const [slug, column, from, to] of WORK_REFRESH.words) {
+        if (column === "does") {
+          await tx`UPDATE portfolio SET does = array_to_string(array_replace(string_to_array(replace(does, chr(13), ''), chr(10)), ${from}, ${to}), chr(10))
+            WHERE slug = ${slug} AND ${from} = ANY(string_to_array(replace(does, chr(13), ''), chr(10)))`;
+        } else {
+          await tx`UPDATE portfolio SET ${tx(column)} = ${to} WHERE slug = ${slug} AND ${tx(column)} = ${from}`;
+        }
       }
     }
     const compared = await tx`INSERT INTO settings (key, value) VALUES ('_market_prices', '1') ON CONFLICT DO NOTHING RETURNING key`;
