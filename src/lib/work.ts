@@ -27,14 +27,14 @@ export interface Work {
   pictures: Picture[];
 }
 
-/** The first projects. They are added to the database once, and stand in for it when there is none. Pictures are in public/work, 1120 by 700. */
+/** The first projects. They are added to the database once, and stand in for it when there is none. Pictures are in public/work, 1920 by 1200. */
 const STARTERS = [
   {
     id: "elhai",
     name: "Elhai Enterprise",
     what: "Solar shop with a system calculator",
     url: "https://www.elhaienterprise.com",
-    image: "/work/elhai-enterprise.webp",
+    image: "/work/elhai-enterprise-dec-2026.webp",
     does: ["Works out the solar system a home needs", "Sells products and takes quote requests", "Lets customers track an order"],
   },
   {
@@ -42,7 +42,7 @@ const STARTERS = [
     name: "JUSTGadget",
     what: "Phone and gadget shop",
     url: "https://justgadgetsint.vercel.app",
-    image: "/work/justgadget.webp",
+    image: "/work/justgadget-dec-2026.webp",
     does: ["Basket, checkout and online payment", "Customer accounts with orders and a wishlist", "Stock, orders and sales figures for the owner"],
   },
   {
@@ -50,23 +50,23 @@ const STARTERS = [
     name: "Young Builders Foundation",
     what: "Community and giving site",
     url: "https://ybfi.vercel.app",
-    image: "/work/ybfi.webp",
+    image: "/work/ybfi-dec-2026.webp",
     does: ["Member accounts and programme registration", "A library of books and recorded messages", "Emails members from inside the site"],
   },
   {
     id: "koinos",
     name: "Koinos",
-    what: "Group video calls in the browser",
+    what: "Group video calls with the Bible, songs and prayer",
     url: "https://koinos-rho.vercel.app",
-    image: "/work/koinos.webp",
-    does: ["Video and screen sharing with nothing to install", "Guests join from a link with just a name", "Records calls and writes out what was said"],
+    image: "/work/koinos-dec-2026.webp",
+    does: ["Video and screen sharing with nothing to install", "Guests join from a link with just a name", "Opens the Bible and song words beside the call", "Records calls and writes out what was said"],
   },
   {
     id: "ledgervest",
     name: "LedgerVest",
     what: "Record keeping for small businesses",
     url: "https://ledgervest.vercel.app",
-    image: "/work/ledgervest.webp",
+    image: "/work/ledgervest-dec-2026.webp",
     does: ["Keeps a small business’s records in one place", "Turns the records into a view of its growth", "Lets the owner show that performance to investors"],
   },
   {
@@ -74,23 +74,23 @@ const STARTERS = [
     name: "HomeTrace",
     what: "Property search with checked agents",
     url: "https://hometrace-nu.vercel.app",
-    image: "/work/hometrace.webp",
-    does: ["Homes and land to explore", "Agents verify themselves before listing", "A dashboard where agents manage their listings"],
+    image: "/work/hometrace-dec-2026.webp",
+    does: ["Homes and land to explore", "Homes are checked before they get a Verified badge", "A dashboard where agents manage their listings"],
   },
   {
     id: "eventhub",
     name: "EventHub",
     what: "Marketplace for event vendors",
     url: "https://eventhub-virid.vercel.app",
-    image: "/work/eventhub.webp",
+    image: "/work/eventhub-dec-2026.webp",
     does: ["Clients find and book vendors", "Messages between client and vendor", "Vendors see their bookings and earnings"],
   },
   {
     id: "letters",
-    name: "Letter Generator",
-    what: "One Word template, hundreds of letters",
+    name: "Kindred Letters",
+    what: "One Word letter, addressed to every family",
     url: "https://kindred-letters.vercel.app",
-    image: "/work/letter-generator.webp",
+    image: "/work/kindred-letters-dec-2026.webp",
     does: ["Fills one letter for every name on a list", "Takes the list straight from Excel", "Keeps names and letters on your own device"],
   },
 ] as const;
@@ -106,8 +106,34 @@ export const STARTER_WORK: Work[] = STARTERS.map(({ id, image, does, ...w }, i) 
   home: true,
   published: true,
   project_id: null,
-  pictures: [{ id, src: image, width: 1120, height: 700 }],
+  pictures: [{ id, src: image, width: 1920, height: 1200 }],
 }));
+
+/** The redesigns of December 2026: new pictures, and words that no longer matched the sites. Added to the database once. */
+export const WORK_REFRESH: { pictures: [from: string, to: string][]; words: [slug: string, column: "name" | "what" | "does", from: string, to: string][] } = {
+  pictures: [
+    ["/work/elhai-enterprise.webp", "/work/elhai-enterprise-dec-2026.webp"],
+    ["/work/justgadget.webp", "/work/justgadget-dec-2026.webp"],
+    ["/work/ybfi.webp", "/work/ybfi-dec-2026.webp"],
+    ["/work/koinos.webp", "/work/koinos-dec-2026.webp"],
+    ["/work/ledgervest.webp", "/work/ledgervest-dec-2026.webp"],
+    ["/work/hometrace.webp", "/work/hometrace-dec-2026.webp"],
+    ["/work/eventhub.webp", "/work/eventhub-dec-2026.webp"],
+    ["/work/letter-generator.webp", "/work/kindred-letters-dec-2026.webp"],
+  ],
+  words: [
+    ["letters", "name", "Letter Generator", "Kindred Letters"],
+    ["letters", "what", "One Word template, hundreds of letters", "One Word letter, addressed to every family"],
+    ["koinos", "what", "Group video calls in the browser", "Group video calls with the Bible, songs and prayer"],
+    [
+      "koinos",
+      "does",
+      "Guests join from a link with just a name",
+      "Guests join from a link with just a name\nOpens the Bible and song words beside the call",
+    ],
+    ["hometrace", "does", "Agents verify themselves before listing", "Homes are checked before they get a Verified badge"],
+  ],
+};
 
 export const lines = (text: string) =>
   text

@@ -1,7 +1,8 @@
 import assert from "node:assert/strict";
+import { existsSync } from "node:fs";
 import { test } from "node:test";
 import { INDUSTRIES, SERVICES } from "../src/lib/offer.ts";
-import { lines, pictureType, STARTER_WORK } from "../src/lib/work.ts";
+import { lines, pictureType, STARTER_WORK, WORK_REFRESH } from "../src/lib/work.ts";
 
 const bytes = (text: string) => Uint8Array.from(text, (c) => c.charCodeAt(0));
 
@@ -21,4 +22,11 @@ test("empty lines are not things a project does", () => {
 test("every example on the services and industries pages is a starter project", () => {
   const slugs = STARTER_WORK.map((w) => w.slug);
   for (const { example } of [...SERVICES, ...INDUSTRIES]) assert.ok(slugs.includes(example), example);
+});
+
+test("the picture refresh leads to the pictures and words the starters have", () => {
+  const pictures = STARTER_WORK.flatMap((w) => w.pictures.map((p) => p.src));
+  assert.deepEqual(WORK_REFRESH.pictures.map(([, to]) => to), pictures);
+  for (const src of pictures) assert.ok(existsSync(`public${src}`), src);
+  for (const [slug, column, , to] of WORK_REFRESH.words) assert.ok(STARTER_WORK.find((w) => w.slug === slug)![column].includes(to), to);
 });
