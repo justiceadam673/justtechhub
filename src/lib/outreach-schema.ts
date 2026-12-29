@@ -10,6 +10,7 @@ CREATE TABLE IF NOT EXISTS outreach (
   user_id INTEGER REFERENCES users(id) ON DELETE SET NULL,
   opened_at TIMESTAMPTZ NOT NULL DEFAULT now()
 );
+ALTER TABLE outreach ADD COLUMN IF NOT EXISTS sent BOOLEAN NOT NULL DEFAULT false;
 CREATE INDEX IF NOT EXISTS outreach_lead ON outreach(lead_id);
 CREATE INDEX IF NOT EXISTS outreach_opened ON outreach(opened_at);
 CREATE TABLE IF NOT EXISTS outreach_stops (

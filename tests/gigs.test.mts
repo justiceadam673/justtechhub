@@ -131,7 +131,7 @@ test("a website is only faulted for what its page shows", () => {
 });
 
 test("each kind of lead gets the wording that suits it", () => {
-  const kit: Kit = { templates: DEFAULT_TEMPLATES, offer: { percent: 10, days: 7 }, today: TODAY, sender: "Ada from Justtechhub", siteUrl: "https://site.test", work: STARTER_WORK };
+  const kit: Kit = { templates: DEFAULT_TEMPLATES, offer: { percent: 10, days: 7 }, today: TODAY, sender: "Ada from Justtechhub", mailbox: null, siteUrl: "https://site.test", work: STARTER_WORK };
   const to: Recipient = { business: "Bright", kind: "beauty", hasWebsite: true, firstWritten: null };
   const gig = draftMessage("whatsapp", { ...to, gig: { title: "Need an app", kind: "freelance" } }, kit);
   assert.match(gig, /I saw your post: “Need an app”/);
